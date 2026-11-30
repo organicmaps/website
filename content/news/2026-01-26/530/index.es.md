@@ -14,7 +14,7 @@ Instálala desde [get.omaps.org](https://get.omaps.org) o desde [App Store][apps
 
 * Las rutas entre países se crean más rápido y ya no causan fallos de memoria insuficiente en algunos casos _(Viktar Havaka)_
 * Datos de OpenStreetMap actualizados al 25 de enero _(Viktar Havaka)_
-* Soporte de exportación GeoJSON para marcadores y pistas _(Sergiy Kozyr, Alexander Borsuk, Viktar Havaka)_
+* Soporte de exportación GeoJSON para marcadores y trayectos _(Sergiy Kozyr, Alexander Borsuk, Viktar Havaka)_
 * Enlaces corregidos y actualizados al sitio web de Organic Maps _(Alexander Borsuk)_
 
 ### Android

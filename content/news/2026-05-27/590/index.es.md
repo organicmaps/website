@@ -1,5 +1,5 @@
 ---
-title: "Glifos CJK por localización en Android, personalización de tracks (selector de color en Android, edición de descripciones en iOS) y nuevas atracciones de parques temáticos en la próxima actualización de Organic Maps"
+title: "Glifos CJK por localización en Android, personalización de trayectos (selector de color en Android, edición de descripciones en iOS) y nuevas atracciones de parques temáticos en la próxima actualización de Organic Maps"
 date: 2026-05-27
 slug: "glifos-cjk-android-personalizacion-tracks-atracciones-parques-tematicos"
 taxonomies:
@@ -35,18 +35,18 @@ Consigue la actualización en <https://get.omaps.org> o en [App Store][appstore]
 
 ### iOS
 
-- ¡NUEVO! Ahora se admiten descripciones de texto y HTML para los tracks, del mismo modo que las descripciones de los marcadores. Pulsa el icono del lápiz para añadir una descripción. _(Kiryl Kaveryn)_
+- ¡NUEVO! Ahora se admiten descripciones de texto y HTML para los trayectos, del mismo modo que las descripciones de los marcadores. Pulsa el icono del lápiz para añadir una descripción. _(Kiryl Kaveryn)_
 - Texto a voz (TTS) ahora elige la mejor voz instalada para el idioma (Mejorado / Premium). Consulta la configuración de Organic Maps para saber cómo descargar una voz de mayor calidad. _(Kiryl Kaveryn)_
-- Corregido un error de cambio de nombre de tracks por el que el nuevo nombre no se actualizaba correctamente _(Kiryl Kaveryn)_
+- Corregido un error de cambio de nombre de trayectos por el que el nuevo nombre no se actualizaba correctamente _(Kiryl Kaveryn)_
 - CarPlay: arreglado el botón de recentrado _(Kiryl Kaveryn)_
 - Corregido el fallo al añadir un marcador en una ruta de senderismo o ciclismo _(Alexander Borsuk)_
 
 ### Android
 
-- ¡NUEVO! Ahora se admiten descripciones de texto y HTML para los tracks, del mismo modo que las descripciones de los marcadores. Pulsa el icono del lápiz para añadir una descripción. _(Mikhail Listratsenka)_
-- ¡NUEVO! Elige cualquier color para los tracks, no solo un subconjunto limitado _(Mikhail Listratsenka)_
+- ¡NUEVO! Ahora se admiten descripciones de texto y HTML para los trayectos, del mismo modo que las descripciones de los marcadores. Pulsa el icono del lápiz para añadir una descripción. _(Mikhail Listratsenka)_
+- ¡NUEVO! Elige cualquier color para los trayectos, no solo un subconjunto limitado _(Mikhail Listratsenka)_
 - Los usuarios coreanos, chinos y japoneses verán ahora las fuentes adecuadas según la configuración regional del dispositivo _(Alexander Borsuk)_
-- Arreglados los problemas con la página de ubicación de los tracks y el botón «Abrir en» _(Mikhail Listratsenka)_
+- Arreglados los problemas con la página de ubicación de los trayectos y el botón «Abrir en» _(Mikhail Listratsenka)_
 
 ### Linux y macOS
 

@@ -13,27 +13,16 @@ extra:
   team_title: Team
   contributors_title: Contributors
   contributors_text: People who regularly help with code, translations, maps, testing and support.
-  join_title: This could be you
-  join_text: Code, translations, map edits or helping other users — every contribution counts.
-  # Labels of each person's spec sheet. The page prints them in lowercase, like
-  # the group titles above. "github" and the label of each link are not here:
-  # they are names. The open place says join_role under role_label and links
-  # how_label to the contribute page, under that page's own menu title.
-  role_label: Role
-  join_role: Open
-  how_label: How
-  community_label: Community
   # Every person keeps all seven keys. location is where they are, a city and
   # country or just a country, shown with a pin under the bio; "" leaves it
   # out. It is its own key so that the bio stays about their work. github is
-  # the login, shown as @login and linked to the profile. photo is a square
-  # image, 640 px, saved next to this file and named after the login: a photo
-  # the person sent or their GitHub avatar, with its metadata stripped, or ""
-  # for the silhouette. Keep only photos in use here, since Zola publishes
-  # every file next to this page. links holds anything beyond GitHub, and may
-  # be []; the page shows each url without its scheme. Keep bio and
-  # location in double quotes: a colon followed by a space breaks an unquoted
-  # YAML value.
+  # the login, linked as "GitHub". photo is a square image, 640 px, saved next
+  # to this file and named after the login: a photo the person sent or their
+  # GitHub avatar, with its metadata stripped, or "" for the silhouette. Keep
+  # only photos in use here, since Zola publishes every file next to this
+  # page. links holds anything beyond GitHub, and may be []; each shows under
+  # its label. Keep bio and location in double quotes: a colon followed by a
+  # space breaks an unquoted YAML value.
   #
   # The team is the people who currently look after an area of the project,
   # such as an app, user support or the store listings. The founders open
@@ -98,8 +87,8 @@ We are a small team of enthusiasts building a free, open-source maps app that wo
 
 <!-- team -->
 
-## Built together with the community
+## This could be you
 
-Organic Maps would not exist without volunteers from all over the world: developers who send fixes, translators, testers, and OpenStreetMap mappers who keep the map up to date.
+Organic Maps would not exist without volunteers from all over the world: developers who send fixes, translators, testers, and OpenStreetMap mappers who keep the map up to date. Every contribution counts.
 
-[See everyone who contributed](https://github.com/organicmaps/organicmaps/graphs/contributors) [Find out how you can help](@/contribute/index.md)
+[Contribute](@/contribute/index.md) [See everyone who contributed](https://github.com/organicmaps/organicmaps/graphs/contributors)

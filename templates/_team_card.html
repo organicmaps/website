@@ -1,27 +1,31 @@
-{#- One person on the team page, a row of the catalogue: running number, photo, name and bio, and a spec sheet.
-    `p` is the entry from extra.members, `idx` its number on the page. -#}
-<li class="team-person" style="--i: {{ idx }}">
-  <span class="team-idx" aria-hidden="true">{% if idx < 10 %}0{% endif %}{{ idx }}</span>
-  <div class="team-tile">
+{#- One person on the team page: photo, name, role, bio, where they are, and links.
+    `p` is the entry from extra.members. The links name their site, so each one
+    also carries the person's name for anyone who reaches it out of context.
+    Where they are and the links sit together at the foot of the text, so that
+    on wide screens they line up across a row whatever the length of the bios. -#}
+<li class="team-person">
+  <div class="team-photo">
     {%- if p.photo %}<img src="{{ resource.path }}{{ p.photo }}" alt="" width="320" height="320" loading="lazy">
     {%- else %}<svg class="team-blank" viewBox="-3 -3 30 30" aria-hidden="true" focusable="false"><circle cx="12" cy="10" r="3"/><path d="M6.5 18.5a5.5 4.8 0 0 1 11 0"/></svg>{% endif -%}
   </div>
-  <div class="team-about">
+  <div class="team-text">
     <h3 class="team-name">{{ p.name }}</h3>
+    <p class="team-role">{{ p.role }}</p>
     {% if p.bio %}<p class="team-bio">{{ p.bio }}</p>{% endif %}
-    {% if p.location %}<p class="team-place"><svg class="team-pin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg>{{ p.location }}</p>{% endif %}
-  </div>
-  <ul class="team-spec" role="list">
-    <li><span class="team-k">{{ resource.extra.role_label }}</span><span class="team-dots" aria-hidden="true"></span><span class="team-v team-lower">{{ p.role }}</span></li>
-    {%- if p.github %}
-    <li><span class="team-k">github</span><span class="team-dots" aria-hidden="true"></span><span class="team-v"><a href="https://github.com/{{ p.github }}" target="_blank" rel="noopener">@{{ p.github }}</a></span></li>
+    {%- if p.location or p.github or p.links %}
+    <div class="team-foot">
+      {% if p.location %}<p class="team-place"><svg class="team-pin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg>{{ p.location }}</p>{% endif %}
+      {%- if p.github or p.links %}
+      <ul class="team-links" role="list">
+        {%- if p.github %}
+        <li><a class="team-more" href="https://github.com/{{ p.github }}" target="_blank" rel="noopener" aria-label="{{ p.name }}, GitHub">GitHub</a></li>
+        {%- endif %}
+        {%- for l in p.links %}
+        <li><a class="team-more" href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ p.name }}, {{ l.label }}">{{ l.label }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
     {%- endif %}
-    {%- for l in p.links %}
-    {#- A LinkedIn profile shows as @handle, like GitHub; any other link as its bare address. #}
-    <li><span class="team-k">{{ l.label }}</span><span class="team-dots" aria-hidden="true"></span><span class="team-v"><a href="{{ l.url }}" target="_blank" rel="noopener">
-      {%- if l.url is containing(pat="linkedin.com/in/") %}@{{ l.url | trim_end(pat="/") | split(pat="/") | last }}
-      {%- else %}{{ l.url | replace(from="https://", to="") | replace(from="http://", to="") | replace(from="www.", to="") | trim_end(pat="/") }}{% endif -%}
-    </a></span></li>
-    {%- endfor %}
-  </ul>
+  </div>
 </li>

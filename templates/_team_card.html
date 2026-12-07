@@ -1,5 +1,5 @@
 {#- One person on the team page, a row of the catalogue: running number, photo, name and bio, and a spec sheet.
-    `p` is the entry from extra.founders or extra.members, `idx` its number on the page, `group` its group's title. -#}
+    `p` is the entry from extra.members, `idx` its number on the page. -#}
 <li class="team-person" style="--i: {{ idx }}">
   <span class="team-idx" aria-hidden="true">{% if idx < 10 %}0{% endif %}{{ idx }}</span>
   <div class="team-tile">
@@ -13,7 +13,6 @@
   </div>
   <ul class="team-spec" role="list">
     <li><span class="team-k">{{ resource.extra.role_label }}</span><span class="team-dots" aria-hidden="true"></span><span class="team-v team-lower">{{ p.role }}</span></li>
-    <li><span class="team-k">{{ resource.extra.team_label }}</span><span class="team-dots" aria-hidden="true"></span><span class="team-v team-lower">{{ group }}</span></li>
     {%- if p.github %}
     <li><span class="team-k">github</span><span class="team-dots" aria-hidden="true"></span><span class="team-v"><a href="https://github.com/{{ p.github }}" target="_blank" rel="noopener">@{{ p.github }}</a></span></li>
     {%- endif %}

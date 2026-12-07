@@ -10,8 +10,7 @@ extra:
   # Without this the link preview takes the first image next to this file,
   # which is somebody's avatar. The site-wide default until a team image exists.
   preview_image: images/screenshots/prague.jpg
-  founders_title: Founders
-  core_title: Core team
+  team_title: Team
   contributors_title: Contributors
   contributors_text: People who regularly help with code, translations, maps, testing and support.
   join_title: This could be you
@@ -21,7 +20,6 @@ extra:
   # they are names. The open place says join_role under role_label and links
   # how_label to the contribute page, under that page's own menu title.
   role_label: Role
-  team_label: Team
   join_role: Open
   how_label: How
   community_label: Community
@@ -36,7 +34,11 @@ extra:
   # be []; the page shows each url without its scheme. Keep bio and
   # location in double quotes: a colon followed by a space breaks an unquoted
   # YAML value.
-  founders:
+  #
+  # The team is the people who currently look after an area of the project,
+  # such as an app, user support or the store listings. The founders open
+  # the list and have no section of their own: their role says it.
+  members:
     - name: Alexander Borsuk
       role: Co-founder
       location: "Zürich, Switzerland"
@@ -53,7 +55,6 @@ extra:
       photo: vng.jpg
       links:
         - { label: LinkedIn, url: "https://www.linkedin.com/in/vng/" }
-  members:
     - name: Kiryl Kaveryn
       role: iOS
       location: "Poland"
@@ -87,7 +88,9 @@ extra:
         - { label: LinkedIn, url: "https://www.linkedin.com/in/yakavenkan/" }
   # Contributors, one line each: name, role (what they help with) and github,
   # or the first of their links when they have no github. The section is
-  # hidden while the list is empty.
+  # hidden while the list is empty. Add someone whose contribution reaches the
+  # agreed threshold and who has agreed to be listed. Links are personal
+  # profiles only (GitHub or their own site), never a company's.
   contributors: []
 ---
 

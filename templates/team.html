@@ -11,35 +11,24 @@
 {% if translated %}{% set contribute = get_page(path=translated.path) %}{% endif %}
 {% set contribute_url = contribute.permalink | replace(from=config.base_url, to="") %}
 {% set x = resource.extra %}
-{% set founders = x.founders | length %}
 {% set members = x.members | length %}
 {% set contributors = x.contributors | length %}
-{# People are numbered through the whole page, like items in a catalogue; the open place follows the core team. #}
-{% set join_idx = founders + members + 1 %}
+{# People are numbered through the whole page, like items in a catalogue; the open place follows the team. #}
+{% set join_idx = members + 1 %}
 <div class="team-page">
   <header class="team-hero">
     <h1>{{ resource.title }}</h1>
     <div class="team-intro">{{ parts | first | safe }}</div>
     <ul class="team-facts" role="list">
-      <li><b>{% if founders < 10 %}0{% endif %}{{ founders }}</b><span>{{ x.founders_title }}</span></li>
-      <li><b>{% if members < 10 %}0{% endif %}{{ members }}</b><span>{{ x.core_title }}</span></li>
+      <li><b>{% if members < 10 %}0{% endif %}{{ members }}</b><span>{{ x.team_title }}</span></li>
       {% if contributors %}<li><b>{% if contributors < 10 %}0{% endif %}{{ contributors }}</b><span>{{ x.contributors_title }}</span></li>{% endif %}
     </ul>
   </header>
 
-  <section class="team-group" aria-labelledby="team-founders-title">
-    <h2 class="team-group-head" id="team-founders-title"><span>{{ x.founders_title }}</span><span class="team-count">({% if founders < 10 %}0{% endif %}{{ founders }})</span></h2>
+  <section class="team-group" aria-labelledby="team-members-title">
+    <h2 class="team-group-head" id="team-members-title"><span>{{ x.team_title }}</span><span class="team-count">({% if members < 10 %}0{% endif %}{{ members }})</span></h2>
     <ol class="team-people" role="list">
-      {% set group = x.founders_title %}
-      {% for p in x.founders %}{% set idx = loop.index %}{% include '_team_card.html' %}{% endfor %}
-    </ol>
-  </section>
-
-  <section class="team-group" aria-labelledby="team-core-title">
-    <h2 class="team-group-head" id="team-core-title"><span>{{ x.core_title }}</span><span class="team-count">({% if members < 10 %}0{% endif %}{{ members }})</span></h2>
-    <ol class="team-people" role="list">
-      {% set group = x.core_title %}
-      {% for p in x.members %}{% set idx = founders + loop.index %}{% include '_team_card.html' %}{% endfor %}
+      {% for p in x.members %}{% set idx = loop.index %}{% include '_team_card.html' %}{% endfor %}
       <li class="team-person team-join" style="--i: {{ join_idx }}">
         <span class="team-idx" aria-hidden="true">{% if join_idx < 10 %}0{% endif %}{{ join_idx }}</span>
         <a class="team-tile team-plus" href="{{ contribute_url | safe }}" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 100 100" focusable="false"><path d="M50 38v24M38 50h24"/></svg></a>

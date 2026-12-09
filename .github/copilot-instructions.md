@@ -140,6 +140,10 @@ hook, the test suite — adds `tools/` to `sys.path` explicitly.
    ```
 3. **CRITICAL**: Run `./tools/fix_news_translations.sh` after adding translated news files
    - Creates required `_index.XX.md` files for proper translation processing
+4. When adding or replacing an MP4, capture a frame that shows the feature and
+   commit a WebP poster under `static/video-posters/`, mirroring the video's
+   path under `content/`. All translations share it. See “Video thumbnails”
+   in the repository root’s `README.md` for the command and preview check.
 
 #### New Language
 

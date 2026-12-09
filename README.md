@@ -58,8 +58,8 @@ are sorted and extensions are case-insensitive. MP4 files render as videos;
 MP3 files can be embedded in the text with the `audio` component. Other file
 types stop the build. Images reserve their dimensions and use async decoding;
 listing and archive images load lazily. Articles keep their first image eager.
-Listing and archive videos preload metadata so their previews and dimensions
-are available before playback.
+Listings and archives show the poster and defer loading video data until playback.
+Every news MP4 needs a [video thumbnail](#video-thumbnails).
 
 For new posts, publish WebP images once and reuse them for both the website and
 sharing previews. The first image is used automatically, or `extra.preview_image`
@@ -122,6 +122,44 @@ folders can include `.mov` and `.m4a`; news folders must use the website's
 supported formats listed above.
 For shared images in `static/`, the `screenshot` component accepts WebP paths and
 reads their dimensions just as it does for JPEG and PNG.
+
+#### Video thumbnails
+
+For a video at `content/news/YYYY-MM-DD/NNN/demo.mp4`, save its thumbnail at
+`static/video-posters/news/YYYY-MM-DD/NNN/demo.webp`. Keep the same source
+folders, filename, and capitalization. The site automatically uses this one
+image as the video poster in articles, news listings, and date archives in every language.
+The build reports the expected path if the poster is missing.
+
+For a high-resolution screen recording, encode a smaller MP4 before adding it
+to the article. This example produces a 600-pixel-wide H.264 demo at 30 fps
+and puts the playback metadata at the start of the file for streaming.
+
+```bash
+ffmpeg -i recording.mp4 -vf "fps=30,scale=600:-2" -c:v libx264 \
+  -crf 26 -preset slow -pix_fmt yuv420p -movflags +faststart demo.mp4
+```
+
+With FFmpeg and `cwebp` (from libwebp) installed, run the following from the
+repository root. Set `video` to your MP4 and `seconds` to the frame time.
+Use `0` for the opening frame, or pick a later point if the video starts with
+a fade or a blank screen. The December demo shows the track and elevation chart
+at six seconds.
+
+```bash
+video="content/news/2026-12-02/670/om_track_navigation_20s_captions.mp4"
+seconds=6
+poster="static/video-posters/${video#content/}"
+poster="${poster%.*}.webp"
+mkdir -p "$(dirname "$poster")"
+ffmpeg -v error -ss "$seconds" -i "$video" -map 0:V:0 -frames:v 1 \
+  -vf "scale='min(600,iw)':'min(1040,ih)':force_original_aspect_ratio=decrease" -c:v png -f image2pipe - |
+  cwebp -quiet -q 84 -m 6 -sharp_yuv -o "$poster" -- -
+```
+
+Run `zola serve`, open `/news/YYYY-MM-DD/` for the post's date, and check the
+thumbnail before pressing play. Commit the WebP with the video. If you replace
+the clip, rerun the command to refresh its thumbnail.
 
 ## Taxonomy and F.A.Q. architecture
 

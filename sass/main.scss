@@ -277,12 +277,22 @@ footer {
 }
 
 .news_image, .news_video {
-  max-height: 520px;
-  max-width: 300px;
   margin: 0.5rem;
   display: inline-block;
   vertical-align: top;
+}
+
+.news_image {
+  max-height: 520px;
+  max-width: 300px;
   width: auto;
+}
+
+.news_video {
+  // Fit the player inside 300 × 520 px even before the poster loads.
+  max-width: min(100%, 300px, calc(520px * var(--poster-ratio)));
+  height: auto;
+  aspect-ratio: var(--poster-ratio);
 }
 
 .news_image_landscape {

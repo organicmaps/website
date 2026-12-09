@@ -18,7 +18,11 @@
   {%- set extension = filename_extension | lower -%}
   {%- set url = resource.path ~ (filename | urlencode) -%}
   {%- if extension == "mp4" %}
-<video class="news_video" controls{% if autoplay %} autoplay muted{% else %} preload="metadata"{% endif %}>
+    {%- set poster = "/video-posters" ~ (media | trim_end(pat=filename_extension)) ~ "webp" -%}
+    {%- set meta = get_image_metadata(path="static" ~ poster) %}
+<video class="news_video" controls poster="{{ poster | urlencode }}" width="{{ meta.width }}" height="{{ meta.height }}"
+  style="--poster-ratio: {{ meta.width }} / {{ meta.height }}"
+  {%- if autoplay %} autoplay muted{% else %} preload="none"{% endif %}>
   <source src="{{ url }}" type="video/mp4">
 </video>
   {%- elif extension in ["jpg", "jpeg", "png", "webp"] -%}

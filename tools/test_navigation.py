@@ -263,6 +263,9 @@ class NavigationTests(unittest.TestCase):
             for name in cases:
                 folder = root / "content/news/2024-01-01" / name
                 (folder / "00-video.mp4").write_bytes(b"video")
+                poster_dir = root / "static/video-posters/news/2024-01-01" / name
+                poster_dir.mkdir(parents=True)
+                (poster_dir / "00-video.webp").write_bytes(image)
                 if name != "fallback":
                     gallery_cover = "01-preview.webp" if name == "legacy" else "01-preview.WEBP"
                     (folder / gallery_cover).write_bytes(image)
@@ -404,9 +407,14 @@ class NavigationTests(unittest.TestCase):
                 "04-decoration.png": (fixtures / "portrait-test.png").read_bytes(),
                 "05-spaced #image.webp": (fixtures / "preview-test.webp").read_bytes(),
                 "06-voice.MP3": b"audio",
+                "07-demo #2.MP4": b"video",
             }
             for name in reversed(files):
                 (folder / name).write_bytes(files[name])
+            poster_dir = Path("video-posters/news/2024-01-01/1")
+            (root / "static" / poster_dir).mkdir(parents=True)
+            for filename in ("00-video.webp", "07-demo #2.webp"):
+                (root / "static" / poster_dir / filename).write_bytes(files["01-cover.webp"])
             self.build(root)
             for prefix, slug, title, description in (
                 ("", "mixed", 'Maps & mountains', 'Ridges & valleys at "sunset" <detail>'),
@@ -424,12 +432,16 @@ class NavigationTests(unittest.TestCase):
                         self.assertEqual([src for src in parser.order if src.startswith(path)],
                                          [path + quote(name, safe="") for name in sorted(files)
                                           if name not in ("01-cover.jpg", "06-voice.MP3")])
-                        self.assertEqual(len(parser.videos), 1)
-                        self.assertIn("controls", parser.videos[0])
-                        if view != "article":
-                            self.assertEqual(parser.videos[0]["preload"], "metadata")
-                        self.assertEqual("autoplay" in parser.videos[0], view == "article")
-                        self.assertEqual(parser.sources[0]["type"], "video/mp4")
+                        self.assertEqual([video["poster"] for video in parser.videos],
+                                         ["/" + quote((poster_dir / filename).as_posix())
+                                          for filename in ("00-video.webp", "07-demo #2.webp")])
+                        for video in parser.videos:
+                            self.assertIn("controls", video)
+                            self.assertEqual((video["width"], video["height"]), ("2", "1"))
+                            if view != "article":
+                                self.assertEqual(video["preload"], "none")
+                            self.assertEqual("autoplay" in video, view == "article")
+                        self.assertEqual([source["type"] for source in parser.sources], ["video/mp4"] * 2)
                         # MP3s are embedded by the article's audio component, once.
                         self.assertEqual(len(parser.audio), 1)
                         images = [image for image in parser.images if image["src"].startswith(path)]
@@ -467,6 +479,9 @@ class NavigationTests(unittest.TestCase):
                         self.build(root, expected_error=f"media_alt key '{key}' matches no gallery image")
                     finally:
                         source.write_text(original)
+
+            (root / "static" / poster_dir / "07-demo #2.webp").unlink()
+            self.build(root, expected_error="static/video-posters/news/2024-01-01/1/07-demo #2.webp")
 
     def navigation_site(self, root):
         write(root, "config.toml", CONFIG)

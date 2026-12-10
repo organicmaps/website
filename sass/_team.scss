@@ -1,0 +1,366 @@
+/* Team page in the manner of apple.com/leadership: a centred headline, a
+   grid of large rounded portraits with each person's name, role and bio
+   under them, and a light grey card at the end on the community and how to
+   join it. Text is in the site's own system font, which is San
+   Francisco on Apple devices; SF Pro itself may not be served from a
+   website. The one colour is the brand green of the app's toolbar
+   (bg_primary in organicmaps/organicmaps colors.xml), on links and the
+   location pin, and the photos bring the rest.
+   Plain CSS inside the partial — custom properties, nesting, block comments.
+   Narrow screens first, logical properties for RTL, dark mode at the bottom. */
+
+.team-page {
+  --team-ink: #1d1d1f;
+  --team-ink-2: #6e6e73;
+  --team-fill: #f5f5f7;
+  --team-hairline: rgb(0 0 0 / 6%);
+  --team-link: #006c35;
+  --team-width: 980px;
+
+  color: var(--team-ink);
+
+  /* The site centres every <header>, rules off headings in dark mode and
+     colours links and visited links; the page sets its own. The resets add
+     no specificity of their own, so a class further down sets the margin of
+     a heading or paragraph without having to outrank them. */
+  :where(h1, h2, h3) {
+    margin: 0;
+    padding: 0;
+    border-block-end: 0;
+    color: inherit;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  :where(p) {
+    margin: 0;
+  }
+
+  a,
+  a:visited {
+    color: var(--team-link);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    border-radius: 4px;
+    outline: 2px solid var(--team-link);
+    outline-offset: 3px;
+  }
+}
+
+/* A link that leads on, marked with a chevron after it. */
+.team-more::after {
+  content: "\00a0›";
+}
+
+.team-more:dir(rtl)::after {
+  content: "\00a0‹";
+}
+
+/* ---------- title ---------- */
+
+.team-hero {
+  max-width: var(--team-width);
+  margin-inline: auto;
+  padding-block: 32px 40px;
+  text-align: center;
+
+  /* The size of the headline on the donation thanks page. */
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.15;
+  }
+}
+
+.team-intro {
+  max-width: 32em;
+  margin: 12px auto 0;
+  color: var(--team-ink-2);
+  font-size: 17px;
+}
+
+/* ---------- groups ---------- */
+
+.team-group {
+  max-width: var(--team-width);
+  margin-inline: auto;
+  padding-block-end: 56px;
+}
+
+.team-group > h2,
+.team-join h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.team-group > h2 {
+  margin-block-end: 24px;
+}
+
+.team-lead {
+  max-width: 32em;
+  margin: -16px auto 24px;
+  color: var(--team-ink-2);
+  text-align: center;
+}
+
+/* ---------- people ---------- */
+
+/* On a phone each person is a row, a small photo beside the text, so the
+   team fits in a screen or two rather than a screen a person. From 600 px
+   the photo goes on top, in two columns and then three. */
+.team-people {
+  display: grid;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-person {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.team-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.team-photo {
+  position: relative;
+  flex: 0 0 88px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--team-fill);
+
+  img,
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  img {
+    object-fit: cover;
+  }
+
+  /* A hairline just inside the edge, so a photo taken against a white wall
+     keeps its shape on the white page. */
+  &::after {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px var(--team-hairline);
+    content: "";
+    pointer-events: none;
+  }
+}
+
+/* No photo yet: a thin silhouette on the grey. */
+.team-blank {
+  fill: none;
+  stroke: var(--team-ink-2);
+  stroke-width: 0.24;
+}
+
+.team-name {
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.team-role {
+  color: var(--team-ink-2);
+}
+
+.team-bio,
+.team-place,
+.team-links {
+  margin-block-start: 8px;
+}
+
+.team-place {
+  color: var(--team-ink-2);
+  font-size: 14px;
+}
+
+.team-pin {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-inline-end: 3px;
+  fill: var(--team-link);
+  vertical-align: -0.2em;
+}
+
+.team-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- join ---------- */
+
+/* A card in the column, rounded like the photos above it, and as wide as
+   their grid: the padding is inside the width. It holds the Markdown after
+   the team marker: a heading, a paragraph, and a paragraph of links, which
+   sit side by side, each with a chevron. */
+.team-join {
+  box-sizing: border-box;
+  max-width: var(--team-width);
+  margin: 0 auto 56px;
+  padding: 32px 24px;
+  border-radius: 18px;
+  background: var(--team-fill);
+  text-align: center;
+
+  p {
+    max-width: 32em;
+    margin: 12px auto 0;
+    color: var(--team-ink-2);
+    text-wrap: pretty;
+  }
+
+  p:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+    justify-content: center;
+    margin-block-start: 16px;
+
+    a::after {
+      content: "\00a0›";
+    }
+
+    a:dir(rtl)::after {
+      content: "\00a0‹";
+    }
+  }
+}
+
+/* ---------- contributors ---------- */
+
+.team-contribs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 3 200px;
+  column-gap: 32px;
+
+  li {
+    padding-block: 6px;
+    break-inside: avoid;
+  }
+}
+
+.team-page .team-contrib-name {
+  color: var(--team-ink);
+  font-weight: 600;
+}
+
+/* ---------- wider screens ---------- */
+
+@media (width >= 600px) {
+  .team-people {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px 32px;
+  }
+
+  /* Every person fills the height of their row, and the place and links
+     sit at the foot of it, so they line up across the row however long
+     each bio is. */
+  .team-person {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .team-photo {
+    flex: none;
+    border-radius: 18px;
+  }
+
+  .team-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .team-foot {
+    margin-block-start: auto;
+  }
+}
+
+@media (width >= 735px) {
+  .team-hero {
+    padding-block: 56px 64px;
+  }
+
+  .team-intro {
+    margin-block-start: 16px;
+    font-size: 19px;
+    line-height: 1.42;
+  }
+
+  .team-group {
+    padding-block-end: 72px;
+  }
+
+  .team-group > h2,
+  .team-join h2 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .team-group > h2 {
+    margin-block-end: 32px;
+  }
+
+  .team-lead {
+    margin: -24px auto 32px;
+  }
+
+  .team-join {
+    margin-block-end: 72px;
+    padding-block: 40px;
+  }
+
+  .team-join p {
+    font-size: 17px;
+  }
+}
+
+@media (width >= 1069px) {
+  .team-group > h2,
+  .team-join h2 {
+    font-size: 32px;
+    line-height: 1.125;
+  }
+
+  .team-people {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 64px 40px;
+  }
+}
+
+/* ---------- dark mode ---------- */
+
+/* The page takes the site's dark background; the card turns a shade lighter
+   than it, and the green turns lighter to stay readable. */
+@media (prefers-color-scheme: dark) {
+  .team-page {
+    --team-ink: #f5f5f7;
+    --team-ink-2: #a1a1a6;
+    --team-fill: #1d1d1f;
+    --team-hairline: rgb(255 255 255 / 8%);
+    --team-link: #79c98f;
+  }
+}

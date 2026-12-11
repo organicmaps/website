@@ -7,7 +7,7 @@ taxonomies:
   news: ["Releases"]
 ---
 
-Explora el relieve 3D y las profundidades oceánicas, invierte rutas y consulta polígonos importados y flechas de dirección de los tracks. Android añade indicaciones detalladas de transporte público, una nueva vista de velocidad y un widget para grabar tracks. Todas las mejoras, a continuación.
+Explora el relieve 3D y las profundidades oceánicas, invierte rutas y consulta polígonos importados y flechas de dirección de los trayectos. Android añade indicaciones detalladas de transporte público, una nueva vista de velocidad y un widget para grabar trayectos. Todas las mejoras, a continuación.
 
 Descarga Organic Maps en [get.omaps.org](https://get.omaps.org) y recomiéndalo. ¡Gracias a todos nuestros usuarios, colaboradores, donantes y seguidores!
 
@@ -30,17 +30,17 @@ Descarga Organic Maps en [get.omaps.org](https://get.omaps.org) y recomiéndalo.
 - Las sugerencias de búsqueda conservan la ortografía, las tildes y las mayúsculas originales _(Alexander Borsuk)_
 - Eliminados salones de belleza no relacionados de las búsquedas de peluquerías y barberías _(Viktor Govako)_
 
-### Marcadores, tracks y polígonos
+### Marcadores, trayectos y polígonos
 
 - ¡NUEVO! Importa y muestra polígonos KML, KMZ y GeoJSON con contornos de colores, rellenos y huecos _(Alexander Borsuk, Viktor Govako)_
-- Añadidas flechas de dirección de los tracks _(Alexander Borsuk)_
-- Los tracks seleccionados ahora se resaltan _(Alexander Borsuk)_
-- Al abrir un track de una lista se selecciona su inicio _(Alexander Borsuk)_
-- Los nombres de marcadores y tracks se ordenan según tu idioma _(Alexander Borsuk)_
+- Añadidas flechas de dirección de los trayectos _(Alexander Borsuk)_
+- Los trayectos seleccionados ahora se resaltan _(Alexander Borsuk)_
+- Al abrir un trayecto de una lista se selecciona su inicio _(Alexander Borsuk)_
+- Los nombres de marcadores y trayectos se ordenan según tu idioma _(Alexander Borsuk)_
 - Los nombres, descripciones e imágenes de las listas de marcadores se actualizan al recargar _(Kiryl Kaveryn, Alexander Borsuk)_
 - Las rutas KML guardadas conservan las paradas intermedias y el modo de viaje. Las exportaciones GPX y GeoJSON incluyen las paradas como puntos de paso _(Alexander Borsuk)_
-- Corregidos cierres inesperados al borrar tracks editados o volver a un diálogo de borrado abierto _(Viktor Govako)_
-- Los tracks en grabación se guardan cada minuto para recuperarlos tras un cierre inesperado _(Viktor Govako)_
+- Corregidos cierres inesperados al borrar trayectos editados o volver a un diálogo de borrado abierto _(Viktor Govako)_
+- Los trayectos en grabación se guardan cada minuto para recuperarlos tras un cierre inesperado _(Viktor Govako)_
 - Corregidos el recuento duplicado de mapas y los tamaños de descarga inflados en los resúmenes de actualización _(Alexander Borsuk)_
 
 ### Rutas y navegación
@@ -86,8 +86,8 @@ Descarga Organic Maps en [get.omaps.org](https://get.omaps.org) y recomiéndalo.
 - Resaltada la acción principal en las fichas de lugares _(Kiryl Kaveryn)_
 - Corregidos los enlaces de menús y ajustes, incluidos el desplazamiento a opciones y su resaltado _(Kiryl Kaveryn)_
 - Corregidos los botones de confirmación con texto grande al iniciar la navegación por primera vez _(Kiryl Kaveryn)_
-- Corregidos el reemplazo de puntos al alcanzar el límite de paradas y las etiquetas de reemplazo de tracks guardados _(Kiryl Kaveryn)_
-- Corregidos los perfiles de altitud al volver al mapa, seleccionar el inicio de un track o ver tramos planos o ampliados _(Kiryl Kaveryn)_
+- Corregidos el reemplazo de puntos al alcanzar el límite de paradas y las etiquetas de reemplazo de trayectos guardados _(Kiryl Kaveryn)_
+- Corregidos los perfiles de altitud al volver al mapa, seleccionar el inicio de un trayecto o ver tramos planos o ampliados _(Kiryl Kaveryn)_
 - Las listas de marcadores de CarPlay se actualizan tras editar y recargar, muestran todos los elementos que caben y gestionan las entradas borradas _(Kiryl Kaveryn, Alexander Borsuk)_
 - Corregido el indicador de ajustes de ruta que quedaba cortado en las vistas previas _(Kiryl Kaveryn)_
 - Mejoradas la cancelación, los reintentos y la reanudación de descargas, también en segundo plano _(Viktor Govako)_
@@ -96,17 +96,17 @@ Descarga Organic Maps en [get.omaps.org](https://get.omaps.org) y recomiéndalo.
 
 - ¡NUEVO! Nueva vista de velocidad y límite de velocidad, también en Android Auto _(Andrei Shkrob)_
 - ¡NUEVO! Indicaciones de transporte público a pantalla completa: paradas de subida, transbordos, salidas y listas desplegables de paradas intermedias _(Paal Williams)_
-- ¡NUEVO! Widget de pantalla de inicio para grabar tracks y ver tiempo transcurrido, distancia y altitud _(Mikhail Listratsenka)_
+- ¡NUEVO! Widget de pantalla de inicio para grabar trayectos y ver tiempo transcurrido, distancia y altitud _(Mikhail Listratsenka)_
 - ¡NUEVO! Añadido un botón para invertir rutas con todas las paradas _(Mikhail Listratsenka)_
 - ¡NUEVO! Visualización y grabación de altitud respecto al nivel medio del mar (MSL) _(Alexander Borsuk)_
-- Añadido un recordatorio único para revisar las restricciones de batería al empezar a grabar un track, con acceso a los ajustes del sistema. Consulta <https://dontkillmyapp.com> _(Harsh Mishra, Alexander Borsuk)_
+- Añadido un recordatorio único para revisar las restricciones de batería al empezar a grabar un trayecto, con acceso a los ajustes del sistema. Consulta <https://dontkillmyapp.com> _(Harsh Mishra, Alexander Borsuk)_
 - Elimina cualquier punto desde el planificador, incluidos el inicio y el destino _(Mikhail Listratsenka)_
 - Corregidos problemas de interfaz y resaltada la acción principal de ruta en las fichas de lugares _(Mikhail Listratsenka)_
 - Corregidos cierres inesperados de Android Auto _(Andrei Shkrob, Mikhail Listratsenka)_
 - Los resultados por categoría se borran al volver a pulsar «Buscar» o detener la navegación _(Mikhail Listratsenka)_
 - Los iconos de carpetas de países abren sus regiones; los resultados antiguos ya no sustituyen carpetas abiertas _(Mikhail Listratsenka)_
-- Añadida «Copia de seguridad de marcadores y tracks» a los ajustes de privacidad, que abre los ajustes de copia de seguridad de Android _(Mikhail Listratsenka)_
-- Mejorada la legibilidad de las descripciones de marcadores y tracks en temas claro y oscuro _(Mikhail Listratsenka)_
+- Añadida «Copia de seguridad de marcadores y trayectos» a los ajustes de privacidad, que abre los ajustes de copia de seguridad de Android _(Mikhail Listratsenka)_
+- Mejorada la legibilidad de las descripciones de marcadores y trayectos en temas claro y oscuro _(Mikhail Listratsenka)_
 - Corregida la edición de horarios de apertura que abarcan 24 horas _(Alexander Borsuk)_
 - Corregidas las horas de llegada durante los cambios de horario de verano _(Alexander Borsuk)_
 - Corregidos cierres del editor al pulsar dos veces las opciones de calle o autoservicio _(Kevin Coughlin)_

@@ -87,6 +87,7 @@
     SGD: { factor: 1.5, min: 3, max: 15000, decimals: 2 },
     THB: { factor: 40, min: 75, max: 380000, decimals: 2 },
     TWD: { factor: 35, min: 70, max: 340000, decimals: 2, whole: true },
+    UAH: { factor: 50, min: 100, max: 500000, decimals: 2 },
     ZAR: { factor: 20, min: 40, max: 200000, decimals: 2 }
   };
   // Fallback formatting for engines without Intl.NumberFormat. '#' marks where the amount
@@ -96,7 +97,7 @@
     EUR: '€#', USD: '$#', GBP: '£#', PLN: '# zł', CAD: '$#', AUD: '$#', NZD: '$#', JPY: '¥#',
     SGD: 'S$#', CZK: '# Kč', DKK: '# kr', SEK: '# kr', NOK: '# kr', ISK: '# kr', HUF: '# Ft',
     RON: '# lei', ILS: '₪#', AED: '# AED', HKD: 'HK$#', MXN: 'MX$#', MYR: 'RM#', PHP: '₱#',
-    THB: '฿#', TWD: 'NT$#', ZAR: 'R#', BRL: 'R$#', CHF: '# CHF'
+    THB: '฿#', TWD: 'NT$#', UAH: '# ₴', ZAR: 'R#', BRL: 'R$#', CHF: '# CHF'
   };
   // Default currency: ?currency=, else the region of the browser's primary language
   // (en-US, de-CH, pt-BR, …), else what the page language implies, else EUR.
@@ -107,8 +108,8 @@
   for (var cur in CURRENCIES) if (cur !== 'EUR') REGION_CURRENCY[cur.slice(0, 2)] = cur;
   // Only where the language names exactly one country, and that country's currency is one
   // Mollie takes. Deliberately absent: ar/de/en/es/fr/nl/pt span several, and the currencies
-  // uk/ru/tr/hi/id/fa-IR would imply are not on the list at all.
-  var LANG_CURRENCY = { af: 'ZAR', cs: 'CZK', cy: 'GBP', he: 'ILS', hu: 'HUF', ja: 'JPY', pl: 'PLN', sv: 'SEK' };
+  // ru/tr/hi/id/fa-IR would imply are not on the list at all.
+  var LANG_CURRENCY = { af: 'ZAR', cs: 'CZK', cy: 'GBP', he: 'ILS', hu: 'HUF', ja: 'JPY', pl: 'PLN', sv: 'SEK', uk: 'UAH' };
 
   // Mirrors donate-api requiresWholeUnits(): zero-decimal currencies, plus the two PayPal
   // rounds up.

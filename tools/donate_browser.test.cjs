@@ -153,6 +153,31 @@ test('app links prefill preset and custom amounts; returning to a preset clears 
   assert.equal(await page.locator('#donate-custom-row').isVisible(), false);
 });
 
+test('Ukrainian checkout suggests hryvnias and submits fractional amounts in UAH', async t => {
+  const { page, posted } = await openPage(t, { locale: 'uk' });
+  await page.goto(origin + '/uk/donate/?interval=month');
+  assert.equal((await fields(page)).currency, 'UAH');
+  assert.equal((await fields(page)).amount, '250');
+  await page.locator('#amount-other').click();
+  await page.locator('#amount-custom').fill('99,99');
+  await page.locator('#donate-submit').click();
+  assert.equal(await page.locator('#amount-error').isVisible(), true);
+  assert.deepEqual(posted, []);
+  await page.locator('#amount-custom').fill('250,50');
+  await Promise.all([page.waitForURL('https://donate-api.organicmaps.app/checkout'), page.locator('#donate-submit').click()]);
+  assert.equal(posted[0].fields.currency, 'UAH');
+  assert.equal(posted[0].fields.amount_custom, '250,50');
+});
+
+test('UA region defaults to UAH and respects an explicit currency', async t => {
+  const { page } = await openPage(t, { locale: 'en-UA' });
+  await page.goto(origin + '/donate/subscribe/');
+  assert.equal((await fields(page)).currency, 'UAH');
+  assert.equal((await fields(page)).amount, '1800');
+  await page.goto(origin + '/donate/subscribe/?currency=EUR');
+  assert.equal((await fields(page)).currency, 'EUR');
+});
+
 test('custom amounts validate inline, including blank and native digits', { timeout: 30000 }, async t => {
   const { page, posted } = await openPage(t);
   await page.goto(origin + '/donate/?currency=EUR');

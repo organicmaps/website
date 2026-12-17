@@ -24,7 +24,7 @@ Consigue la actualización de mayo en <https://get.omaps.org> o en [App Store][a
 
 - ¡NUEVO! Toca una parada de transporte público y selecciona un número de ruta para resaltar toda la ruta de transporte en el mapa, igual que en la capa del mapa de metro (Viktor Govako, Kiryl Kaveryn, Mikhail Listratsenka)
 - ¡NUEVO! Las etiquetas de los marcadores en el mapa ya no se superponen (Viktor Govako)
-- Se han corregido los cálculos de desnivel positivo y negativo en los gráficos de los tracks para que coincidan mejor con los valores de otras aplicaciones populares (Viktor Govako)
+- Se han corregido los cálculos de desnivel positivo y negativo en los gráficos de los trayectos para que coincidan mejor con los valores de otras aplicaciones populares (Viktor Govako)
 - Las rutas de transporte público de larga distancia y otras relaciones del mapa ahora se unen a través de los límites del mapa para formar una única línea continua (Viktor Govako)
 - Vietnam y Malasia se han dividido en regiones más pequeñas que se pueden descargar por separado (Viktor Govako)
 - Hong Kong, Macao y Hainan se han separado de Guangdong, y se han actualizado las fronteras con las regiones vecinas (Viktor Govako)
@@ -45,15 +45,15 @@ Consigue la actualización de mayo en <https://get.omaps.org> o en [App Store][a
 
 ### iOS
 
-- ¡NUEVO! Se ha añadido el botón de grabación de tracks al panel de información durante la navegación (Kiryl Kaveryn)
+- ¡NUEVO! Se ha añadido el botón de grabación de trayectos al panel de información durante la navegación (Kiryl Kaveryn)
 - ¡NUEVO! Dos pasos adicionales en el panel de navegación para obtener información más detallada sobre la altitud y la ruta (Kiryl Kaveryn)
-- Se ha actualizado el estilo del gráfico de elevación en el panel de navegación, con una representación correcta de los tracks con altitudes negativas (Kiryl Kaveryn)
+- Se ha actualizado el estilo del gráfico de elevación en el panel de navegación, con una representación correcta de los trayectos con altitudes negativas (Kiryl Kaveryn)
 - Se ha corregido la lista incorrecta de marcadores que aparecía en la versión de TestFlight (Alexander Borsuk)
-- Botón Detener más grande y áreas táctiles más amplias para los botones del panel inferior durante la navegación: silenciar la síntesis de voz, ajustes, grabación de tracks (Kiryl Kaveryn)
+- Botón Detener más grande y áreas táctiles más amplias para los botones del panel inferior durante la navegación: silenciar la síntesis de voz, ajustes, grabación de trayectos (Kiryl Kaveryn)
 - Se ha perfeccionado la animación de la sección de descripción ampliable en la página del lugar (Kiryl Kaveryn)
 - La página del lugar ya no se cierra al terminar de arrastrar el gráfico de elevación, ya no rebota de forma inesperada y mantiene el título visible al editar con el teclado abierto (Kiryl Kaveryn)
 - Se han solucionado los problemas de color del gráfico de elevación y del progreso circular cuando cambia la apariencia del sistema (Kiryl Kaveryn)
-- Se han solucionado los fallos al eliminar un track o un marcador que ya no existe (Kiryl Kaveryn)
+- Se han solucionado los fallos al eliminar un trayecto o un marcador que ya no existe (Kiryl Kaveryn)
 
 ### Android
 
@@ -63,7 +63,7 @@ Consigue la actualización de mayo en <https://get.omaps.org> o en [App Store][a
 - Radio de esquina mayor para las hojas inferiores, los botones y los elementos dibujables, con el fin de lograr un aspecto más uniforme (Mikhail Listratsenka)
 - Se han corregido los errores de diseño en torno a las barras del sistema y la barra de navegación (Mikhail Listratsenka)
 - Mejora en la visualización de los artículos de Wikipedia, con mejor formato, colores del sistema y gestión del modo oscuro (DeshDeepakKant, Mikhail Listratsenka)
-- Se han añadido separadores verticales entre los segmentos de los tracks con varias geometrías en el gráfico de elevación (Mikhail Listratsenka)
+- Se han añadido separadores verticales entre los segmentos de los trayectos con varias geometrías en el gráfico de elevación (Mikhail Listratsenka)
 - Mejora del comportamiento de desplazamiento del gráfico de elevación (Mikhail Listratsenka)
 - Correcciones en el diseño de derecha a izquierda (RTL) (Mikhail Listratsenka)
 

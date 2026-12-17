@@ -1,5 +1,5 @@
 ---
-title: "Selección múltiple de marcadores y tracks, un panel de CarPlay, la opción de ocultar tracks en el mapa y enlaces para compartir legibles en la actualización de agosto de 2026"
+title: "Selección múltiple de marcadores y trayectos, un panel de CarPlay, la opción de ocultar trayectos en el mapa y enlaces para compartir legibles en la actualización de agosto de 2026"
 date: 2026-08-31
 slug: "seleccion-multiple-marcadores-tracks-panel-carplay-ocultar-tracks-enlaces-compartir-agosto-2026"
 taxonomies:
@@ -11,9 +11,9 @@ extra:
 Consigue la versión de agosto de 2026 de Organic Maps en <https://get.omaps.org> o en la [App Store][appstore], [Google Play][googleplay], [Huawei AppGallery][appgallery], [Obtainium][obtainium] ([Accrescent][accrescent] y [F-Droid][fdroid] también llegarán muy pronto).
 
 ¿Por qué actualizar?
-- Eliminar, mover y cambiar el color de varios marcadores y tracks a la vez
+- Eliminar, mover y cambiar el color de varios marcadores y trayectos a la vez
 - Panel de CarPlay
-- Ocultar tracks concretos en el mapa
+- Ocultar trayectos concretos en el mapa
 - Enlaces para compartir fáciles de leer para lugares, marcadores y tu ubicación actual
 - Guía por voz en armenio y laosiano
 - Artículos de Wikipedia en 19 idiomas
@@ -34,12 +34,12 @@ No olvides consultar también las notas de las versiones anteriores de [junio](@
 - Las áreas protegidas, los parques nacionales y los humedales ahora se muestran en tonos más claros _(Alexander Borsuk)_
 - Se ha solucionado un bloqueo de la app y un problema que, en ocasiones, hacía que no se registraran los toques ni los gestos _(Alexander Borsuk)_
 
-### Compartir, marcadores y tracks
+### Compartir, marcadores y trayectos
 
 - Al compartir un lugar, un marcador o tu ubicación actual, ahora se envía un enlace fácil de leer con información útil _(Alexander Borsuk)_
 - Los marcadores exportados ahora conservan sus nombres y descripciones originales _(Alexander Borsuk)_
 - Las listas de marcadores compartidas ahora usan el nombre que se muestra en pantalla en lugar del nombre interno del archivo _(Alexander Borsuk)_
-- Se ha solucionado un problema de visualización del gráfico de altitud que podía producirse justo después de iniciar una grabación de track _(Kiryl Kaveryn)_
+- Se ha solucionado un problema de visualización del gráfico de altitud que podía producirse justo después de iniciar una grabación de trayecto _(Kiryl Kaveryn)_
 
 ### Rutas y navegación
 
@@ -64,7 +64,7 @@ No olvides consultar también las notas de las versiones anteriores de [junio](@
 
 ### iOS
 
-- NUEVO: Eliminar, mover y cambiar el color de varios marcadores y tracks a la vez, además de «Seleccionar todo» y «Deseleccionar todo» _(Kiryl Kaveryn)_
+- NUEVO: Eliminar, mover y cambiar el color de varios marcadores y trayectos a la vez, además de «Seleccionar todo» y «Deseleccionar todo» _(Kiryl Kaveryn)_
 - NUEVO: Se ha añadido un panel de CarPlay _(Kiryl Kaveryn)_
 - Se ha añadido compatibilidad con AirDrop para compartir lugares _(Kiryl Kaveryn)_
 - Se han solucionado varios problemas con CarPlay _(Kiryl Kaveryn, Alexander Borsuk)_
@@ -79,8 +79,8 @@ No olvides consultar también las notas de las versiones anteriores de [junio](@
 
 ### Android
 
-- NUEVO: Se ha añadido el modo de selección múltiple a la lista de marcadores y tracks. Para activarlo, mantén pulsado un elemento o usa la barra de herramientas; después, cambia el color, mueve o elimina cualquier combinación de marcadores y tracks _(Mikhail Listratsenka)_
-- NUEVO: Ahora puedes ocultar tracks concretos del mapa con el icono del ojo de la lista o de la pantalla de detalles del track _(cyber-toad)_
+- NUEVO: Se ha añadido el modo de selección múltiple a la lista de marcadores y trayectos. Para activarlo, mantén pulsado un elemento o usa la barra de herramientas; después, cambia el color, mueve o elimina cualquier combinación de marcadores y trayectos _(Mikhail Listratsenka)_
+- NUEVO: Ahora puedes ocultar trayectos concretos del mapa con el icono del ojo de la lista o de la pantalla de detalles del trayecto _(cyber-toad)_
 - Android Auto y Android Automotive: se han corregido las flechas del carril de giro en U _(Andrei Shkrob, Viktor Govako)_
 - Android Auto y Android Automotive: se ha corregido el cambio entre el modo diurno y el nocturno _(Andrei Shkrob)_
 - Android Auto y Android Automotive: ahora la lista de búsqueda se mantiene abierta mientras escribes _(Viktor Govako)_
@@ -91,7 +91,7 @@ No olvides consultar también las notas de las versiones anteriores de [junio](@
 - El gráfico de altitud de la ruta ahora ocupa todo el ancho del panel _(Mikhail Listratsenka)_
 - Se ha solucionado un problema por el que los botones de zoom podían quedarse atascados en la parte superior _(Mikhail Listratsenka)_
 - Ahora las esquinas de los cuadros de diálogo se redondean de forma uniforme en todas las versiones de Android _(Mikhail Listratsenka)_
-- Se ha corregido un cierre inesperado en el menú de exportación de tracks _(Mikhail Listratsenka)_
+- Se ha corregido un cierre inesperado en el menú de exportación de trayectos _(Mikhail Listratsenka)_
 - Se han solucionado varios bloqueos de la app _(Alexander Borsuk, Viktor Govako)_
 - Se han corregido las importaciones duplicadas de archivos KML y KMZ y el error «No se ha podido abrir el archivo» _(Alexander Borsuk)_
 - Se han corregido las categorías de búsqueda en portugués brasileño, español de México e inglés británico _(Alexander Borsuk)_

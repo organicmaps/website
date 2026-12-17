@@ -14,7 +14,7 @@ Consigue la última versión beta de Organic Maps en <https://beta.omaps.org/> o
 - ¡NUEVO! La ruta más corta como alternativa a la ruta más rápida
 - ¡NUEVO! Avisos en la ruta sobre escalones, puertas y barreras en el mapa
 - ¡NUEVO! Sombreado y relleno de objetos de área con símbolos (incluidos los bosques)
-- ¡NUEVO! Selección múltiple de tracks y rutas
+- ¡NUEVO! Selección múltiple de trayectos y rutas
 - ¡NUEVO! Servidor de descargas personalizado mediante el comando de búsqueda de depuración (`?map-download-server`)
 - ¡NUEVO! iOS: Accesibilidad con fuentes grandes
 - ¡NUEVO! Android: interfaz de usuario y experiencia de usuario de búsqueda rediseñadas

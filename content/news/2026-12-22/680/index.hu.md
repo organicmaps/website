@@ -15,7 +15,7 @@ extra:
 
 ## Karácsonyi kiadás 2026
 
-Boldog karácsonyt és sikerekben gazdag új évet kívánunk! Ez a verzió támogatja az iPhone DUO készüléket, és új lehetőségeket kínál a mentett poligonok kezelésére. Gyalogosan elkerülheted a burkolatlan utakat, az Android Auto segítségével pedig nyomvonalakat követhetsz. Számos hibát javítottunk, és a fordításokat is pontosítottuk. [Töltsd le vagy frissítsd az Organic Maps alkalmazást](https://get.omaps.org), és próbáld ki az újdonságokat a következő utadon!
+Boldog karácsonyt és sikerekben gazdag új évet kívánunk! Ez a verzió támogatja az iPhone Duo készüléket, és új lehetőségeket kínál a mentett poligonok kezelésére. Gyalogosan elkerülheted a burkolatlan utakat, az Android Auto segítségével pedig nyomvonalakat követhetsz. Számos hibát javítottunk, és a fordításokat is pontosítottuk. [Töltsd le vagy frissítsd az Organic Maps alkalmazást](https://get.omaps.org), és próbáld ki az újdonságokat a következő utadon!
 
 Ui. Az Apple még ellenőrzi az iOS-frissítést, így néhány napba telhet, mire megjelenik az App Store kínálatában.
 
@@ -44,7 +44,7 @@ Ui. Az Apple még ellenőrzi az iOS-frissítést, így néhány napba telhet, mi
 
 ### Csak iOS
 
-- Új! Az iPhone DUO támogatása _(Kiryl Kaveryn)_
+- Új! Az iPhone Duo támogatása _(Kiryl Kaveryn)_
 - A hangos navigáció automatikusan folytatódik, miután hozzáadsz vagy törölsz egy köztes megállót _(Alexander Borsuk)_
 - Húzd végig az ujjad a magassági profilon, és válaszd ki, hol szeretnél csatlakozni a nyomvonalhoz. A kiemelt szakasz és az iránynyíl követi az ujjad _(Kiryl Kaveryn)_
 - Megszüntettük az alkalmazás összeomlását és a hirtelen ugrásokat, amelyek a nagyított magassági profil húzásakor jelentkeztek, ha közben megváltozott a képernyő elrendezése _(Alexander Borsuk)_

@@ -15,7 +15,7 @@ extra:
 
 ## Kersfeesvrystelling 2026
 
-Ons wens jou ’n geseënde Kersfees en ’n gelukkige nuwe jaar toe! Hierdie weergawe ondersteun die iPhone DUO en gee jou nuwe maniere om gestoorde poligone te bestuur. Jy kan nou grondpaaie vermy wanneer jy stap en spore met Android Auto volg. Ons het ook baie foute reggestel en die vertalings verbeter. [Laai Organic Maps af of werk dit by](https://get.omaps.org) en probeer die nuwe funksies op jou volgende reis!
+Ons wens jou ’n geseënde Kersfees en ’n gelukkige nuwe jaar toe! Hierdie weergawe ondersteun die iPhone Duo en gee jou nuwe maniere om gestoorde poligone te bestuur. Jy kan nou grondpaaie vermy wanneer jy stap en spore met Android Auto volg. Ons het ook baie foute reggestel en die vertalings verbeter. [Laai Organic Maps af of werk dit by](https://get.omaps.org) en probeer die nuwe funksies op jou volgende reis!
 
 Naskrif: Apple is nog besig om die iOS-opdatering na te gaan. Dit kan dus ’n paar dae duur voordat dit in die App Store verskyn.
 
@@ -44,14 +44,14 @@ Naskrif: Apple is nog besig om die iOS-opdatering na te gaan. Dit kan dus ’n p
 
 ### Slegs op iOS
 
-- Nuut! Ondersteuning vir die iPhone DUO _(Kiryl Kaveryn)_
+- Nuut! Ondersteuning vir die iPhone Duo _(Kiryl Kaveryn)_
 - Stemaanwysings hervat vanself nadat jy ’n stilhouplek bygevoeg of verwyder het _(Alexander Borsuk)_
 - Sleep jou vinger oor die hoogtegrafiek om te kies waar jy by ’n spoor wil aansluit. Die gemerkte deel en die rigtingpyl beweeg saam met jou vinger _(Kiryl Kaveryn)_
 - Die toepassing sluit nie meer onverwags nie en die grafiek spring nie meer as jy ’n vergrote hoogtegrafiek sleep terwyl die skermuitleg verander nie _(Alexander Borsuk)_
 - Wanneer jy tydens ’n spooropname na die toepassing terugkeer, word jy nie meer deur ’n waarskuwing onderbreek nie _(Kiryl Kaveryn)_
 - As jy op **Skrap** tik, kan jy eerder **Gaan voort met opname** kies _(Kiryl Kaveryn)_
 - Die zoem- en liggingknoppies bedek nie meer die kompas of die opnameknoppie nie _(Kiryl Kaveryn)_
-- Op iPad verskyn soekresultate en plekbesonderhede langs mekaar _(Kiryl Kaveryn)_
+- Op iPad verskyn soekresultate en plekbesonderhede langs mekaar wanneer die venster breed genoeg is _(Kiryl Kaveryn)_
 - Dit is makliker om op soekvoorstelle te tik en hulle is in lyn met die resultate daaronder, selfs met groter teks _(Kiryl Kaveryn)_
 - As ’n kaart nie kan aflaai nie, verskyn net een waarskuwing vir die betrokke streek _(Viktor Govako)_
 - Wanneer jy in die kaartlys op **Probeer weer** tik, vra die toepassing waar nodig toestemming om mobiele data te gebruik _(Viktor Govako)_

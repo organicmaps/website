@@ -15,7 +15,7 @@ extra:
 
 ## Version de Nadal de 2026
 
-Te desiram un bon Nadal e una bona annada ! Aquesta version es compatibla amb l’iPhone DUO e t’ofrís de biaisses novèls de gerir los poligòns enregistrats. Ara pòdes evitar las rotas pas revestidas quand caminas e seguir de traças amb Android Auto. Avèm tanben corregit fòrça errors e melhorat las traduccions. [Telecarga o met a jorn Organic Maps](https://get.omaps.org) e ensaja las novetats dins ton viatge que ven !
+Te desiram un bon Nadal e una bona annada ! Aquesta version es compatibla amb l’iPhone Duo e t’ofrís de biaisses novèls de gerir los poligòns enregistrats. Ara pòdes evitar las rotas pas revestidas quand caminas e seguir de traças amb Android Auto. Avèm tanben corregit fòrça errors e melhorat las traduccions. [Telecarga o met a jorn Organic Maps](https://get.omaps.org) e ensaja las novetats dins ton viatge que ven !
 
 P. S. Apple verifica encara la mesa a jorn per iOS. Pòt caler qualques jorns abans qu’aparega dins l’App Store.
 
@@ -44,14 +44,14 @@ P. S. Apple verifica encara la mesa a jorn per iOS. Pòt caler qualques jorns ab
 
 ### Sus iOS solament
 
-- Novetat ! Compatibilitat amb l’iPhone DUO _(Kiryl Kaveryn)_
+- Novetat ! Compatibilitat amb l’iPhone Duo _(Kiryl Kaveryn)_
 - Lo guidatge vocal torna partir automaticament quand aponds o lèvas una etapa _(Alexander Borsuk)_
 - Fai lisar lo det sul perfil d’altitud per causir ont rejónher una traça. Lo tròç mes en evidéncia e la sageta de direccion seguisson ton det _(Kiryl Kaveryn)_
 - Avèm corregit un plantatge e de sauts sobtes quand desplaças lo perfil d’altitud agrandit e que cambia la disposicion de l’ecran _(Alexander Borsuk)_
 - Quand tornas dins l’aplicacion pendent l’enregistrament d’una traça, cap d’alèrta t’interromp pas pus _(Kiryl Kaveryn)_
 - Se tòcas **Suprimir**, pòdes causir **Contunhar l’enregistrament** a la plaça _(Kiryl Kaveryn)_
 - Los botons de zoom e de localizacion amagan pas pus la bossòla ni lo boton d’enregistrament _(Kiryl Kaveryn)_
-- Sus iPad, los resultats de recèrca e los detalhs del luòc s’afichan costat per costat _(Kiryl Kaveryn)_
+- Sus iPad, los resultats de recèrca e los detalhs del luòc s’afichan costat per costat quand la fenèstra es pro larga _(Kiryl Kaveryn)_
 - Las suggestions de recèrca son mai aisidas de tocar e demòran alinhadas amb los resultats de dejós, quitament amb de caractèrs mai grands _(Kiryl Kaveryn)_
 - Se lo telecargament d’una mapa fracassa, una sola alèrta s’aficha per la region concernida _(Viktor Govako)_
 - Quand tòcas **Tornar ensajar** dins la lista de mapas, l’aplicacion te demanda la permission d’utilizar las donadas mobilas se cal _(Viktor Govako)_

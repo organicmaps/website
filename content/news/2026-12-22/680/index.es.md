@@ -15,7 +15,7 @@ extra:
 
 ## Actualización de Navidad de 2026
 
-¡Te deseamos una feliz Navidad y un próspero año nuevo! Esta versión es compatible con el iPhone DUO y te ofrece nuevas formas de gestionar los polígonos guardados. También puedes evitar caminos sin pavimentar al ir a pie y seguir tracks en Android Auto. Hemos corregido muchos errores y mejorado las traducciones. ¡[Descarga o actualiza Organic Maps](https://get.omaps.org) y prueba las novedades en tu próximo viaje!
+¡Te deseamos una feliz Navidad y un próspero año nuevo! Esta versión es compatible con el iPhone Duo y te ofrece nuevas formas de gestionar los polígonos guardados. También puedes evitar caminos sin pavimentar al ir a pie y seguir tracks en Android Auto. Hemos corregido muchos errores y mejorado las traducciones. ¡[Descarga o actualiza Organic Maps](https://get.omaps.org) y prueba las novedades en tu próximo viaje!
 
 P. D. Apple aún está revisando la actualización para iOS, así que puede tardar unos días en aparecer en la App Store.
 
@@ -44,17 +44,17 @@ P. D. Apple aún está revisando la actualización para iOS, así que puede tard
 
 ### Solo iOS
 
-- ¡Nuevo! Compatibilidad con el iPhone DUO _(Kiryl Kaveryn)_
+- ¡Nuevo! Compatibilidad con el iPhone Duo _(Kiryl Kaveryn)_
 - La guía por voz se reanuda automáticamente después de añadir o eliminar una parada _(Alexander Borsuk)_
 - Desliza el dedo por el perfil de elevación para elegir dónde incorporarte a un track. El tramo resaltado y la flecha de dirección se mueven con el dedo _(Kiryl Kaveryn)_
 - Se han corregido un cierre inesperado y saltos bruscos al arrastrar el perfil de elevación ampliado mientras cambia la disposición de la pantalla _(Alexander Borsuk)_
 - Se ha eliminado la alerta que aparecía al volver a la aplicación mientras se grababa un track _(Kiryl Kaveryn)_
-- Si pulsas **Eliminar** mientras grabas un track, puedes elegir **Continuar grabando** en el diálogo de confirmación _(Kiryl Kaveryn)_
+- Si tocas **Eliminar** mientras grabas un track, puedes elegir **Continuar grabando** en el diálogo de confirmación _(Kiryl Kaveryn)_
 - Los botones de zoom y ubicación ya no tapan la brújula ni el botón de grabación de tracks _(Kiryl Kaveryn)_
 - Los resultados de la búsqueda y los detalles de los lugares aparecen uno al lado del otro en el iPad cuando la ventana es lo suficientemente ancha _(Kiryl Kaveryn)_
-- Las sugerencias de búsqueda son más fáciles de pulsar y se alinean con los resultados que aparecen a continuación, incluso con un texto más grande _(Kiryl Kaveryn)_
+- Las sugerencias de búsqueda son más fáciles de tocar y se alinean con los resultados que aparecen a continuación, incluso con un texto más grande _(Kiryl Kaveryn)_
 - Si falla la descarga de un mapa, solo aparece una alerta para la región afectada _(Viktor Govako)_
-- Al pulsar **Reintentar** en la lista de mapas, la aplicación solicita permiso para utilizar datos móviles si es necesario _(Viktor Govako)_
+- Al tocar **Reintentar** en la lista de mapas, la aplicación solicita permiso para utilizar datos móviles si es necesario _(Viktor Govako)_
 
 ### Solo Android
 

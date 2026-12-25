@@ -15,7 +15,7 @@ extra:
 
 ## Juluppdateringen 2026
 
-Vi önskar dig en god jul och ett gott nytt år! Den här versionen har stöd för iPhone DUO och ger dig fler sätt att hantera sparade polygoner. Du kan också undvika oasfalterade vägar när du går och följa spår med Android Auto. Vi har rättat många fel och förbättrat översättningarna. [Ladda ner eller uppdatera Organic Maps](https://get.omaps.org) och prova nyheterna på nästa resa!
+Vi önskar dig en god jul och ett gott nytt år! Den här versionen har stöd för iPhone Duo och ger dig fler sätt att hantera sparade polygoner. Du kan också undvika oasfalterade vägar när du går och följa spår med Android Auto. Vi har rättat många fel och förbättrat översättningarna. [Ladda ner eller uppdatera Organic Maps](https://get.omaps.org) och prova nyheterna på nästa resa!
 
 PS. Apple granskar fortfarande uppdateringen för iOS, så det kan dröja några dagar innan den dyker upp i App Store.
 
@@ -44,7 +44,7 @@ PS. Apple granskar fortfarande uppdateringen för iOS, så det kan dröja några
 
 ### Endast iOS
 
-- Nytt! Stöd för iPhone DUO _(Kiryl Kaveryn)_
+- Nytt! Stöd för iPhone Duo _(Kiryl Kaveryn)_
 - Röstvägledningen återupptas automatiskt efter att du har lagt till eller tagit bort ett stopp _(Alexander Borsuk)_
 - Dra fingret längs höjdprofilen för att välja var du vill ansluta till ett spår. Den markerade delen och riktningspilen följer fingret _(Kiryl Kaveryn)_
 - Åtgärdat en krasch och plötsliga hopp som kunde uppstå om skärmlayouten ändrades medan du drog i en inzoomad höjdprofil _(Alexander Borsuk)_

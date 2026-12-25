@@ -15,7 +15,7 @@ extra:
 
 ## Vánoční vydání 2026
 
-Přejeme vám veselé Vánoce a šťastný nový rok! Tato verze podporuje iPhone DUO a nabízí nové možnosti správy uložených polygonů. Při chůzi se můžete vyhnout nezpevněným cestám a v Android Auto sledovat stopy. Opravili jsme také řadu chyb a vylepšili překlady. [Stáhněte si nebo aktualizujte Organic Maps](https://get.omaps.org) a vyzkoušejte novinky na příští cestě!
+Přejeme vám veselé Vánoce a šťastný nový rok! Tato verze podporuje iPhone Duo a nabízí nové možnosti správy uložených polygonů. Při chůzi se můžete vyhnout nezpevněným cestám a v Android Auto sledovat stopy. Opravili jsme také řadu chyb a vylepšili překlady. [Stáhněte si nebo aktualizujte Organic Maps](https://get.omaps.org) a vyzkoušejte novinky na příští cestě!
 
 P. S. Apple ještě kontroluje aktualizaci pro iOS, takže může trvat několik dní, než se objeví v App Store.
 
@@ -44,7 +44,7 @@ P. S. Apple ještě kontroluje aktualizaci pro iOS, takže může trvat několik
 
 ### Pouze pro iOS
 
-- Novinka! Podpora pro iPhone DUO _(Kiryl Kaveryn)_
+- Novinka! Podpora pro iPhone Duo _(Kiryl Kaveryn)_
 - Hlasové navádění se automaticky obnoví po přidání nebo odstranění zastávky _(Alexander Borsuk)_
 - Přejeďte prstem po výškovém profilu a vyberte místo, kde se chcete napojit na stopu. Zvýrazněný úsek a směrová šipka se pohybují spolu s prstem _(Kiryl Kaveryn)_
 - Opravili jsme pád aplikace a náhlé posuny při přetahování zvětšeného výškového profilu během změny rozložení obrazovky _(Alexander Borsuk)_

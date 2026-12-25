@@ -15,7 +15,7 @@ extra:
 
 ## Mise à jour de Noël 2026
 
-Nous te souhaitons un joyeux Noël et une bonne année ! Cette version prend en charge l’iPhone DUO et te propose de nouvelles façons de gérer tes polygones enregistrés. Tu peux aussi éviter les routes non revêtues à pied et suivre des traces sur Android Auto. Nous avons corrigé de nombreux bugs et amélioré les traductions. [Télécharge ou mets à jour Organic Maps](https://get.omaps.org) et essaie les nouveautés lors de ton prochain voyage !
+Nous te souhaitons un joyeux Noël et une bonne année ! Cette version prend en charge l’iPhone Duo et te propose de nouvelles façons de gérer tes polygones enregistrés. Tu peux aussi éviter les routes non revêtues à pied et suivre des traces sur Android Auto. Nous avons corrigé de nombreux bugs et amélioré les traductions. [Télécharge ou mets à jour Organic Maps](https://get.omaps.org) et essaie les nouveautés lors de ton prochain voyage !
 
 P.-S. Apple examine encore la mise à jour pour iOS. Il faudra peut-être quelques jours avant qu’elle apparaisse dans l’App Store.
 
@@ -44,7 +44,7 @@ P.-S. Apple examine encore la mise à jour pour iOS. Il faudra peut-être quelqu
 
 ### iOS uniquement
 
-- Nouveau ! Prise en charge de l’iPhone DUO _(Kiryl Kaveryn)_
+- Nouveau ! Prise en charge de l’iPhone Duo _(Kiryl Kaveryn)_
 - Le guidage vocal reprend automatiquement après l’ajout ou la suppression d’une étape _(Alexander Borsuk)_
 - Fais glisser ton doigt sur le profil d’altitude pour choisir où rejoindre une trace. Le tronçon en surbrillance et la flèche de direction suivent ton geste _(Kiryl Kaveryn)_
 - Correction d’un plantage et de sauts brusques qui pouvaient se produire si la disposition de l’écran changeait pendant le déplacement du profil d’altitude agrandi _(Alexander Borsuk)_

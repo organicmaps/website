@@ -15,7 +15,7 @@ extra:
 
 ## Atualização de Natal de 2026
 
-Desejamos a você um feliz Natal e um ótimo ano novo! Esta versão traz suporte ao iPhone DUO e novas formas de gerenciar seus polígonos salvos. Agora você pode evitar vias não pavimentadas ao caminhar e seguir trilhas no Android Auto. Também corrigimos muitos erros e melhoramos as traduções. [Baixe ou atualize o Organic Maps](https://get.omaps.org) e experimente as novidades na sua próxima viagem!
+Desejamos a você um feliz Natal e um ótimo ano novo! Esta versão traz suporte ao iPhone Duo e novas formas de gerenciar seus polígonos salvos. Agora você pode evitar vias não pavimentadas ao caminhar e seguir trilhas no Android Auto. Também corrigimos muitos erros e melhoramos as traduções. [Baixe ou atualize o Organic Maps](https://get.omaps.org) e experimente as novidades na sua próxima viagem!
 
 P.S. A Apple ainda está analisando a atualização para iOS, então ela pode levar alguns dias para aparecer na App Store.
 
@@ -44,7 +44,7 @@ P.S. A Apple ainda está analisando a atualização para iOS, então ela pode le
 
 ### Só no iOS
 
-- Novidade! Suporte ao iPhone DUO _(Kiryl Kaveryn)_
+- Novidade! Suporte ao iPhone Duo _(Kiryl Kaveryn)_
 - A orientação por voz é retomada automaticamente depois que você adiciona ou remove uma parada _(Alexander Borsuk)_
 - Deslize o dedo pelo gráfico de elevação para escolher onde começar a seguir uma trilha. O trecho destacado e a seta de direção acompanham o movimento do dedo _(Kiryl Kaveryn)_
 - Corrigimos um fechamento inesperado do app e saltos bruscos que podiam ocorrer ao arrastar o gráfico de elevação ampliado enquanto o layout da tela mudava _(Alexander Borsuk)_

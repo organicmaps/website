@@ -15,7 +15,7 @@ extra:
 
 ## Actualització de Nadal del 2026
 
-Et desitgem bon Nadal i feliç any nou! Aquesta versió és compatible amb l’iPhone DUO i t’ofereix noves maneres de gestionar els polígons desats. També pots evitar els camins sense pavimentar quan vas a peu i seguir traces amb Android Auto. Hem corregit molts errors i millorat les traduccions. [Baixa o actualitza l’Organic Maps](https://get.omaps.org) i prova les novetats en el pròxim viatge!
+Et desitgem bon Nadal i feliç any nou! Aquesta versió és compatible amb l’iPhone Duo i t’ofereix noves maneres de gestionar els polígons desats. També pots evitar els camins sense pavimentar quan vas a peu i seguir traces amb Android Auto. Hem corregit molts errors i millorat les traduccions. [Baixa o actualitza l’Organic Maps](https://get.omaps.org) i prova les novetats en el pròxim viatge!
 
 PD: Apple encara està revisant l’actualització per a iOS i pot trigar uns dies a aparèixer a l’App Store.
 
@@ -44,7 +44,7 @@ PD: Apple encara està revisant l’actualització per a iOS i pot trigar uns di
 
 ### Només per a iOS
 
-- Novetat! Compatibilitat amb l’iPhone DUO _(Kiryl Kaveryn)_
+- Novetat! Compatibilitat amb l’iPhone Duo _(Kiryl Kaveryn)_
 - Les indicacions de veu es reprenen automàticament quan afegeixes o suprimeixes una parada _(Alexander Borsuk)_
 - Fes lliscar el dit pel perfil d’altitud per triar en quin punt vols incorporar-te a una traça. El tram ressaltat i la fletxa de direcció es mouen amb el dit _(Kiryl Kaveryn)_
 - S’han corregit un tancament inesperat i salts sobtats que es podien produir en arrossegar el perfil d’altitud ampliat mentre canviava la disposició de la pantalla _(Alexander Borsuk)_

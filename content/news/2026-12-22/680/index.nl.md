@@ -15,7 +15,7 @@ extra:
 
 ## Kerstupdate 2026
 
-We wensen je fijne kerstdagen en een gelukkig nieuwjaar! Deze versie ondersteunt de iPhone DUO en biedt nieuwe manieren om je opgeslagen polygonen te beheren. Je kunt nu tijdens het wandelen onverharde wegen vermijden en met Android Auto tracks volgen. We hebben ook veel fouten verholpen en de vertalingen verbeterd. [Download of update Organic Maps](https://get.omaps.org) en probeer de nieuwe functies uit op je volgende reis!
+We wensen je fijne kerstdagen en een gelukkig nieuwjaar! Deze versie ondersteunt de iPhone Duo en biedt nieuwe manieren om je opgeslagen polygonen te beheren. Je kunt nu tijdens het wandelen onverharde wegen vermijden en met Android Auto tracks volgen. We hebben ook veel fouten verholpen en de vertalingen verbeterd. [Download of update Organic Maps](https://get.omaps.org) en probeer de nieuwe functies uit op je volgende reis!
 
 P.S. Apple beoordeelt de iOS-update nog. Het kan dus een paar dagen duren voordat die in de App Store verschijnt.
 
@@ -44,7 +44,7 @@ P.S. Apple beoordeelt de iOS-update nog. Het kan dus een paar dagen duren voorda
 
 ### Alleen op iOS
 
-- Nieuw! Ondersteuning voor de iPhone DUO _(Kiryl Kaveryn)_
+- Nieuw! Ondersteuning voor de iPhone Duo _(Kiryl Kaveryn)_
 - De stembegeleiding wordt automatisch hervat nadat je een tussenstop hebt toegevoegd of verwijderd _(Alexander Borsuk)_
 - Sleep je vinger over het hoogteprofiel om te kiezen waar je een track wilt gaan volgen. Het gemarkeerde deel en de richtingspijl bewegen met je vinger mee _(Kiryl Kaveryn)_
 - Een crash en plotselinge sprongen zijn verholpen die konden optreden als de schermindeling veranderde terwijl je het ingezoomde hoogteprofiel versleepte _(Alexander Borsuk)_

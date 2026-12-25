@@ -15,7 +15,7 @@ extra:
 
 ## Wydanie świąteczne 2026
 
-Życzymy ci wesołych świąt Bożego Narodzenia i szczęśliwego Nowego Roku! Ta wersja obsługuje model iPhone DUO i daje ci nowe możliwości zarządzania zapisanymi poligonami. Możesz też omijać nieutwardzone drogi na trasach pieszych i podążać śladami w Android Auto. Poprawiliśmy wiele błędów i ulepszyliśmy tłumaczenia. [Pobierz lub zaktualizuj Organic Maps](https://get.omaps.org) i wypróbuj nowości podczas kolejnej podróży!
+Życzymy ci wesołych świąt Bożego Narodzenia i szczęśliwego Nowego Roku! Ta wersja obsługuje model iPhone Duo i daje ci nowe możliwości zarządzania zapisanymi poligonami. Możesz też omijać nieutwardzone drogi na trasach pieszych i podążać śladami w Android Auto. Poprawiliśmy wiele błędów i ulepszyliśmy tłumaczenia. [Pobierz lub zaktualizuj Organic Maps](https://get.omaps.org) i wypróbuj nowości podczas kolejnej podróży!
 
 PS Apple wciąż sprawdza aktualizację dla iOS, więc może minąć kilka dni, zanim pojawi się w App Store.
 
@@ -44,7 +44,7 @@ PS Apple wciąż sprawdza aktualizację dla iOS, więc może minąć kilka dni, 
 
 ### Tylko w iOS
 
-- Nowość! Obsługa modelu iPhone DUO _(Kiryl Kaveryn)_
+- Nowość! Obsługa modelu iPhone Duo _(Kiryl Kaveryn)_
 - Po dodaniu lub usunięciu punktu pośredniego wskazówki głosowe są automatycznie wznawiane _(Alexander Borsuk)_
 - Przesuń palcem po wykresie wysokości, aby wybrać, gdzie zacząć podążać śladem. Zaznaczony odcinek i strzałka kierunku przesuwają się wraz z palcem _(Kiryl Kaveryn)_
 - Usunięto przyczynę awarii i nagłych przeskoków podczas przesuwania powiększonego wykresu wysokości przy zmianie układu ekranu _(Alexander Borsuk)_

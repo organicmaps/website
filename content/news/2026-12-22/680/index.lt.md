@@ -15,7 +15,7 @@ extra:
 
 ## 2026 m. Kalėdų leidimas
 
-Linkime linksmų Kalėdų ir laimingų Naujųjų metų! Ši versija palaiko iPhone DUO ir suteikia naujų galimybių tvarkyti išsaugotus poligonus. Dabar eidami pėsčiomis galite vengti negrįstų kelių, o naudodami Android Auto – sekti trasas. Taip pat ištaisėme daug klaidų ir patobulinome vertimus. [Atsisiųskite arba atnaujinkite Organic Maps](https://get.omaps.org) ir kitoje kelionėje išbandykite naujoves!
+Linkime linksmų Kalėdų ir laimingų Naujųjų metų! Ši versija palaiko iPhone Duo ir suteikia naujų galimybių tvarkyti išsaugotus poligonus. Dabar eidami pėsčiomis galite vengti negrįstų kelių, o naudodami Android Auto – sekti trasas. Taip pat ištaisėme daug klaidų ir patobulinome vertimus. [Atsisiųskite arba atnaujinkite Organic Maps](https://get.omaps.org) ir kitoje kelionėje išbandykite naujoves!
 
 P. S. Apple dar tikrina iOS naujinį, todėl gali praeiti kelios dienos, kol jis pasirodys App Store.
 
@@ -44,14 +44,14 @@ P. S. Apple dar tikrina iOS naujinį, todėl gali praeiti kelios dienos, kol jis
 
 ### Tik iOS
 
-- Nauja! iPhone DUO palaikymas _(Kiryl Kaveryn)_
+- Nauja! iPhone Duo palaikymas _(Kiryl Kaveryn)_
 - Pridėjus arba pašalinus sustojimą, nurodymai balsu atnaujinami automatiškai _(Alexander Borsuk)_
 - Braukite pirštu per aukščio grafiką ir pasirinkite, kur prisijungti prie trasos. Paryškinta atkarpa ir krypties rodyklė juda kartu su pirštu _(Kiryl Kaveryn)_
 - Ištaisėme programos strigtį ir staigius šuolius, kai tempiant padidintą aukščio grafiką pasikeisdavo ekrano išdėstymas _(Alexander Borsuk)_
 - Grįžus į programą trasos įrašymo metu nebetrukdo įspėjimas _(Kiryl Kaveryn)_
 - Bakstelėję **Šalinti** galite vietoje to pasirinkti **Tęsti įrašymą** _(Kiryl Kaveryn)_
 - Mastelio ir vietos nustatymo mygtukai nebeuždengia kompaso ar įrašymo mygtuko _(Kiryl Kaveryn)_
-- Įrenginyje iPad paieškos rezultatai ir vietos informacija rodomi greta _(Kiryl Kaveryn)_
+- Jei langas pakankamai platus, įrenginyje iPad paieškos rezultatai ir vietos informacija rodomi greta _(Kiryl Kaveryn)_
 - Paieškos pasiūlymus lengviau bakstelėti, jie lygiuojami su po jais esančiais rezultatais net padidinus tekstą _(Kiryl Kaveryn)_
 - Jei žemėlapio atsisiųsti nepavyksta, rodomas vienas įspėjimas apie atitinkamą regioną _(Viktor Govako)_
 - Žemėlapių sąraše bakstelėjus **Bandyti dar kartą**, prireikus prašoma leidimo naudoti mobiliuosius duomenis _(Viktor Govako)_

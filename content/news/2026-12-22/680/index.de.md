@@ -15,7 +15,7 @@ extra:
 
 ## Weihnachtsupdate 2026
 
-Wir wünschen dir frohe Weihnachten und ein gutes neues Jahr! Diese Version unterstützt das iPhone DUO und bietet dir neue Möglichkeiten, gespeicherte Polygone zu verwalten. Du kannst jetzt zu Fuß unbefestigte Wege meiden und in Android Auto Tracks folgen. Außerdem haben wir viele Fehler behoben und Übersetzungen verbessert. [Lade Organic Maps herunter oder aktualisiere die App](https://get.omaps.org) und probiere die neuen Funktionen auf deiner nächsten Reise aus!
+Wir wünschen dir frohe Weihnachten und ein gutes neues Jahr! Diese Version unterstützt das iPhone Duo und bietet dir neue Möglichkeiten, gespeicherte Polygone zu verwalten. Du kannst jetzt zu Fuß unbefestigte Wege meiden und in Android Auto Tracks folgen. Außerdem haben wir viele Fehler behoben und Übersetzungen verbessert. [Lade Organic Maps herunter oder aktualisiere die App](https://get.omaps.org) und probiere die neuen Funktionen auf deiner nächsten Reise aus!
 
 PS: Apple prüft das iOS-Update noch. Es kann deshalb ein paar Tage dauern, bis es im App Store erscheint.
 
@@ -44,7 +44,7 @@ PS: Apple prüft das iOS-Update noch. Es kann deshalb ein paar Tage dauern, bis 
 
 ### Nur iOS
 
-- NEU! Unterstützung für das iPhone DUO _(Kiryl Kaveryn)_
+- NEU! Unterstützung für das iPhone Duo _(Kiryl Kaveryn)_
 - Die Sprachführung wird automatisch fortgesetzt, nachdem du einen Zwischenstopp hinzugefügt oder entfernt hast _(Alexander Borsuk)_
 - Ziehe den Finger über das Höhenprofil, um zu wählen, wo du in einen Track einsteigen möchtest. Der hervorgehobene Abschnitt und der Richtungspfeil bewegen sich dabei mit _(Kiryl Kaveryn)_
 - Ein Absturz und plötzliche Sprünge wurden behoben, die auftreten konnten, wenn sich beim Verschieben des vergrößerten Höhenprofils das Bildschirmlayout änderte _(Alexander Borsuk)_

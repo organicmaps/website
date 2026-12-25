@@ -15,7 +15,7 @@ extra:
 
 ## 2026 Noel sürümü
 
-Mutlu Noeller ve iyi yıllar dileriz! Bu sürüm iPhone DUO desteği ve kayıtlı poligonlarını yönetmenin yeni yollarını sunuyor. Artık yürürken asfaltsız yollardan kaçınabilir ve Android Auto ile izleri takip edebilirsin. Ayrıca birçok hatayı düzelttik ve çevirileri iyileştirdik. [Organic Maps’i indir veya güncelle](https://get.omaps.org) ve yeni özellikleri bir sonraki yolculuğunda dene!
+Mutlu Noeller ve iyi yıllar dileriz! Bu sürüm iPhone Duo desteği ve kayıtlı poligonlarını yönetmenin yeni yollarını sunuyor. Artık yürürken asfaltsız yollardan kaçınabilir ve Android Auto ile izleri takip edebilirsin. Ayrıca birçok hatayı düzelttik ve çevirileri iyileştirdik. [Organic Maps’i indir veya güncelle](https://get.omaps.org) ve yeni özellikleri bir sonraki yolculuğunda dene!
 
 Not: Apple hâlâ iOS güncellemesini inceliyor. Güncellemenin App Store’da görünmesi birkaç gün sürebilir.
 
@@ -44,7 +44,7 @@ Not: Apple hâlâ iOS güncellemesini inceliyor. Güncellemenin App Store’da g
 
 ### Yalnızca iOS
 
-- Yeni! iPhone DUO desteği _(Kiryl Kaveryn)_
+- Yeni! iPhone Duo desteği _(Kiryl Kaveryn)_
 - Bir durak ekledikten veya kaldırdıktan sonra sesli rehberlik otomatik olarak devam eder _(Alexander Borsuk)_
 - İzi takip etmeye başlayacağın noktayı seçmek için parmağını yükseklik grafiği üzerinde kaydır. Vurgulanan bölüm ve yön oku parmağınla birlikte hareket eder _(Kiryl Kaveryn)_
 - Yakınlaştırılmış yükseklik grafiğini sürüklerken ekran düzeni değiştiğinde yaşanan çökme ve ani sıçramalar giderildi _(Alexander Borsuk)_

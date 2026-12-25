@@ -15,7 +15,7 @@ extra:
 
 ## Rhifyn Nadolig 2026
 
-Nadolig llawen a blwyddyn newydd dda i ti! Mae’r fersiwn hon yn cefnogi iPhone DUO ac yn cynnig ffyrdd newydd o reoli’r polygonau rwyt ti wedi’u cadw. Galli di osgoi ffyrdd heb eu palmantu wrth gerdded a dilyn traciau ar Android Auto. Rydyn ni hefyd wedi trwsio llawer o wallau a gwella’r cyfieithiadau. [Lawrlwytha neu ddiweddara Organic Maps](https://get.omaps.org) a rho gynnig ar y nodweddion newydd ar dy daith nesaf!
+Nadolig llawen a blwyddyn newydd dda i ti! Mae’r fersiwn hon yn cefnogi iPhone Duo ac yn cynnig ffyrdd newydd o reoli’r polygonau rwyt ti wedi’u cadw. Galli di osgoi ffyrdd heb eu palmantu wrth gerdded a dilyn traciau ar Android Auto. Rydyn ni hefyd wedi trwsio llawer o wallau a gwella’r cyfieithiadau. [Lawrlwytha neu ddiweddara Organic Maps](https://get.omaps.org) a rho gynnig ar y nodweddion newydd ar dy daith nesaf!
 
 O.N. Mae Apple yn dal i adolygu’r diweddariad ar gyfer iOS, felly gall gymryd ychydig ddyddiau iddo ymddangos yn yr App Store.
 
@@ -44,14 +44,14 @@ O.N. Mae Apple yn dal i adolygu’r diweddariad ar gyfer iOS, felly gall gymryd 
 
 ### iOS yn unig
 
-- Newydd! Cefnogaeth i iPhone DUO _(Kiryl Kaveryn)_
+- Newydd! Cefnogaeth i iPhone Duo _(Kiryl Kaveryn)_
 - Mae’r cyfarwyddiadau llais yn ailddechrau’n awtomatig ar ôl ychwanegu neu dynnu man aros _(Alexander Borsuk)_
 - Llusga dy fys ar hyd y graff uchder i ddewis ble i ymuno â thrac. Mae’r rhan sydd wedi’i hamlygu a’r saeth gyfeirio yn symud gyda dy fys _(Kiryl Kaveryn)_
 - Rydyn ni wedi trwsio chwalfeydd yr ap a neidiau sydyn wrth lusgo graff uchder wedi’i chwyddo pan fydd cynllun y sgrin yn newid _(Alexander Borsuk)_
 - Fydd rhybudd ddim yn torri ar dy draws bellach pan fyddi di’n dychwelyd i’r ap wrth recordio trac _(Kiryl Kaveryn)_
 - Os wyt ti’n tapio **Dileu**, galli di ddewis **Parhau i recordio** yn lle hynny _(Kiryl Kaveryn)_
 - Dydy’r botymau chwyddo a lleoliad ddim yn cuddio’r cwmpawd na’r botwm recordio mwyach _(Kiryl Kaveryn)_
-- Ar iPad mae canlyniadau chwilio a manylion lle yn ymddangos ochr yn ochr _(Kiryl Kaveryn)_
+- Ar iPad mae canlyniadau chwilio a manylion lle yn ymddangos ochr yn ochr pan fo’r ffenestr yn ddigon llydan _(Kiryl Kaveryn)_
 - Mae’n haws tapio awgrymiadau chwilio ac maen nhw’n cyd-fynd â’r canlyniadau oddi tanynt, hyd yn oed gyda thestun mwy _(Kiryl Kaveryn)_
 - Os bydd lawrlwytho map yn methu, dim ond un rhybudd fydd yn ymddangos ar gyfer y rhanbarth dan sylw _(Viktor Govako)_
 - Pan fyddi di’n tapio **Ceisio eto** yn y rhestr fapiau, bydd yr ap yn gofyn am ganiatâd i ddefnyddio data symudol os oes angen _(Viktor Govako)_

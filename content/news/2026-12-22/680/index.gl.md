@@ -15,7 +15,7 @@ extra:
 
 ## Versión de Nadal de 2026
 
-Desexámosche un bo Nadal e un feliz aninovo! Esta versión é compatible co iPhone DUO e ofréceche novas formas de xestionar os polígonos gardados. Agora podes evitar camiños sen pavimentar cando vas a pé e seguir tracks en Android Auto. Tamén corriximos moitos erros e melloramos as traducións. [Descarga ou actualiza Organic Maps](https://get.omaps.org) e proba as novidades na túa próxima viaxe!
+Desexámosche un bo Nadal e un feliz aninovo! Esta versión é compatible co iPhone Duo e ofréceche novas formas de xestionar os polígonos gardados. Agora podes evitar camiños sen pavimentar cando vas a pé e seguir tracks en Android Auto. Tamén corriximos moitos erros e melloramos as traducións. [Descarga ou actualiza Organic Maps](https://get.omaps.org) e proba as novidades na túa próxima viaxe!
 
 P. D. Apple aínda está a revisar a actualización para iOS, polo que pode tardar uns días en aparecer na App Store.
 
@@ -44,14 +44,14 @@ P. D. Apple aínda está a revisar a actualización para iOS, polo que pode tard
 
 ### Só iOS
 
-- Novidade! Compatibilidade co iPhone DUO _(Kiryl Kaveryn)_
+- Novidade! Compatibilidade co iPhone Duo _(Kiryl Kaveryn)_
 - As indicacións de voz retómanse automaticamente ao engadir ou quitar unha parada _(Alexander Borsuk)_
 - Arrastra o dedo polo perfil de elevación para escoller onde incorporarte ao track. O treito destacado e a frecha de dirección móvense co dedo _(Kiryl Kaveryn)_
 - Corriximos un peche inesperado e os saltos bruscos ao arrastrar o perfil de elevación ampliado mentres cambia a distribución da pantalla _(Alexander Borsuk)_
 - Ao volver á aplicación mentres gravas un track xa non te interrompe un aviso _(Kiryl Kaveryn)_
 - Se tocas **Eliminar**, podes escoller **Continuar gravando** no seu lugar _(Kiryl Kaveryn)_
 - Os botóns de zoom e localización xa non tapan o compás nin o botón de gravación _(Kiryl Kaveryn)_
-- No iPad os resultados da busca e os detalles do lugar aparecen un ao lado do outro _(Kiryl Kaveryn)_
+- No iPad os resultados da busca e os detalles do lugar aparecen un ao lado do outro cando a xanela é ancha dabondo _(Kiryl Kaveryn)_
 - As suxestións de busca son máis doadas de tocar e están aliñadas cos resultados de abaixo mesmo coa letra máis grande _(Kiryl Kaveryn)_
 - Se falla a descarga dun mapa, aparece un único aviso para a rexión afectada _(Viktor Govako)_
 - Ao tocar **Reintentar** na lista de mapas, a aplicación pide permiso para usar datos móbiles se é necesario _(Viktor Govako)_

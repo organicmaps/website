@@ -15,7 +15,7 @@ extra:
 
 ## 2026 年圣诞版
 
-祝你圣诞快乐，新年快乐！新版支持 iPhone DUO，新增了管理已保存多边形的功能。现在你可以在步行时避开未铺装道路，也可以在 Android Auto 上沿轨迹导航。我们还修复了许多问题，改进了翻译。[下载或更新 Organic Maps](https://get.omaps.org)，下次出行时试试这些新功能吧！
+祝你圣诞快乐，新年快乐！新版支持 iPhone Duo，新增了管理已保存多边形的功能。现在你可以在步行时避开未铺装道路，也可以在 Android Auto 上沿轨迹导航。我们还修复了许多问题，改进了翻译。[下载或更新 Organic Maps](https://get.omaps.org)，下次出行时试试这些新功能吧！
 
 附言：Apple 仍在审核 iOS 更新，可能还要几天才能在 App Store 中看到新版本。
 
@@ -44,7 +44,7 @@ extra:
 
 ### 仅限 iOS
 
-- 新功能！支持 iPhone DUO _(Kiryl Kaveryn)_
+- 新功能！支持 iPhone Duo _(Kiryl Kaveryn)_
 - 添加或删除中途停靠点后，语音导航将自动恢复 _(Alexander Borsuk)_
 - 在海拔图上滑动手指，选择从哪里开始沿轨迹导航。高亮显示的路段和方向箭头会随手指移动 _(Kiryl Kaveryn)_
 - 修复了在屏幕布局变化时，拖动已放大的海拔图会导致应用崩溃和画面突然跳动的问题 _(Alexander Borsuk)_

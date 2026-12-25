@@ -15,7 +15,7 @@ extra:
 
 ## Rilis Natal 2026
 
-Selamat Natal dan Tahun Baru! Versi ini mendukung iPhone DUO dan memberi kamu cara baru untuk mengelola poligon tersimpan. Kini kamu bisa menghindari jalan tak beraspal saat berjalan kaki dan mengikuti trek di Android Auto. Kami juga memperbaiki banyak bug dan menyempurnakan terjemahan. [Unduh atau perbarui Organic Maps](https://get.omaps.org) dan coba fitur barunya di perjalananmu berikutnya!
+Selamat Natal dan Tahun Baru! Versi ini mendukung iPhone Duo dan memberi kamu cara baru untuk mengelola poligon tersimpan. Kini kamu bisa menghindari jalan tak beraspal saat berjalan kaki dan mengikuti trek di Android Auto. Kami juga memperbaiki banyak bug dan menyempurnakan terjemahan. [Unduh atau perbarui Organic Maps](https://get.omaps.org) dan coba fitur barunya di perjalananmu berikutnya!
 
 Catatan: Apple masih meninjau pembaruan iOS. Mungkin perlu beberapa hari sebelum pembaruan ini tersedia di App Store.
 
@@ -44,7 +44,7 @@ Catatan: Apple masih meninjau pembaruan iOS. Mungkin perlu beberapa hari sebelum
 
 ### Khusus iOS
 
-- Baru! Dukungan untuk iPhone DUO _(Kiryl Kaveryn)_
+- Baru! Dukungan untuk iPhone Duo _(Kiryl Kaveryn)_
 - Panduan suara otomatis berlanjut setelah kamu menambahkan atau menghapus perhentian _(Alexander Borsuk)_
 - Geser jari di sepanjang grafik ketinggian untuk memilih titik awal mengikuti trek. Bagian yang disorot dan panah arah bergerak mengikuti jarimu _(Kiryl Kaveryn)_
 - Memperbaiki masalah aplikasi tertutup tiba-tiba dan tampilan yang meloncat saat kamu menggeser grafik ketinggian yang diperbesar ketika tata letak layar berubah _(Alexander Borsuk)_

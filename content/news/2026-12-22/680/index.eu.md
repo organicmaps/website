@@ -15,7 +15,7 @@ extra:
 
 ## 2026ko Gabonetako bertsioa
 
-Eguberri on eta urte berri on! Bertsio hau iPhone DUO gailuarekin bateragarria da eta gordetako poligonoak kudeatzeko aukera berriak dakartza. Orain asfaltatu gabeko bideak saihestu ditzakezu oinez zoazenean, eta trackei jarrai diezaiekezu Android Auto erabiliz. Akats asko zuzendu eta itzulpenak ere hobetu ditugu. [Deskargatu edo eguneratu Organic Maps](https://get.omaps.org) eta probatu berritasunak hurrengo bidaian!
+Eguberri on eta urte berri on! Bertsio hau iPhone Duo gailuarekin bateragarria da eta gordetako poligonoak kudeatzeko aukera berriak dakartza. Orain asfaltatu gabeko bideak saihestu ditzakezu oinez zoazenean, eta trackei jarrai diezaiekezu Android Auto erabiliz. Akats asko zuzendu eta itzulpenak ere hobetu ditugu. [Deskargatu edo eguneratu Organic Maps](https://get.omaps.org) eta probatu berritasunak hurrengo bidaian!
 
 Oharra: Apple oraindik iOS eguneratzea aztertzen ari da. Baliteke egun batzuk igarotzea App Store dendan agertu arte.
 
@@ -44,14 +44,14 @@ Oharra: Apple oraindik iOS eguneratzea aztertzen ari da. Baliteke egun batzuk ig
 
 ### iOS soilik
 
-- Berria! iPhone DUO gailurako euskarria _(Kiryl Kaveryn)_
+- Berria! iPhone Duo gailurako euskarria _(Kiryl Kaveryn)_
 - Geldialdi bat gehitu edo kendu ondoren ahots bidezko jarraibideak automatikoki berrabiarazten dira _(Alexander Borsuk)_
 - Mugitu hatza altitude-profilean zehar trackarekin non elkartu aukeratzeko. Nabarmendutako zatia eta norabide-gezia hatzarekin batera mugitzen dira _(Kiryl Kaveryn)_
 - Pantailaren diseinua aldatzean handitutako altitude-profila arrastatuz gero aplikazioa ixtea eta grafikoak bat-batean jauzi egitea eragiten zuten akatsak konpondu ditugu _(Alexander Borsuk)_
 - Track bat grabatzen ari zarenean aplikaziora itzultzean ez da abisurik agertuko _(Kiryl Kaveryn)_
 - **Ezabatu** sakatuz gero, **Jarraitu grabatzen** aukera dezakezu horren ordez _(Kiryl Kaveryn)_
 - Zoomaren eta kokapenaren botoiek ez dute iparrorratza edo grabatzeko botoia estaltzen _(Kiryl Kaveryn)_
-- iPadean bilaketaren emaitzak eta tokiaren xehetasunak elkarren ondoan ageri dira _(Kiryl Kaveryn)_
+- iPadean bilaketaren emaitzak eta tokiaren xehetasunak elkarren ondoan ageri dira leihoa behar bezain zabala denean _(Kiryl Kaveryn)_
 - Errazagoa da bilaketa-iradokizunak sakatzea, eta azpiko emaitzekin lerrokatuta daude, baita letra handiarekin ere _(Kiryl Kaveryn)_
 - Maparen deskargak huts egiten badu, eskualde horri buruzko abisu bakarra agertzen da _(Viktor Govako)_
 - Mapen zerrendan **Saiatu berriro** sakatzean, aplikazioak datu mugikorrak erabiltzeko baimena eskatzen du behar izanez gero _(Viktor Govako)_

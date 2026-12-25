@@ -15,7 +15,7 @@ extra:
 
 ## 2026. aasta jõuluväljaanne
 
-Soovime sulle häid jõule ja head uut aastat! See versioon toetab iPhone DUO telefoni ja pakub uusi võimalusi salvestatud polügoonide haldamiseks. Nüüd saad jalgsi liikudes vältida sillutamata teid ja Android Autos radu järgida. Parandasime ka palju vigu ja täiendasime tõlkeid. [Laadi Organic Maps alla või uuenda seda](https://get.omaps.org) ja proovi uusi võimalusi järgmisel reisil!
+Soovime sulle häid jõule ja head uut aastat! See versioon toetab iPhone Duo telefoni ja pakub uusi võimalusi salvestatud polügoonide haldamiseks. Nüüd saad jalgsi liikudes vältida sillutamata teid ja Android Autos radu järgida. Parandasime ka palju vigu ja täiendasime tõlkeid. [Laadi Organic Maps alla või uuenda seda](https://get.omaps.org) ja proovi uusi võimalusi järgmisel reisil!
 
 PS. Apple vaatab iOS-i uuendust veel üle, seega võib kuluda mõni päev, enne kui see App Store’i jõuab.
 
@@ -44,14 +44,14 @@ PS. Apple vaatab iOS-i uuendust veel üle, seega võib kuluda mõni päev, enne 
 
 ### Ainult iOS
 
-- Uus! iPhone DUO tugi _(Kiryl Kaveryn)_
+- Uus! iPhone Duo tugi _(Kiryl Kaveryn)_
 - Hääljuhised jätkuvad pärast vahepeatuse lisamist või eemaldamist automaatselt _(Alexander Borsuk)_
 - Lohista sõrme kõrgusgraafikul, et valida, kus rajaga liituda. Esiletõstetud lõik ja suunanool liiguvad sõrmega kaasa _(Kiryl Kaveryn)_
 - Parandasime rakenduse sulgumise ja graafiku järsud hüpped, mis tekkisid suurendatud kõrgusgraafiku lohistamisel ekraani paigutuse muutudes _(Alexander Borsuk)_
 - Kui naased raja salvestamise ajal rakendusse, ei sega sind enam hoiatus _(Kiryl Kaveryn)_
 - Kui puudutad nuppu **Kustuta**, saad selle asemel valida **Jätka salvestamist** _(Kiryl Kaveryn)_
 - Suumi- ja asukohanupud ei kata enam kompassi ega salvestusnuppu _(Kiryl Kaveryn)_
-- iPadis kuvatakse otsingutulemused ja koha andmed kõrvuti _(Kiryl Kaveryn)_
+- iPadis kuvatakse otsingutulemused ja koha andmed kõrvuti, kui aken on piisavalt lai _(Kiryl Kaveryn)_
 - Otsingusoovitusi on lihtsam puudutada ja need on ka suurema kirja korral allolevate tulemustega joondatud _(Kiryl Kaveryn)_
 - Kui kaardi allalaadimine nurjub, näed selle piirkonna kohta ainult üht hoiatust _(Viktor Govako)_
 - Kui puudutad kaartide loendis nuppu **Proovi uuesti**, küsib rakendus vajaduse korral luba mobiilse andmeside kasutamiseks _(Viktor Govako)_

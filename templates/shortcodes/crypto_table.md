@@ -26,7 +26,7 @@ ShibaINU/ERC20| SHIB | <button type="button" data-address="{{ config.extra.eth }
 Dogecoin      | DOGE | <button type="button" data-address="{{ config.extra.doge }}">{{ copy_label }}</button> [{{ config.extra.doge }}](dogecoin:{{ config.extra.doge }})
 Monero        | XMR  | <button type="button" data-address="{{ config.extra.xmr }}">{{ copy_label }}</button> [{{ config.extra.xmr }}](monero:{{ config.extra.xmr }})
 ZCash         | ZEC  | <button type="button" data-address="{{ config.extra.zec }}">{{ copy_label }}</button> [{{ config.extra.zec }}](zcash:{{ config.extra.zec }})
-Nano (XNO)    | NANO | <button type="button" data-address="{{ config.extra.nano }}">{{ copy_label }}</button> [{{ config.extra.nano }}](nano:{{ config.extra.nano }})
+Nano (XNO)    | XNO  | <button type="button" data-address="{{ config.extra.nano }}">{{ copy_label }}</button> [{{ config.extra.nano }}](nano:{{ config.extra.nano }})
 Polkadot      | DOT  | <button type="button" data-address="{{ config.extra.dot }}">{{ copy_label }}</button> [{{ config.extra.dot }}](polkadot:{{ config.extra.dot }})
 
 <script>

@@ -2,7 +2,7 @@
 title: Jak mohu provádět pokročilejší úpravy map?
 slug: jak-mohu-provádět-pokročilejší-úpravy-map
 description: Výukový program pro úpravu OpenStreetMap pomocí pokročilejších nástrojů,
-  jako je ID, Go Map a Vespucci
+  jako je iD, Go Map a Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -19,19 +19,19 @@ Protože všechna mapová data použitá v Organic Maps pocházejí z [OpenStree
 
 ## Editory OpenStreetMap
 
-Pro úpravy OSM existuje několik možností. Pokud máte po ruce notebook nebo stolní počítač, je lepší použít [ID Editor](https://www.openstreetmap.org/edit), který běží ve vašem prohlížeči. ID Editor je snadný pro začátečníky a větší obrazovka, myš a klávesnice usnadňují úpravy map.
+Pro úpravy OSM existuje několik možností. Pokud máte po ruce notebook nebo stolní počítač, je lepší použít [iD Editor](https://www.openstreetmap.org/edit), který běží ve vašem prohlížeči. iD Editor je snadný pro začátečníky a větší obrazovka, myš a klávesnice usnadňují úpravy map.
 
 Pro pokročilé úpravy map z mobilního zařízení použijte [Go Map](https://apps.apple.com/us/app/go-map/id592990211) pro iOS nebo [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) pro Android. Go Map je snadné pro začátečníky, zatímco Vespucci cílí na pokročilejší uživatele. LearnOSM poskytuje výukové programy pro [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 Pro jednodušší úpravy a více zábavy můžete také vyzkoušet [aplikaci Every Door](https://every-door.app/) pro iOS a Android a [aplikaci StreetComplete](https://streetcomplete.app/) pro Android.
 
-#### ID Editor
+#### iD Editor
 
-Chcete-li upravit OpenStreetMap s ID, postupujte takto:
+Chcete-li upravit OpenStreetMap s iD, postupujte takto:
 
 1. Vytvořte si nový účet nebo se přihlaste na [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Přejděte do umístění, které chcete upravit, na OpenStreetMap.org a klikněte na *Upravit* nahoře
-3. *Spusťte průvodce* a postupujte podle krátkého návodu, který vysvětluje ID Editor
+3. *Spusťte průvodce* a postupujte podle krátkého návodu, který vysvětluje iD Editor
 4. Upravte mapu
 5. Nahrajte změny
 
@@ -54,8 +54,8 @@ Databáze OpenStreetMap obsahuje objekty jako Nodes, Ways, Areas a Relations, kt
 Protože to zní složitější, než to je, uvedeme příklad:
 Restaurace je např. mapováno jako poznámka nebo oblast se značkou `amenity=restaurant`. Další značky jako `cuisine=*` nebo `opening_hours=*` pak lze použít pro další podrobnosti.
 
-> Všimněte si, že editor ID skryje před uživateli vnitřní datovou strukturu, aby byl pro začátečníky přívětivější. Ale pro čtení dokumentace Wiki je užitečný stručný přehled datové struktury.
-V ID Editoru můžete zobrazit značky, které před vámi ID skrývá, rozbalením sekce *Tagy* na bočním panelu *Funkce úprav*.
+> Všimněte si, že editor iD skryje před uživateli vnitřní datovou strukturu, aby byl pro začátečníky přívětivější. Ale pro čtení dokumentace Wiki je užitečný stručný přehled datové struktury.
+V iD Editoru můžete zobrazit značky, které před vámi iD skrývá, rozbalením sekce *Tagy* na bočním panelu *Funkce úprav*.
 
 ## Poznámky OSM {#osm-note}
 

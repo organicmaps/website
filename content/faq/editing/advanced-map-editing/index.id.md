@@ -2,7 +2,7 @@
 title: Bagaimana saya bisa melakukan pengeditan peta lebih lanjut?
 slug: bagaimana-saya-bisa-melakukan-pengeditan-peta-lebih-lanjut
 description: Tutorial mengedit OpenStreetMap dengan alat yang lebih canggih seperti
-  ID, Go Map dan Vespucci
+  iD, Go Map dan Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -19,19 +19,19 @@ Karena semua data peta yang digunakan di Organic Maps berasal dari [OpenStreetMa
 
 ## Editor OpenStreetMap
 
-Untuk mengedit OSM, ada beberapa pilihan. Jika kamu memiliki laptop atau komputer desktop, lebih baik gunakan [ID Editor](https://www.openstreetmap.org/edit) yang berjalan di browser kamu. ID Editor mudah untuk pemula, dan layar, mouse, dan keyboard yang lebih besar membuat pengeditan peta menjadi lebih mudah.
+Untuk mengedit OSM, ada beberapa pilihan. Jika kamu memiliki laptop atau komputer desktop, lebih baik gunakan [iD Editor](https://www.openstreetmap.org/edit) yang berjalan di browser kamu. iD Editor mudah untuk pemula, dan layar, mouse, dan keyboard yang lebih besar membuat pengeditan peta menjadi lebih mudah.
 
 Untuk pengeditan peta tingkat lanjut dari perangkat seluler, gunakan [Go Map](https://apps.apple.com/us/app/go-map/id592990211) untuk iOS atau [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) untuk Android. Go Map mudah untuk pemula, sedangkan Vespucci menargetkan pengguna yang lebih mahir. LearnOSM menyediakan tutorial untuk [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) dan [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 Untuk pengeditan yang lebih sederhana dan lebih seru, kamu juga dapat mencoba [aplikasi Every Door](https://every-door.app/) untuk iOS dan Android serta [aplikasi StreetComplete](https://streetcomplete.app/) untuk Android.
 
-#### ID Editor
+#### iD Editor
 
-Untuk mengedit OpenStreetMap dengan ID ikuti langkah-langkah berikut:
+Untuk mengedit OpenStreetMap dengan iD ikuti langkah-langkah berikut:
 
 1. Buat akun baru atau masuk ke [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Telusuri lokasi yang ingin kamu edit di OpenStreetMap.org dan klik *Edit* di bagian atas
-3. *Mulai Panduan* dan ikuti tutorial singkat yang menjelaskan ID Editor
+3. *Mulai Panduan* dan ikuti tutorial singkat yang menjelaskan iD Editor
 4. Edit peta
 5. Unggah perubahan kamu
 
@@ -54,8 +54,8 @@ Basis data OpenStreetMap berisi Objek seperti Node, Jalan, Area, dan Relasi yang
 Karena ini terdengar lebih rumit, kami akan memberikan contoh:
 Sebuah Restoran misalnya. dipetakan sebagai Catatan atau Area dengan Tag `amenity=restaurant`. Tag lebih lanjut seperti `cuisine=*` atau `opening_hours=*` kemudian dapat digunakan untuk detail lebih lanjut.
 
-> Perhatikan bahwa ID editor menyembunyikan struktur data internal dari pengguna agar lebih ramah bagi pemula. Namun untuk membaca dokumentasi Wiki, memberikan gambaran singkat tentang struktur data sangat membantu.
-Di ID Editor, kamu dapat melihat Tag yang ID sembunyikan dari kamu dengan memperluas bagian *Tag* di panel samping *Fitur Edit*.
+> Perhatikan bahwa iD editor menyembunyikan struktur data internal dari pengguna agar lebih ramah bagi pemula. Namun untuk membaca dokumentasi Wiki, memberikan gambaran singkat tentang struktur data sangat membantu.
+Di iD Editor, kamu dapat melihat Tag yang iD sembunyikan dari kamu dengan memperluas bagian *Tag* di panel samping *Fitur Edit*.
 
 ## Catatan OSM {#osm-note}
 

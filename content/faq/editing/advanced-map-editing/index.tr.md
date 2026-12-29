@@ -1,7 +1,7 @@
 ---
 title: Daha gelişmiş harita düzenlemeyi nasıl yapabilirim?
 slug: daha-gelişmiş-harita-düzenlemeyi-nasıl-yapabilirim
-description: ID, Go Map ve Vespucci gibi daha gelişmiş araçlarla OpenStreetMap'i düzenleme
+description: iD, Go Map ve Vespucci gibi daha gelişmiş araçlarla OpenStreetMap'i düzenleme
   eğitimi
 updated: '2024-06-20'
 taxonomies:
@@ -18,19 +18,19 @@ Organic Maps'te kullanılan tüm harita verileri [OpenStreetMap.org (OSM)](https
 
 ## OpenStreetMap Düzenleyicileri
 
-OSM'yi düzenlemek için çeşitli seçenekler vardır. Elinde bir dizüstü veya masaüstü bilgisayarın varsa, tarayıcında çalışan [ID Editor'ü](https://www.openstreetmap.org/edit) kullanmak daha iyidir. ID Editor yeni başlayanlar için kolaydır ve daha büyük bir ekran, fare ve klavye harita düzenlemeyi kolaylaştırır.
+OSM'yi düzenlemek için çeşitli seçenekler vardır. Elinde bir dizüstü veya masaüstü bilgisayarın varsa, tarayıcında çalışan [iD Editor'ü](https://www.openstreetmap.org/edit) kullanmak daha iyidir. iD Editor yeni başlayanlar için kolaydır ve daha büyük bir ekran, fare ve klavye harita düzenlemeyi kolaylaştırır.
 
 Mobil cihazdan gelişmiş harita düzenleme için iOS için [Haritaya Git](https://apps.apple.com/us/app/go-map/id592990211) veya Android için [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) kullan. Go Map yeni başlayanlar için kolaydır, Vespucci ise daha ileri düzey kullanıcıları hedefler. LearnOSM, [Haritaya Git](https://learnosm.org/en/mobile-mapping/gomap/) ve [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) için eğitimler sağlar.
 
 Daha eğlenceli ve daha basit düzenlemeler yapmak için iOS ve Android için [Every Door uygulamasını](https://every-door.app/) ve Android için [StreetComplete uygulamasını](https://streetcomplete.app/) deneyebilirsin.
 
-#### ID Editor
+#### iD Editor
 
-OpenStreetMap'i ID ile düzenlemek için şu adımları izle:
+OpenStreetMap'i iD ile düzenlemek için şu adımları izle:
 
 1. Yeni bir hesap oluştur veya [OpenStreetMap.org](https://www.openstreetmap.org) adresinden oturum aç.
 2. OpenStreetMap.org'da düzenlemek istediğin konuma göz at ve üstteki *Düzenle* seçeneğine tıkla
-3. *İzlenecek Yolu başlat* ve ID Editor'ü açıklayan kısa eğitimi izle
+3. *İzlenecek Yolu başlat* ve iD Editor'ü açıklayan kısa eğitimi izle
 4. Haritayı düzenle
 5. Değişikliklerini yükle
 
@@ -53,8 +53,8 @@ OpenStreetMap veritabanı, gerçek dünyadaki özelliklerden soyutlayan Düğüm
 Bu, olduğundan daha karmaşık göründüğü için bir örnek vereceğiz:
 Bir Restoran ör. `amenity=restaurant` Etiketi ile Not veya Alan olarak eşlenir. Daha sonra daha fazla ayrıntı için `cuisine=*` veya `opening_hours=*` gibi diğer Etiketler kullanılabilir.
 
-> Yeni başlayanlara daha uygun olması için ID düzenleyicinin dahili veri yapısını kullanıcılardan gizlediğini unutma. Ancak Wiki belgelerini okumak için veri yapısına kısa bir genel bakış yararlı olacaktır.
-ID Editor'de, *Düzenleme özelliği* yan panelindeki *Etiketler* bölümünü genişleterek ID'nin senden sakladığı Etiketleri görebilirsin.
+> Yeni başlayanlara daha uygun olması için iD düzenleyicinin dahili veri yapısını kullanıcılardan gizlediğini unutma. Ancak Wiki belgelerini okumak için veri yapısına kısa bir genel bakış yararlı olacaktır.
+iD Editor'de, *Düzenleme özelliği* yan panelindeki *Etiketler* bölümünü genişleterek iD'nin senden sakladığı Etiketleri görebilirsin.
 
 ## OSM Notları {#osm-note}
 

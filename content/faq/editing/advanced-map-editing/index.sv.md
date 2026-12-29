@@ -2,7 +2,7 @@
 title: Hur kan jag göra mer avancerad kartredigering?
 slug: hur-kan-jag-göra-mer-avancerad-kartredigering
 description: Handledning för redigering av OpenStreetMap med mer avancerade verktyg
-  som ID, Go Map och Vespucci
+  som iD, Go Map och Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -19,19 +19,19 @@ Eftersom all kartdata som används i Organic Maps kommer från [OpenStreetMap.or
 
 ## OpenStreetMap Editors
 
-För redigering av OSM finns det flera alternativ. Om du har en bärbar eller stationär dator till hands är det bättre att använda [ID Editor](https://www.openstreetmap.org/edit) som körs i din webbläsare. ID Editor är lätt för nybörjare, och en större skärm, mus och tangentbord gör kartredigering enklare.
+För redigering av OSM finns det flera alternativ. Om du har en bärbar eller stationär dator till hands är det bättre att använda [iD Editor](https://www.openstreetmap.org/edit) som körs i din webbläsare. iD Editor är lätt för nybörjare, och en större skärm, mus och tangentbord gör kartredigering enklare.
 
 För avancerad kartredigering från en mobil enhet, använd [Go Map](https://apps.apple.com/us/app/go-map/id592990211) för iOS eller [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) för Android. Go Map är lätt för nybörjare, medan Vespucci riktar sig till mer avancerade användare. LearnOSM tillhandahåller självstudier för [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) och [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 För enklare redigeringar med roligare kan du också prova [Every Door-appen](https://every-door.app/) för iOS och Android och [StreetComplete-appen](https://streetcomplete.app/) för Android.
 
-#### ID Editor
+#### iD Editor
 
-Följ dessa steg för att redigera OpenStreetMap med ID:
+Följ dessa steg för att redigera OpenStreetMap med iD:
 
 1. Skapa ett nytt konto eller logga in på [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Bläddra till platsen du vill redigera på OpenStreetMap.org och klicka på *Redigera* längst upp
-3. *Starta genomgången* och följ den korta handledningen som förklarar ID Editor
+3. *Starta genomgången* och följ den korta handledningen som förklarar iD Editor
 4. Redigera kartan
 5. Ladda upp dina ändringar
 
@@ -54,8 +54,8 @@ OpenStreetMap-databasen innehåller objekt som noder, sätt, områden och relati
 Eftersom detta låter mer komplicerat än vad det är kommer vi att ge ett exempel:
 En Restaurang är t.ex. mappas som en anteckning eller område med taggen `amenity=restaurant`. Ytterligare taggar som `cuisine=*` eller `opening_hours=*` kan sedan användas för ytterligare information.
 
-> Observera att ID Editor döljer den interna datastrukturen för användarna för att vara mer nybörjarvänlig. Men för att läsa Wiki-dokumentationen är en kort översikt över datastrukturen till hjälp.
-I ID Editor kan du se taggar som ID döljer för dig genom att expandera avsnittet *Taggar* i sidopanelen *Redigera funktion*.
+> Observera att iD Editor döljer den interna datastrukturen för användarna för att vara mer nybörjarvänlig. Men för att läsa Wiki-dokumentationen är en kort översikt över datastrukturen till hjälp.
+I iD Editor kan du se taggar som iD döljer för dig genom att expandera avsnittet *Taggar* i sidopanelen *Redigera funktion*.
 
 ## OSM-anteckningar {#osm-note}
 

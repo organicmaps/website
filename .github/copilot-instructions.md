@@ -26,7 +26,7 @@ Zola uses taxonomies to auto-generate category pages:
    - Auto-generates category pages like `/news/releases/`
    - Date-based folders: `content/news/2024-03-18/323/index.md`
 
-**Limitation**: Taxonomy values are sorted alphabetically, cannot be reordered manually.
+Zola supplies taxonomy values alphabetically. FAQ listings, menus and translation status place `extra.faq_last_categories` last. Include every localized Linux category ID in that config list. `extra.faq_category_titles` preserves Android Auto and Apple CarPlay capitalization in their separate topics without changing answer URLs.
 
 ### Template Hierarchy
 
@@ -201,6 +201,7 @@ hook, the test suite — adds `tools/` to `sys.path` explicitly.
 - In templates, use a full resource's `.path` for an internal link. Entries in `.translations` are summaries: their `.path` identifies a content file, so use their `.permalink` with `config.base_url` stripped for browser navigation. For a cache-busted asset, use `get_url(path="…", cachebust=true) | replace(from=config.base_url, to="") | safe` so the hash remains but the browser loads the asset from the current deployment.
 - Keep absolute URLs where the consumer needs them: canonical and hreflang tags, OpenGraph and structured data, sitemaps, external services, and the donation form's cross-origin API action. A preview that tests payments must explicitly target a staging API; a relative form action would hit the Pages site instead.
 - Do not hard-code `https://organicmaps.app` for new same-site links. Markdown `@/…` links are still required for translation-aware cross-references; Zola expands them using `base_url`, so preview builds need a deployment-specific `base_url` if those links must stay on the preview. Do not blindly replace URLs in rendered Markdown: an article may intentionally quote or link to the public site.
+- News and FAQ landing pages are taxonomy output, with non-rendered section stubs. In Markdown, resolve a landing URL with `get_url(path="news", lang=lang, trailing_slash=true)` and strip `config.base_url`. Keep the label outside the expression for translation, and check the rendered destination in the navigation suite.
 
 ## Common Patterns
 
@@ -272,7 +273,7 @@ These are the invariants a translated markdown file must hold. Each one was brok
 
 **Identifiers are not prose. Never translate:**
 
-- Product names — `Organic Maps`, `OpenStreetMap`, `ID Editor`, `Google Play`, `App Store`, `F-Droid`, `Obtainium`, `Accrescent`, `Weblate`. This holds in every language and every script: not `Organiese kaarte`, not `Οργανικούς Χάρτες`, not `الخرائط العضوية`, and **not transliterated** either — not `ऑर्गेनिक मैप्स`, `ఆర్గానిక్ మ్యాప్స్` or `ഓർഗാനിക് മാപ്`. Only `Android` and `iOS` may be transliterated in non-Latin scripts.
+- Product names — `Organic Maps`, `OpenStreetMap`, `iD Editor`, `Google Play`, `App Store`, `F-Droid`, `Obtainium`, `Accrescent`, `Weblate`. This holds in every language and every script: not `Organiese kaarte`, not `Οργανικούς Χάρτες`, not `الخرائط العضوية`, and **not transliterated** either — not `ऑर्गेनिक मैप्स`, `ఆర్గానిక్ మ్యాప్స్` or `ഓർഗാനിക് മാപ്`. Only `Android` and `iOS` may be transliterated in non-Latin scripts.
 - Contributor names in `_(Name)_`, `(Name)` and `-- Name` credit lines.
 - Heading anchors — `{#osm-note}`, `{#engines}`, `{#install}`. A translated anchor breaks every link pointing at it and fails the Zola build.
 - OSM tags and values — `craft=*`, `parking_entrance`, `healthcare=*`.
@@ -383,7 +384,7 @@ When adding a term, prefer one that is unambiguous in every context: whole-word 
   Russian, Ukrainian, Belarusian, Czech and Lithuanian use polite address by project convention. In Hindi, Marathi, Telugu, Malayalam and Persian, the polite form is the neutral way to address an adult stranger; familiar forms imply a closer social relationship. Keep pronouns and verb forms consistent, and avoid gender-specific wording when addressing an unspecified reader.
 - prefer the target language's native quotation marks (« » for French, Spanish, Catalan, Galician, Greek, Occitan, Russian and European Portuguese; „ " for German, Czech, Polish, Hungarian, Estonian and Lithuanian; full-width quotes for Chinese; etc.) instead of straight ASCII "" or '' (programmer's) quotes.
 - use ё instead е in Russian where applicable
-- do not translate Organic Maps and ID Editor
+- do not translate Organic Maps and iD Editor
 - do not replace amounts like 5K with zeroes (5.000), either leave it (if it is a normal language practice) or use "5 thousands" equivalent (like 5 тыс. in Russian)
 - do not insert newlines (do not split) for a yaml value in markdown frontmatters
 - translate `title:` and `description:` in Markdown frontmatter; preserve `slug:` and `aliases:` because they define published URLs.

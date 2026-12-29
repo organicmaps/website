@@ -196,7 +196,7 @@ FORBIDDEN = [
     ("a heading anchor", re.compile(r"\{#[^\s}]+\}")),
     ("an HTML comment", re.compile(r"&lt;!--")),
     ("a brand name", re.compile("|".join(
-        re.escape(b) for b in ["Organic Maps", "OpenStreetMap", "ID Editor",
+        re.escape(b) for b in ["Organic Maps", "OpenStreetMap", "iD Editor", "ID Editor",
                                "Google Play", "App Store", "F-Droid"]))),
 ]
 

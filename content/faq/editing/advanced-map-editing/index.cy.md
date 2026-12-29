@@ -2,7 +2,7 @@
 title: Sut alla i wneud gwaith golygu mapiau mwy datblygedig?
 slug: sut-alla-i-wneud-gwaith-golygu-mapiau-mwy-datblygedig
 description: Tiwtorial ar gyfer golygu OpenStreetMap gydag offer mwy datblygedig fel
-  ID, Go Map a Vespucci
+  iD, Go Map a Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -19,19 +19,19 @@ Gan fod yr holl ddata map a ddefnyddir yn Organic Maps yn dod o [OpenStreetMap.o
 
 ## Golygyddion OpenStreetMap
 
-Ar gyfer golygu OSM, mae yna sawl opsiwn. Os oes gennyt liniadur neu gyfrifiadur pen desg wrth law, mae'n well defnyddio'r [ID Editor](https://www.openstreetmap.org/edit) sy'n rhedeg yn dy borwr. Mae'r ID Editor yn hawdd i ddechreuwyr, ac mae sgrin fwy, llygoden a bysellfwrdd yn ei gwneud hi'n haws golygu mapiau.
+Ar gyfer golygu OSM, mae yna sawl opsiwn. Os oes gennyt liniadur neu gyfrifiadur pen desg wrth law, mae'n well defnyddio'r [iD Editor](https://www.openstreetmap.org/edit) sy'n rhedeg yn dy borwr. Mae'r iD Editor yn hawdd i ddechreuwyr, ac mae sgrin fwy, llygoden a bysellfwrdd yn ei gwneud hi'n haws golygu mapiau.
 
 Ar gyfer golygu mapiau datblygedig o ddyfais symudol, defnyddia [Go Map](https://apps.apple.com/us/app/go-map/id592990211) ar gyfer iOS neu [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) ar gyfer Android. Mae Go Map yn hawdd i ddechreuwyr, tra bod Vespucci yn targedu defnyddwyr mwy datblygedig. Mae LearnOSM yn darparu tiwtorialau ar gyfer [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 Ar gyfer golygiadau symlach gyda mwy o hwyl, gelli hefyd roi cynnig ar [Every Door app](https://every-door.app/) ar gyfer iOS ac Android ac [ap StreetComplete](https://streetcomplete.app/) ar gyfer Android.
 
-#### ID Editor
+#### iD Editor
 
-I olygu OpenStreetMap ag ID dilyna'r camau hyn:
+I olygu OpenStreetMap ag iD dilyna'r camau hyn:
 
 1. Creu cyfrif newydd neu fewngofnodi yn [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Pora i'r lleoliad rwyt am ei olygu ar OpenStreetMap.org a chlicia ar *Golygu* ar y brig
-3. *Dechreua'r Teithiau Cerdded* a dilyna'r tiwtorial byr sy'n esbonio'r ID Editor
+3. *Dechreua'r Teithiau Cerdded* a dilyna'r tiwtorial byr sy'n esbonio'r iD Editor
 4. Golygu'r map
 5. Llwytha dy newidiadau i fyny
 
@@ -54,8 +54,8 @@ Mae cronfa ddata OpenStreetMap yn cynnwys Gwrthrychau fel Nodau, Ffyrdd, Ardaloe
 Gan fod hyn yn swnio'n fwy cymhleth nag ydyw, byddwn yn rhoi enghraifft:
 Mae Bwyty e.e. mapio fel Nodyn neu Ardal gyda'r Tag `amenity=restaurant`. Yna gellir defnyddio tagiau pellach fel `cuisine=*` neu `opening_hours=*` am ragor o fanylion.
 
-> Sylwa fod yr ID editor yn cuddio'r strwythur data mewnol rhag y defnyddwyr i fod yn fwy cyfeillgar i ddechreuwyr. Ond ar gyfer darllen dogfennaeth Wiki mae cael trosolwg byr o'r strwythur data yn ddefnyddiol.
-Yn yr ID Editor, gelli weld y Tagiau y mae ID yn eu cuddio oddi wrthyt trwy ehangu'r adran *Tagiau * yn y panel ochr * Golygu nodwedd*.
+> Sylwa fod yr iD editor yn cuddio'r strwythur data mewnol rhag y defnyddwyr i fod yn fwy cyfeillgar i ddechreuwyr. Ond ar gyfer darllen dogfennaeth Wiki mae cael trosolwg byr o'r strwythur data yn ddefnyddiol.
+Yn yr iD Editor, gelli weld y Tagiau y mae iD yn eu cuddio oddi wrthyt trwy ehangu'r adran *Tagiau * yn y panel ochr * Golygu nodwedd*.
 
 ## Nodiadau OSM {#osm-note}
 

@@ -83,7 +83,7 @@ def fingerprint(text: str) -> dict[str, int | list[str]]:
     }
 
 
-BRANDS = ["Organic Maps", "OpenStreetMap", "ID Editor", "Google Play",
+BRANDS = ["Organic Maps", "OpenStreetMap", "iD Editor", "ID Editor", "Google Play",
           "App Store", "F-Droid", "Obtainium", "Accrescent", "TestFlight",
           "Huawei AppGallery", "AppGallery", "Weblate", "TestFlight"]
 QUOTE_CHARS = "\"'«»„“”‘’《》〈〉「」〔〕"
@@ -139,7 +139,7 @@ TRANSLATED_BRAND = {
 TRANSLATED_BRAND_EXEMPT = {"mr": ("Why organic", "सेंद्रिय")}
 
 # Text may directly follow a link in unspaced scripts and in languages that
-# attach particles to the label, such as Telugu `[ID Editor](url)ని`.
+# attach particles to the label, such as Telugu `[iD Editor](url)ని`.
 LINK_SUFFIX_EXEMPT = {"zh-Hans", "ja", "th", "lo", "my", "km",
                       "ko", "te", "ml", "mr", "hi", "ta", "kn"}
 

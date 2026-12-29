@@ -1,23 +1,17 @@
 ---
-title: Some places are missing on the map or have wrong names
-description: Tips for correcting errors in maps, making changes and updates to objects directly in Organic Maps or through OpenStreetMap.org
-updated: "2024-06-20"
-
+title: "How do I report a missing place or an error on the map?"
+description: "Report missing places or incorrect map details with an OpenStreetMap note, or choose an editor to make the correction yourself."
+updated: "2026-12-28"
 taxonomies:
   faq: ["map-editing"]
-
 extra:
-  order: 30
+  order: 10
 ---
 
-Our map data source is [OpenStreetMap](https://www.openstreetmap.org/) (OSM). This is a mapping project similar to Wikipedia, but for maps, where anybody can create and edit the map of the World.
+Add an OpenStreetMap note at the exact location. Describe what’s wrong and how you know. Use [OpenStreetMap.org](https://www.openstreetmap.org/) or select the place in Organic Maps and use the reporting option if available. Include details another mapper can verify, such as the correct business name or where two paths should meet. See [how to add a note](@/faq/editing/advanced-map-editing/index.md#osm-note).
 
-If you see incorrect information, or if you find that some objects are missing on the map, you can [leave a note](https://www.openstreetmap.org/note/new) for OSM volunteers or [register](https://www.openstreetmap.org/user/new) and edit the map.
+Notes are public and may take time for a volunteer to resolve. To upload a note from Organic Maps, sign in to OpenStreetMap and connect to the internet. On the OpenStreetMap website, you can leave a note without an account. Sign in if you want to follow replies. Leave out private contact details. To save a place for yourself, use a bookmark.
 
-The more people contribute, the more detailed maps everyone gets. We believe that the most detailed map of the whole world, created by the open community, is just a matter of time.
+If you know what needs to change, you can [edit or add a place in Organic Maps](@/faq/editing/organic-maps-map-editing/index.md). To edit a road, path, or building outline or to move an existing place, use an [OpenStreetMap editor](@/faq/editing/advanced-map-editing/index.md).
 
-**Notes:**
-
-* You can also add new places, edit existing POI and building info (addresses, opening hours, names) directly in Organic Maps. Once you log in with OSM account, your edits will be automatically uploaded to OSM. Please be careful when editing, as your edits will be visible to all other users.
-
-* The OpenStreetMap database is updated every minute. We aim to update maps in the app 1-4 times per month. If you modified something in OSM, your edits will appear in future maps updates.
+Update your downloaded map before reporting an error. Organic Maps uses a snapshot of OpenStreetMap. Someone may already have corrected the error online, and you may need a [newer map](@/faq/map/update-offline-maps/index.md#map-data-date) to see the change.

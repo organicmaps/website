@@ -1,6 +1,6 @@
 ---
 title: もっと高度な地図編集をするには？
-description: ID Editor、Go Map、Vespucci など、より高度なツールで OpenStreetMap を編集するためのチュートリアル
+description: iD Editor、Go Map、Vespucci など、より高度なツールで OpenStreetMap を編集するためのチュートリアル
 slug: 高度な地図編集
 updated: "2026-08-23"
 taxonomies:
@@ -17,19 +17,19 @@ Organic Maps で使われている地図データはすべて [OpenStreetMap.org
 
 ## OpenStreetMap のエディタ
 
-OSM を編集する方法はいくつかあります。ノートパソコンやデスクトップパソコンが手元にあるなら、ブラウザ上で動く [ID Editor](https://www.openstreetmap.org/edit) を使うのがおすすめです。ID Editor は初心者にも扱いやすく、画面が大きくマウスとキーボードが使えるぶん、地図の編集がはかどります。
+OSM を編集する方法はいくつかあります。ノートパソコンやデスクトップパソコンが手元にあるなら、ブラウザ上で動く [iD Editor](https://www.openstreetmap.org/edit) を使うのがおすすめです。iD Editor は初心者にも扱いやすく、画面が大きくマウスとキーボードが使えるぶん、地図の編集がはかどります。
 
 モバイル端末で高度な地図編集を行うには、iOS 向けの [Go Map](https://apps.apple.com/us/app/go-map/id592990211) か、Android 向けの [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) を使いましょう。Go Map は初心者向け、Vespucci はより上級者向けです。LearnOSM には [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) と [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) のチュートリアルがあります。
 
 もっと手軽に楽しく編集したい場合は、iOS と Android 向けの [Every Door アプリ](https://every-door.app/)や、Android 向けの [StreetComplete アプリ](https://streetcomplete.app/)も試してみてください。
 
-#### ID Editor
+#### iD Editor
 
-ID Editor を使って OpenStreetMap を編集する手順は次のとおりです。
+iD Editor を使って OpenStreetMap を編集する手順は次のとおりです。
 
 1. [OpenStreetMap.org](https://www.openstreetmap.org) でアカウントを新規作成するか、ログインします
 2. OpenStreetMap.org で編集したい場所を表示し、上部の *編集* をクリックします
-3. *ウォークスルーを開始* して、ID Editor を説明する短いチュートリアルに従います
+3. *ウォークスルーを開始* して、iD Editor を説明する短いチュートリアルに従います
 4. 地図を編集します
 5. 変更をアップロードします
 
@@ -52,8 +52,8 @@ OpenStreetMap のデータベースには、現実世界の地物を抽象化し
 これは実際よりも複雑に聞こえるので、例を挙げましょう。
 たとえばレストランは、`amenity=restaurant` というタグを付けたノードまたはエリアとして地図に登録します。さらに `cuisine=*` や `opening_hours=*` などのタグを使えば、より詳しい情報を加えられます。
 
-> ID Editor は初心者にも扱いやすいよう、内部のデータ構造をユーザーから隠しています。ただし Wiki のドキュメントを読むうえでは、データ構造の概要を知っておくと役立ちます。
-ID Editor では、*地物を編集* サイドパネルの *タグ* セクションを開くと、エディタが隠しているタグを確認できます。
+> iD Editor は初心者にも扱いやすいよう、内部のデータ構造をユーザーから隠しています。ただし Wiki のドキュメントを読むうえでは、データ構造の概要を知っておくと役立ちます。
+iD Editor では、*地物を編集* サイドパネルの *タグ* セクションを開くと、エディタが隠しているタグを確認できます。
 
 ## OSM ノート {#osm-note}
 

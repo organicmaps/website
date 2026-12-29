@@ -1,7 +1,7 @@
 ---
 title: 如何进行更高级的地图编辑？
 slug: 如何进行更高级的地图编辑
-description: 使用 ID、Go Map 和 Vespucci 等更高级工具编辑 OpenStreetMap 的教程
+description: 使用 iD、Go Map 和 Vespucci 等更高级工具编辑 OpenStreetMap 的教程
 updated: '2024-06-20'
 taxonomies:
   faq: ["地图编辑"]
@@ -17,19 +17,19 @@ Organic Maps 包含一个简单且易于使用的编辑器，你可以用它来�
 
 ## OpenStreetMap 编辑器
 
-对于编辑 OSM，有多种选项。如果你手头有笔记本电脑或台式计算机，最好使用在浏览器中运行的 [ID Editor](https://www.openstreetmap.org/edit)。 ID Editor 对于初学者来说很简单，更大的屏幕、鼠标和键盘使地图编辑更容易。
+对于编辑 OSM，有多种选项。如果你手头有笔记本电脑或台式计算机，最好使用在浏览器中运行的 [iD Editor](https://www.openstreetmap.org/edit)。 iD Editor 对于初学者来说很简单，更大的屏幕、鼠标和键盘使地图编辑更容易。
 
 要通过移动设备进行高级地图编辑，请使用 [Go Map](https://apps.apple.com/us/app/go-map/id592990211)（适用于 iOS）或 [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android)（适用于 Android）。 Go Map 对于初学者来说很容易，而 Vespucci 则针对更高级的用户。 LearnOSM 提供了 [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) 和 [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) 的教程。
 
 如需更简单、更有趣的编辑，你还可以尝试适用于 iOS 和 Android 的 [Every Door 应用程序](https://every-door.app/) 和适用于 Android 的 [StreetComplete 应用程序](https://streetcomplete.app/)。
 
-#### ID Editor
+#### iD Editor
 
-要编辑带有 ID 的 OpenStreetMap，请按照以下步骤操作：
+要编辑带有 iD 的 OpenStreetMap，请按照以下步骤操作：
 
 1. 创建一个新帐户或登录[OpenStreetMap.org](https://www.openstreetmap.org)
 2. 在 OpenStreetMap.org 上浏览到你要编辑的位置，然后单击顶部的*编辑*
-3. *开始演练*并按照解释 ID Editor 的简短教程进行操作
+3. *开始演练*并按照解释 iD Editor 的简短教程进行操作
 4. 编辑地图
 5. 上传你的更改
 
@@ -52,8 +52,8 @@ OpenStreetMap 数据库包含从现实世界特征中抽象出来的节点、路
 由于这听起来比实际更复杂，我们将举一个例子：
 餐厅是例如映射为带有标签`amenity=restaurant`的注释或区域。然后可以使用`cuisine=*`或`opening_hours=*`等其他标签来获取更多详细信息。
 
-> 请注意，ID Editor 向用户隐藏了内部数据结构，以便对初学者更加友好。但对于阅读 Wiki 文档来说，对数据结构进行简要概述是有帮助的。
-在 ID Editor 中，你可以通过展开 *编辑功能* 侧面板中的 *标签* 部分来查看 ID 对你隐藏的标签。
+> 请注意，iD Editor 向用户隐藏了内部数据结构，以便对初学者更加友好。但对于阅读 Wiki 文档来说，对数据结构进行简要概述是有帮助的。
+在 iD Editor 中，你可以通过展开 *编辑功能* 侧面板中的 *标签* 部分来查看 iD 对你隐藏的标签。
 
 ## OSM 注释 {#osm-note}
 

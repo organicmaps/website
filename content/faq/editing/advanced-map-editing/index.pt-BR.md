@@ -2,7 +2,7 @@
 title: Como posso fazer uma edição de mapa mais avançada?
 slug: como-posso-fazer-uma-edição-de-mapa-mais-avançada
 description: Tutorial para edição do OpenStreetMap com ferramentas mais avançadas
-  como ID, Go Map e Vespucci
+  como iD, Go Map e Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq: ["edição-de-mapas"]
@@ -18,19 +18,19 @@ Como todos os dados do mapa usados ​​no Organic Maps vêm de [OpenStreetMap.
 
 ## Editores do OpenStreetMap
 
-Para editar o OSM, existem várias opções. Se você tiver um laptop ou desktop em mãos, é melhor usar o [ID Editor](https://www.openstreetmap.org/edit) que roda em seu navegador. O ID Editor é fácil para iniciantes, e uma tela maior, mouse e teclado facilitam a edição de mapas.
+Para editar o OSM, existem várias opções. Se você tiver um laptop ou desktop em mãos, é melhor usar o [iD Editor](https://www.openstreetmap.org/edit) que roda em seu navegador. O iD Editor é fácil para iniciantes, e uma tela maior, mouse e teclado facilitam a edição de mapas.
 
 Para edição avançada de mapas em um dispositivo móvel, use [Go Map](https://apps.apple.com/us/app/go-map/id592990211) para iOS ou [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) para Android. Go Map é fácil para iniciantes, enquanto Vespucci é voltado para usuários mais avançados. LearnOSM fornece tutoriais para [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) e [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 Para edições mais simples e mais divertidas, você também pode experimentar o [aplicativo Every Door](https://every-door.app/) para iOS e Android e o [aplicativo StreetComplete](https://streetcomplete.app/) para Android.
 
-#### ID Editor
+#### iD Editor
 
-Para editar o OpenStreetMap com ID siga estes passos:
+Para editar o OpenStreetMap com iD siga estes passos:
 
 1. Crie uma nova conta ou faça login em [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Navegue até o local que deseja editar no OpenStreetMap.org e clique em *Editar* na parte superior
-3. *Inicie o Passo a passo* e siga o breve tutorial que explica o ID Editor
+3. *Inicie o Passo a passo* e siga o breve tutorial que explica o iD Editor
 4. Edite o mapa
 5. Envie suas alterações
 
@@ -53,8 +53,8 @@ O banco de dados OpenStreetMap contém objetos como nós, caminhos, áreas e rel
 Como isso parece mais complicado do que é, daremos um exemplo:
 Um restaurante é, por ex. mapeado como uma Nota ou Área com a Tag `amenity=restaurant`. Outras tags como `cuisine=*` ou `opening_hours=*` podem então ser usadas para obter mais detalhes.
 
-> Observe que o ID editor oculta a estrutura de dados interna dos usuários para ser mais amigável para iniciantes. Mas, para ler a documentação do Wiki, é útil ter uma breve visão geral da estrutura de dados.
-No ID Editor, você pode ver as tags que o ID está escondendo de você expandindo a seção *Tags* no painel lateral *Recurso de edição*.
+> Observe que o iD editor oculta a estrutura de dados interna dos usuários para ser mais amigável para iniciantes. Mas, para ler a documentação do Wiki, é útil ter uma breve visão geral da estrutura de dados.
+No iD Editor, você pode ver as tags que o iD está escondendo de você expandindo a seção *Tags* no painel lateral *Recurso de edição*.
 
 ## Notas OSM {#osm-note}
 

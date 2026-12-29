@@ -1,6 +1,6 @@
 ---
 title: 더 복잡한 지도 편집은 어떻게 하나요?
-description: ID Editor, Go Map, Vespucci 등 고급 도구로 OpenStreetMap을 편집하는 방법입니다.
+description: iD Editor, Go Map, Vespucci 등 고급 도구로 OpenStreetMap을 편집하는 방법입니다.
 updated: "2026-11-23"
 
 taxonomies:
@@ -16,19 +16,19 @@ Organic Maps의 모든 지도 데이터는 [OpenStreetMap.org(OSM)](https://www.
 
 ## OpenStreetMap 편집 도구
 
-OSM을 편집하는 방법은 여러 가지입니다. 노트북이나 데스크톱이 있다면 브라우저에서 작동하는 [ID Editor](https://www.openstreetmap.org/edit)를 사용해 보세요. ID Editor는 처음 쓰는 사람도 쉽게 익힐 수 있고 큰 화면, 마우스, 키보드로 편하게 편집할 수 있습니다.
+OSM을 편집하는 방법은 여러 가지입니다. 노트북이나 데스크톱이 있다면 브라우저에서 작동하는 [iD Editor](https://www.openstreetmap.org/edit)를 사용해 보세요. iD Editor는 처음 쓰는 사람도 쉽게 익힐 수 있고 큰 화면, 마우스, 키보드로 편하게 편집할 수 있습니다.
 
 모바일 기기에서 고급 편집을 하려면 iOS용 [Go Map](https://apps.apple.com/us/app/go-map/id592990211) 또는 Android용 [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android)를 사용하세요. Go Map은 초보자도 쉽게 사용할 수 있고, Vespucci는 숙련된 사용자를 위한 도구입니다. LearnOSM에서 [Go Map](https://learnosm.org/en/mobile-mapping/gomap/)과 [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) 사용법을 확인할 수 있습니다.
 
 더 간단하고 재미있게 편집하려면 iOS와 Android에서 [Every Door 앱](https://every-door.app/)을, Android에서 [StreetComplete 앱](https://streetcomplete.app/)을 써 보세요.
 
-#### ID Editor
+#### iD Editor
 
 OpenStreetMap을 편집하려면 다음 단계를 따르세요.
 
 1. [OpenStreetMap.org](https://www.openstreetmap.org)에서 계정을 만들거나 로그인하세요.
 2. OpenStreetMap.org에서 편집할 위치로 이동하고 화면 상단의 *편집*을 누르세요.
-3. *연습 시작하기*를 눌러 ID Editor의 기본 사용법을 익히세요.
+3. *연습 시작하기*를 눌러 iD Editor의 기본 사용법을 익히세요.
 4. 지도를 편집하세요.
 5. 변경 사항을 업로드하세요.
 
@@ -52,7 +52,7 @@ OpenStreetMap 데이터베이스는 실제 지형/지물을 노드, 길, 영역,
 음식점은 `amenity=restaurant` 태그가 붙은 노드 또는 영역으로 표시할 수 있습니다. `cuisine=*`이나 `opening_hours=*` 같은 태그로 세부 정보를 추가할 수 있습니다.
 
 > 처음 사용하는 사람을 위해 편집기에서 내부 데이터 구조를 숨깁니다. 이 구조를 간단히 알아 두면 위키 설명서를 읽을 때 도움이 됩니다.
-ID Editor에서 편집기가 숨긴 태그를 보려면 사이드 패널에서 *지물 편집* 섹션의 *태그* 항목을 펼치세요.
+iD Editor에서 편집기가 숨긴 태그를 보려면 사이드 패널에서 *지물 편집* 섹션의 *태그* 항목을 펼치세요.
 
 ## OSM 메모 {#osm-note}
 

@@ -1,6 +1,7 @@
 ---
-title: Text-to-Speech (TTS) and voice directions on Android
-description: Guide on how to setup TTS voice directions on Android
+title: "How do I set up offline text-to-speech on Android?"
+description: "Choose a text-to-speech engine on Android, download a voice, and test it offline in Organic Maps."
+updated: "2026-12-28"
 slug: text-to-speech-tts-and-voice-directions-on-android
 aliases:
   - /faq/voice/text-to-speech-android-tts/
@@ -8,60 +9,55 @@ aliases:
 taxonomies:
   faq: ["voice-directions"]
 extra:
-  order: 10
+  order: 20
 ---
 
-## Summary
+<span id="summary"></span><span id="instructions"></span>Open Android settings and search for **Text-to-speech**. Choose an installed speech engine, download a voice for your language, and play a sample. In Organic Maps, select the same language for voice directions and test the voice. If the new voice doesn’t work after you change the system engine, restart Organic Maps.
 
-Organic Maps uses the system text-to-speech (TTS) engine for voice instructions. The default engines vary by device. The choices can include Google Text-to Speech, device manufacturer's engine or a third-party one.
+<details id="screenshots">
+<summary>Example Android settings screens</summary>
 
-The official recommendation from Organic Maps is [RHVoice](https://rhvoice.org/), which is a free and open source speech engine that can be downloaded from [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) and [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+These screenshots show **Accessibility → Text-to-speech output** on one Android device. Menu names and locations vary by Android version and manufacturer. The easiest way to find the setting is usually to search for **Text-to-speech**.
 
-## Instructions
+| Android settings | Accessibility settings |
+| --- | --- |
+| ![Android settings with Accessibility highlighted](tts_config_1.png) | ![Accessibility settings with Text-to-speech output highlighted](tts_config_2.png) |
 
-- Open the Settings app on your Android device
-- Select Additional Settings and then select Accessibility
-- Choose your preferred engine, speech rate and pitch
-- **Restart Organic Maps app**
-- Open Settings => Voice Instructions in Organic Maps and set it up
-- Restart Organic Maps app again (or reboot the device) if the voice is not working
+</details>
 
-If you cannot find the relevant setting, open the settings app and search for Text-to-speech.
+## Which speech engines support my language? {#engines}
 
-P.S: Do note that these steps will vary based on the phone brand you are using.
+Available speech engines and offline language packs vary by device. You can try Google Speech Services, your device manufacturer’s engine, or an open-source engine such as [RHVoice](https://rhvoice.org/). RHVoice is available from [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) and [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Open RHVoice and download a voice](https://rhvoice.org/installation/) before selecting it as the system engine.
 
-Said options may not appear if you don't have a TTS already installed on your device. Please refer to the table below to install any one of them that supports your native language.
+Use the table below to find engines for your language. Before installing one, check its current list of voices and whether they work offline. Support varies by device and version. Some entries describe features planned for a future release.
 
-## Screenshots
-
-|             |             |
-| ----------- | ----------- |
-![Settings](tts_config_1.png "Settings") | ![Accessibility](tts_config_2.png "Accessibility")
-
-## Engines {#engines}
-
-Below is a comprehensive list showing several engines and the languages they support (download links can be found after the table):
+<details>
+<summary>Compare speech engines by language</summary>
 
 {{ <tts_table lang /> }}
 
-## Workarounds
+</details>
 
-If you’re having trouble initializing the RHVoice TTS engine on LineageOS or other custom ROMs, try this workaround. RHVoice may not initialize properly and the app may crash, especially if you haven’t used any TTS engine on your phone before (e.g., new installation, factory reset, etc.). If you’re using a custom ROM like LineageOS <ins>without Google Play services and Speech Services by Google</ins>, and you want to use RHVoice as your preferred TTS engine, follow the instructions below as a workaround:
+## How do I test the voice offline? {#testing}
 
-1. Install the [eSpeak TTS engine](https://f-droid.org/en/packages/com.reecedunn.espeak) available on F-Droid
-2. Set it as the preferred system engine
-    - Go to LineageOS main **Settings**.
-    - Scroll down to **Accessibility**.
-    - Select **text-to-speech output** and **Preferred engine** (left side) and make sure **eSpeak** is selected.
-3. Go back and press **play** to see if it is working
-4. Install [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) available on F-droid.
-    - Open it, select the language you want to use, tap on the cloud icon (far left) to download voices.
-    - Press play button to verify if it is working
-5. Set **RHVoice** as preferred engine (see step 2)
-6. Now, you should be able to use RHVoice without any problems
+Before your trip, disconnect from the internet. In Organic Maps, open **Settings → Voice Instructions** and turn on voice instructions. Choose a language you’ve downloaded, check the volume slider, and tap **Test Voice Directions (TTS, Text-To-Speech)**. If the test is missing or you hear nothing, try playing a sample in Android settings. Check the downloaded voice, media volume, and Bluetooth connection. If you still can’t hear directions or they stop when the screen is off, [troubleshoot voice directions](@/faq/voice/cant-hear-instructions/index.md).
 
-## Testing
+<details>
+<summary>Example Organic Maps voice-test screen</summary>
 
-In order to test the voice instructions, you can tap on "Test Voice Directions (TTS, Text-To-Speech)" in OM "Settings → Voice Instructions" menu or you can actually start a navigation to receive any voice output. Organic Maps will not give you any voice instructions while you're standing still.
+The screenshot shows the button for testing voice directions. It may look different in your version of the app.
 
-![TTS Test](tts_test.png "TTS Test")
+![Organic Maps settings with Test Voice Directions highlighted](tts_test.png)
+
+</details>
+
+## What if Settings crashes when I open Text-to-speech on LineageOS? {#workarounds}
+
+A LineageOS 18.1 user with only one text-to-speech engine installed [reported that Settings crashed when they opened Text-to-speech output](https://gitlab.com/LineageOS/issues/android/-/issues/3678). If this happens with RHVoice, try the following steps.
+
+1. Install a second engine, such as [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), alongside RHVoice.
+2. Reopen **Text-to-speech output**, choose eSpeak as the preferred engine, and play a sample.
+3. Open RHVoice, download and test a voice for your language, then choose RHVoice as the preferred system engine.
+4. Test speech in Android settings and Organic Maps again.
+
+This workaround has helped some users, but it won’t solve every text-to-speech problem. If Settings still crashes, include your device model and system version when you report the problem to LineageOS. If the sample plays in Android settings but Organic Maps stays silent, [check the voice guidance settings](@/faq/voice/cant-hear-instructions/index.md).

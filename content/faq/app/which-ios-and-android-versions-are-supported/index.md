@@ -1,17 +1,13 @@
 ---
-title: Which iOS and Android versions are supported?
-description: Minimum requirements to run Organic Maps on Android and iOS devices
-updated: "2026-11-27"
+title: "Which versions of iOS, iPadOS, and Android are supported?"
+description: "Check the operating system and graphics requirements for Organic Maps and find out whether you need Google Play services."
+updated: "2026-12-28"
 taxonomies:
   faq: ["app"]
 extra:
-  order: 10
+  order: 40
 ---
 
-You need at least iOS 15 or Android 5 to run the app. Devices with later versions can run Organic Maps.
+The minimum versions are iOS 15, iPadOS 15, and Android 5.0. To install Organic Maps from Google Play, your device must support OpenGL ES 3.0 or later. The app can also use Vulkan on compatible devices. Check the store listing for your device.
 
-In Android, Organic Maps can work on devices with Google Services installed and without Google support.
-
-Android devices must support OpenGL ES 3.0 or higher, or Vulkan API to work.
-
-To use OM with Android Auto, please check the requirements [here](../how-to-use-android-auto/).
+Organic Maps can run on Android without Google Play services. To use Organic Maps with Android Auto, check the [additional requirements for your phone and car](@/faq/app/how-to-use-android-auto/index.md).

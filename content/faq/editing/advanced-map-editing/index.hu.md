@@ -2,7 +2,7 @@
 title: Hogyan végezhetek fejlettebb térképszerkesztést?
 slug: hogyan-végezhetek-fejlettebb-térképszerkesztést
 description: Oktatóanyag az OpenStreetMap szerkesztéséhez olyan fejlettebb eszközökkel,
-  mint az ID, a Go Map és a Vespucci
+  mint az iD, a Go Map és a Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -19,19 +19,19 @@ Mivel az Organic Maps-ben használt összes térképadat az [OpenStreetMap.org (
 
 ## OpenStreetMap szerkesztők
 
-Az OSM szerkesztéséhez több lehetőség is van. Ha van kéznél laptopod vagy asztali számítógéped, jobb, ha a böngésződben futó [ID Editor](https://www.openstreetmap.org/edit)-t használod. Az ID Editor a kezdők számára egyszerű, a nagyobb képernyő, az egér és a billentyűzet pedig megkönnyíti a térképszerkesztést.
+Az OSM szerkesztéséhez több lehetőség is van. Ha van kéznél laptopod vagy asztali számítógéped, jobb, ha a böngésződben futó [iD Editor](https://www.openstreetmap.org/edit)-t használod. Az iD Editor a kezdők számára egyszerű, a nagyobb képernyő, az egér és a billentyűzet pedig megkönnyíti a térképszerkesztést.
 
 Ha speciális térképszerkesztést szeretnél végezni mobileszközről, használd a [Go Map](https://apps.apple.com/us/app/go-map/id592990211) alkalmazást iOS rendszeren vagy a [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) alkalmazást Android esetén. A Go Map a kezdők számára egyszerű, míg a Vespucci a haladóbb felhasználókat célozza meg. A LearnOSM oktatóanyagokat biztosít a [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) és a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) számára.
 
 Az egyszerűbb és szórakoztatóbb szerkesztések érdekében kipróbálhatod az [Every Door alkalmazást](https://every-door.app/) iOS-re és Androidra, illetve a [StreetComplete alkalmazást](https://streetcomplete.app/) Androidra.
 
-#### ID Editor
+#### iD Editor
 
 Az OpenStreetMap azonosítóval történő szerkesztéséhez kövesd az alábbi lépéseket:
 
 1. Hozz létre egy új fiókot, vagy jelentkezz be az [OpenStreetMap.org](https://www.openstreetmap.org) oldalon
 2. Keresd meg a szerkeszteni kívánt helyet az OpenStreetMap.org oldalon, és kattints a felül található *Szerkesztés* gombra.
-3. *Indítsd el a Walkthrough-t*, és kövesd az ID Editor-t ismertető rövid útmutatót
+3. *Indítsd el a Walkthrough-t*, és kövesd az iD Editor-t ismertető rövid útmutatót
 4. Szerkeszd a térképet
 5. Töltsd fel a módosításokat
 
@@ -54,8 +54,8 @@ Az OpenStreetMap adatbázis olyan objektumokat tartalmaz, mint a csomópontok, u
 Mivel ez bonyolultabbnak hangzik, mint amilyen, adunk egy példát:
 Az étterem pl. jegyzetként vagy területként leképezve az `amenity=restaurant` címkével. Ezután további címkék, például `cuisine=*` vagy `opening_hours=*` használhatók további részletekért.
 
-> Vedd figyelembe, hogy az ID szerkesztő elrejti a belső adatstruktúrát a felhasználók elől, hogy kezdőbarátabb legyen. De a Wiki-dokumentáció olvasásához hasznos az adatstruktúra rövid áttekintése.
-Az ID Editor-ben megtekintheted az azonosító által elrejtett címkéket, ha kibontod a *Címkék* részt a *Szerkesztési szolgáltatás* oldalsó panelén.
+> Vedd figyelembe, hogy az iD szerkesztő elrejti a belső adatstruktúrát a felhasználók elől, hogy kezdőbarátabb legyen. De a Wiki-dokumentáció olvasásához hasznos az adatstruktúra rövid áttekintése.
+Az iD Editor-ben megtekintheted az azonosító által elrejtett címkéket, ha kibontod a *Címkék* részt a *Szerkesztési szolgáltatás* oldalsó panelén.
 
 ## OSM Notes {#osm-note}
 

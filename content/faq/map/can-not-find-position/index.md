@@ -1,37 +1,33 @@
 ---
-title: The app can't find my position on the map or shows incorrect location
-description: Troubleshooting guide for solving problems with location and current GPS position on the map for iOS and Android devices
-updated: "2026-08-23"
+title: "Why is my location missing or inaccurate in Organic Maps?"
+description: "Learn what to check if Organic Maps can’t find your GPS position or shows it inaccurately, and what the circle and arrow on the map mean."
+updated: "2026-12-28"
 taxonomies:
-  faq: ["map"]
+  faq: ["location-and-compass"]
 extra:
   order: 10
 ---
 
-Please make sure your device has GPS, location services are enabled, and location permissions are given to Organic Maps.
+Turn on location services on your device and allow Organic Maps to use your precise location. Go outside where you have a clear view of the sky and wait for your device to pick up a satellite signal. Buildings and terrain can block the signal. An internet connection can help your device find its position faster, but GPS works without mobile data.
 
-**Android**
+Check whether another map app on your device has the same problem. Some tablets lack a satellite receiver, so check the specifications for your model. Learn [what the circle and arrow around your position mean](@/faq/map/can-not-find-position/index.md#accuracy-circle).
 
-On Android 12 or later, open Settings → Location → Location services → Location Accuracy and turn on Improve Location Accuracy. On Android 9–11, open Settings → Location → Advanced → Location Accuracy. On Android 8.1 or earlier, choose High accuracy under Location mode. Menu names can vary by device manufacturer. Also make sure that the app has permission to use your precise location.
+## Android location settings {#android-location-settings}
 
-If your Android device can not determine your location, enable (or disable, if enabled) the “Google Play Location Services” option in the app settings.
+In your device’s app permissions, allow Organic Maps to use your location and turn on **Precise location** if available. On Android 12 or later, you’ll usually find the device’s accuracy settings under **Settings → Location → Location services → Location Accuracy**. On Android 9–11, look under **Location → Advanced → Location Accuracy**. On older versions, look for **High accuracy** under **Location mode**. Menu names vary by manufacturer.
 
-Note: you can see it only if you have Google Play services installed (enabled) on your Android device. They are used to determine location more precisely. If you experience issues with location accuracy after disabling the option, turn it on again.
+If your position stops updating, first update Organic Maps. The December 2026 release improved GPS recovery when Google’s location service stops responding. If the problem persists, open **Settings → Privacy** in the app. If **Google Play Location Services** is on, try turning it off. Turn it back on if accuracy gets worse. In the F-Droid build, this option is off by default and may appear even if your device has no compatible service.
 
-**iOS**
+If the problem occurs only when the screen is off, check [background recording and location restrictions](@/faq/bookmarks/android-track-recording/index.md). If it also happens with the app open, [report the problem](@/faq/app/report-a-bug/index.md) and include your device model, settings, and what you observed.
 
-If you are an iPhone or iPad user, open iOS Settings → Privacy & Security → Location Services → Organic Maps. Location access and Precise Location should be enabled.
+## iPhone and iPad location settings {#iphone-and-ipad-location-settings}
 
-**Incorrect location is shown on the map**
+Open **Settings → Privacy & Security → Location Services → Organic Maps**. Enable location access and **Precise Location**. Only Wi-Fi + Cellular iPad models have built-in GPS.
 
-1. If there is a large semi-transparent circle around your location arrow on the map, it means that your position is determined with low accuracy, using WiFi or cellular connection. Make sure that you enabled "Precise" location accuracy for Organic Maps in system settings, and try going outside, away from tall buildings and trees, to improve satellite GPS signal reception.
+## What does the circle around my position mean? Why do I see a dot instead of an arrow? {#accuracy-circle}
 
-2. If your position is determined incorrectly (for example, you are in one city, but the app shows another city), then you are most likely in an area affected by a false GPS signal (GPS spoofing) due to electronic warfare (EW) measures. In such cases, the only solution is to move to another location.
+The circle shows how precisely your device can estimate your position. A larger circle means less precision. Your actual position can still fall outside the circle.
 
-**Notes:**
+A dot without an arrow can mean your device knows its position but can’t tell which way it’s facing. The dot alone doesn’t mean the position is inaccurate. Some devices, including some tablets, have no compass.
 
-* To avoid unwanted data while roaming, you can turn off all mobile data, activate a flight mode or disable mobile data for Organic Maps in your device settings. Android and iOS devices can use GPS in the flight mode.
-
-* Some mobile devices do not have built-in GPS receivers, such as the iPod Touch, WiFi-only iPad, Amazon Kindle Fire/Kindle Fire HD 7, and some Android tablets. On these devices, all apps will show your approximate location detected using a Wi-Fi network, as long as you are connected to the internet.
-
-* Location detection with GPS satellites (when WiFi and Mobile Networks are disabled) may take some time. The longer the GPS has not been used, the more time it takes. The speed of location detection depends on the device, not the app. The GPS operation is influenced by the weather as well – it works best outdoors when the sky is clear. Problems may arise when trying to locate yourself indoors, on a narrow street, or when driving a car, with a lot of metal around or with a metal/magnet on the device's case.
+If your position is correct but the arrow points the wrong way, see [compass troubleshooting](@/faq/location/compass-and-orientation/index.md).

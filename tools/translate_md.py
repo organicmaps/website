@@ -210,7 +210,7 @@ def brands_visible(lang: str) -> bool:
     return bool(get_glossary_id(lang)) or lang in BRAND_SAFE_WITHOUT_GLOSSARY
 
 BRANDS_TO_UNQUOTE = [
-    "Organic Maps", "OpenStreetMap", "ID Editor", "Android", "iOS", "F-Droid",
+    "Organic Maps", "OpenStreetMap", "iD Editor", "ID Editor", "Android", "iOS", "F-Droid",
     "Google Play", "App Store", "Obtainium", "Accrescent", "TestFlight",
 ]
 QUOTE_CHARS = "\"'«»„“”‘’《》〈〉「」〔〕"

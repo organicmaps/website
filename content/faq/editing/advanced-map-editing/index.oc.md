@@ -1,7 +1,7 @@
 ---
 title: Cossí pòdi far una edicion de mapa mai avançada?
 slug: cossí-pòdi-far-una-edicion-de-mapa-mai-avançada
-description: Tutorial per editar OpenStreetMap amb d'otisses mai avançats coma ID, Go Map e Vespucci
+description: Tutorial per editar OpenStreetMap amb d'otisses mai avançats coma iD, Go Map e Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -18,19 +18,19 @@ Coma totas las donadas cartograficas utilizadas dins Organic Maps venon de [Open
 
 ## Editors d'OpenStreetMap
 
-Per editar OSM, i a plusors opcions. S'as un ordenador portable o de burèu a portada de man, val mai utilizar l'[ID Editor](https://www.openstreetmap.org/edit) que fonciona dins ton navigator. L'ID Editor es aisit pels debutants, e un ecran mai grand, una mirga e un clavièr facilitan l'edicion de la mapa.
+Per editar OSM, i a plusors opcions. S'as un ordenador portable o de burèu a portada de man, val mai utilizar l'[iD Editor](https://www.openstreetmap.org/edit) que fonciona dins ton navigator. L'iD Editor es aisit pels debutants, e un ecran mai grand, una mirga e un clavièr facilitan l'edicion de la mapa.
 
 Per l'edicion avançada de mapas dempuèi un aparelh mobil, utiliza [Go Map](https://apps.apple.com/us/app/go-map/id592990211) per iOS o [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) per Android. Go Map es aisit pels debutants, mentre que Vespucci s'adreça a d'utilizaires mai avançats. LearnOSM provesís de tutorials per [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) e [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 Per de modificacions mai simplas e mai ludicas, pòdes tanben ensajar l'aplicacion [Every Door](https://every-door.app/) per iOS e Android e l'aplicacion [StreetComplete](https://streetcomplete.app/) per Android.
 
-#### ID Editor
+#### iD Editor
 
-Per modificar OpenStreetMap amb l'ID Editor, seguís aquestas estapas:
+Per modificar OpenStreetMap amb l'iD Editor, seguís aquestas estapas:
 
 1. Crèa un compte novèl o connècta-te sus [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Vai a l'endrech que vòles modificar sus OpenStreetMap.org e clica sus *Modificar* en naut de la pagina
-3. *Avia lo tutorial* e seguís lo tutorial cort qu'explica l'ID Editor
+3. *Avia lo tutorial* e seguís lo tutorial cort qu'explica l'iD Editor
 4. Modificar la mapa
 5. Enregistrar tas modificacions
 
@@ -53,8 +53,8 @@ La basa de donadas d'OpenStreetMap conten d'Objèctes coma de Nòuds, de Traçat
 Coma aquò sembla mai complicat qu'es, donarem un exemple :
 Un restaurant es, per exemple, cartografiat coma un Nòde o una Zòna amb l'etiqueta `amenity=restaurant`. D'autras etiquetas coma `cuisine=*` o `opening_hours=*` se pòdon puèi utilizar per mai de detalhs.
 
-> Nòta que l'ID editor amaga l'estructura de donadas intèrna als utilizaires per èsser mai accessible als debutants. Mas per legir la documentacion del Wiki, un apercebut brèu de l'estructura de donadas es util.
-Dins l'ID Editor, pòdes veire los Tags que l'ID t'amaga en desrotlant la seccion *Tags* dins lo panèl lateral *Modificar l'element*.
+> Nòta que l'iD editor amaga l'estructura de donadas intèrna als utilizaires per èsser mai accessible als debutants. Mas per legir la documentacion del Wiki, un apercebut brèu de l'estructura de donadas es util.
+Dins l'iD Editor, pòdes veire los Tags que l'iD t'amaga en desrotlant la seccion *Tags* dins lo panèl lateral *Modificar l'element*.
 
 ## Nòtas OSM {#osm-note}
 

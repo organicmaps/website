@@ -1,17 +1,17 @@
 ---
-title: Search cannot find a place on the map
-description: Guide for improving search results and solving problems with finding objects on the map
-updated: "2024-06-20"
-
+title: "Why can’t I find a place or address in search?"
+description: "Find missing places and addresses in Organic Maps by checking downloaded maps, search location, spelling and OpenStreetMap data."
+updated: "2026-12-28"
 taxonomies:
-  faq: ["map"]
-
+  faq: ["search"]
 extra:
   order: 20
 ---
 
-Remember that to search for a place in a specific area, you will need to download a relevant map and zoom in the map to that area, or your location should be near that area before you begin the search. For example, if you want to find a place in Vietnam and your location is somewhere else, you should download and open the map of Vietnam first, or explicitly mention the country (Vietnam) or desired city/town/village name in the search field.
+Download or update the map for the region, then move the map to that area and enter the place name along with the town or country. Try a shorter search, a different spelling, or a category. The address or business may be missing from OpenStreetMap or may have been added since your map was made.
 
-In addition, the place may not have been added to the map yet at [OpenStreetMap.org](https://www.openstreetmap.org/). If you want to help and improve the map, check [this guide](https://wiki.openstreetmap.org/wiki/Contribute_map_data) and add missing map information yourself.
+If a place appears on the map but doesn’t turn up in search, report its coordinates and exactly what you typed. If it’s missing from the source data, learn [how to correct the map](@/faq/editing/organic-maps-map-editing/index.md).
 
-If the place is displayed on the map in Organic Maps, but our search cannot find it, [report us](mailto:support@organicmaps.app) coordinates of the place and an example of your search request.
+The December 2026 update made search faster worldwide. Maps of the US and Canada also include more addresses from OpenAddresses. Update the app and the maps for the regions you want to search.
+
+See [search tips and examples](@/faq/search/places-and-coordinates/index.md) for categories, coordinates, and postcodes, or [report a search problem](@/faq/app/report-a-bug/index.md).

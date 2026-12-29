@@ -32,7 +32,7 @@ __all__ = ["to_xml", "from_xml", "Context", "xml_escape", "xml_unescape",
 # Brand and product names that must stay verbatim in every language. DeepL
 # transliterates these into non-Latin scripts otherwise.
 PROTECTED_BRANDS = [
-    "Organic Maps", "OpenStreetMap", "ID Editor", "Google Play", "App Store",
+    "Organic Maps", "OpenStreetMap", "iD Editor", "ID Editor", "Google Play", "App Store",
     "Huawei AppGallery", "AppGallery", "TestFlight", "F-Droid", "Obtainium",
     "Accrescent", "Android Auto", "CarPlay", "Android", "iOS", "GitHub",
     "Firebase", "Wikipedia", "Mapbox", "GPX", "KML", "KMZ", "GeoJSON",

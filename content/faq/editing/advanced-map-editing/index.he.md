@@ -1,6 +1,6 @@
 ---
 title: איך לבצע עריכת מפה מתקדמת יותר?
-description: "הדרכה לעריכת OpenStreetMap באמצעות כלים מתקדמים יותר כמו ID, Go Map ו-Vespucci"
+description: "הדרכה לעריכת OpenStreetMap באמצעות כלים מתקדמים יותר כמו iD, Go Map ו-Vespucci"
 updated: "2026-01-13"
 
 taxonomies:
@@ -16,19 +16,19 @@ Organic Maps כוללת עורך פשוט וקל לשימוש שניתן להש�
 
 ## עורכי OpenStreetMap
 
-לעריכת OSM, ישנן מספר אפשרויות. אם יש לכם מחשב נייד או מחשב שולחני, עדיף להשתמש ב-[ID Editor](https://www.openstreetmap.org/edit) שרץ בדפדפן שלכם. ID Editor קל למתחילים, ומסך גדול יותר, עכבר ומקלדת הופכים את עריכת המפה לקלה יותר.
+לעריכת OSM, ישנן מספר אפשרויות. אם יש לכם מחשב נייד או מחשב שולחני, עדיף להשתמש ב-[iD Editor](https://www.openstreetmap.org/edit) שרץ בדפדפן שלכם. iD Editor קל למתחילים, ומסך גדול יותר, עכבר ומקלדת הופכים את עריכת המפה לקלה יותר.
 
 לעריכת מפה מתקדמת ממכשיר נייד, השתמשו ב-[Go Map](https://apps.apple.com/us/app/go-map/id592990211) ל-iOS או ב-[Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) לאנדרואיד. Go Map קל למתחילים, בעוד ש-Vespucci מיועד למשתמשים מתקדמים יותר. LearnOSM מספק מדריכים ל-[Go Map](https://learnosm.org/en/mobile-mapping/gomap/) ול-[Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 לעריכות פשוטות יותר עם יותר כיף, אתם יכולים לנסות גם את אפליקציית [Every Door](https://every-door.app/) ל-iOS ואנדרואיד ואת אפליקציית [StreetComplete](https://streetcomplete.app/) לאנדרואיד.
 
-#### ID Editor
+#### iD Editor
 
-לעריכת OpenStreetMap עם ID עקבו אחר הצעדים הבאים:
+לעריכת OpenStreetMap עם iD עקבו אחר הצעדים הבאים:
 
 1. צרו חשבון חדש או התחברו ב-[OpenStreetMap.org](https://www.openstreetmap.org)
 2. גלשו למיקום שתרצו לערוך ב-OpenStreetMap.org ולחצו על *עריכה* (Edit) למעלה
-3. *התחילו את הסיור* (Start the Walkthrough) ועקבו אחר המדריך הקצר המסביר על ID Editor
+3. *התחילו את הסיור* (Start the Walkthrough) ועקבו אחר המדריך הקצר המסביר על iD Editor
 4. ערכו את המפה
 5. העלו את השינויים שלכם
 
@@ -51,8 +51,8 @@ OpenStreetMap היא קהילה. אם אתם זקוקים לעזרה או יש �
 זה נשמע מסובך יותר ממה שזה, אז הנה דוגמה:
 מסעדה ממופה למשל כצומת או שטח עם התג `amenity=restaurant`. תגיות נוספות כמו `cuisine=*` או `opening_hours=*` יכולות לשמש לפרטים נוספים.
 
-> שימו לב ש-ID editor מסתיר את מבנה הנתונים הפנימי מהמשתמשים כדי להיות ידידותי יותר למתחילים. אך לקריאת התיעוד בוויקי, סקירה קצרה של מבנה הנתונים עוזרת.
-ב-ID Editor, ניתן לראות את התגיות ש-ID מסתיר מכם על ידי הרחבת סעיף *Tags* בחלונית הצדדית *Edit feature*.
+> שימו לב ש-iD editor מסתיר את מבנה הנתונים הפנימי מהמשתמשים כדי להיות ידידותי יותר למתחילים. אך לקריאת התיעוד בוויקי, סקירה קצרה של מבנה הנתונים עוזרת.
+ב-iD Editor, ניתן לראות את התגיות ש-iD מסתיר מכם על ידי הרחבת סעיף *Tags* בחלונית הצדדית *Edit feature*.
 
 ## הערות OSM {#osm-note}
 

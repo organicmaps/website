@@ -1,22 +1,25 @@
 ---
-title: How to import bookmarks and tracks in KML, KMZ, KMB, GPX or GeoJSON (JSON) format?
-description: Step-by-step instructions for importing bookmarks and tracks shared with you as KML, KMZ, KMB, GPX or GeoJSON (JSON) files into Organic Maps
-updated: "2026-01-03"
+title: "How do I import bookmarks and GPX tracks into Organic Maps?"
+description: "Import KML, KMZ, GPX, GeoJSON, and supported Google Takeout files on Android and iOS. Learn how to transfer a list saved as a KMB file from Android to iPhone."
+updated: "2026-12-28"
 taxonomies:
   faq: ["bookmarks-and-tracks"]
 extra:
-  order: 20
+  order: 30
 ---
 
-You can import bookmarks and/or tracks sent from Organic Maps or third party apps if they export bookmarks in KML, KMZ, KMB, GPX or GeoJSON (JSON) formats.
+Organic Maps can import KML, KMZ, GPX, and GeoJSON files, including Google Takeout’s **Saved Places.json** in GeoJSON format. Other JSON files may need conversion. See [how to import polygon areas](@/faq/bookmarks/how-to-import/index.md#kml-polygons) below.
 
-To import a single file:
+Download the file to your device, then use **Open with** or **Share** and choose Organic Maps. You can also open **Bookmarks and Tracks** and tap **Import Bookmarks and Tracks**. On Android, you can select a folder to import supported files from that folder and its subfolders. Android restricts access to some folders. On iOS, select one file at a time. One KMZ backup can contain several lists.
 
-1. Locate downloaded or shared KML, KMZ, KMB, GPX, GeoJSON (JSON) file sent by email, instant messenger or cloud storage, for example, iCloud or Google Drive.
-2. Tap once or tap and hold the KML, KMZ, KMB, GPX, GeoJSON (JSON) file and choose "Open with Organic Maps" (Android) or "Import with Organic Maps" (an icon with a square box and an arrow on iOS) in the pop-up window.
-3. Organic Maps should be launched, and you should see "Bookmarks loaded successfully!" message. You can see imported Bookmarks and/or Tracks on the map and on the "Bookmarks and Tracks" screen.
+Android also supports KMB files. The iOS file picker doesn’t show them. To move the list to an iPhone, import the KMB file on Android, export the list as a KMZ file, and open the KMZ file on your iPhone.
 
-Importing bookmarks and tracks in batch is also possible:
+Check **Bookmarks and Tracks** for the imported list. If the file won’t open, make sure it’s on your device, update the app, and try importing it from within the app. If that fails, [report the problem](@/faq/app/report-a-bug/index.md). Include the file format, the error message, and a sample file without personal data. Check the list before importing again to avoid duplicates.
 
-1. Open Organic Maps and tap "stars with dots" button to open bookmarks and tracks. Press "Import Bookmarks and Tracks" button.
-2. Select a folder with KML, KMZ, KMB, GPX, GeoJSON (JSON) files. On Android, Organic Maps will scan it including subfolders and import all supported files with bookmarks and tracks. You can choose root folder to search over all storage.
+Learn [how to transfer saved places from Google Maps or MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.md) or [how to follow an imported GPX track](@/faq/navigation/navigate-gpx-track/index.md).
+
+## Can I import, display, and export polygon areas? {#kml-polygons}
+
+Yes. You can import polygons such as park boundaries or survey areas from KML, KMZ, or GeoJSON files. They appear alongside your saved places and tracks and can have colored outlines, fills, and holes.
+
+Export the list as KMZ or GeoJSON to keep the areas. GPX cannot store polygons, so **Export GPX** is unavailable for any list that contains an area.

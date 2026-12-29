@@ -1,7 +1,7 @@
 ---
 title: Kaip galiu atlikti sudėtingesnį žemėlapio redagavimą?
 slug: kaip-galiu-atlikti-sudėtingesnį-žemėlapio-redagavimą
-description: OpenStreetMap redagavimo naudojant pažangesnius įrankius, pvz., ID,
+description: OpenStreetMap redagavimo naudojant pažangesnius įrankius, pvz., iD,
   „Go Map“ ir „Vespucci“ mokymo programa
 updated: '2024-06-20'
 taxonomies:
@@ -19,19 +19,19 @@ Kadangi visi Organic Maps programėlėje naudojami žemėlapio duomenys gaunami 
 
 ## OpenStreetMap redaktoriai
 
-OSM redagavimui yra keletas parinkčių. Jei po ranka turite nešiojamąjį ar stalinį kompiuterį, geriau naudokite [ID Editor](https://www.openstreetmap.org/edit), kuris veikia jūsų naršyklėje. ID Editor yra paprastas pradedantiesiems, o didesnis ekranas, pelė ir klaviatūra palengvina žemėlapio redagavimą.
+OSM redagavimui yra keletas parinkčių. Jei po ranka turite nešiojamąjį ar stalinį kompiuterį, geriau naudokite [iD Editor](https://www.openstreetmap.org/edit), kuris veikia jūsų naršyklėje. iD Editor yra paprastas pradedantiesiems, o didesnis ekranas, pelė ir klaviatūra palengvina žemėlapio redagavimą.
 
 Jei norite išplėsti žemėlapio redagavimą mobiliajame įrenginyje, naudokite [Go Map](https://apps.apple.com/us/app/go-map/id592990211), skirtą „iOS“, arba [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android), skirtą „Android“. „Go Map“ yra lengvas pradedantiesiems, o „Vespucci“ skirtas labiau pažengusiems vartotojams. LearnOSM teikia mokymo programas, skirtas [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) ir [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
 
 Jei norite paprastesnio ir smagiau redagavimo, taip pat galite išbandyti [Every Door programą](https://every-door.app/), skirtą „iOS“ ir „Android“, ir [programėlę „StreetComplete“](https://streetcomplete.app/), skirtą „Android“.
 
-#### ID Editor
+#### iD Editor
 
-Norėdami redaguoti OpenStreetMap su ID, atlikite šiuos veiksmus:
+Norėdami redaguoti OpenStreetMap su iD, atlikite šiuos veiksmus:
 
 1. Sukurkite naują paskyrą arba prisijunkite adresu [OpenStreetMap.org](https://www.openstreetmap.org)
 2. OpenStreetMap.org suraskite vietą, kurią norite redaguoti, ir viršuje spustelėkite *Redaguoti*
-3. *Pradėkite apžvalgą* ir vadovaukitės trumpa pamoka, kurioje paaiškinamas ID Editor
+3. *Pradėkite apžvalgą* ir vadovaukitės trumpa pamoka, kurioje paaiškinamas iD Editor
 4. Redaguokite žemėlapį
 5. Įkelkite pakeitimus
 
@@ -54,8 +54,8 @@ OpenStreetMap duomenų bazėje yra tokių objektų kaip mazgai, keliai, sritys i
 Kadangi tai skamba sudėtingiau nei yra, pateiksime pavyzdį:
 Restoranas yra pvz. susietas kaip pastaba arba sritis su žyma `amenity=restaurant`. Tada galima naudoti kitas žymas, pvz., `cuisine=*` arba `opening_hours=*`, kad gautumėte daugiau informacijos.
 
-> Atminkite, kad ID Editor slepia vidinę duomenų struktūrą nuo vartotojų, kad būtų patogesnis pradedantiesiems. Tačiau norint skaityti Wiki dokumentaciją, naudinga trumpa duomenų struktūros apžvalga.
-ID Editor redagavimo priemonėje galite matyti žymas, kurias ID nuo jūsų slepia, išplėsdami skyrių *Žymos* šoniniame *Redagavimo funkcijos* skydelyje.
+> Atminkite, kad iD Editor slepia vidinę duomenų struktūrą nuo vartotojų, kad būtų patogesnis pradedantiesiems. Tačiau norint skaityti Wiki dokumentaciją, naudinga trumpa duomenų struktūros apžvalga.
+iD Editor redagavimo priemonėje galite matyti žymas, kurias iD nuo jūsų slepia, išplėsdami skyrių *Žymos* šoniniame *Redagavimo funkcijos* skydelyje.
 
 ## OSM pastabos {#osm-note}
 

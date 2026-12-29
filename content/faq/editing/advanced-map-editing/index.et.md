@@ -2,7 +2,7 @@
 title: Kuidas teha täpsemat kaarditöötlust?
 slug: kuidas-teha-täpsemat-kaarditöötlust
 description: Õpetus OpenStreetMapi redigeerimiseks keerukamate tööriistadega, nagu
-  ID, Go Map ja Vespucci
+  iD, Go Map ja Vespucci
 updated: '2024-06-20'
 taxonomies:
   faq:
@@ -19,19 +19,19 @@ Kuna kõik Organic Mapsis kasutatavad kaardiandmed pärinevad saidilt [OpenStree
 
 ## OpenStreetMapi redaktorid
 
-OSM-i redigeerimiseks on mitu võimalust. Kui sul on käepärast sülearvuti või lauaarvuti, on parem kasutada brauseris töötavat [ID Editorit](https://www.openstreetmap.org/edit). ID Editor on algajatele lihtne ning suurem ekraan, hiir ja klaviatuur muudavad kaardi redigeerimise lihtsamaks.
+OSM-i redigeerimiseks on mitu võimalust. Kui sul on käepärast sülearvuti või lauaarvuti, on parem kasutada brauseris töötavat [iD Editorit](https://www.openstreetmap.org/edit). iD Editor on algajatele lihtne ning suurem ekraan, hiir ja klaviatuur muudavad kaardi redigeerimise lihtsamaks.
 
 Mobiilseadmest kaardi täpsemaks muutmiseks kasuta iOS-i jaoks rakendust [Go Map](https://apps.apple.com/us/app/go-map/id592990211) või Androidi jaoks [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android). Go Map on algajatele lihtne, samas kui Vespucci on suunatud kogenumatele kasutajatele. LearnOSM pakub õpetusi [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) ja [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) jaoks.
 
 Lihtsamaks ja lõbusamaks muutmiseks võid proovida ka rakendust [Every Door](https://every-door.app/) iOS-i ja Androidi jaoks ning rakendust [StreetComplete](https://streetcomplete.app/) Androidi jaoks.
 
-#### ID Editor
+#### iD Editor
 
-ID-ga OpenStreetMapi redigeerimiseks toimi järgmiselt.
+iD-ga OpenStreetMapi redigeerimiseks toimi järgmiselt.
 
 1. Loo uus konto või logi sisse saidil [OpenStreetMap.org](https://www.openstreetmap.org)
 2. Sirvi saidil OpenStreetMap.org asukohta, mida soovid muuta, ja klõpsa ülaosas nuppu *Muuda*
-3. *Alusta läbivaatust* ja järgi ID Editorit selgitavat lühikest õpetust
+3. *Alusta läbivaatust* ja järgi iD Editorit selgitavat lühikest õpetust
 4. Redigeeri kaarti
 5. Laadi oma muudatused üles
 
@@ -54,8 +54,8 @@ OpenStreetMapi andmebaas sisaldab selliseid objekte nagu sõlmed, viisid, alad j
 Kuna see kõlab keerulisemalt kui see on, toome näite:
 Restoran on nt. kaardistatud märkme või piirkonnana sildiga `amenity=restaurant`. Seejärel saab lisateabe saamiseks kasutada täiendavaid silte, nagu `cuisine=*` või `opening_hours=*`.
 
-> Pane tähele, et ID Editor peidab sisemise andmestruktuuri kasutajate eest, et see oleks algajasõbralikum. Kuid Wiki dokumentatsiooni lugemisel on abi andmestruktuuri lühiülevaatest.
-ID Editoris näed silte, mida ID sinu eest varjab, kui laiendad külgpaneelil *Märgendid* jaotist *Märgendid*.
+> Pane tähele, et iD Editor peidab sisemise andmestruktuuri kasutajate eest, et see oleks algajasõbralikum. Kuid Wiki dokumentatsiooni lugemisel on abi andmestruktuuri lühiülevaatest.
+iD Editoris näed silte, mida iD sinu eest varjab, kui laiendad külgpaneelil *Märgendid* jaotist *Märgendid*.
 
 ## OSM-i märkmed {#osm-note}
 

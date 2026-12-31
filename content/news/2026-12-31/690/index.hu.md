@@ -4,10 +4,10 @@ description: "Az Organic Maps 2026-ban elérte a 15 millió telepítést, a havi
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Telegram-szavazás 1010 résztvevővel. A tömegközlekedés vezetett 432 szavazattal, ezt követte a közlekedési és baleseti információk (388), valamint a jobb keresés és útvonaltervezés (360)."
+  poll_alt: "Telegram-szavazás 1 010 résztvevővel. A tömegközlekedés vezetett 432 szavazattal, ezt követték a forgalmi és baleseti információk (388), valamint a jobb keresés és útvonaltervezés (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Az Organic Maps segítségével végzett OpenStreetMap éves szerkesztések száma a 2021-es 32 921-ről 266 931-re emelkedett 2026. december 20-ig."
-    "02-community-growth.webp": "Körülbelül 60 700 követés és feliratkozás 11 fiókban. Körülbelül 3000 Matrix-felhasználó, 8000 Reddit-megtekintés az elmúlt 30 napban, 16 537 GitHub-csillag és 1837 fork külön számítva."
+    "01-openstreetmap-edits.webp": "Az Organic Maps segítségével végzett OpenStreetMap éves szerkesztések száma a 2021-es 32 921-ről 266 931-re emelkedett 2026. december 20-ig."
+    "02-community-growth.webp": "Körülbelül 60 700 követés és feliratkozás 11 fiókban. Körülbelül 3 000 Matrix-felhasználó, 8 000 Reddit-megtekintés az elmúlt 30 napban, 16 537 GitHub-csillag és 1 837 fork külön számítva."
 ---
 
 Fogalmunk sincs. Mi [nem követjük nyomon az utazásaidat](@/privacy/index.hu.md). 😊
@@ -22,7 +22,7 @@ Köszönjük mindenkinek, aki ajánlotta az Organic Maps alkalmazást egy barát
 
 Találtál már ivókutat épp akkor, amikor elfogyott a vized? Valaki bejelölte a térképen.
 
-Közösségünk 2021 óta **948 170 szerkesztést** végzett az [OpenStreetMap][openstreetmap] térképén az Organic Maps segítségével. 2026. január 1. és december 20. között **266 931 szerkesztés** történt, 26%-kal több, mint 2025 egészében. Ha hozzáadsz egy boltot vagy kijavítod a nyitvatartását, az OpenStreetMap minden felhasználójának segítesz.
+Közösségünk 2021 óta **948 170 szerkesztést** végzett az [OpenStreetMap][openstreetmap] térképén az Organic Maps segítségével. 2026. január 1. és december 20. között **266 931 szerkesztés** történt, 26%-kal több, mint 2025 egészében. Ha hozzáadsz egy boltot vagy kijavítod a nyitvatartását, az OpenStreetMap minden felhasználójának segítesz.
 
 | Év | Fiókok | Módosításcsomagok | Szerkesztések |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Közösségünk 2021 óta **948 170 szerkesztést** végzett az [OpenStreetMap][
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-Az OpenStreetMap módosításcsomagokba rendezi a szerkesztéseket. December 20-ig **67%-kal több fiókból** nyitottak módosításcsomagot az Organic Maps alkalmazásban, mint 2025 egészében. A 214 521 módosításcsomagból 167 047 tartalmazott legalább egy szerkesztést. A szerkesztések 32 256 különböző fiókból származtak.
+Az OpenStreetMap módosításcsomagokba rendezi a szerkesztéseket. December 20-ig **67%-kal több fiókból** nyitottak módosításcsomagot az Organic Maps alkalmazásban, mint 2025 egészében. A 214 521 módosításcsomagból 167 047 tartalmazott legalább egy szerkesztést. A szerkesztések 32 256 különböző fiókból származtak.
 
 *A táblázat az üres módosításcsomagokat is tartalmazza. Minden fiókot évente csak egyszer számoltunk. A [december 21-i archívum](https://planet.openstreetmap.org/planet/2026/) adatai alapján [az OpenStreetMap módszerével számoltuk meg alkalmazásonként a szerkesztéseket](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). A 2026-os adatok a január 1. és december 20. közötti időszakra vonatkoznak.*
 
 ## A buszok számától a lisszaboni utazásig
 
-A [2025. novemberi Telegram-szavazásunkon](https://t.me/OrganicMapsApp/568) **1010 szavazóból 432-en** választották a tömegközlekedést. Ez volt a legfontosabb kérésed, megelőzve a forgalmi és baleseti információkat (388), valamint a jobb keresést és útvonaltervezést (360). Több választ is megjelölhettél.
+A [2025. novemberi Telegram-szavazásunkon](https://t.me/OrganicMapsApp/568) **1 010 szavazóból 432-en** választották a tömegközlekedést. Ez volt a legfontosabb kérésed, megelőzve a forgalmi és baleseti információkat (388), valamint a jobb keresést és útvonaltervezést (360). Több választ is megjelölhettél.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -53,28 +53,28 @@ Kifelé tartasz a városból? Mostantól 3D-ben fedezheted fel a terepet, [köve
 
 ## Hol található még az Organic Maps?
 
-A MAPS.ME forráskód kiadása lehetővé tette az Organic Maps alkalmazást. Íme néhány példa arra, hogyan használják mások most az alkalmazásunkat és a [kódunkat][github].
+A MAPS.ME forráskódjának közzététele tette lehetővé az Organic Maps létrejöttét. Íme néhány példa arra, hogyan használják mások az alkalmazásunkat és a [kódunkat][github].
 
-- A [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) segít a túrázóknak az útvonalakat az Organic Maps-be tölteni, mielőtt elindulnának az ösvényen.
+- A [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) segít a túrázóknak az útvonalakat az Organic Mapsbe tölteni, mielőtt elindulnának az ösvényen.
 - A [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) előre telepíti az Organic Maps alkalmazást a Matrix telefonjaira.
 - A [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) az [API][api] segítségével nyitja meg a geoládákat és útpontjaikat az Organic Mapsben.
 - Az [EdgeZ](https://github.com/edgez-ai/organicmaps) az Android-alkalmazásához és a Flutter SDK-hoz igazította térképmotorunkat.
 - Az [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) a motorunk segítségével részletes útbaigazítást ad a járművezetőknek internetkapcsolat nélkül.
 - A [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) segítségével a fejlesztők linkeket hozhatnak létre, amelyek helyeket, kereséseket és útvonalakat nyitnak meg az Organic Mapsben.
-- A [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) a mi világos és sötét térképstílusaink színeit és útvonalvastagságait vette alapul, és saját igényeihez igazította őket.
+- A [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) a mi világos és sötét térképstílusaink színeit és útszélességeit vette alapul, és saját igényeihez igazította őket.
 - A [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) úgy alakította át Android-kódunkat, hogy kezelje az offline térképletöltések sorát.
 
-Használod az Organic Maps-et vagy az [Android SDK-t](https://github.com/organicmaps/sdk-android) a projektedben? [Mondd el nekünk](mailto:hello@organicmaps.app)!
+Használod az Organic Mapset vagy az [Android SDK-t](https://github.com/organicmaps/sdk-android) a projektedben? [Mondd el nekünk](mailto:hello@organicmaps.app)!
 
-Ha vállalkozásod az Organic Maps-re támaszkodik, kérjük, fontold meg a [fejlesztés szponzorálását](@/donate/index.hu.md) vagy a projekt fejlesztéséhez való hozzájárulást. Együtt elkészíthetjük a legjobb térképeket!
+Ha vállalkozásod az Organic Mapsre támaszkodik, kérjük, fontold meg a [fejlesztés szponzorálását](@/donate/index.hu.md) vagy a projekt fejlesztéséhez való hozzájárulást. Együtt elkészíthetjük a legjobb térképeket!
 
 ## Akiknek a 14 frissítést köszönhetjük
 
-2026-ban a közreműködők **2232 commitot** tettek az [Organic Maps][github] számára, szemben a 2025-ös 1506-tal. A forkok száma 48%-kal **1837-re** nőtt. Köszönet mindenkinek, aki kódot írt vagy áttekintett, béta verziót tesztelt, menüt fordított, kérdésre válaszolt vagy ismerősének ajánlotta az alkalmazást.
+2026-ban a közreműködők **2 232 commitot** tettek az [Organic Maps][github] számára, szemben a 2025-ös 1 506-tal. A forkok száma 48%-kal **1 837-re** nőtt. Köszönet mindenkinek, aki kódot írt vagy áttekintett, béta verziót tesztelt, menüt fordított, kérdésre válaszolt vagy ismerősének ajánlotta az alkalmazást.
 
-11 fiókban összesen **körülbelül 60 700 követésünk és feliratkozásunk** van.
+11 fiókban összesen **körülbelül 60 700 követésünk és feliratkozásunk** van.
 
-| Közösség | 2025 vége | 2026. december 31 |
+| Közösség | 2025 vége | 2026. december 31. |
 | --- | ---: | ---: |
 | [Fosstodon][FOSStodon] – követők | ~13 000 | 15 500 |
 | [Instagram][instagram] – követők | ~3 000 | ~12 300 |

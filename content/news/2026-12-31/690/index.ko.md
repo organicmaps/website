@@ -4,13 +4,13 @@ description: "2026년에 Organic Maps는 설치 1,500만 건을 달성했고 월
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "1,010명의 참여자를 대상으로 한 Telegram 여론조사. 대중교통이 432표로 1위를 차지했고, 교통 및 사고정보(388), 검색 및 경로 개선(360)이 뒤를 이었습니다."
+  poll_alt: "1,010명이 참여한 Telegram 설문 조사에서 대중교통이 432표로 1위를 차지했고, 교통 및 사고 정보(388표), 검색 및 경로 탐색 개선(360표)이 뒤를 이었습니다."
   media_alt:
-    "01-openstreetmap-edits.webp": "Organic Maps를 사용한 연간 OpenStreetMap 편집 건수는 2021년 32,921건에서 2026년 12월 20일 266,931건으로 증가했습니다."
-    "02-community-growth.webp": "11개 계정에 걸쳐 약 60,700명의 팔로어와 구독자가 있습니다. 약 3,000명의 Matrix 사용자, 지난 30일 동안 8,000개의 Reddit 조회수, 16,537개의 GitHub 스타 및 1,837개의 포크가 별도로 계산됩니다."
+    "01-openstreetmap-edits.webp": "Organic Maps로 OpenStreetMap을 편집한 횟수는 2021년 32,921건에서 2026년 12월 20일까지 266,931건으로 늘었습니다."
+    "02-community-growth.webp": "11개 계정의 팔로우와 구독은 총 약 60,700건입니다. Matrix 사용자 약 3,000명, 지난 30일간 Reddit 조회 수 8,000회, GitHub 스타 16,537개와 포크 1,837개는 별도로 집계했습니다."
 ---
 
-저희도 몰라요. [여행 경로를 추적하지 않거든요](@/privacy/index.ko.md). 😊
+저희도 모릅니다. [여행 경로를 추적하지 않기 때문입니다](@/privacy/index.ko.md). 😊
 
 6년 전 [저희 중 몇 명은 크리스마스 휴가 동안](@/news/2024-12-20/411/index.md) 지금의 Organic Maps가 된 앱을 개발했습니다. 2023년에는 [사용자 수가 처음으로 100만 명을 돌파한 것](@/news/2023-12-23/281/index.md)을 함께 축하했습니다. 2024년 크리스마스에는 사용자 수가 약 300만 명으로 늘었습니다.
 
@@ -20,11 +20,11 @@ extra:
 
 ## 여러분이 함께 만든 지도
 
-물이 떨어졌을 때 식수대를 찾은 적이 있나요? 누군가 지도에 올려놨어요.
+마침 물이 다 떨어졌을 때 식수대를 발견한 적이 있으신가요? 누군가 지도에 표시해 둔 덕분입니다.
 
 2021년부터 Organic Maps를 사용하여 [OpenStreetMap][openstreetmap]을 **948,170번 수정**했습니다. 2026년 1월 1일부터 12월 20일까지 **266,931번의 수정**을 하셨습니다. 이는 2025년 전체보다 26% 많은 수치입니다. 상점을 추가하거나 영업 시간을 수정하면 OpenStreetMap을 사용하는 모든 사람이 혜택을 받습니다.
 
-| 연도 | 계정 | 변경 집합 | 편집 |
+| 연도 | 계정 | 변경 세트 | 편집 |
 | --- | ---: | ---: | ---: |
 | 2021 | 3,018 | 17,857 | 32,921 |
 | 2022 | 6,258 | 66,181 | 115,220 |
@@ -53,12 +53,12 @@ OpenStreetMap에서는 여러 편집 내용을 변경 세트로 묶습니다. 12
 
 ## Organic Maps를 또 어디에서 찾을 수 있나요?
 
-MAPS.ME 소스 코드의 출시로 Organic Maps가 가능해졌습니다. 다음은 다른 사람들이 우리 앱과 [우리 코드][github]를 어떻게 사용하는지에 대한 몇 가지 예입니다.
+MAPS.ME 소스 코드가 공개된 덕분에 Organic Maps가 탄생할 수 있었습니다. 다른 프로젝트와 기업에서 저희 앱과 [코드][github]를 어떻게 활용하고 있는지 몇 가지 예를 소개합니다.
 
-- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map)은 등산객이 트레일을 떠나기 전에 여행 일정을 Organic Maps에 로드하는 데 도움을 줍니다.
+- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map)은 등산객이 산행을 떠나기 전에 여행 일정을 Organic Maps에 불러올 수 있도록 돕습니다.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/)는 Matrix 휴대폰에 Organic Maps를 사전 설치합니다.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java)는 [API][api]를 사용하여 Organic Maps에서 지오캐시와 웨이포인트를 엽니다.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps)는 Android 앱과 Flutter SDK에 맞게 지도 엔진을 조정했습니다.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps)는 저희 지도 엔진을 자사 Android 앱과 Flutter SDK에 맞게 수정했습니다.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation)는 저희 엔진을 사용해 인터넷에 연결하지 않아도 운전자에게 방향을 바꿀 때마다 길을 안내합니다.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md)는 개발자가 Organic Maps에서 장소, 검색 및 경로를 여는 링크를 만드는 데 도움이 됩니다.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE)는 저희 지도의 밝은 모드와 어두운 모드에 쓰인 색상과 도로 너비를 조정해 적용했습니다.
@@ -66,7 +66,7 @@ MAPS.ME 소스 코드의 출시로 Organic Maps가 가능해졌습니다. 다음
 
 프로젝트에서 Organic Maps 또는 [Android SDK](https://github.com/organicmaps/sdk-android)를 사용하고 계십니까? [말해 보세요](mailto:hello@organicmaps.app)!
 
-귀하의 비즈니스가 Organic Maps에 의존하는 경우 [개발 후원](@/donate/index.ko.md)을 고려하거나 프로젝트 개선에 기여하십시오. 우리는 함께 최고의 지도를 만들 수 있습니다!
+사업에 Organic Maps를 활용하고 계신다면 [개발을 후원](@/donate/index.ko.md)하거나 프로젝트 개선에 참여하는 것을 고려해 주세요. 함께하면 최고의 지도를 만들 수 있습니다!
 
 ## 14번의 업데이트를 함께 만든 사람들
 
@@ -94,13 +94,13 @@ MAPS.ME 소스 코드의 출시로 Organic Maps가 가능해졌습니다. 다음
 
 ## 다음 지도 업데이트를 제공할 수 있도록 도와주세요
 
-지도는 오프라인에서 작동합니다. 다운로드하기 전에 최신 OpenStreetMap 편집 내용을 지도 파일로 변환하고 테스트한 후 전 세계적으로 사용할 수 있도록 합니다. 2026년에 우리 서버는 **10페타바이트** 이상의 지도 데이터를 제공했습니다. 더 많은 사람들이 지도를 다운로드할수록 더 많은 대역폭이 필요합니다.
+지도는 오프라인에서 작동합니다. 다운로드하기 전에 최신 OpenStreetMap 편집 내용을 지도 파일로 변환하고 테스트한 후 전 세계적으로 사용할 수 있도록 합니다. 2026년에 저희 서버가 전송한 지도 데이터가 **10페타바이트**를 넘었습니다. 더 많은 사람들이 지도를 다운로드할수록 더 많은 대역폭이 필요합니다.
 
-이미 기부해 주신 모든 분들께 감사드립니다. 지도 다운로드를 호스팅해 주신 [Mythic Beasts][mythic_beasts_donation]와 우리 작업을 지원해 주신 [Proton](@/news/2026-11-27/660/index.ko.md)에게 감사드립니다.
+이미 기부해 주신 모든 분들께 감사드립니다. 지도 다운로드를 호스팅해 주신 [Mythic Beasts][mythic_beasts_donation]와 저희 활동을 지원해 주신 [Proton](@/news/2026-11-27/660/index.ko.md)에게 감사드립니다.
 
 올해 Organic Maps가 도움이 되었다면 [일시 기부나 정기 기부](@/donate/index.ko.md)를 고려해 주세요. 🎁 정기 기부 덕분에 개발 계획을 세우고 버그를 수정하며 서버와 데이터 전송 비용을 충당할 수 있습니다. 여러분의 후원으로 Organic Maps는 독립성을 지키며 누구에게나 무료로 제공됩니다.
 
-[다른 방법으로도 도와주실 수 있습니다](@/contribute/index.ko.md). 다음에 물병에 물을 채우실 때 그 식수대가 지도에 표시되어 있는지 확인해 주세요. 다음에 그곳을 지나는 목마른 여행자가 고마워할 거예요!
+[다른 방법으로도 도와주실 수 있습니다](@/contribute/index.ko.md). 다음에 물병에 물을 채우실 때 그 식수대가 지도에 표시되어 있는지 확인해 주세요. 다음에 그곳을 지나는 목마른 여행자가 고마워할 겁니다!
 
 2027년 새해 복 많이 받으세요! 🎄
 

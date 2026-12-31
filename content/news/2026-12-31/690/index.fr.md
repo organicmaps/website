@@ -4,13 +4,13 @@ description: "En 2026, Organic Maps a atteint 15 millions d’installations et d
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Sondage sur Telegram auprès de 1 010 participants. Les transports en commun arrivent en tête avec 432 voix, suivis par les infos sur le trafic et les accidents (388) et l’amélioration de la recherche et du calcul d’itinéraires (360)."
+  poll_alt: "Sondage sur Telegram auprès de 1 010 participants. Les transports en commun arrivent en tête avec 432 voix, suivis par les infos sur le trafic et les accidents (388) et l’amélioration de la recherche et du calcul d’itinéraires (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Le nombre annuel de modifications apportées à OpenStreetMap via Organic Maps est passé de 32 921 en 2021 à 266 931 au 20 décembre 2026."
-    "02-community-growth.webp": "Environ 60 700 abonnés et abonnements répartis sur 11 comptes. Environ 3 000 utilisateurs de Matrix, 8 000 vues sur Reddit au cours des 30 derniers jours, 16 537 étoiles sur GitHub et 1 837 forks sont comptabilisés séparément."
+    "01-openstreetmap-edits.webp": "Le nombre annuel de modifications apportées à OpenStreetMap via Organic Maps est passé de 32 921 en 2021 à 266 931 au 20 décembre 2026."
+    "02-community-growth.webp": "Environ 60 700 abonnés et abonnements répartis sur 11 comptes. Environ 3 000 utilisateurs de Matrix, 8 000 vues sur Reddit au cours des 30 derniers jours, 16 537 étoiles sur GitHub et 1 837 forks sont comptabilisés séparément."
 ---
 
-On n’en a aucune idée. Nous [ne suivons pas tes déplacements](@/privacy/index.fr.md). 😊
+Nous n’en avons aucune idée. Nous [ne suivons pas tes déplacements](@/privacy/index.fr.md). 😊
 
 Il y a six ans, [quelques-uns d’entre nous ont passé les vacances de Noël](@/news/2024-12-20/411/index.md) à travailler sur ce qui allait devenir Organic Maps. En 2023, nous avons fêté [notre premier million d’utilisateurs](@/news/2023-12-23/281/index.md). À Noël 2024, nous estimions qu’ils étaient déjà trois millions.
 
@@ -22,7 +22,7 @@ Merci à tous ceux qui ont fait découvrir Organic Maps à un ami !
 
 T’est-il déjà arrivé de tomber sur une fontaine à eau juste au moment où tu n’avais plus d’eau ? Quelqu’un l’a indiquée sur la carte.
 
-Depuis 2021, la communauté a apporté **948 170 modifications** à [OpenStreetMap][openstreetmap] avec Organic Maps. Du 1er janvier au 20 décembre 2026, on en a compté **266 931**, soit 26 % de plus que sur toute l’année 2025. Quand tu ajoutes un commerce ou que tu corriges ses horaires, tu aides tout le monde sur OpenStreetMap.
+Depuis 2021, la communauté a apporté **948 170 modifications** à [OpenStreetMap][openstreetmap] avec Organic Maps. Du 1er janvier au 20 décembre 2026, nous en avons compté **266 931**, soit 26 % de plus que sur toute l’année 2025. Quand tu ajoutes un commerce ou que tu corriges ses horaires, tu aides tout le monde sur OpenStreetMap.
 
 | Année | Comptes | Groupes de modifications | Modifications |
 | --- | ---: | ---: | ---: |
@@ -33,17 +33,17 @@ Depuis 2021, la communauté a apporté **948 170 modifications** à [OpenStreetM
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap rassemble les modifications en groupes. Au 20 décembre, **67 % de comptes de plus** que sur toute l’année 2025 avaient ouvert un groupe de modifications dans Organic Maps. Sur ces 214 521 groupes, 167 047 contenaient au moins une modification. Ces modifications provenaient de 32 256 comptes distincts.
+OpenStreetMap rassemble les modifications en groupes. Au 20 décembre, **67 % de comptes de plus** que sur toute l’année 2025 avaient ouvert un groupe de modifications dans Organic Maps. Sur ces 214 521 groupes, 167 047 contenaient au moins une modification. Ces modifications provenaient de 32 256 comptes distincts.
 
 *Le tableau inclut les groupes de modifications vides et ne compte chaque compte qu’une fois par an. Nous avons utilisé les [archives du 21 décembre](https://planet.openstreetmap.org/planet/2026/) et suivi [la méthode d’OpenStreetMap pour compter les modifications par application](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Les chiffres de 2026 couvrent la période du 1er janvier au 20 décembre.*
 
 ## Des numéros de bus à une balade à travers Lisbonne
 
-Lors de notre [sondage de novembre 2025 sur Telegram](https://t.me/OrganicMapsApp/568), **432 votants sur 1 010** ont choisi les transports en commun. C’était ta principale demande, devant les infos sur le trafic et les accidents (388) et l’amélioration de la recherche et du calcul d’itinéraire (360). Tu pouvais choisir plusieurs réponses.
+Lors de notre [sondage de novembre 2025 sur Telegram](https://t.me/OrganicMapsApp/568), **432 votants sur 1 010** ont choisi les transports en commun. C’était ta principale demande, devant les infos sur le trafic et les accidents (388) et l’amélioration de la recherche et du calcul d’itinéraire (360). Tu pouvais choisir plusieurs réponses.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-En septembre 2025, tu pouvais cliquer sur un arrêt pour voir [quels bus y passaient](@/news/2025-09-01/430/index.fr.md). En mai 2026, on a ajouté la possibilité de [visualiser l’intégralité de la ligne sur la carte](@/news/2026-05-08/580/index.fr.md). Depuis juin 2026, tu peux [planifier un trajet en bus, en tramway, en métro léger ou en métro](@/news/2026-06-29/610/index.fr.md).
+En septembre 2025, tu pouvais appuyer sur un arrêt pour voir [quels bus y passaient](@/news/2025-09-01/430/index.fr.md). En mai 2026, nous avons ajouté la possibilité de [visualiser l’intégralité de la ligne sur la carte](@/news/2026-05-08/580/index.fr.md). Depuis juin 2026, tu peux [planifier un trajet en bus, en tramway, en métro léger ou en métro](@/news/2026-06-29/610/index.fr.md).
 
 Notre [mise à jour de novembre 2026](@/news/2026-11-11/650/index.fr.md) te propose un circuit à travers Lisbonne. Sur Android, Organic Maps t’indique où monter dans le tramway 18E, comment rejoindre la ligne verte à Cais do Sodré et où descendre pour parcourir à pied les 470 derniers mètres jusqu’à Graça.
 
@@ -66,13 +66,13 @@ C’est la mise à disposition du code source de MAPS.ME qui a permis la créati
 
 Tu utilises Organic Maps ou notre [SDK Android](https://github.com/organicmaps/sdk-android) dans ton projet ? [Raconte-nous ça](mailto:hello@organicmaps.app) !
 
-Si ton entreprise utilise Organic Maps, pense à [parrainer le développement](@/donate/index.fr.md) du projet ou à contribuer à son amélioration. Ensemble, on peut créer les meilleures cartes qui soient !
+Si ton entreprise utilise Organic Maps, pense à [parrainer le développement](@/donate/index.fr.md) du projet ou à contribuer à son amélioration. Ensemble, nous pouvons créer les meilleures cartes qui soient !
 
 ## Les personnes à l’origine des 14 mises à jour
 
-En 2026, les contributeurs ont effectué **2 232 commits** sur [Organic Maps][github], contre 1 506 en 2025. Le nombre de forks a augmenté de 48 % pour atteindre **1 837**. Merci à tous ceux qui ont écrit ou relu du code, testé une version bêta, traduit un menu, répondu à une question ou recommandé l’appli à un ami.
+En 2026, les contributeurs ont effectué **2 232 commits** sur [Organic Maps][github], contre 1 506 en 2025. Le nombre de forks a augmenté de 48 % pour atteindre **1 837**. Merci à tous ceux qui ont écrit ou relu du code, testé une version bêta, traduit un menu, répondu à une question ou recommandé l’appli à un ami.
 
-Nos 11 comptes totalisent **environ 60 700 abonnements**.
+Nos 11 comptes totalisent **environ 60 700 abonnements**.
 
 | Communauté | Fin de l’année 2025 | 31 décembre 2026 |
 | --- | ---: | ---: |
@@ -94,9 +94,9 @@ Nos 11 comptes totalisent **environ 60 700 abonnements**.
 
 ## Aide-nous à préparer la prochaine mise à jour de la carte
 
-Ta carte fonctionne hors ligne. Avant que tu puisses la télécharger, on convertit les dernières modifications d’OpenStreetMap en fichiers cartographiques, on les teste et on les met à disposition partout dans le monde. En 2026, nos serveurs ont fourni plus de **10 pétaoctets** de données cartographiques. Comme de plus en plus de gens téléchargent des cartes, on a besoin de plus de bande passante.
+Ta carte fonctionne hors ligne. Avant que tu puisses la télécharger, nous convertissons les dernières modifications d’OpenStreetMap en fichiers cartographiques, nous les testons et les mettons à disposition partout dans le monde. En 2026, nos serveurs ont fourni plus de **10 pétaoctets** de données cartographiques. Comme de plus en plus de gens téléchargent des cartes, nous avons besoin de plus de bande passante.
 
-Merci à tous ceux qui font déjà des dons, à [Mythic Beasts][mythic_beasts_donation] pour héberger les téléchargements de cartes et à [Proton](@/news/2026-11-27/660/index.fr.md) pour soutenir notre travail.
+Merci à toutes les personnes qui font déjà des dons, à [Mythic Beasts][mythic_beasts_donation] qui héberge les cartes à télécharger et à [Proton](@/news/2026-11-27/660/index.fr.md) qui soutient notre travail.
 
 Si Organic Maps t’a été utile cette année, pense à [faire un don ponctuel ou régulier](@/donate/index.fr.md). 🎁 Les dons réguliers nous aident à planifier le développement, à corriger les bugs et à payer les serveurs et la bande passante, tout en permettant à Organic Maps de rester indépendant et gratuit pour tout le monde.
 

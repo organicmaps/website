@@ -4,10 +4,10 @@ description: "El 2026, Organic Maps va arribar als 15 milions d’instal·lacion
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Enquesta de Telegram a 1.010 votants. El transport públic va liderar amb 432 vots, seguit de la informació de trànsit i accidents (388) i una millor recerca i itinerari (360)."
+  poll_alt: "Enquesta de Telegram amb 1 010 participants. El transport públic va ser l’opció més votada (432 vots), seguida de la informació sobre trànsit i accidents (388) i de les millores en la cerca i el càlcul de rutes (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Les edicions anuals d’OpenStreetMap fetes amb Organic Maps van passar de 32.921 el 2021 a 266.931 el 20 de desembre de 2026."
-    "02-community-growth.webp": "Uns 60.700 seguidors i subscripcions en 11 comptes. Uns 3.000 usuaris de Matrix, 8.000 visualitzacions de Reddit en els darrers 30 dies, 16.537 estrelles de GitHub i 1.837 forks es compten per separat."
+    "01-openstreetmap-edits.webp": "Les edicions anuals d’OpenStreetMap fetes amb Organic Maps van passar de 32 921 el 2021 a 266 931 el 20 de desembre de 2026."
+    "02-community-growth.webp": "Uns 60 700 seguidors i subscripcions en 11 comptes. Uns 3 000 usuaris de Matrix, 8 000 visualitzacions de Reddit en els darrers 30 dies, 16 537 estrelles de GitHub i 1 837 bifurcacions es compten per separat."
 ---
 
 No en tenim ni idea. [No seguim els teus viatges](@/privacy/index.ca.md). 😊
@@ -22,7 +22,7 @@ Gràcies a tothom qui ha recomanat Organic Maps a un amic!
 
 T’ha passat mai que has trobat una font d’aigua potable just quan se t’acabava l’aigua? Algú la va marcar al mapa.
 
-Des del 2021, la comunitat ha fet **948.170 edicions** a [OpenStreetMap][openstreetmap] amb Organic Maps. De l’1 de gener al 20 de desembre del 2026 se n’han fet **266.931**, un 26% més que en tot el 2025. Quan hi afegeixes una botiga o en corregeixes l’horari, en surt beneficiat tothom que fa servir OpenStreetMap.
+Des del 2021, la comunitat ha fet **948 170 edicions** a [OpenStreetMap][openstreetmap] amb Organic Maps. De l’1 de gener al 20 de desembre del 2026 se n’han fet **266 931**, un 26% més que en tot el 2025. Quan hi afegeixes una botiga o en corregeixes l’horari, en surt beneficiat tothom que fa servir OpenStreetMap.
 
 | Any | Comptes | Conjunts de canvis | Edicions |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Des del 2021, la comunitat ha fet **948.170 edicions** a [OpenStreetMap][openstr
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap agrupa les edicions en conjunts de canvis. El 20 de desembre, un **67% més de comptes** havien obert conjunts de canvis a Organic Maps que durant tot el 2025. D’aquests 214.521 conjunts de canvis, 167.047 contenien almenys una edició. Aquestes edicions provenien de 32.256 comptes diferents.
+OpenStreetMap agrupa les edicions en conjunts de canvis. El 20 de desembre, un **67% més de comptes** havien obert conjunts de canvis a Organic Maps que durant tot el 2025. D’aquests 214 521 conjunts de canvis, 167 047 contenien almenys una edició. Aquestes edicions provenien de 32 256 comptes diferents.
 
 *La taula inclou conjunts de canvis buits i compta cada compte una vegada a l’any. Vam utilitzar l’[arxiu del 21 de desembre](https://planet.openstreetmap.org/planet/2026/) i vam seguir [el mètode d’OpenStreetMap per comptar les edicions per aplicació](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Les xifres de 2026 cobreixen de l’1 de gener al 20 de desembre.*
 
 ## Des dels números d’autobús fins a un viatge per Lisboa
 
-A l’[enquesta de Telegram](https://t.me/OrganicMapsApp/568) del novembre de 2025, **432 dels 1.010 votants** van triar el transport públic. Va ser la teva sol·licitud principal, per davant de la informació de trànsit i accidents (388) i una millor cerca i itinerari (360). Podies triar més d’una resposta.
+A l’[enquesta de Telegram](https://t.me/OrganicMapsApp/568) del novembre de 2025, **432 dels 1 010 votants** van triar el transport públic. Va ser la teva sol·licitud principal, per davant de la informació de trànsit i accidents (388) i de les millores en la cerca i el càlcul de rutes (360). Podies triar més d’una resposta.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -53,7 +53,7 @@ Marxes de la ciutat? Ara pots explorar el terreny en 3D, [seguir un camí desat 
 
 ## On més trobaràs Organic Maps?
 
-El llançament del codi font de MAPS.ME va fer possible Organic Maps. Aquests són només uns quants exemples de com ara altres altres utilitzen la nostra aplicació i [el nostre codi][github].
+El llançament del codi font de MAPS.ME va fer possible Organic Maps. Aquests són només uns quants exemples de com ara altres utilitzen la nostra aplicació i [el nostre codi][github].
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda els excursionistes a carregar els seus itineraris a Organic Maps abans de sortir al camí.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstal·la Organic Maps als seus telèfons Matrix.
@@ -61,7 +61,7 @@ El llançament del codi font de MAPS.ME va fer possible Organic Maps. Aquests s�
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) va adaptar el nostre motor de mapes per a la seva aplicació per a Android i l’SDK Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utilitza el nostre motor per oferir als conductors indicacions pas a pas sense connexió a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda els desenvolupadors a crear enllaços que obrin llocs, cerques i rutes a Organic Maps.
-- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) va adaptar els colors i l’amplada de les carreteres dels nostres estils de mapes clars i foscos.
+- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) va adaptar els colors i l’amplada de les carreteres dels nostres estils de mapa clar i fosc.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) va adaptar el nostre codi d’Android per gestionar la seva cua de descàrregues de mapes fora de línia.
 
 Fas servir Organic Maps o el nostre [SDK d’Android](https://github.com/organicmaps/sdk-android) al teu projecte? [Explica’ns-ho](mailto:hello@organicmaps.app)!
@@ -70,9 +70,9 @@ Si la teva empresa depèn d’Organic Maps, considera [patrocinar el desenvolupa
 
 ## Les persones darrere de 14 actualitzacions
 
-El 2026, els col·laboradors van fer **2.232 commits** a [Organic Maps][github], en comparació amb els 1.506 del 2025. El nombre de bifurcacions va créixer un 48% fins a **1.837**. Gràcies a tots els que han escrit o revisat codi, han provat una versió beta, han traduït un menú, han respost una pregunta o han recomanat l’aplicació a un amic.
+El 2026, els col·laboradors van fer **2 232 commits** a [Organic Maps][github], en comparació amb els 1 506 del 2025. El nombre de bifurcacions va créixer un 48% fins a **1 837**. Gràcies a tots els que han escrit o revisat codi, han provat una versió beta, han traduït un menú, han respost una pregunta o han recomanat l’aplicació a un amic.
 
-En 11 comptes, tenim **uns 60.700 seguidors i subscripcions** en total.
+En 11 comptes, tenim **uns 60 700 seguidors i subscripcions** en total.
 
 | Comunitat | Finals de 2025 | 31 de desembre de 2026 |
 | --- | ---: | ---: |

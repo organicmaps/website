@@ -1,13 +1,13 @@
 ---
 title: "Organic Maps 2026’da seni nerelere götürdü?"
-description: "2026’da Organic Maps 15 milyon kuruluma ulaştı ve aylık aktif kullanıcı sayısı 2 milyonu aştı. Çevrimdışı haritaların herkes için ücretsiz kalmasına yardım ettiğin için teşekkürler!"
+description: "2026’da Organic Maps 15 milyon yüklemeye ulaştı ve aylık aktif kullanıcı sayısı 2 milyonu aştı. Çevrimdışı haritaların herkes için ücretsiz kalmasına yardım ettiğin için teşekkürler!"
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Telegram anketine 1.010 kişi katıldı. Toplu taşıma 432 oyla ilk sıradaydı. Onu trafik ve kaza bilgileri (388) ile daha iyi arama ve rota planlama (360) izledi."
+  poll_alt: "Telegram anketine 1 010 kişi katıldı. Toplu taşıma 432 oyla ilk sıradaydı. Onu trafik ve kaza bilgileri (388) ile daha iyi arama ve rota planlama (360) izledi."
   media_alt:
-    "01-openstreetmap-edits.webp": "Organic Maps ile yapılan yıllık OpenStreetMap düzenlemeleri 2021'de 32.921'den 20 Aralık 2026 itibarıyla 266.931'e yükseldi."
-    "02-community-growth.webp": "11 hesapta yaklaşık 60.700 takip ve abonelik. Yaklaşık 3.000 Matrix kullanıcısı, son 30 günde 8.000 Reddit görüntülemesi, 16.537 GitHub yıldızı ve 1.837 fork ayrı ayrı sayılıyor."
+    "01-openstreetmap-edits.webp": "Organic Maps ile yapılan yıllık OpenStreetMap düzenlemeleri 2021'de 32 921'den 20 Aralık 2026 itibarıyla 266 931'e yükseldi."
+    "02-community-growth.webp": "11 hesapta yaklaşık 60 700 takip ve abonelik. Yaklaşık 3 000 Matrix kullanıcısı, son 30 günde 8 000 Reddit görüntülemesi, 16 537 GitHub yıldızı ve 1 837 fork ayrı ayrı sayılıyor."
 ---
 
 Hiçbir fikrimiz yok. [Yolculuklarını takip etmiyoruz](@/privacy/index.tr.md). 😊
@@ -22,7 +22,7 @@ Organic Maps’i bir arkadaşına öneren herkese teşekkürler!
 
 Tam suyun bittiğinde bir çeşme bulduğun oldu mu? Birisi o çeşmeyi haritaya eklemişti.
 
-2021’den bu yana topluluğumuz Organic Maps ile [OpenStreetMap][openstreetmap] üzerinde **948.170 düzenleme** yaptı. 1 Ocak–20 Aralık 2026 arasında **266.931 düzenleme** yapıldı. Bu sayı 2025’in tamamından %26 daha fazla. Bir dükkân eklediğinde veya açılış saatlerini düzelttiğinde OpenStreetMap kullanan herkes bundan yararlanır.
+2021’den bu yana topluluğumuz Organic Maps ile [OpenStreetMap][openstreetmap] üzerinde **948 170 düzenleme** yaptı. 1 Ocak–20 Aralık 2026 arasında **266 931 düzenleme** yapıldı. Bu sayı 2025’in tamamından %26 daha fazla. Bir dükkân eklediğinde veya açılış saatlerini düzelttiğinde OpenStreetMap kullanan herkes bundan yararlanır.
 
 | Yıl | Hesaplar | Değişiklik kümeleri | Düzenlemeler |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Tam suyun bittiğinde bir çeşme bulduğun oldu mu? Birisi o çeşmeyi haritaya
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap, düzenlemeleri değişiklik kümelerinde toplar. 20 Aralık’a kadar Organic Maps üzerinden değişiklik kümesi açan hesapların sayısı, 2025’in tamamına göre **%67 daha fazlaydı**. Bu 214.521 değişiklik kümesinden 167.047’si en az bir düzenleme içeriyordu. Düzenlemeler 32.256 farklı hesaptan geldi.
+OpenStreetMap, düzenlemeleri değişiklik kümelerinde toplar. 20 Aralık’a kadar Organic Maps üzerinden değişiklik kümesi açan hesapların sayısı, 2025’in tamamına göre **%67 daha fazlaydı**. Bu 214 521 değişiklik kümesinden 167 047’si en az bir düzenleme içeriyordu. Düzenlemeler 32 256 farklı hesaptan geldi.
 
 *Tabloya boş değişiklik kümeleri de dahildir. Her hesap yılda bir kez sayılır. [21 Aralık arşivini](https://planet.openstreetmap.org/planet/2026/) ve [OpenStreetMap’in düzenlemeleri uygulamaya göre sayma yöntemini](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) kullandık. 2026 verileri 1 Ocak ile 20 Aralık arasını kapsıyor.*
 
 ## Otobüs numaralarından Lizbon gezisine
 
-[Kasım 2025’teki Telegram anketimizde](https://t.me/OrganicMapsApp/568) **1.010 katılımcıdan 432’si** toplu taşımayı seçti. En çok istenen özellik buydu. Ardından trafik ve kaza bilgileri (388) ile daha iyi arama ve rota planlama (360) geldi. Birden fazla seçenek işaretleyebiliyordun.
+[Kasım 2025’teki Telegram anketimizde](https://t.me/OrganicMapsApp/568) **1 010 katılımcıdan 432’si** toplu taşımayı seçti. En çok istenen özellik buydu. Ardından trafik ve kaza bilgileri (388) ile daha iyi arama ve rota planlama (360) geldi. Birden fazla seçenek işaretleyebiliyordun.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -70,9 +70,9 @@ Projende Organic Maps’i veya [Android SDK’mızı](https://github.com/organic
 
 ## 14 güncellemenin arkasındaki insanlar
 
-2026’da [Organic Maps][github] projesine **2.232 commit** yapıldı. 2025’te bu sayı 1.506’ydı. Fork sayısı %48 artarak **1.837** oldu. Kod yazan, kod inceleyen, beta sürümünü deneyen, menü çeviren, soruları yanıtlayan veya uygulamayı bir arkadaşına öneren herkese teşekkürler.
+2026’da [Organic Maps][github] projesine **2 232 commit** yapıldı. 2025’te bu sayı 1 506’ydı. Fork sayısı %48 artarak **1 837** oldu. Kod yazan, kod inceleyen, beta sürümünü deneyen, menü çeviren, soruları yanıtlayan veya uygulamayı bir arkadaşına öneren herkese teşekkürler.
 
-11 hesapta toplamda **yaklaşık 60.700 takipçimiz ve aboneliğimiz** var.
+11 hesapta toplamda **yaklaşık 60 700 takipçimiz ve aboneliğimiz** var.
 
 | Topluluk | 2025 Sonu | 31 Aralık 2026 |
 | --- | ---: | ---: |
@@ -104,6 +104,6 @@ Organic Maps bu yıl sana yardımcı olduysa [bir kerelik veya düzenli bağış
 
 Mutlu yıllar! 2027 sana güzellikler getirsin! 🎄
 
-Organic Maps ekibin
+Organic Maps ekibi
 
 {{ <references lang /> }}

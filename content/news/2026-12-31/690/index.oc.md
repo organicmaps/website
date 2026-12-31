@@ -4,10 +4,10 @@ description: "En 2026, Organic Maps a atench 15 milions d’installacions e mai 
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Sondatge sus Telegram amb 1 010 participants. Lo transpòrt public es arribat primièr amb 432 vòtes, seguit de las informacions sul trafic e los accidents (388) e de la melhora de la recèrca e del calcul d’itineraris (360)."
+  poll_alt: "Sondatge sus Telegram amb 1 010 participants. Lo transpòrt public es arribat primièr amb 432 vòtes, seguit de las informacions sul trafic e los accidents (388) e de la melhora de la recèrca e del calcul d’itineraris (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Las modificacions annalas d'OpenStreetMap fachas amb Organic Maps aumentèron de 32 921 en 2021 a 266 931 pel 20 de decembre de 2026."
-    "02-community-growth.webp": "Aperaquí 60 700 seguidas e abonaments sus 11 comptes. Aperaquí 3 000 utilizaires de Matrix, 8 000 visualizacions de Reddit dins los darrièrs 30 jorns, 16 537 estelas de GitHub e 1 837 bifurcacions son comptats separadament."
+    "01-openstreetmap-edits.webp": "Las modificacions annalas d'OpenStreetMap fachas amb Organic Maps aumentèron de 32 921 en 2021 a 266 931 pel 20 de decembre de 2026."
+    "02-community-growth.webp": "Aperaquí 60 700 seguidas e abonaments sus 11 comptes. Aperaquí 3 000 utilizaires de Matrix, 8 000 visualizacions de Reddit dins los darrièrs 30 jorns, 16 537 estelas de GitHub e 1 837 bifurcacions son comptats separadament."
 ---
 
 O sabèm pas. [Seguissèm pas tos desplaçaments](@/privacy/index.oc.md). 😊
@@ -22,7 +22,7 @@ Mercés a totes los qu’an fach conéisser Organic Maps a un amic!
 
 As ja trobat una font d’aiga potabla just al moment que t’èras trobat sens aiga? Qualqu’un l’aviá aponduda a la mapa.
 
-Dempuèi 2021, la comunautat a fach **948 170 modificacions** sus [OpenStreetMap][openstreetmap] amb Organic Maps. Del 1èr de genièr al 20 de decembre de 2026, n’a fach **266 931**, siá 26 % de mai que pendent tota l’annada 2025. Quand aponds una botiga o ne corregisses los oraris, totes los qu’utilizan OpenStreetMap ne profièchan.
+Dempuèi 2021, la comunautat a fach **948 170 modificacions** sus [OpenStreetMap][openstreetmap] amb Organic Maps. Del 1èr de genièr al 20 de decembre de 2026, n’a fach **266 931**, siá 26 % de mai que pendent tota l’annada 2025. Quand aponds una botiga o ne corregisses los oraris, totes los qu’utilizan OpenStreetMap ne profièchan.
 
 | An | Comptes | Jòcs de modificacions | Modificacions |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Dempuèi 2021, la comunautat a fach **948 170 modificacions** sus [OpenStreetMap
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap regropa las modificacions en jòcs de modificacions. Al 20 de decembre, **67 % de comptes de mai** qu’en 2025 avián dobèrt de jòcs de modificacions amb Organic Maps. D’aqueles 214 521 jòcs, 167 047 contenián almens una modificacion. Las modificacions venián de 32 256 comptes diferents.
+OpenStreetMap regropa las modificacions en jòcs de modificacions. Al 20 de decembre, **67 % de comptes de mai** qu’en 2025 avián dobèrt de jòcs de modificacions amb Organic Maps. D’aqueles 214 521 jòcs, 167 047 contenián almens una modificacion. Las modificacions venián de 32 256 comptes diferents.
 
-*Lo tablèu inclutz los jòcs de modificacions voids e compta cada compte un còp per an. Avèm utilizat l’[archiu del 21 de decembre](https://planet.openstreetmap.org/planet/2026/) e seguit [lo metòde d’OpenStreetMap per comptar las modificacions per aplicacion](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Las chifras de 2026 van del 1èr de genièr al 20 de decembre.*
+*Lo tablèu inclutz los jòcs de modificacions voides e compta cada compte un còp per an. Avèm utilizat l’[archiu del 21 de decembre](https://planet.openstreetmap.org/planet/2026/) e seguit [lo metòde d’OpenStreetMap per comptar las modificacions per aplicacion](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Las chifras de 2026 van del 1èr de genièr al 20 de decembre.*
 
 ## Del numèro d'autobús a un viatge a travèrs Lisbona
 
-Dins nòstre [sondatge sus Telegram de novembre de 2025](https://t.me/OrganicMapsApp/568), **432 dels 1 010 participants** causiguèron lo transpòrt public. Èra la demanda mai frequenta, davant las informacions sul trafic e los accidents (388) e la melhora de la recèrca e del calcul d’itineraris (360). Podiás causir mai d’una responsa.
+Dins nòstre [sondatge sus Telegram de novembre de 2025](https://t.me/OrganicMapsApp/568), **432 dels 1 010 participants** causiguèron lo transpòrt public. Èra la demanda mai frequenta, davant las informacions sul trafic e los accidents (388) e la melhora de la recèrca e del calcul d’itineraris (360). Podiás causir mai d’una responsa.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -55,13 +55,13 @@ Sortisses de la vila? Ara pòdes explorar lo relèu en 3D, [seguir una traça en
 
 La sortida del còde font MAPS.ME faguèt possible Organic Maps. Vaquí sonque qualques exemples de cossí d'autres utilizan ara nòstra aplicacion e [nòstre còde][github].
 
-- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda los excursionistas a cargar lors itineraris dins Organic Maps abans de se'n anar sul camin.
+- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda los excursionistas a cargar lors itineraris dins Organic Maps abans de se n’anar sul camin.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstalla Organic Maps sus sos telefòns Matrix.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utiliza nòstra [API][api] per dobrir de geocaches e lors waypoints dins Organic Maps.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utiliza nòstra [API][api] per dobrir de geocaches e lors punts de passatge dins Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptèt nòstre motor de mapas per son aplicacion Android e Flutter SDK.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utiliza nòstre motor per guidar los conductors virada per virada sens connexion a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda los desvolopaires a crear de ligams que dobrisson de luòcs, de recèrcas e de rotas dins Organic Maps.
-- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptèt las colors e las largors de la rota de nòstres estils de mapa claras e escuras.
+- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptèt las colors e las largors de las rotas de nòstres estils de mapa clar e escur.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) adaptèt nòstre còde Android per gerir sa còla de telecargaments de mapas fòra linha.
 
 Utilizas Organic Maps o nòstre [SDK Android](https://github.com/organicmaps/sdk-android) dins ton projècte? [Conta-nos aquò](mailto:hello@organicmaps.app)!
@@ -70,9 +70,9 @@ Se ton entrepresa depend d’Organic Maps, pòdes [sosténer lo desvolopament](@
 
 ## Las personas darrièr 14 mesas a jorn
 
-En 2026, los contributors faguèron **2 232 commits** a [Organic Maps][github], en aument de 1 506 en 2025. Lo nombre de bifurcacions cresquèt de 48% a **1 837**. Mercés a totes los qu'an escrich o revisat lo còde, testat una version beta, revirat un menut, respondèt a una question o recomandat l'aplicacion a un amic.
+En 2026, los contributors faguèron **2 232 commits** a [Organic Maps][github], contra 1 506 en 2025. Lo nombre de bifurcacions cresquèt de 48% a **1 837**. Mercés a totes los qu’an escrich o revisat lo còde, testat una version beta, revirat un menú, respondut a una question o recomandat l’aplicacion a un amic.
 
-Dins 11 comptes, avèm **aperaquí 60 700 seguidas e abonaments** en total.
+Dins 11 comptes, avèm **aperaquí 60 700 seguidas e abonaments** en total.
 
 | Comunautat | Fin de 2025 | 31 de decembre de 2026 |
 | --- | ---: | ---: |

@@ -4,10 +4,10 @@ description: "2026 m. Organic Maps diegimų skaičius pasiekė 15 milijonų, o a
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Telegramos apklausa, kurioje dalyvavo 1010 rinkėjų. Viešasis transportas pirmavo surinkęs 432 balsus, po to seka informacija apie eismą ir nelaimingus atsitikimus (388) ir geresnė paieška bei maršruto parinkimas (360)."
+  poll_alt: "Telegram apklausoje dalyvavo 1 010 žmonių. Daugiausia balsų surinko viešasis transportas (432), po jo – informacija apie eismą ir avarijas (388) bei geresnė paieška ir maršrutų planavimas (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Kasmetinių OpenStreetMap redagavimų, atliekamų naudojant Organic Maps, skaičius išaugo nuo 32 921 2021 m. iki 266 931 iki 2026 m. gruodžio 20 d."
-    "02-community-growth.webp": "Apie 60 700 sekėjų ir prenumeratų 11 paskyrų. Maždaug 3 000 Matrix naudotojų, 8 000 Reddit peržiūrų per pastarąsias 30 dienų, 16 537 GitHub žvaigždės ir 1 837 projekto atšakos yra skaičiuojami atskirai."
+    "01-openstreetmap-edits.webp": "Naudodami Organic Maps, 2021 m. naudotojai atliko 32 921 pakeitimą OpenStreetMap žemėlapyje, o nuo 2026 m. pradžios iki gruodžio 20 d. – 266 931."
+    "02-community-growth.webp": "Apie 60 700 sekėjų ir prenumeratų 11 paskyrų. Maždaug 3 000 Matrix naudotojų, 8 000 Reddit peržiūrų per pastarąsias 30 dienų, 16 537 GitHub žvaigždės ir 1 837 projekto atšakos yra skaičiuojami atskirai."
 ---
 
 Nė nenutuokiame. [Jūsų kelionių nesekame](@/privacy/index.lt.md). 😊
@@ -22,7 +22,7 @@ Ačiū visiems, kurie rekomendavo Organic Maps draugams!
 
 Ar kada nors radote geriamąjį fontaną, kai baigėsi vanduo? Kažkas įtraukė jį į žemėlapį.
 
-Nuo 2021 m. mūsų bendruomenė per Organic Maps atliko **948 170 pakeitimų** žemėlapyje [OpenStreetMap][openstreetmap]. Nuo 2026 m. sausio 1 d. iki gruodžio 20 d. atlikta **266 931 pakeitimas** – 26 % daugiau nei per visus 2025 metus. Kai pridedate parduotuvę ar pataisote jos darbo laiką, tai padeda visiems OpenStreetMap naudotojams.
+Nuo 2021 m. mūsų bendruomenė per Organic Maps atliko **948 170 pakeitimų** žemėlapyje [OpenStreetMap][openstreetmap]. Nuo 2026 m. sausio 1 d. iki gruodžio 20 d. atliktas **266 931 pakeitimas** – 26 % daugiau nei per visus 2025 metus. Kai pridedate parduotuvę ar pataisote jos darbo laiką, tai padeda visiems OpenStreetMap naudotojams.
 
 | Metai | Paskyros | Pakeitimų rinkiniai | Pakeitimai |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Nuo 2021 m. mūsų bendruomenė per Organic Maps atliko **948 170 pakeitimų** �
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic Maps pakeitimų rinkinius sukūrė **67 % daugiau paskyrų** nei per visus 2025 metus. Iš 214 521 rinkinio 167 047 buvo bent po vieną pakeitimą. Juos atliko 32 256 skirtingų paskyrų naudotojai.
+OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic Maps pakeitimų rinkinius sukūrė **67 % daugiau paskyrų** nei per visus 2025 metus. Iš 214 521 rinkinio 167 047 buvo bent po vieną pakeitimą. Juos atliko 32 256 skirtingų paskyrų naudotojai.
 
-*Lentelėje yra tušti pakeitimų rinkiniai ir kiekviena paskyra skaičiuojama kartą per metus. Naudojome [gruodžio 21 d. archyvą](https://planet.openstreetmap.org/planet/2026/) ir laikėmės [OpenStreetMap metodu skaičiuojant pakeitimus pagal programą](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). 2026 m. duomenys apima nuo sausio 1 iki gruodžio 20 d.*
+*Į lentelę įtraukti ir tušti pakeitimų rinkiniai. Kiekviena paskyra skaičiuojama kartą per metus. Naudojome [gruodžio 21 d. archyvą](https://planet.openstreetmap.org/planet/2026/) ir laikėmės [OpenStreetMap metodo pakeitimams pagal programas skaičiuoti](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). 2026 m. duomenys apima laikotarpį nuo sausio 1 d. iki gruodžio 20 d.*
 
 ## Nuo autobusų numerių iki kelionės per Lisaboną
 
-[2025 m. lapkričio mėn. apklausoje per Telegram](https://t.me/OrganicMapsApp/568) **432 iš 1 010 rinkėjų** pasirinko viešąjį transportą. Tai buvo jūsų svarbiausias prašymas prieš eismo ir avarijų informaciją (388) ir geresnę paiešką bei maršrutą (360). Galite pasirinkti daugiau nei vieną atsakymą.
+[2025 m. lapkritį per Telegram surengtoje apklausoje](https://t.me/OrganicMapsApp/568) **432 iš 1 010 dalyvių** pasirinko viešąjį transportą. Tai buvo dažniausias jūsų pageidavimas. Toliau rikiavosi informacija apie eismą ir avarijas (388) bei geresnė paieška ir maršrutų planavimas (360). Buvo galima pasirinkti kelis atsakymus.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -49,7 +49,7 @@ OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic 
 
 Šiuo metu kuriame viešojo transporto tvarkaraščių rodymo realiuoju laiku funkciją. Tam naudojame vežėjų teikiamus GTFS duomenis.
 
-Vykstate už miesto? Dabar galite tyrinėti 3D reljefą, [sekti išsaugota trasa abiem kryptimis](@/news/2026-12-02/670/index.lt.md) ir [eidami pėsčiomis išvengti neasfaltuotų kelių](@/news/2026-12-22/680/index.lt.md).
+Vykstate už miesto? Dabar galite tyrinėti 3D reljefą, [keliauti išsaugotu maršrutu bet kuria kryptimi](@/news/2026-12-02/670/index.lt.md) ir [eidami pėsčiomis išvengti neasfaltuotų kelių](@/news/2026-12-22/680/index.lt.md).
 
 ## Kur dar rasite Organic Maps?
 
@@ -68,11 +68,11 @@ Ar savo projekte naudojate Organic Maps arba mūsų [Android SDK](https://github
 
 Jei jūsų verslas remiasi Organic Maps, apsvarstykite galimybę [remti plėtrą](@/donate/index.lt.md) arba prisidėti prie projekto patobulinimų. Kartu galime sukurti geriausius žemėlapius!
 
-## Žmonės už 14 atnaujinimų
+## Žmonės, sukūrę 14 atnaujinimų
 
-2026 m. projekto dalyviai į [Organic Maps][github] saugyklą įkėlė **2 232 kodo pakeitimus**, o 2025 m. – 1 506. Projekto atšakų skaičius išaugo 48 % ir pasiekė **1 837**. Dėkojame visiems, kurie rašė ar peržiūrėjo kodą, bandė beta versiją, vertė meniu, atsakė į klausimą ar rekomendavo programėlę draugui.
+2026 m. projekto dalyviai į [Organic Maps][github] saugyklą įkėlė **2 232 kodo pakeitimus**, o 2025 m. – 1 506. Projekto atšakų skaičius išaugo 48 % ir pasiekė **1 837**. Dėkojame visiems, kurie rašė ar peržiūrėjo kodą, bandė beta versiją, vertė meniu, atsakė į klausimą ar rekomendavo programėlę draugui.
 
-11 paskyrų iš viso turime **apie 60 700 sekėjų ir prenumeratų**.
+11 paskyrų iš viso turime **apie 60 700 sekėjų ir prenumeratų**.
 
 | Bendruomenė | 2025 m. pabaiga | 2026 m. gruodžio 31 d. |
 | --- | ---: | ---: |

@@ -14,7 +14,7 @@ extra:
 
 6年前、[私たちのうち数人がクリスマス休暇を使って](@/news/2024-12-20/411/index.md)開発に取り組んだのが、後の Organic Maps です。2023年には[ユーザー数が初めて100万人に達したこと](@/news/2023-12-23/281/index.md)をお祝いしました。2024年のクリスマスには、その数は推定300万人に増えていました。
 
-[2025年末](@/news/2025-12-31/500/index.ja.md)までに、Organic Maps はすべてのプラットフォームで約 600 万ダウンロードに達しました。App Store と Google Play のデータでは、**1,500 万以上のインストール数**と **200 万以上の月間アクティブ ユーザー数**を示しています。
+[2025年末](@/news/2025-12-31/500/index.ja.md)までに、Organic Maps のダウンロード数は全プラットフォームで合計約 600 万件に達しました。App Store と Google Play のデータによると、現在は **インストール数が 1,500 万件を超え**、**月間アクティブユーザー数も 200 万人を超えています**。
 
 Organic Maps をお友達に紹介してくださった皆様、ありがとうございます。
 
@@ -49,20 +49,20 @@ OpenStreetMap では、複数の編集を変更セットにまとめます。12�
 
 現在、公共交通機関が提供する GTFS データを使って、運行時刻をリアルタイムで表示する機能を開発しています。
 
-町の外へ向かいますか？ 3D で地形を探索し、[いずれかの方向に保存されたトレイルをたどる](@/news/2026-12-02/670/index.ja.md) ことや、[未舗装の道路を避けて歩く](@/news/2026-12-22/680/index.ja.md) ことができるようになりました。
+街の外へ出かけますか？ 地形を 3D で確認したり、[保存したトレイルをどちらの方向にもたどったり](@/news/2026-12-02/670/index.ja.md)、[未舗装の道路を避けて歩いたり](@/news/2026-12-22/680/index.ja.md)できるようになりました。
 
 ## Organic Maps は他にどこで見つかりますか？
 
 MAPS.ME ソース コードのリリースにより、Organic Maps が可能になりました。ここでは、他の人が私たちのアプリと [私たちのコード][github] をどのように使用しているかを示すほんの数例を示します。
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) は、ハイカーがトレイルに出発する前に旅程を Organic Maps にロードするのを支援します。
-- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) は、Organic Maps を Matrix 携帯電話にプレインストールします。
+- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) は自社のスマートフォン Matrix に Organic Maps をプリインストールしています。
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) は [API][api] を使用して、Organic Maps でジオキャッシュとそのウェイポイントを開きます。
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) は、当社のマップ エンジンを Android アプリと Flutter SDK に適合させました。
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) は私たちの地図エンジンを自社の Android アプリと Flutter SDK 向けに改良しました。
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) は私たちのエンジンを使い、インターネットに接続していなくても、曲がり角ごとにドライバーに道順を案内します。
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) は、開発者が Organic Maps で場所、検索、ルートを開くリンクを作成するのに役立ちます。
-- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) は、明るいマップ スタイルと暗いマップ スタイルから色と道路幅を調整しました。
-- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) は、オフライン マップ ダウンロードのキューを管理するために Android コードを適応させました。
+- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) は私たちの地図のライトモードとダークモードの配色や道路幅を調整して取り入れています。
+- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) はオフライン地図のダウンロード待ち行列を管理するために、私たちの Android 用コードを改変して使っています。
 
 プロジェクトで Organic Maps または [Android SDK](https://github.com/organicmaps/sdk-android) を使用していますか？ ぜひ[教えてください](mailto:hello@organicmaps.app)！
 
@@ -70,7 +70,7 @@ MAPS.ME ソース コードのリリースにより、Organic Maps が可能に�
 
 ## 14 のアップデートを支えた人々
 
-2026年には、投稿者は [Organic Maps][github] に **2,232 コミット**を行い、2025年の 1,506 件から増加しました。フォークの数は 48% 増加して **1,837** になりました。コードを書いたりレビューしたり、ベータ版をテストしたり、メニューを翻訳したり、質問に答えたり、友人にアプリを勧めたりしてくれた皆さんに感謝します。
+コントリビューターによる [Organic Maps][github] へのコミット数は、2025年の 1,506 件から2026年には **2,232 件**に増えました。フォークの数は 48% 増加して **1,837** になりました。コードを書いたりレビューしたり、ベータ版をテストしたり、メニューを翻訳したり、質問に答えたり、友人にアプリを勧めたりしてくれた皆さんに感謝します。
 
 11 のアカウント全体で、**合計約 60,700 件のフォローと購読**があります。
 
@@ -102,7 +102,7 @@ MAPS.ME ソース コードのリリースにより、Organic Maps が可能に�
 
 [ほかの方法でご協力](@/contribute/index.ja.md)いただくこともできます。今度ボトルに水を入れるときは、その水飲み場が地図に載っているか確認してみてください。次に喉が渇いた旅人がきっと感謝してくれるでしょう！
 
-2027年、明けましておめでとうございます！ 🎄
+2027年が良い年になりますように！ 🎄
 
 Organic Maps チーム
 

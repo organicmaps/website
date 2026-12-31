@@ -245,9 +245,21 @@ footer {
   overflow-wrap: anywhere;
 }
 
-.news_content th {
-  hyphens: auto;
-  overflow-wrap: anywhere;
+.news_content {
+  display: inline-block;
+  max-width: 100%;
+
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  th {
+    font-size: clamp(0.875rem, 4vw, 1rem);
+    hyphens: auto;
+    hyphenate-limit-chars: 10 4 4;
+  }
 }
 
 .tts-table {
@@ -306,10 +318,6 @@ footer {
   display: inline-block;
   vertical-align: top;
   width: auto;
-}
-
-.news_content {
-  display: inline-block;
 }
 
 .back_to_news {

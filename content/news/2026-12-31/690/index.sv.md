@@ -4,10 +4,10 @@ description: "Under 2026 nådde Organic Maps 15 miljoner installationer och öve
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "1 010 personer deltog i omröstningen på Telegram. Kollektivtrafik fick flest röster (432), följt av trafik- och olycksinformation (388) samt bättre sökning och ruttplanering (360)."
+  poll_alt: "1 010 personer deltog i omröstningen på Telegram. Kollektivtrafik fick flest röster (432), följt av trafik- och olycksinformation (388) samt bättre sökning och ruttplanering (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Årliga OpenStreetMap-redigeringar gjorda med Organic Maps steg från 32 921 2021 till 266 931 den 20 december 2026."
-    "02-community-growth.webp": "Cirka 60 700 följare och prenumerationer på 11 konton. Cirka 3 000 Matrix-användare, 8 000 Reddit-visningar under de senaste 30 dagarna, 16 537 GitHub-stjärnor och 1 837 förgreningar räknas separat."
+    "01-openstreetmap-edits.webp": "Antalet redigeringar i OpenStreetMap med Organic Maps ökade från 32 921 år 2021 till 266 931 under perioden 1 januari–20 december 2026."
+    "02-community-growth.webp": "Cirka 60 700 följare och prenumerationer på 11 konton. Cirka 3 000 Matrix-användare, 8 000 Reddit-visningar under de senaste 30 dagarna, 16 537 GitHub-stjärnor och 1 837 förgreningar räknas separat."
 ---
 
 Vi har ingen aning. Vi [spårar inte dina resor](@/privacy/index.sv.md). 😊
@@ -22,7 +22,7 @@ Tack till alla som tipsade en vän om Organic Maps!
 
 Har du någonsin hittat en dricksfontän precis när du fick slut på vatten? Någon satte den på kartan.
 
-Sedan 2021 har alla som bidrar via Organic Maps gjort **948 170 ändringar** i [OpenStreetMap][openstreetmap]. Mellan den 1 januari och den 20 december 2026 gjordes **266 931 ändringar**, 26 % fler än under hela 2025. När du lägger till en butik eller rättar öppettiderna hjälper du alla som använder OpenStreetMap.
+Sedan 2021 har alla som bidrar via Organic Maps gjort **948 170 redigeringar** i [OpenStreetMap][openstreetmap]. Mellan den 1 januari och den 20 december 2026 gjordes **266 931 redigeringar**, 26 % fler än under hela 2025. När du lägger till en butik eller rättar öppettiderna hjälper du alla som använder OpenStreetMap.
 
 | År | Konton | Ändringsuppsättningar | Redigeringar |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Sedan 2021 har alla som bidrar via Organic Maps gjort **948 170 ändringar** i [
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap grupperar redigeringar i ändringsuppsättningar. Den 20 december hade **67 % fler konton** öppnat ändringsuppsättningar i Organic Maps än under hela 2025. Av dessa 214 521 ändringsuppsättningar innehöll 167 047 minst en redigering. Dessa redigeringar kom från 32 256 olika konton.
+OpenStreetMap grupperar redigeringar i ändringsuppsättningar. Den 20 december hade **67 % fler konton** öppnat ändringsuppsättningar i Organic Maps än under hela 2025. Av dessa 214 521 ändringsuppsättningar innehöll 167 047 minst en redigering. Dessa redigeringar kom från 32 256 olika konton.
 
 *Tabellen innehåller tomma ändringsuppsättningar och räknar varje konto en gång per år. Vi använde [21 december-arkivet](https://planet.openstreetmap.org/planet/2026/) och följde [OpenStreetMaps metod för att räkna redigeringar per app](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Siffrorna för 2026 omfattar 1 januari till 20 december.*
 
 ## Från bussnummer till en resa över Lissabon
 
-I vår [omröstning på Telegram i november 2025](https://t.me/OrganicMapsApp/568) valde **432 av 1 010 deltagare** kollektivtrafik. Det var den mest efterfrågade funktionen, följt av trafik- och olycksinformation (388) och bättre sökning och ruttplanering (360). Det gick att välja flera alternativ.
+I vår [omröstning på Telegram i november 2025](https://t.me/OrganicMapsApp/568) valde **432 av 1 010 deltagare** kollektivtrafik. Det var den mest efterfrågade funktionen, följt av trafik- och olycksinformation (388) och bättre sökning och ruttplanering (360). Det gick att välja flera alternativ.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -49,7 +49,7 @@ Vår [uppdatering i november 2026](@/news/2026-11-11/650/index.sv.md) visar en r
 
 Nu arbetar vi med tidtabeller i realtid baserade på GTFS-data från kollektivtrafikbolagen.
 
-Ska du ut ur stan? Du kan nu utforska terrängen i 3D, [följa ett sparat spår i endera riktningen](@/news/2026-12-02/670/index.sv.md) och [undvik oasfalterade vägar till fots](@/news/2026-12-22/680/index.sv.md).
+Ska du ut ur stan? Du kan nu utforska terrängen i 3D, [följa ett sparat spår i endera riktningen](@/news/2026-12-02/670/index.sv.md) och [undvika oasfalterade vägar när du går](@/news/2026-12-22/680/index.sv.md).
 
 ## Var annars hittar du Organic Maps?
 
@@ -62,17 +62,17 @@ Utgivningen av MAPS.ME-källkoden gjorde Organic Maps möjlig. Här är bara nå
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) använder vår motor för att ge förare vägbeskrivningar sväng för sväng utan internetanslutning.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) hjälper utvecklare att skapa länkar som öppnar platser, sökningar och rutter i Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) anpassade färgerna och vägbredderna från våra ljusa och mörka kartstilar.
-- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) anpassade vår Android-kod för att hantera dess kö med offline-kartanedladdningar.
+- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) anpassade vår Android-kod för att hantera sin kö för nedladdning av offlinekartor.
 
-Använder du Organic Maps eller vår [Android SDK](https://github.com/organicmaps/sdk-android) i ditt projekt? [Berätta om det](mailto:hello@organicmaps.app)!
+Använder du Organic Maps eller vårt [Android SDK](https://github.com/organicmaps/sdk-android) i ditt projekt? [Berätta om det](mailto:hello@organicmaps.app)!
 
 Om ditt företag är beroende av Organic Maps, vänligen överväg att [sponsra utveckling](@/donate/index.sv.md) eller bidra med förbättringar till projektet. Tillsammans kan vi göra de bästa kartorna!
 
 ## Personerna bakom 14 uppdateringar
 
-Under 2026 gjorde bidragsgivare **2 232 commits** till [Organic Maps][github], upp från 1 506 2025. Antalet förgreningar ökade med 48 % till **1 837**. Tack till alla som skrivit eller granskat kod, testat en betaversion, översatt en meny, svarat på en fråga eller rekommenderat appen till en vän.
+Under 2026 gjorde bidragsgivare **2 232 commits** till [Organic Maps][github], jämfört med 1 506 år 2025. Antalet förgreningar ökade med 48 % till **1 837**. Tack till alla som skrivit eller granskat kod, testat en betaversion, översatt en meny, svarat på en fråga eller rekommenderat appen till en vän.
 
-På 11 konton har vi totalt **cirka 60 700 följare och prenumerationer**.
+På 11 konton har vi totalt **cirka 60 700 följare och prenumerationer**.
 
 | Gemenskap | Slutet av 2025 | 31 december 2026 |
 | --- | ---: | ---: |

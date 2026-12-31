@@ -4,10 +4,10 @@ description: "Pada 2026, Organic Maps mencapai 15 juta pemasangan dan lebih dari
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Jajak pendapat Telegram terhadap 1.010 pemilih. Transportasi umum memimpin dengan 432 suara, diikuti oleh informasi lalu lintas dan kecelakaan (388) serta pencarian dan rute yang lebih baik (360)."
+  poll_alt: "Jajak pendapat Telegram terhadap 1 010 pemilih. Transportasi umum memimpin dengan 432 suara, diikuti oleh informasi lalu lintas dan kecelakaan (388) serta pencarian dan rute yang lebih baik (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Pengeditan OpenStreetMap tahunan yang dilakukan dengan Organic Maps meningkat dari 32.921 pada tahun 2021 menjadi 266.931 pada tanggal 20 Desember 2026."
-    "02-community-growth.webp": "Sekitar 60.700 pengikut dan langganan di 11 akun. Sekitar 3.000 pengguna Matrix, 8.000 tampilan Reddit dalam 30 hari terakhir, 16.537 bintang GitHub, dan 1.837 fork dihitung secara terpisah."
+    "01-openstreetmap-edits.webp": "Jumlah suntingan tahunan di OpenStreetMap melalui Organic Maps meningkat dari 32 921 pada 2021 menjadi 266 931 hingga 20 Desember 2026."
+    "02-community-growth.webp": "Sekitar 60 700 pengikut dan langganan di 11 akun. Sekitar 3 000 pengguna Matrix, 8 000 tampilan Reddit dalam 30 hari terakhir, 16 537 bintang GitHub, dan 1 837 fork dihitung secara terpisah."
 ---
 
 Kami tidak tahu. Kami [tidak melacak perjalananmu](@/privacy/index.id.md). 😊
@@ -22,9 +22,9 @@ Terima kasih kepada semua yang telah merekomendasikan Organic Maps kepada teman!
 
 Pernah menemukan keran air minum tepat saat persediaan airmu habis? Ada yang sudah menandainya di peta.
 
-Sejak 2021, komunitas kita telah membuat **948.170 suntingan** di [OpenStreetMap][openstreetmap] lewat Organic Maps. Dari 1 Januari hingga 20 Desember 2026, jumlahnya mencapai **266.931 suntingan**, 26% lebih banyak daripada sepanjang 2025. Saat kamu menambahkan toko atau memperbaiki jam bukanya, semua pengguna OpenStreetMap ikut merasakan manfaatnya.
+Sejak 2021, komunitas kita telah membuat **948 170 suntingan** di [OpenStreetMap][openstreetmap] lewat Organic Maps. Dari 1 Januari hingga 20 Desember 2026, jumlahnya mencapai **266 931 suntingan**, 26% lebih banyak daripada sepanjang 2025. Saat kamu menambahkan toko atau memperbaiki jam bukanya, semua pengguna OpenStreetMap ikut merasakan manfaatnya.
 
-| Tahun | Akun | Kumpulan perubahan | Pengeditan |
+| Tahun | Akun | Kumpulan perubahan | Suntingan |
 | --- | ---: | ---: | ---: |
 | 2021 | 3 018 | 17 857 | 32 921 |
 | 2022 | 6 258 | 66 181 | 115 220 |
@@ -33,29 +33,29 @@ Sejak 2021, komunitas kita telah membuat **948.170 suntingan** di [OpenStreetMap
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap mengelompokkan hasil edit ke dalam kumpulan perubahan. Pada tanggal 20 Desember, **67% lebih banyak akun** telah membuka kumpulan perubahan di Organic Maps dibandingkan tahun 2025. Dari 214.521 kumpulan perubahan tersebut, 167.047 berisi setidaknya satu pengeditan. Pengeditan tersebut berasal dari 32.256 akun berbeda.
+OpenStreetMap mengelompokkan suntingan ke dalam kumpulan perubahan. Hingga 20 Desember, **67% lebih banyak akun** telah membuka kumpulan perubahan di Organic Maps dibandingkan sepanjang tahun 2025. Dari 214 521 kumpulan perubahan tersebut, 167 047 berisi setidaknya satu suntingan. Suntingan tersebut berasal dari 32 256 akun berbeda.
 
 *Tabel ini mencakup kumpulan perubahan kosong dan menghitung setiap akun satu kali per tahun. Kami menggunakan [arsip 21 Desember](https://planet.openstreetmap.org/planet/2026/) dan mengikuti [metode OpenStreetMap untuk menghitung suntingan berdasarkan aplikasi](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Angka tahun 2026 mencakup tanggal 1 Januari hingga 20 Desember.*
 
 ## Dari nomor bus hingga perjalanan melintasi Lisbon
 
-Pada [jajak pendapat kami di Telegram pada November 2025](https://t.me/OrganicMapsApp/568), **432 dari 1.010 pemilih** memilih transportasi umum. Itu adalah permintaan teratas kamu, sebelum informasi lalu lintas dan kecelakaan (388) serta penelusuran dan perutean yang lebih baik (360). Kamu dapat memilih lebih dari satu jawaban.
+Pada [jajak pendapat kami di Telegram pada November 2025](https://t.me/OrganicMapsApp/568), **432 dari 1 010 pemilih** memilih transportasi umum. Itu adalah permintaan teratas kamu, sebelum informasi lalu lintas dan kecelakaan (388) serta penelusuran dan perutean yang lebih baik (360). Kamu dapat memilih lebih dari satu jawaban.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-Pada September 2025, kamu dapat mengetuk perhentian untuk melihat [bus mana yang melayaninya](@/news/2025-09-01/430/index.id.md). Pada Mei 2026, kami menambahkan opsi untuk [melihat seluruh garis di peta](@/news/2026-05-08/580/index.id.md). Sejak Juni 2026, kamu sudah bisa [merencanakan perjalanan dengan bus, trem, kereta ringan, atau kereta bawah tanah](@/news/2026-06-29/610/index.id.md).
+Pada September 2025, kamu dapat mengetuk halte untuk melihat [bus apa saja yang berhenti di sana](@/news/2025-09-01/430/index.id.md). Pada Mei 2026, kami menambahkan opsi untuk [melihat seluruh jalur di peta](@/news/2026-05-08/580/index.id.md). Sejak Juni 2026, kamu sudah bisa [merencanakan perjalanan dengan bus, trem, kereta ringan, atau kereta bawah tanah](@/news/2026-06-29/610/index.id.md).
 
 [Pembaruan November 2026](@/news/2026-11-11/650/index.id.md) kami menunjukkan perjalanan melintasi Lisbon. Di Android, Organic Maps memberi tahu kamu tempat naik trem 18E, cara mencapai Jalur Hijau di Cais do Sodré, dan tempat turun untuk berjalan sejauh 470 meter terakhir ke Graça.
 
 Kami sedang mengembangkan jadwal waktu nyata dengan data GTFS dari operator transportasi umum.
 
-Menuju ke luar kota? Kamu kini dapat menjelajahi medan dalam 3D, [ikuti jalur tersimpan di salah satu arah](@/news/2026-12-02/670/index.id.md) dan [hindari jalan tak beraspal dengan berjalan kaki](@/news/2026-12-22/680/index.id.md).
+Mau ke luar kota? Kini kamu dapat menjelajahi medan dalam 3D, [mengikuti jalur yang tersimpan ke arah mana pun](@/news/2026-12-02/670/index.id.md), dan [menghindari jalan tak beraspal saat berjalan kaki](@/news/2026-12-22/680/index.id.md).
 
 ## Di mana lagi kamu bisa menemukan Organic Maps?
 
-Pelepasan kode sumber MAPS.ME memungkinkan Organic Maps. Berikut ini beberapa contoh bagaimana orang lain kini menggunakan aplikasi dan [kode kami][github].
+Perilisan kode sumber MAPS.ME memungkinkan lahirnya Organic Maps. Berikut beberapa contoh bagaimana pihak lain kini menggunakan aplikasi dan [kode kami][github].
 
-- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) membantu pejalan kaki memuat rencana perjalanan mereka ke Organic Maps sebelum mereka memulai perjalanan.
+- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) membantu para pendaki memuat rencana perjalanan mereka ke Organic Maps sebelum memulai pendakian.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) menginstal Organic Maps di ponsel Matrix-nya.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) menggunakan [API][api] kami untuk membuka geocache dan titik arahnya di Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) mengadaptasi mesin peta kami untuk aplikasi Android dan Flutter SDK-nya.
@@ -70,9 +70,9 @@ Jika bisnis kamu bergantung pada Organic Maps, harap pertimbangkan [mensponsori 
 
 ## Orang-orang di balik 14 pembaruan
 
-Pada tahun 2026, kontributor membuat **2.232 commit** ke [Organic Maps][github], naik dari 1.506 pada tahun 2025. Jumlah fork meningkat sebesar 48% menjadi **1.837**. Terima kasih kepada semua orang yang menulis atau meninjau kode, menguji versi beta, menerjemahkan menu, menjawab pertanyaan, atau merekomendasikan aplikasi ke teman.
+Pada tahun 2026, kontributor membuat **2 232 commit** ke [Organic Maps][github], naik dari 1 506 pada tahun 2025. Jumlah fork meningkat sebesar 48% menjadi **1 837**. Terima kasih kepada semua orang yang menulis atau meninjau kode, menguji versi beta, menerjemahkan menu, menjawab pertanyaan, atau merekomendasikan aplikasi ke teman.
 
-Di 11 akun, kami memiliki **sekitar 60.700 pengikut dan langganan** secara total.
+Di 11 akun, kami memiliki **sekitar 60 700 pengikut dan langganan** secara total.
 
 | Komunitas | Akhir tahun 2025 | 31 Desember 2026 |
 | --- | ---: | ---: |
@@ -94,7 +94,7 @@ Di 11 akun, kami memiliki **sekitar 60.700 pengikut dan langganan** secara total
 
 ## Bantu kami menyampaikan pembaruan peta berikutnya
 
-Peta kamu berfungsi offline. Sebelum kamu dapat mendownloadnya, kami mengubah hasil edit OpenStreetMap terbaru menjadi file peta, mengujinya dan membuatnya tersedia di seluruh dunia. Pada tahun 2026, server kami mengirimkan lebih dari **10 petabyte** data peta. Semakin banyak orang mengunduh peta, kita memerlukan lebih banyak bandwidth.
+Peta kamu berfungsi offline. Sebelum kamu dapat mengunduhnya, kami mengubah suntingan OpenStreetMap terbaru menjadi file peta, mengujinya dan membuatnya tersedia di seluruh dunia. Pada tahun 2026, server kami mengirimkan lebih dari **10 petabyte** data peta. Semakin banyak orang mengunduh peta, semakin besar bandwidth yang kami perlukan.
 
 Terima kasih kepada semua yang sudah berdonasi, kepada [Mythic Beasts][mythic_beasts_donation] yang menyediakan server untuk mengunduh peta, dan kepada [Proton](@/news/2026-11-27/660/index.id.md) yang mendukung pekerjaan kami.
 

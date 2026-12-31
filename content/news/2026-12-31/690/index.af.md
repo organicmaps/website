@@ -4,10 +4,10 @@ description: "Organic Maps het in 2026 15 miljoen installasies en meer as 2 milj
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Telegram-peiling onder 1 010 kiesers. Openbare vervoer het gelei met 432 stemme, gevolg deur verkeers- en ongelukinligting (388) en beter soektog en roetering (360)."
+  poll_alt: "Telegram-peiling onder 1 010 kiesers. Openbare vervoer het gelei met 432 stemme, gevolg deur verkeers- en ongelukinligting (388) en beter soektog en roetering (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Jaarlikse OpenStreetMap-wysigings wat met Organic Maps gemaak is, het teen 20 Desember 2026 van 32 921 in 2021 tot 266 931 gestyg."
-    "02-community-growth.webp": "Ongeveer 60 700 volgelinge en intekeninge oor 11 rekeninge. Ongeveer 3 000 Matrix-gebruikers, 8 000 Reddit-kyke in die afgelope 30 dae, 16 537 GitHub-sterre en 1 837 forks word afsonderlik getel."
+    "01-openstreetmap-edits.webp": "Jaarlikse OpenStreetMap-wysigings wat met Organic Maps gemaak is, het teen 20 Desember 2026 van 32 921 in 2021 tot 266 931 gestyg."
+    "02-community-growth.webp": "Ongeveer 60 700 volgers en intekeninge oor 11 rekeninge. Ongeveer 3 000 Matrix-gebruikers, 8 000 Reddit-kyke in die afgelope 30 dae, 16 537 GitHub-sterre en 1 837 forks word afsonderlik getel."
 ---
 
 Ons het geen idee nie. Ons [spoor nie jou reise op nie](@/privacy/index.af.md). 😊
@@ -22,7 +22,7 @@ Dankie aan almal wat Organic Maps by ’n vriend aanbeveel het!
 
 Het jy al ’n drinkfontein gekry net toe jou water opraak? Iemand het dit op die kaart gemerk.
 
-Sedert 2021 het die gemeenskap **948 170 wysigings** met Organic Maps aan [OpenStreetMap][openstreetmap] gemaak. Van 1 Januarie tot 20 Desember 2026 was daar **266 931 wysigings**, 26% meer as in die hele 2025. Wanneer jy ’n winkel byvoeg of die openingstye regstel, baat almal wat OpenStreetMap gebruik daarby.
+Sedert 2021 het die gemeenskap **948 170 wysigings** met Organic Maps aan [OpenStreetMap][openstreetmap] gemaak. Van 1 Januarie tot 20 Desember 2026 was daar **266 931 wysigings**, 26% meer as in die hele 2025. Wanneer jy ’n winkel byvoeg of die openingstye regstel, baat almal wat OpenStreetMap gebruik daarby.
 
 | Jaar | Rekeninge | Veranderingsstelle | Wysigings |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Sedert 2021 het die gemeenskap **948 170 wysigings** met Organic Maps aan [OpenS
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap groepeer wysigings in veranderingsstelle. Teen 20 Desember het **67% meer rekeninge** veranderingsstelle in Organic Maps oopgemaak as in die hele 2025. Van dié 214 521 veranderingsstelle het 167 047 minstens een wysiging bevat. Dié wysigings het van 32 256 verskillende rekeninge gekom.
+OpenStreetMap groepeer wysigings in veranderingsstelle. Teen 20 Desember het **67% meer rekeninge** veranderingsstelle in Organic Maps oopgemaak as in die hele 2025. Van dié 214 521 veranderingsstelle het 167 047 minstens een wysiging bevat. Dié wysigings het van 32 256 verskillende rekeninge gekom.
 
 *Die tabel sluit leë veranderingsstelle in en tel elke rekening een keer per jaar. Ons het die [21 Desember-argief](https://planet.openstreetmap.org/planet/2026/) gebruik en [OpenStreetMap se metode om wysigings per app te tel](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) gevolg. Die 2026-syfers dek 1 Januarie tot 20 Desember.*
 
 ## Van busnommers tot ’n rit oor Lissabon
 
-In ons November 2025 se [Telegram-peiling](https://t.me/OrganicMapsApp/568) het **432 van 1 010 kiesers** openbare vervoer gekies. Dit was jou topversoek, voor verkeers- en ongelukinligting (388) en beter soektog en roetering (360). Jy kon meer as een antwoord kies.
+In ons November 2025 se [Telegram-peiling](https://t.me/OrganicMapsApp/568) het **432 van 1 010 kiesers** openbare vervoer gekies. Dit was jou topversoek, voor verkeers- en ongelukinligting (388) en beter soektog en roetering (360). Jy kon meer as een antwoord kies.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -49,7 +49,7 @@ Ons [opdatering van November 2026](@/news/2026-11-11/650/index.af.md) wys ’n r
 
 Ons werk nou aan intydse roosters met behulp van GTFS-data van openbare vervoermaatskappye.
 
-Op pad uit die stad? Jy kan nou die terrein in 3D verken, [volg ’n gestoorde roete in enige rigting](@/news/2026-12-02/670/index.af.md) en [vermy ongeplaveide paaie te voet](@/news/2026-12-22/680/index.af.md).
+Op pad uit die stad? Jy kan nou die terrein in 3D verken, [’n gestoorde roete in enige rigting volg](@/news/2026-12-02/670/index.af.md) en [ongeplaveide paaie te voet vermy](@/news/2026-12-22/680/index.af.md).
 
 ## Waar anders sal jy Organic Maps vind?
 
@@ -57,22 +57,22 @@ Die vrystelling van die MAPS.ME-bronkode het Organic Maps moontlik gemaak. Hier 
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) help stappers om hul roetes in Organic Maps te laai voordat hulle op die roete uitstap.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) installeer Organic Maps vooraf op sy Matrix-fone.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) gebruik ons [API][api] om geocaches en hul waypoints in Organic Maps oop te maak.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) gebruik ons [API][api] om geocaches en hul roetepunte in Organic Maps oop te maak.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) het ons kaartenjin aangepas vir sy Android-toepassing en Flutter SDK.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) gebruik ons enjin om bestuurders draai-vir-draai aanwysings te gee sonder ’n internetverbinding.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) help ontwikkelaars om skakels te skep wat plekke, soektogte en roetes in Organic Maps oopmaak.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) het die kleure en padwydtes van ons ligte en donker kaartstyle aangepas.
-- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) het ons Android-kode aangepas om sy tou van aflyn kaartaflaaie te bestuur.
+- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) het ons Android-kode aangepas om sy tou van vanlyn kaartaflaaie te bestuur.
 
 Gebruik jy Organic Maps of ons [Android SDK](https://github.com/organicmaps/sdk-android) in jou projek? [Vertel ons daarvan](mailto:hello@organicmaps.app)!
 
-As jou besigheid staatmaak op Organic Maps, oorweeg asseblief om [borg ontwikkeling](@/donate/index.af.md) of om verbeterings tot die projek by te dra. Saam kan ons die beste kaarte maak!
+As jou besigheid staatmaak op Organic Maps, oorweeg asseblief om [ontwikkeling te borg](@/donate/index.af.md) of om verbeterings tot die projek by te dra. Saam kan ons die beste kaarte maak!
 
 ## Die mense agter 14 opdaterings
 
-In 2026 het bydraers **2 232 commits** tot [Organic Maps][github] gemaak, teenoor 1 506 in 2025. Die aantal forks het met 48% tot **1 837** gegroei. Dankie aan almal wat kode geskryf of geresenseer het, ’n beta-weergawe getoets het, ’n kieslys vertaal het, ’n vraag beantwoord het of die toepassing aan ’n vriend aanbeveel het.
+In 2026 het bydraers **2 232 commits** tot [Organic Maps][github] gemaak, teenoor 1 506 in 2025. Die aantal forks het met 48% tot **1 837** gegroei. Dankie aan almal wat kode geskryf of geresenseer het, ’n beta-weergawe getoets het, ’n kieslys vertaal het, ’n vraag beantwoord het of die toepassing aan ’n vriend aanbeveel het.
 
-Oor 11 rekeninge het ons **ongeveer 60 700 volgelinge en intekeninge** in totaal.
+Oor 11 rekeninge het ons **ongeveer 60 700 volgers en intekeninge** in totaal.
 
 | Gemeenskap | Einde van 2025 | 31 Desember 2026 |
 | --- | ---: | ---: |
@@ -100,7 +100,7 @@ Dankie aan almal wat reeds skenk, aan [Mythic Beasts][mythic_beasts_donation] vi
 
 As Organic Maps jou hierdie jaar gehelp het, oorweeg dit asseblief om [’n eenmalige of herhalende skenking te maak](@/donate/index.af.md). 🎁 Gereelde skenkings help ons om ontwikkeling te beplan, foute reg te stel en vir bedieners en bandwydte te betaal terwyl ons Organic Maps onafhanklik en gratis vir almal hou.
 
-Jy kan ook [op ander maniere help](@/contribute/index.af.md). Kyk volgende keer wanneer jy jou waterbottel volmaak of die drinkfontein op die kaart is. Die volgende dors reisiger sal jou bedank!
+Jy kan ook [op ander maniere help](@/contribute/index.af.md). Kyk volgende keer wanneer jy jou waterbottel volmaak of die drinkfontein op die kaart is. Die volgende dorstige reisiger sal jou bedank!
 
 Voorspoedige nuwe jaar 2027! 🎄
 

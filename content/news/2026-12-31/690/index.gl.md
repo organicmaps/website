@@ -4,10 +4,10 @@ description: "En 2026, Organic Maps chegou aos 15 millóns de instalacións e su
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Enquisa de Telegram a 1.010 votantes. O transporte público liderou con 432 votos, seguido da información de tráfico e accidentes (388) e unha mellor busca e rutas (360)."
+  poll_alt: "Enquisa de Telegram a 1 010 votantes. O transporte público liderou con 432 votos, seguido da información de tráfico e accidentes (388) e unha mellor busca e rutas (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "As edicións anuais de OpenStreetMap feitas con Organic Maps pasaron de 32.921 en 2021 a 266.931 o 20 de decembro de 2026."
-    "02-community-growth.webp": "Preto de 60.700 seguidores e subscricións en 11 contas. Ao redor de 3.000 usuarios de Matrix, 8.000 visualizacións de Reddit nos últimos 30 días, 16.537 estrelas de GitHub e 1.837 forks cóntanse por separado."
+    "01-openstreetmap-edits.webp": "As edicións anuais de OpenStreetMap feitas con Organic Maps pasaron de 32 921 en 2021 a 266 931 o 20 de decembro de 2026."
+    "02-community-growth.webp": "Preto de 60 700 seguidores e subscricións en 11 contas. Ao redor de 3 000 usuarios de Matrix, 8 000 visualizacións de Reddit nos últimos 30 días, 16 537 estrelas de GitHub e 1 837 forks cóntanse por separado."
 ---
 
 Non temos nin idea. Nós [non rastrexamos as túas viaxes](@/privacy/index.gl.md). 😊
@@ -22,7 +22,7 @@ Grazas a todas as persoas que lles recomendaron Organic Maps aos seus amigos!
 
 Atopaches algunha vez unha fonte de auga potable xusto cando quedaches sen auga? Alguén a puxo no mapa.
 
-Desde 2021, a comunidade fixo **948.170 edicións** en [OpenStreetMap][openstreetmap] con Organic Maps. Do 1 de xaneiro ao 20 de decembro de 2026 fixéronse **266.931 edicións**, un 26 % máis ca en todo 2025. Cando engades unha tenda ou corrixes o seu horario, axudas a todas as persoas que usan OpenStreetMap.
+Desde 2021, a comunidade fixo **948 170 edicións** en [OpenStreetMap][openstreetmap] con Organic Maps. Do 1 de xaneiro ao 20 de decembro de 2026 fixéronse **266 931 edicións**, un 26 % máis ca en todo 2025. Cando engades unha tenda ou corrixes o seu horario, axudas a todas as persoas que usan OpenStreetMap.
 
 | Ano | Contas | Conxuntos de cambios | Edicións |
 | --- | ---: | ---: | ---: |
@@ -33,27 +33,27 @@ Desde 2021, a comunidade fixo **948.170 edicións** en [OpenStreetMap][openstree
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap agrupa as edicións en conxuntos de cambios. Ata o 20 de decembro, un **67 % máis de contas** abriran conxuntos de cambios en Organic Maps que en todo 2025. Deses 214.521 conxuntos de cambios, 167.047 contiñan polo menos unha edición. Esas edicións proviñan de 32.256 contas distintas.
+OpenStreetMap agrupa as edicións en conxuntos de cambios. Ata o 20 de decembro, un **67 % máis de contas** abriran conxuntos de cambios en Organic Maps que en todo 2025. Deses 214 521 conxuntos de cambios, 167 047 contiñan polo menos unha edición. Esas edicións proviñan de 32 256 contas distintas.
 
 *A táboa inclúe conxuntos de cambios baleiros e conta cada conta unha vez ao ano. Usamos o [arquivo do 21 de decembro](https://planet.openstreetmap.org/planet/2026/) e seguimos [o método de OpenStreetMap para contar edicións por aplicación](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). As cifras de 2026 abarcan do 1 de xaneiro ao 20 de decembro.*
 
 ## Desde os números de autobús ata unha viaxe por Lisboa
 
-Na [enquisa de Telegram](https://t.me/OrganicMapsApp/568) de novembro de 2025, **432 de 1.010 votantes** elixiron o transporte público. Foi a túa principal solicitude, por diante da información de tráfico e accidentes (388) e unha mellor busca e rutas (360). Podes escoller máis dunha resposta.
+Na [enquisa de Telegram](https://t.me/OrganicMapsApp/568) de novembro de 2025, **432 de 1 010 votantes** elixiron o transporte público. Foi a túa principal solicitude, por diante da información de tráfico e accidentes (388) e unha mellor busca e rutas (360). Podías escoller máis dunha resposta.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-En setembro de 2025, podías tocar unha parada para ver [que autobuses a serviron](@/news/2025-09-01/430/index.gl.md). En maio de 2026, engadimos a opción de [ver toda a liña no mapa](@/news/2026-05-08/580/index.gl.md). Desde xuño de 2026, podes [planificar unha viaxe en autobús, tranvía, metro lixeiro ou metro](@/news/2026-06-29/610/index.gl.md).
+En setembro de 2025, podías tocar unha parada para ver [que autobuses paraban nela](@/news/2025-09-01/430/index.gl.md). En maio de 2026, engadimos a opción de [ver toda a liña no mapa](@/news/2026-05-08/580/index.gl.md). Desde xuño de 2026, podes [planificar unha viaxe en autobús, tranvía, metro lixeiro ou metro](@/news/2026-06-29/610/index.gl.md).
 
 A nosa [actualización de novembro de 2026](@/news/2026-11-11/650/index.gl.md) mostra unha viaxe por Lisboa. En Android, Organic Maps indícache onde subir ao tranvía 18E, como chegar á Liña Verde en Cais do Sodré e onde baixar para camiñar os últimos 470 metros ata Graça.
 
 Agora traballamos nos horarios en tempo real cos datos GTFS das empresas de transporte público.
 
-Vai saír da cidade? Agora podes explorar o terreo en 3D, [seguir un rastro gardado en calquera dirección](@/news/2026-12-02/670/index.gl.md) e [evitar camiños sen asfaltar a pé](@/news/2026-12-22/680/index.gl.md).
+Vas saír da cidade? Agora podes explorar o terreo en 3D, [seguir unha ruta gardada en calquera dirección](@/news/2026-12-02/670/index.gl.md) e [evitar camiños sen asfaltar a pé](@/news/2026-12-22/680/index.gl.md).
 
 ## Onde máis atoparás Organic Maps?
 
-O lanzamento do código fonte MAPS.ME fixo posible Organic Maps. Aquí tes só algúns exemplos de como outros usan agora a nosa aplicación e [o noso código][github].
+O lanzamento do código fonte de MAPS.ME fixo posible Organic Maps. Aquí tes só algúns exemplos de como outros usan agora a nosa aplicación e [o noso código][github].
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) axuda aos sendeiristas a cargar os seus itinerarios en Organic Maps antes de saír á ruta.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstala Organic Maps nos seus teléfonos Matrix.
@@ -70,9 +70,9 @@ Se a túa empresa depende de Organic Maps, considera [patrocinar o desenvolvemen
 
 ## As persoas detrás de 14 actualizacións
 
-En 2026, os colaboradores realizaron **2.232 commits** en [Organic Maps][github], fronte aos 1.506 de 2025. O número de bifurcacións creceu un 48 % ata **1.837**. Grazas a todos os que escribiron ou revisaron código, probaron unha versión beta, traduciron un menú, responderon unha pregunta ou recomendaron a aplicación a un amigo.
+En 2026, os colaboradores realizaron **2 232 commits** en [Organic Maps][github], fronte aos 1 506 de 2025. O número de bifurcacións creceu un 48 % ata **1 837**. Grazas a todos os que escribiron ou revisaron código, probaron unha versión beta, traduciron un menú, responderon unha pregunta ou recomendaron a aplicación a un amigo.
 
-En 11 contas, temos **uns 60.700 seguidores e subscricións** en total.
+En 11 contas, temos **uns 60 700 seguidores e subscricións** en total.
 
 | Comunidade | Finais de 2025 | 31 de decembro de 2026 |
 | --- | ---: | ---: |
@@ -98,7 +98,7 @@ O teu mapa funciona sen conexión. Antes de que poidas descargalo, convertemos a
 
 Grazas a todos os que xa doan, a [Mythic Beasts][mythic_beasts_donation] por aloxar descargas de mapas e a [Proton](@/news/2026-11-27/660/index.gl.md) por apoiar o noso traballo.
 
-Se Organic Maps che axudou este ano, considera [facer unha doazón puntual ou periódica](@/donate/index.gl.md). 🎁 As doazóns periódicas axúdannos a planificar o desenvolvemento, corrixir erros e pagar os servidores e o ancho de banda. Así, Organic Maps segue a ser un proxecto independente e gratuíto para todos.
+Se Organic Maps te axudou este ano, considera [facer unha doazón puntual ou periódica](@/donate/index.gl.md). 🎁 As doazóns periódicas axúdannos a planificar o desenvolvemento, corrixir erros e pagar os servidores e o ancho de banda. Así, Organic Maps segue a ser un proxecto independente e gratuíto para todos.
 
 Tamén podes [axudar doutras formas](@/contribute/index.gl.md). A próxima vez que enchas a botella de auga, comproba se a fonte está no mapa. A seguinte persoa que pase por alí con sede agradeceracho!
 

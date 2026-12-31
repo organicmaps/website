@@ -4,10 +4,10 @@ description: "2026an, Organic Maps 15 milioi aldiz instalatu zen guztira, eta hi
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Telegramen inkesta 1.010 hautesleri. Garraio publikoa izan zen 432 botorekin, eta ondoren trafikoari eta istripuei buruzko informazioa (388) eta bilaketa eta bideratze hobeak (360)."
+  poll_alt: "1 010 lagunek parte hartu zuten Telegrameko inkestan. Garraio publikoa izan zen lehena 432 botorekin. Ondoren etorri ziren trafikoari eta istripuei buruzko informazioa (388) eta bilaketa eta ibilbideen kalkulua hobetzea (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Organic Maps-ekin egindako urteko OpenStreetMap-en aldaketak 2021ean 32.921etik 266.931era igo ziren 2026ko abenduaren 20rako."
-    "02-community-growth.webp": "60.700 jarraitzaile eta harpidetza inguru 11 kontutan. 3.000 Matrix erabiltzaile inguru, 8.000 Reddit-en ikustaldi azken 30 egunetan, 16.537 GitHub izar eta 1.837 fork bereizita zenbatzen dira."
+    "01-openstreetmap-edits.webp": "Organic Maps-ekin egindako urteko OpenStreetMap-en aldaketak 2021ean 32 921etik 266 931era igo ziren 2026ko abenduaren 20rako."
+    "02-community-growth.webp": "60 700 jarraitzaile eta harpidetza inguru 11 kontutan. 3 000 Matrix erabiltzaile inguru, 8 000 Reddit-en ikustaldi azken 30 egunetan, 16 537 GitHub izar eta 1 837 fork bereizita zenbatzen dira."
 ---
 
 Ez dugu ideiarik. Guk [ez dugu zure bidaien jarraipena egiten](@/privacy/index.eu.md). 😊
@@ -22,7 +22,7 @@ Eskerrik asko Organic Maps lagunei gomendatu diezuen guztioi!
 
 Aurkitu al duzu inoiz edateko iturririk urik gabe geratu zarenean? Norbaitek mapan jarri zuen.
 
-2021az geroztik, gure komunitateak **948.170 aldaketa** egin ditu [OpenStreetMap][openstreetmap]-en Organic Maps erabiliz. 2026ko urtarrilaren 1etik abenduaren 20ra **266.931 aldaketa** egin ziren, 2025 osoan baino % 26 gehiago. Denda bat gehitzen duzunean edo haren ordutegia zuzentzen duzunean, OpenStreetMap erabiltzen duten guztiei laguntzen diezu.
+2021az geroztik, gure komunitateak **948 170 aldaketa** egin ditu [OpenStreetMap][openstreetmap]-en Organic Maps erabiliz. 2026ko urtarrilaren 1etik abenduaren 20ra **266 931 aldaketa** egin ziren, 2025 osoan baino % 26 gehiago. Denda bat gehitzen duzunean edo haren ordutegia zuzentzen duzunean, OpenStreetMap erabiltzen duten guztiei laguntzen diezu.
 
 | Urtea | Kontuak | Aldaketa-multzoak | Aldaketak |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Aurkitu al duzu inoiz edateko iturririk urik gabe geratu zarenean? Norbaitek map
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap-ek multzotan biltzen ditu aldaketak. Abenduaren 20ra arte, 2025 osoan baino **% 67 kontu gehiagok** ireki zituzten aldaketa-multzoak Organic Maps-en. 214.521 aldaketa-multzo horietatik 167.047k gutxienez aldaketa bat zuten. Aldaketak 32.256 kontutatik egin ziren.
+OpenStreetMap-ek multzotan biltzen ditu aldaketak. Abenduaren 20ra arte, 2025 osoan baino **% 67 kontu gehiagok** ireki zituzten aldaketa-multzoak Organic Maps-en. 214 521 aldaketa-multzo horietatik 167 047k gutxienez aldaketa bat zuten. Aldaketak 32 256 kontutatik egin ziren.
 
 *Taulak aldaketa-multzo hutsak ere jasotzen ditu, eta kontu bakoitza urtean behin zenbatzen du. [Abenduaren 21eko artxiboa](https://planet.openstreetmap.org/planet/2026/) erabili genuen, eta [OpenStreetMap-ek aldaketak aplikazioka zenbatzeko erabiltzen duen metodoari](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) jarraitu genion. 2026ko datuak urtarrilaren 1etik abenduaren 20ra bitartekoak dira.*
 
 ## Autobus zenbakietatik Lisboan zehar egindako bidaiara
 
-[2025eko azaroko Telegram inkestan](https://t.me/OrganicMapsApp/568), **1.010 hautesleetatik 432k** garraio publikoa aukeratu zuten. Zure eskaera nagusia izan zen, trafikoaren eta istripuen informazioaren (388) eta bilaketa eta bideratze hobearen aurretik (360). Erantzun bat baino gehiago hauta ditzakezu.
+[2025eko azaroko Telegram inkestan](https://t.me/OrganicMapsApp/568), **1 010 hautesleetatik 432k** garraio publikoa aukeratu zuten. Zure eskaera nagusia izan zen, trafikoaren eta istripuen informazioaren (388) eta bilaketa eta bideratze hobearen aurretik (360). Erantzun bat baino gehiago hauta ditzakezu.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -49,9 +49,9 @@ OpenStreetMap-ek multzotan biltzen ditu aldaketak. Abenduaren 20ra arte, 2025 os
 
 Orain, denbora errealeko ordutegiak lantzen ari gara, garraio publikoko erakundeen GTFS datuak erabiliz.
 
-Herritik kanpora zoaz? Orain lurra 3Dn ara dezakezu, [jarrai ezazu gordetako bide bat noranzko batean zein bestean](@/news/2026-12-02/670/index.eu.md) eta [saihestu asfaltatu gabeko errepideak oinez](@/news/2026-12-22/680/index.eu.md).
+Hiritik kanpora zoaz? Orain lurra 3Dn araka dezakezu, [gordetako bide bati noranzko batean zein bestean jarraitu](@/news/2026-12-02/670/index.eu.md) eta [oinez zoazenean asfaltatu gabeko errepideak saihestu](@/news/2026-12-22/680/index.eu.md).
 
-## Non aurkituko duzu bestela Organic Maps?
+## Beste non aurkituko duzu Organic Maps?
 
 MAPS.ME iturburu kodea kaleratzeak Organic Maps posible egin zuen. Hona hemen besteek gure aplikazioa eta [gure kodea][github] nola erabiltzen duten erakusten duten adibide batzuk.
 
@@ -70,9 +70,9 @@ Zure negozioa Organic Maps-en oinarritzen bada, kontuan hartu [garapena babestea
 
 ## 14 eguneratzeen atzean dauden pertsonak
 
-2026an, [Organic Maps][github] proiektuko laguntzaileek **2.232 commit** egin zituzten, eta 2025ean, berriz, 1.506. Fork kopurua % 48 hazi zen **1.837**-ra. Eskerrik asko kodea idatzi edo berrikusi, beta bertsio bat probatu, menu bat itzuli, galdera bati erantzun edo aplikazioa lagun bati gomendatu diozuen guztioi.
+2026an, [Organic Maps][github] proiektuko laguntzaileek **2 232 commit** egin zituzten, eta 2025ean, berriz, 1 506. Fork kopurua % 48 hazi zen **1 837**-ra. Eskerrik asko kodea idatzi edo berrikusi, beta bertsio bat probatu, menu bat itzuli, galdera bati erantzun edo aplikazioa lagun bati gomendatu diozuen guztioi.
 
-Gure 11 kontuetan **60.700 jarraipen eta harpidetza inguru** ditugu guztira.
+Gure 11 kontuetan **60 700 jarraitzaile eta harpidetza inguru** ditugu guztira.
 
 | Komunitatea | 2025 amaiera | 2026ko abenduaren 31 |
 | --- | ---: | ---: |
@@ -98,7 +98,7 @@ Zure mapak Interneteko konexiorik gabe funtzionatzen du. Deskargatu ahal izan de
 
 Eskerrik asko dagoeneko dohaintzak egiten dituzuen guztioi, [Mythic Beasts][mythic_beasts_donation]-i mapak deskargatzeko zerbitzariak eskaintzeagatik eta [Proton](@/news/2026-11-27/660/index.eu.md)-i gure lana babesteagatik.
 
-Aurten Organic Maps lagungarri izan bazaizu, pentsatu [behin edo aldizka dohaintza egitea](@/donate/index.eu.md). 🎁 Aldizkako dohaintzek garapena planifikatzen, akatsak konpontzen eta zerbitzariak eta banda-zabalera ordaintzen laguntzen digute. Horrela, Organic Maps independentea eta guztientzat doakoa izaten jarrai dezake.
+Aurten Organic Maps lagungarri izan bazaizu, pentsatu [behin edo aldizka dohaintza egitea](@/donate/index.eu.md). 🎁 Aldizkako dohaintzek garapena planifikatzen, akatsak konpontzen eta zerbitzariak eta banda-zabalera ordaintzen laguntzen digute. Horrela, Organic Maps-ek independentea eta guztientzat doakoa izaten jarrai dezake.
 
 [Beste modu batzuetan ere lagundu](@/contribute/index.eu.md) dezakezu. Ur botila berriro betetzen duzun hurrengoan, egiaztatu iturria mapan dagoen ala ez. Egarri duen hurrengo bidaiariak eskertuko dizu!
 

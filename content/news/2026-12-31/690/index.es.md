@@ -4,10 +4,10 @@ description: "En 2026, Organic Maps alcanzó los 15 millones de instalaciones y 
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Encuesta de Telegram a 1.010 votantes. El transporte público lideró con 432 votos, seguido de la información de tráfico y accidentes (388) y una mejor búsqueda y rutas (360)."
+  poll_alt: "Encuesta de Telegram con 1 010 participantes. La opción más votada fue el transporte público (432 votos), seguida de la información sobre tráfico y accidentes (388) y las mejoras en la búsqueda y el cálculo de rutas (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Las ediciones anuales de OpenStreetMap realizadas con Organic Maps aumentaron de 32.921 en 2021 a 266.931 el 20 de diciembre de 2026."
-    "02-community-growth.webp": "Alrededor de 60.700 seguidores y suscripciones en 11 cuentas. Alrededor de 3.000 usuarios de Matrix, 8.000 vistas de Reddit en los últimos 30 días, 16.537 estrellas de GitHub y 1.837 bifurcaciones se cuentan por separado."
+    "01-openstreetmap-edits.webp": "Las ediciones anuales en OpenStreetMap realizadas con Organic Maps pasaron de 32 921 en 2021 a 266 931 en 2026 (hasta el 20 de diciembre)."
+    "02-community-growth.webp": "Alrededor de 60 700 seguidores y suscripciones en 11 cuentas. Alrededor de 3 000 usuarios de Matrix, 8 000 vistas de Reddit en los últimos 30 días, 16 537 estrellas de GitHub y 1 837 bifurcaciones se cuentan por separado."
 ---
 
 Ni idea. [No rastreamos tus viajes](@/privacy/index.es.md). 😊
@@ -22,7 +22,7 @@ Para [finales de 2025](@/news/2025-12-31/500/index.es.md), Organic Maps había a
 
 ¿Alguna vez has encontrado una fuente para beber justo cuando se te acababa el agua? Alguien la puso en el mapa.
 
-Desde 2021, la comunidad ha hecho **948 170 ediciones** en [OpenStreetMap][openstreetmap] con Organic Maps. Del 1 de enero al 20 de diciembre de 2026 se hicieron **266 931 ediciones**, un 26 % más que en todo 2025. Cuando añades una tienda o corriges su horario, ayudas a todas las personas que usan OpenStreetMap.
+Desde 2021, la comunidad ha hecho **948 170 ediciones** en [OpenStreetMap][openstreetmap] con Organic Maps. Del 1 de enero al 20 de diciembre de 2026 se hicieron **266 931 ediciones**, un 26 % más que en todo 2025. Cuando añades una tienda o corriges su horario, ayudas a todas las personas que usan OpenStreetMap.
 
 | Año | Cuentas | Conjuntos de cambios | Ediciones |
 | --- | ---: | ---: | ---: |
@@ -33,13 +33,13 @@ Desde 2021, la comunidad ha hecho **948 170 ediciones** en [OpenStreetMap][opens
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap agrupa las ediciones en conjuntos de cambios. Hasta el 20 de diciembre, el número de cuentas que habían abierto conjuntos de cambios en Organic Maps era **un 67 % superior** al de todo 2025. De esos 214 521 conjuntos, 167 047 contenían al menos una edición. Las ediciones se hicieron desde 32 256 cuentas distintas.
+OpenStreetMap agrupa las ediciones en conjuntos de cambios. Hasta el 20 de diciembre, el número de cuentas que habían abierto conjuntos de cambios en Organic Maps era **un 67 % superior** al de todo 2025. De esos 214 521 conjuntos, 167 047 contenían al menos una edición. Las ediciones se hicieron desde 32 256 cuentas distintas.
 
 *La tabla incluye los conjuntos de cambios vacíos. Cada cuenta se contabiliza una sola vez al año. Usamos el [archivo del 21 de diciembre](https://planet.openstreetmap.org/planet/2026/) y seguimos [el método de OpenStreetMap para contar las ediciones por aplicación](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Las cifras de 2026 abarcan del 1 de enero al 20 de diciembre.*
 
 ## De los números de autobús a un viaje por Lisboa
 
-En nuestra [encuesta de Telegram de noviembre de 2025](https://t.me/OrganicMapsApp/568), **432 de las 1.010 personas que votaron** eligieron el transporte público. Fue la función más solicitada, seguida de la información sobre tráfico y accidentes (388) y las mejoras en la búsqueda y el cálculo de rutas (360). Podías elegir varias opciones.
+En nuestra [encuesta de Telegram de noviembre de 2025](https://t.me/OrganicMapsApp/568), **432 de las 1 010 personas que votaron** eligieron el transporte público. Fue la función más solicitada, seguida de la información sobre tráfico y accidentes (388) y las mejoras en la búsqueda y el cálculo de rutas (360). Podías elegir varias opciones.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -58,7 +58,7 @@ La publicación del código fuente de MAPS.ME hizo posible Organic Maps. Estos s
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ayuda a los excursionistas a cargar sus itinerarios en Organic Maps antes de emprender el sendero.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstala Organic Maps en sus teléfonos Matrix.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utiliza nuestra [API][api] para abrir geocachés y sus puntos de referencia en Organic Maps.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptó nuestro motor de mapas para su aplicación de Android y Flutter SDK.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptó nuestro motor de mapas para su aplicación de Android y su SDK de Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utiliza nuestro motor para brindar a los conductores indicaciones paso a paso sin conexión a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ayuda a los desarrolladores a crear enlaces que abren lugares, búsquedas y rutas en Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptó los colores y el ancho de las carreteras de nuestros estilos de mapas claros y oscuros.
@@ -70,9 +70,9 @@ Si tu negocio depende de Organic Maps, considera [patrocinar el desarrollo](@/do
 
 ## Las personas detrás de 14 actualizaciones
 
-En 2026, la comunidad hizo **2232 commits** en [Organic Maps][github], frente a 1506 en 2025. El número de bifurcaciones creció un 48 % hasta **1837**. Gracias a todos los que escribieron o revisaron código, probaron una versión beta, tradujeron un menú, respondieron una pregunta o recomendaron la aplicación a un amigo.
+En 2026, la comunidad hizo **2 232 commits** en [Organic Maps][github], frente a 1 506 en 2025. El número de bifurcaciones creció un 48 % hasta **1 837**. Gracias a todos los que escribieron o revisaron código, probaron una versión beta, tradujeron un menú, respondieron una pregunta o recomendaron la aplicación a un amigo.
 
-En 11 cuentas, tenemos **alrededor de 60 700 seguidores y suscripciones** en total.
+En 11 cuentas, tenemos **alrededor de 60 700 seguidores y suscripciones** en total.
 
 | Comunidad | Finales de 2025 | 31 de diciembre de 2026 |
 | --- | ---: | ---: |

@@ -1,67 +1,63 @@
 ---
-title: Conversão de texto para fala no Android
-slug: conversão-de-texto-para-fala-no-android
-description: Guia sobre como fazer o TTS funcionar no Android
+title: "Como configuro a conversão de texto em voz offline no Android?"
+description: "Escolha um mecanismo de conversão de texto em voz no Android, baixe uma voz e teste-a offline no Organic Maps."
+updated: "2026-12-31"
+slug: "conversão-de-texto-para-fala-no-android"
+aliases:
+  - "/pt-BR/faq/voice/text-to-speech-android-tts/"
+  - "/pt-BR/faq/texto-para-fala-android-tts/"
 taxonomies:
   faq: ["orientação-por-voz"]
 extra:
-  order: 10
-aliases:
-  - /pt-BR/faq/voice/text-to-speech-android-tts/
-  - /pt-BR/faq/texto-para-fala-android-tts/
+  order: 20
 ---
 
-## Resumo
+<span id="summary"></span><span id="resumo"></span><span id="instructions"></span><span id="instrucoes"></span>Abra as configurações do Android e pesquise **Conversão de texto em voz**. Escolha um mecanismo de voz instalado, baixe uma voz para o seu idioma e ouça uma amostra. No Organic Maps, selecione o mesmo idioma para as instruções de voz e teste a voz. Se a nova voz não funcionar depois de trocar o mecanismo do sistema, reinicie o Organic Maps.
 
-Organic Maps usa o mecanismo de conversão de texto em fala (TTS) do sistema para instruções de voz. Os mecanismos padrão variam de acordo com o dispositivo. As opções podem incluir Google Text-to Speech, mecanismo do fabricante do dispositivo ou de terceiros.
+<details id="screenshots">
+<summary><span id="capturas-de-tela"></span>Exemplos de telas de configurações do Android</summary>
 
-A recomendação oficial do Organic Maps é [RHVoice](https://rhvoice.org/), que é um mecanismo de fala gratuito e de código aberto que pode ser baixado do [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) e [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Estas capturas de tela mostram **Acessibilidade → Saída de conversão de texto em voz** em um dispositivo Android. Os nomes e a localização dos menus variam conforme a versão do Android e o fabricante. Em geral, a maneira mais fácil de encontrar a configuração é pesquisar **Conversão de texto em voz**.
 
-## Instruções
+| Configurações do Android | Configurações de acessibilidade |
+| --- | --- |
+| ![Configurações do Android com Acessibilidade em destaque](tts_config_1.png) | ![Configurações de acessibilidade com a saída de conversão de texto em voz em destaque](tts_config_2.png) |
 
-- Abra o aplicativo Configurações no seu dispositivo Android
-- Selecione Configurações adicionais e selecione Acessibilidade
-- Escolha seu mecanismo, velocidade de fala e tom preferidos
-- **Reinicie o aplicativo Organic Maps**
-- Abra Configurações => Instruções de voz no Organic Maps e configure-o
-- Reinicie o aplicativo Organic Maps novamente (ou reinicie o dispositivo) se a voz não estiver funcionando
+</details>
 
-Se você não conseguir encontrar a configuração relevante, abra o aplicativo de configurações e pesquise Text-to-speech.
+## Quais mecanismos de voz são compatíveis com meu idioma? {#engines}
 
-P.S: Observe que essas etapas variam de acordo com a marca do telefone que você está usando.
+Os mecanismos de voz e os pacotes de idiomas offline disponíveis variam de acordo com o dispositivo. Você pode testar o Google Speech Services, o mecanismo do fabricante do dispositivo ou uma opção de código aberto, como o [RHVoice](https://rhvoice.org/). O RHVoice está disponível no [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) e no [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Abra o RHVoice e baixe uma voz](https://rhvoice.org/installation/) antes de selecioná-lo como mecanismo do sistema.
 
-Essas opções podem não aparecer se você ainda não tiver um TTS instalado no seu dispositivo. Consulte a tabela abaixo para instalar qualquer um deles que suporte seu idioma nativo.
+Use a tabela abaixo para encontrar mecanismos compatíveis com seu idioma. Antes de instalar um deles, confira a lista atual de vozes e veja se funcionam offline. A compatibilidade varia conforme o dispositivo e a versão. Algumas entradas descrevem recursos planejados para uma versão futura.
 
-## Capturas de tela
-
-|             |             |
-| ----------- | ----------- |
-![Configurações](tts_config_1.png "Configurações") | ![Acessibilidade](tts_config_2.png "Acessibilidade")
-
-## Motores {#engines}
-
-Abaixo está uma lista abrangente mostrando vários mecanismos e os idiomas que eles suportam (links para download podem ser encontrados após a tabela):
+<details>
+<summary>Comparar mecanismos de voz por idioma</summary>
 
 {{ <tts_table lang /> }}
 
-## Soluções alternativas
+</details>
 
-Se você estiver tendo problemas para inicializar o mecanismo RHVoice TTS no LineageOS ou em outras ROMs personalizadas, tente esta solução alternativa. O RHVoice pode não inicializar corretamente e o aplicativo pode travar, especialmente se você nunca usou nenhum mecanismo TTS em seu telefone antes (por exemplo, nova instalação, redefinição de fábrica, etc.). Se você estiver usando uma ROM personalizada como LineageOS <ins>sem Google Play Services e Speech Services do Google</ins> e quiser usar o RHVoice como seu mecanismo TTS preferido, siga as instruções abaixo como solução alternativa:
+## Como testo a voz offline? {#testing}
 
-1. Instale o [mecanismo eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak) disponível no F-Droid
-2. Defina-o como o mecanismo de sistema preferido
-    - Vá para **Configurações** principais do LineageOS.
-    - Role para baixo até **Acessibilidade**.
-    - Selecione **saída de conversão de texto em fala** e **mecanismo preferido** (lado esquerdo) e certifique-se de que **eSpeak** esteja selecionado.
-3. Volte e pressione **play** para ver se está funcionando
-4. Instale o [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) disponível no F-droid.
-    - Abra-o, selecione o idioma que deseja usar, toque no ícone da nuvem (extrema esquerda) para baixar as vozes.
-    - Pressione o botão play para verificar se está funcionando
-5. Defina **RHVoice** como mecanismo preferido (consulte a etapa 2)
-6. Agora você poderá usar o RHVoice sem problemas
+<span id="teste"></span>Antes da viagem, desconecte-se da internet. No Organic Maps, abra **Configurações → Instruções de voz** e ative as instruções de voz. Escolha um idioma baixado, confira o controle de volume e toque em **Testar Instruções de Voz (TTS, Text-To-Speech)**. Se o teste não aparecer ou não houver som, tente ouvir uma amostra nas configurações do Android. Confira a voz baixada, o volume da mídia e a conexão Bluetooth. Se ainda não ouvir as instruções ou se elas pararem com a tela apagada, [veja como resolver problemas com as instruções de voz](@/faq/voice/cant-hear-instructions/index.pt-BR.md).
 
-## Teste
+<details>
+<summary>Exemplo da tela de teste de voz do Organic Maps</summary>
 
-Para testar as instruções de voz, você pode tocar em “Testar instruções de voz (TTS, Text-To-Speech)” no menu OM “Configurações → Instruções de voz” ou pode realmente iniciar uma navegação para receber qualquer saída de voz. O Organic Maps não fornecerá instruções de voz enquanto você estiver parado.
+A captura de tela mostra o botão de teste das instruções de voz. A aparência pode variar conforme a versão do app.
 
-![Teste TTS](tts_test.png "Teste TTS")
+![Configurações do Organic Maps com a opção de testar instruções de voz em destaque](tts_test.png)
+
+</details>
+
+## O que faço se o app Configurações fechar ao abrir a conversão de texto em voz no LineageOS? {#workarounds}
+
+<span id="solucoes-alternativas"></span>Um usuário do LineageOS 18.1 que tinha apenas um mecanismo de conversão de texto em voz instalado [relatou que o app Configurações fechava ao abrir a saída de conversão de texto em voz](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Se isso acontecer com o RHVoice, tente as etapas a seguir.
+
+1. Instale um segundo mecanismo, como o [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), junto com o RHVoice.
+2. Abra novamente **Saída de conversão de texto em voz**, escolha o eSpeak como mecanismo preferencial e ouça uma amostra.
+3. Abra o RHVoice, baixe e teste uma voz para seu idioma e selecione o RHVoice como mecanismo preferencial do sistema.
+4. Teste a voz novamente nas configurações do Android e no Organic Maps.
+
+Essa solução ajudou alguns usuários, mas não resolve todos os problemas de conversão de texto em voz. Se o app Configurações continuar fechando, informe o modelo do dispositivo e a versão do sistema ao relatar o problema ao LineageOS. Se a amostra tocar nas configurações do Android, mas o Organic Maps continuar sem som, [confira as configurações de orientação por voz](@/faq/voice/cant-hear-instructions/index.pt-BR.md).

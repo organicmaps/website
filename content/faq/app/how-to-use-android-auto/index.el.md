@@ -1,16 +1,20 @@
 ---
-title: Πώς να χρησιμοποιήσεις το Android Auto;
-slug: πώς-να-χρησιμοποιήσετε-το-android-auto
-description: Ελάχιστες απαιτήσεις για την εκτέλεση του Organic Maps με το Android Auto
-updated: '2026-11-27'
+title: "Πώς χρησιμοποιώ το Organic Maps με το Android Auto;"
+description: "Χρησιμοποίησε το Organic Maps με το Android Auto, έλεγξε τις απαιτήσεις για το τηλέφωνο και το αυτοκίνητο και κατέβασε τους χάρτες πριν ταξιδέψεις."
+updated: "2026-12-31"
+slug: "πώς-να-χρησιμοποιήσετε-το-android-auto"
+aliases:
+  - "/el/faq/app/how-to-use-android-auto/"
 taxonomies:
   faq: ["android-auto"]
 extra:
-  order: 20
-aliases:
-  - /el/faq/app/how-to-use-android-auto/
+  order: 30
 ---
 
-Για ενσύρματη σύνδεση με το Android Auto, χρειάζεσαι Android 11 ή νεότερη έκδοση. Εγκατάστησε το Organic Maps από το Google Play, γιατί το Android Auto εμφανίζει μόνο εφαρμογές πλοήγησης που έχουν εγκατασταθεί από αξιόπιστη πηγή.
+Εγκατάστησε το Organic Maps στο τηλέφωνό σου από το Google Play και κατέβασε τους χάρτες που θα χρειαστείς για το ταξίδι. Το Android Auto εμφανίζει μόνο εφαρμογές πλοήγησης που έχουν εγκατασταθεί από αξιόπιστη πηγή. Σύνδεσε το τηλέφωνό σου σε συμβατό αυτοκίνητο ή σύστημα πολυμέσων και άνοιξε το Organic Maps στην οθόνη του αυτοκινήτου.
 
-Έλεγξε τον [ιστότοπο Android Auto](https://support.google.com/androidauto/answer/6348019) για περισσότερες λεπτομέρειες.
+Το Organic Maps απαιτεί Android 5.0 ή νεότερο. Για ενσύρματη σύνδεση με το Android Auto χρειάζεσαι Android 11 ή νεότερο. Για ασύρματη σύνδεση υπάρχουν πρόσθετες απαιτήσεις. Δες [τις απαιτήσεις της Google για το Android Auto](https://support.google.com/androidauto/answer/6348019) για το τηλέφωνο και το αυτοκίνητό σου. Το Android Auto και το Android Automotive OS είναι διαφορετικά συστήματα. Το ότι μπορείς να συνδέσεις το τηλέφωνό σου δεν σημαίνει ότι μπορείς να εγκαταστήσεις την εφαρμογή απευθείας στο σύστημα του αυτοκινήτου.
+
+Για να [ακολουθήσεις ένα ίχνος](@/faq/navigation/navigate-gpx-track/index.el.md) με το Android Auto, ξεκίνησε την πλοήγηση σε λειτουργία οδήγησης στο τηλέφωνό σου όσο το αυτοκίνητο είναι σταθμευμένο. Οι οδηγίες για πεζούς και ποδηλάτες παραμένουν στο τηλέφωνό σου.
+
+Μάθε [πώς να προετοιμαστείς για ταξίδι με χάρτες εκτός σύνδεσης](@/faq/app/offline-maps/index.el.md). Αν δεν ακούς τις φωνητικές οδηγίες, [έλεγξε τις ρυθμίσεις ήχου και φωνής](@/faq/voice/cant-hear-instructions/index.el.md).

@@ -1,20 +1,20 @@
 ---
-title: Sökning kan inte hitta en plats på kartan
-slug: sökning-kan-inte-hitta-en-plats-på-kartan
-description: Guide för att förbättra sökresultat och lösa problem med att hitta objekt
-  på kartan
-updated: '2024-06-20'
+title: "Varför kan jag inte hitta en plats eller adress i sökningen?"
+description: "Hitta saknade platser och adresser i Organic Maps genom att kontrollera nedladdade kartor, sökplats, stavning och OpenStreetMap-data."
+updated: "2026-12-31"
+slug: "sökning-kan-inte-hitta-en-plats-på-kartan"
+aliases:
+  - "/sv/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["sökning"]
 extra:
   order: 20
-aliases:
-  - /sv/faq/map/search-cannot-find-a-place/
 ---
 
-Kom ihåg att för att söka efter en plats i ett specifikt område måste du ladda ner en relevant karta och zooma in kartan till det området, eller så bör din plats vara nära det området innan du påbörjar sökningen. Till exempel, om du vill hitta en plats i Vietnam och din plats är någon annanstans, bör du ladda ner och öppna kartan över Vietnam först, eller uttryckligen nämna landet (Vietnam) eller önskat namn på staden/staden/byn i sökfältet.
+Ladda ner eller uppdatera kartan för regionen, flytta sedan kartan till det området och ange platsnamnet tillsammans med orten eller landet. Försök med en kortare sökning, en annan stavning eller en kategori. Adressen eller företaget kan saknas från OpenStreetMap eller kan ha lagts till sedan din karta skapades.
 
-Dessutom kanske platsen inte har lagts till på kartan ännu på [OpenStreetMap.org](https://www.openstreetmap.org/). Om du vill hjälpa till och förbättra kartan, kolla [den här guiden](https://wiki.openstreetmap.org/wiki/Contribute_map_data) och lägg till saknad kartinformation själv.
+Om en plats visas på kartan men inte dyker upp i sökningen, rapportera dess koordinater och exakt vad du skrev. Om platsen saknas i källdatan kan du lära dig [hur du korrigerar kartan](@/faq/editing/organic-maps-map-editing/index.sv.md).
 
-Om platsen visas på kartan i Organic Maps, men vår sökning inte kan hitta den, [rapportera oss](mailto:support@organicmaps.app) koordinater för platsen och ett exempel på din sökförfrågan.
+Uppdateringen från december 2026 gjorde sökningen snabbare över hela världen. Kartor över USA och Kanada innehåller också fler adresser från OpenAddresses. Uppdatera appen och kartorna för de regioner du vill söka i.
+
+Se [söktips och exempel](@/faq/search/places-and-coordinates/index.sv.md) för kategorier, koordinater och postnummer, eller [rapportera ett sökproblem](@/faq/app/report-a-bug/index.sv.md).

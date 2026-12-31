@@ -1,26 +1,20 @@
 ---
-title: Haritada bazı yerler eksik veya yanlış adlara sahip
-slug: haritada-bazı-yerler-eksik-veya-yanlış-adlara-sahip
-description: "Haritalardaki hataları düzeltmek, nesnelerde değişiklikler ve güncellemeler yapmak için Organic Maps'te doğrudan veya OpenStreetMap.org üzerinden yararlanabileceğiniz ipuçları"
-updated: "2024-06-12"
-
+title: "Haritadaki eksik bir yeri veya hatayı nasıl bildirebilirim?"
+description: "Eksik yerleri veya hatalı harita ayrıntılarını bir OpenStreetMap notuyla bildir ya da düzeltmeyi kendin yapmak için bir düzenleyici seç."
+updated: "2026-12-31"
+slug: "haritada-bazı-yerler-eksik-veya-yanlış-adlara-sahip"
+aliases:
+  - "/tr/faq/editing/map-errors/"
 taxonomies:
   faq: ["harita-düzenleme"]
-
 extra:
-  order: 30
-aliases:
-  - /tr/faq/editing/map-errors/
+  order: 10
 ---
 
-Harita veri kaynağımız [OpenStreetMap'tir](https://welcome.openstreetmap.org/) (OSM). OpenStreetMap, herkesin harita oluşturabildiği ve düzenleyebildiği Vikipedi'ye benzer bir haritalama projesidir.
+Tam konuma bir OpenStreetMap notu ekle. Hatayı ve bunu nereden bildiğini açıkla. [OpenStreetMap.org](https://www.openstreetmap.org/) sitesini kullan veya Organic Maps’te yeri seç ve varsa bildirme seçeneğini kullan. İşletmenin doğru adı veya iki patikanın nerede kesişmesi gerektiği gibi başka bir haritacının doğrulayabileceği ayrıntıları ekle. [Nasıl not ekleyeceğini](@/faq/editing/advanced-map-editing/index.tr.md#osm-note) öğren.
 
-Haritada yanlış bir bilgi görürsen ya da eksik bir nesne fark edersen, OSM editörleri için [bir not bırakabilir](https://www.openstreetmap.org/note/new) veya [kaydolup](https://www.openstreetmap.org/user/new) haritayı düzenleyebilirsin.
+Notlar herkese açıktır ve bir gönüllünün sorunu çözmesi zaman alabilir. Organic Maps’ten not göndermek için OpenStreetMap’te oturum aç ve internete bağlan. OpenStreetMap web sitesinde hesabın olmadan da not bırakabilirsin. Yanıtları takip etmek istiyorsan oturum aç. Özel iletişim bilgilerini ekleme. Bir yeri kendin için kaydetmek istiyorsan yer imi kullan.
 
-Ne kadar çok insan katkıda bulunursa, o kadar ayrıntılı haritalar elde ederiz. Açık topluluk tarafından oluşturulan tüm dünyanın en ayrıntılı haritasının sadece bir zaman meselesi olduğuna inanıyoruz.
+Ne değiştireceğini biliyorsan [Organic Maps’te bir yeri düzenleyebilir veya ekleyebilirsin](@/faq/editing/organic-maps-map-editing/index.tr.md). Bir yolu, patikayı veya bina sınırını düzenlemek ya da mevcut bir yerin konumunu değiştirmek için bir [OpenStreetMap düzenleyicisi](@/faq/editing/advanced-map-editing/index.tr.md) kullan.
 
-**Notlar:**
-
-* Ayrıca doğrudan Organic Maps ile yeni yerler ekleyebilir, mevcut POI (İÇN) ve yapı bilgilerini (adresler, çalışma saatleri, isimler) düzenleyebilirsin. Bir seferlik OSM hesabınla giriş yaptığında düzenlemelerin otomatik olarak OSM'ye yüklenecektir. Düzenlemelerin diğer tüm kullanıcılar tarafından görülebileceği için lütfen düzenleme yaparken dikkatli ol.
-
-* OpenStreetMap veritabanı her dakika güncellenir. Ayda 1-4 kez uygulamadaki haritayı güncellemeyi hedefliyoruz. Eğer OSM'de herhangi bir değişiklik yaptıysan, düzenlemelerin gelecekteki harita güncellemelerinde görünecektir.
+Hata bildirmeden önce indirdiğin haritayı güncelle. Organic Maps, OpenStreetMap’in belirli bir tarihteki kopyasını kullanır. Başka biri hatayı çevrimiçi olarak düzeltmiş olabilir ve değişikliği görmek için [daha yeni bir haritaya](@/faq/map/update-offline-maps/index.tr.md#map-data-date) ihtiyacın olabilir.

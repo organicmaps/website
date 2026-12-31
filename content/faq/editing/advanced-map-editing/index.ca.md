@@ -1,69 +1,43 @@
 ---
-title: Com puc fer una edició de mapes més avançada?
-slug: com-puc-fer-una-edició-de-mapes-més-avançada
-description: Tutorial per editar OpenStreetMap amb eines més avançades com iD, Go
-  Map i Vespucci
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Com afegeixo carreteres, edificis o camins? Puc moure un lloc?"
+description: "Edita carreteres, camins i edificis a OpenStreetMap. Obtén informació sobre com altres col·laboradors revisen les edicions i què fer si hi ha canvis en conflicte."
+updated: "2026-12-31"
+slug: "com-puc-fer-una-edició-de-mapes-més-avançada"
 aliases:
-  - /ca/faq/editing/advanced-map-editing/
+  - "/ca/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Organic Maps inclou un editor senzill i fàcil d'utilitzar que pots utilitzar per editar el mapa. Tanmateix, l'editor és limitat i només permet afegir funcions puntuals senzilles, això vol dir que no hi ha contorns d'edificis, carreteres, llacs, pobles, etc. Si vols canviar alguna cosa que no es pot editar amb l'editor integrat, aquesta és la pàgina de preguntes freqüents adequada per llegir.
+<span id="openstreetmap-editors"></span><span id="editors-d-openstreetmap"></span><span id="id-editor"></span>Utilitza un editor d’OpenStreetMap per moure un lloc existent o per afegir o canviar carreteres, camins i contorns d'edificis. Organic Maps no admet aquestes modificacions. En un ordinador, obre [iD Editor](https://www.openstreetmap.org/edit) al teu navegador.
 
-Com que totes les dades del mapa que s'utilitzen a Organic Maps provenen de [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), pots actualitzar el mapa directament allà. Aleshores, les teves modificacions s'inclouran a Organic Maps amb la propera actualització del mapa.
+1. Crea un compte o inicia la sessió a [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Ves a la ubicació que vols canviar i fes clic a **Edita**.
+3. Si és la primera vegada que edites el mapa, segueix la guia d’iD Editor.
+4. Fes els teus canvis i desa’ls amb una descripció clara.
 
-## Editors d'OpenStreetMap
+En un telèfon, pots utilitzar [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) a iOS o [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) a Android. LearnOSM té tutorials per a [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) i [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). Per a edicions més senzilles, prova [Every Door](https://every-door.app/) o [StreetComplete](https://streetcomplete.app/).
 
-Per editar OSM, hi ha diverses opcions. Si tens un ordinador portàtil o d'escriptori a mà, és millor utilitzar l'[iD Editor](https://www.openstreetmap.org/edit) que s'executa al teu navegador. L'iD Editor és fàcil per als principiants, i una pantalla, un ratolí i un teclat més grans faciliten l'edició de mapes.
+## Com funcionen les etiquetes d’OpenStreetMap? {#tags-how-the-osm-data-model-works}
 
-Per a l'edició avançada de mapes des d'un dispositiu mòbil, utilitza [Go Map](https://apps.apple.com/us/app/go-map/id592990211) per a iOS o [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) per a Android. Go Map és fàcil per als principiants, mentre que Vespucci s'adreça als usuaris més avançats. LearnOSM ofereix tutorials per a [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) i [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="etiquetes-com-funciona-el-model-de-dades-osm"></span>OpenStreetMap utilitza etiquetes per descriure el tipus d’un element, les regles d'accés, la superfície, l'horari d'obertura i altres detalls. Cada etiqueta combina una clau amb un valor. Per exemple, un restaurant pot tenir l'etiqueta `amenity=restaurant`, amb `cuisine=*` i `opening_hours=*` que proporcionen més detalls. L'editor ofereix formularis per a etiquetes comunes. A iD Editor, expandeix **Etiquetes** a la barra lateral de l’element per inspeccionar-les.
 
-Per a edicions més senzilles i més divertides, també pots provar [aplicació Every Door](https://every-door.app/) per a iOS i Android i [aplicació StreetComplete](https://streetcomplete.app/) per a Android.
+<span id="community-and-wiki"></span><span id="comunitat-i-viqui"></span>Si no estàs segur de com mapejar alguna cosa, consulta el [wiki d’OpenStreetMap](https://wiki.openstreetmap.org/) o pregunta al [fòrum de la comunitat d’OpenStreetMap](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Qui revisa les meves modificacions? Què passa si algú altre canvia el mateix lloc? {#osm-review}
 
-Per editar OpenStreetMap amb iD, segueix aquests passos:
+<span id="what-happens-with-my-edits"></span><span id="que-passa-amb-les-meves-edicions"></span>Les aportacions a OpenStreetMap són públiques. Altres col·laboradors poden revisar-les i corregir-les, però les edicions no sempre passen per una revisió abans de la publicació. Quan puges els canvis, Organic Maps prova de combinar les edicions admeses amb la versió actual de l'objecte a OpenStreetMap. Si algú més ha canviat o suprimit l'objecte, la càrrega pot fallar. Comprova l'estat de la teva edició si no ha aparegut.
 
-1. Crea un compte nou o inicia sessió a [OpenStreetMap.org](https://www.openstreetmap.org)
-2. Navega a la ubicació que vols editar a OpenStreetMap.org i fes clic a *Edita* a la part superior
-3. *Inicia el tutorial* i segueix el tutorial breu que explica l'iD Editor
-4. Edita el mapa
-5. Carrega els teus canvis
+Consulta els teus missatges d’OpenStreetMap per a preguntes d'altres col·laboradors. El teu nom d'usuari i les teves contribucions són públics. Després d'una càrrega correcta, els altres usuaris veuran els teus canvis a Organic Maps un cop baixin una actualització del mapa que els inclogui. Descobreix [com funcionen les actualitzacions de mapes i on trobar la data de les teves dades de mapes](@/faq/map/update-offline-maps/index.ca.md#map-data-date).
 
-Això és tot, ara formes part de la comunitat OSM.
+## Com puc afegir una nota d’OpenStreetMap? {#osm-note}
 
-## Què passa amb les meves edicions?
+Si no pots editar el mapa, pots deixar una nota perquè un altre col·laborador investigui el problema.
 
-Un cop prems *Puja*, els teus canvis s'afegeixen instantàniament a la base de dades pública OSM. Així que tingues cura a l'hora d'editar. A Organic Maps, els teus canvis seran visibles després de la propera actualització mensual del mapa.
+1. Obre [OpenStreetMap.org](https://www.openstreetmap.org/) i fes zoom a la ubicació exacta. Inicia la sessió si vols seguir les respostes.
+2. Tria **Afegeix una nota al mapa** i col·loca el marcador amb precisió.
+3. Descriu què passa, què hi hauria d'haver i com ho saps. Per a una empresa, inclou el seu nom i els serveis que ofereix. Tria **Afegeix una nota**.
 
-El teu correu electrònic no es publica, però altres persones podran veure el teu nom d'usuari OSM. Com que OSM ofereix la possibilitat de discutir els canvis, és possible que rebis preguntes sobre les teves edicions d'altres col·laboradors d'OSM. Se't notificarà sobre això mitjançant l'adreça de correu electrònic que vas utilitzar per registrar el teu compte OSM. Com que OSM és un projecte comunitari que es basa en la col·laboració, sempre hauries de respondre aquestes preguntes.
-
-## Comunitat i Viqui
-
-OpenStreetMap és una comunitat. Si necessites ajuda o tens cap pregunta, pots fer-ho al [Fòrum OSM](https://community.openstreetmap.org/c/help-and-support) o fer una ullada a la documentació [OSM Wiki](https://wiki.openstreetmap.org/).
-
-## Etiquetes - Com funciona el model de dades OSM
-
-La base de dades OpenStreetMap conté objectes com ara nodes, vies, àrees i relacions que abstreuen de les característiques del món real. Aquests Objectes tenen Atributs, els anomenats Etiquetes per descriure'ls amb més detall. Una etiqueta és una combinació clau-valor.
-
-Com que això sembla més complicat del que és, posarem un exemple:
-Un restaurant és, p. assignat com a nota o àrea amb l'etiqueta `amenity=restaurant`. A continuació, es poden utilitzar etiquetes addicionals com `cuisine=*` o `opening_hours=*` per a més detalls.
-
-> Tingues en compte que l'iD editor amaga l'estructura interna de dades als usuaris perquè sigui més fàcil de començar. Però per llegir la documentació de Wiki és útil fer una breu visió general de l'estructura de dades.
-A l'iD Editor, pots veure les etiquetes que l'iD t'amaga expandint la secció *Etiquetes* al tauler lateral *Funció d'edició*.
-
-## Notes OSM {#osm-note}
-
-Si no tens temps o el problema és massa complicat per editar les dades OSM tu mateix, les notes OSM ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) són el camí a seguir. Pots col·locar aquesta nota a la ubicació de l'error del mapa i descriure el problema amb detall. Altres voluntaris de l'OSM poden ajudar i resoldre el problema. Rebràs notificacions per correu electrònic a través del teu compte OSM per si tenen més preguntes o la nota OSM està resolta.
-
-1. Crea un compte nou o inicia sessió a [OpenStreetMap.org](https://www.openstreetmap.org)
-   > També pots obrir Notes anònimes, però això no és recomanable, ja que no rebràs notificacions quan el problema es resolgui o hi hagi més preguntes.
-2. Amplia la ubicació del mapa a [OpenStreetMap.org](https://www.openstreetmap.org) i prem *Afegeix una nota al mapa* (segona icona a la part inferior del menú dret). A continuació, arrossega el marcador blau del mapa fins a la ubicació exacta.
-   > Intenta ser tan precís com puguis.
-3. Proporciona una descripció detallada del problema del mapa i prem *Afegeix una nota*
-   > Per a botigues, p. indica el nom i esmenta què s'hi ven o quins serveis s'ofereixen.
+Les notes són públiques, així que deixa de banda les dades de contacte privades. Un voluntari pot necessitar temps per investigar. Afegir una nota no canvia el mapa immediatament ni desa un marcador privat. També pots [informar d'un error de mapa a Organic Maps](@/faq/editing/map-errors/index.ca.md).

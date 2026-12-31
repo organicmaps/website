@@ -1,25 +1,22 @@
 ---
-title: Jag kan inte höra röstinstruktioner
-slug: jag-kan-inte-höra-röstinstruktioner
-description: Felsökningsguide för röstinstruktioner i navigering
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 20
+title: "Varför kan jag inte höra navigeringsinstruktioner?"
+description: "Kontrollera volymen, Bluetooth-anslutningen, offlineröster och bakgrundsbehörigheter om du inte kan höra röstanvisningar i Organic Maps."
+updated: "2026-12-31"
+slug: "jag-kan-inte-höra-röstinstruktioner"
 aliases:
-  - /sv/faq/voice/cant-hear-instructions/
+  - "/sv/faq/voice/cant-hear-instructions/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 10
 ---
 
-Röstvägledning finns för bil-, gång- och cykelrutter. Den kan fortsätta när skärmen är släckt om telefonen tillåter platsåtkomst och ljuduppspelning i bakgrunden.
+Röstanvisningar är tillgängliga när du kör bil, cyklar eller går. De kan fortsätta med skärmen avstängd om din enhet tillåter appen att använda din plats och spela upp ljud i bakgrunden. I kollektivtrafikläget får du inga röstanvisningar sväng för sväng.
 
-Om du inte kan höra röstinstruktioner:
+Starta navigering och aktivera röstinstruktioner i Organic Maps. Kontrollera media- eller navigeringsvolymen och var ljudet spelas. Det kan vara ett Bluetooth-headset eller din bils högtalare. För att kontrollera rösten utan att köra, använd test- eller förhandsgranskningsalternativet i appens inställningar.
 
-* Se till att enhetens volym inte är avstängd. Du kan ändra volymnivån med enhetens volymknappar. För att göra det kan du behöva inaktivera alternativet “Ändra med knappar” (om aktiverat) i enhetsinställningarna → Ljud.
+På Android, installera och välj en text-till-tal-motor och ladda sedan ner en röst för ditt språk. Testa rösten i Android-inställningarna. Om du bytte motor, starta om Organic Maps. På iOS kan du välja och förhandsgranska en installerad navigeringsröst.
 
-* Rapportera eventuella Bluetooth-problem med nödvändig information på vår [GitHub](https://github.com/organicmaps/organicmaps/issues)
+Om vägbeskrivningen slutar när du låser skärmen kontrollerar du platsbehörigheter i bakgrunden och batteribegränsningar. Tillgänglighetsinställningen i Android **Välj att tala → Läs i bakgrunden** styr en separat funktion. Den slår inte på röstanvisningar i Organic Maps.
 
-* Om du är en Android-användare och alternativet är inaktiverat (eller om några av de språk som stöds inte är tillgängliga), kontrollera [TTS-inställningar](@/faq/voice/text-to-speech-android-tts/index.sv.md).
-
-Se vilka röster som finns i appens inställningar för röstvägledning. Om ditt språk saknas kan du installera en röst för det i telefonens talsyntesinställningar.
+Lär dig hur du [ställer in text-till-tal och laddar ner en offlineröst på Android](@/faq/voice/text-to-speech-android-tts/index.sv.md). För hjälp med din bildisplay, se [Android Auto](@/faq/app/how-to-use-android-auto/index.sv.md) eller [Apple CarPlay](@/faq/app/carplay/index.sv.md).

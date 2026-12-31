@@ -1,41 +1,36 @@
 ---
-title: "Aplikazioak ezin du nire posizioa aurkitu mapan edo kokapen okerra erakusten du"
-slug: aplikazioak-ezin-du-aurkitu-nire-posizioa-mapan
-description: "iOS eta Android gailuetarako mapan kokapenarekin eta uneko GPS posizioarekin arazoak konpontzeko gida"
-updated: "2026-01-04"
+title: "Zergatik ez da agertzen nire kokapena Organic Maps aplikazioan edo zergatik ez da zehatza?"
+description: "Ikasi zer egiaztatu Organic Maps aplikazioak zure GPS kokapena aurkitzen ez badu edo zehaztasunik gabe erakusten badu, eta zer esan nahi duten mapako zirkuluak eta geziak."
+updated: "2026-12-31"
+slug: "aplikazioak-ezin-du-aurkitu-nire-posizioa-mapan"
+aliases:
+  - "/eu/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["kokapena-eta-iparrorratza"]
 extra:
   order: 10
-aliases:
-  - /eu/faq/map/can-not-find-position/
 ---
 
-Mesedez, ziurtatu zure gailuak GPSa duela, kokapen-zerbitzuak gaituta daudela eta kokapen-baimenak ematen dizkiola Organic Maps-i.
+Aktibatu gailuko kokapen-zerbitzuak eta eman Organic Maps aplikazioari zure kokapen zehatza erabiltzeko baimena. Irten zerua garbi ikus dezakezun toki batera eta itxaron gailuak satelite-seinalea jaso arte. Eraikinek eta erliebeak seinalea blokea dezakete. Interneteko konexioak kokapena azkarrago zehazten lagun diezaioke gailuari, baina GPSak datu mugikorrik gabe ere funtzionatzen du.
 
-**Android**
+Begiratu gailuko beste mapa-aplikazio batek arazo bera duen. Tableta batzuek ez dute satelite-hargailurik. Egiaztatu zure modeloaren ezaugarriak. Ikasi [zer esan nahi duten zure kokapenaren inguruko zirkuluak eta geziak](@/faq/map/can-not-find-position/index.eu.md#accuracy-circle).
 
-Zure gailuan ireki Ezarpenak → Kokapena. Hobe da Zehaztasun handiko modua aktibatzea, GPS kokapen zehatza ahalbidetzen baitu.
+## Android-en kokapen-ezarpenak {#android-location-settings}
 
-Zure Android gailuak ezin badu zure kokapena zehaztu, gaitu (edo desgaitu, gaituta badago) «Google Play Zerbitzuak» aukera aplikazioaren ezarpenetan.
+Gailuaren aplikazio-baimenetan, eman Organic Maps aplikazioari kokapena erabiltzeko baimena eta aktibatu **Kokapen zehatza**, erabilgarri badago. Android 12 edo berriagoan, normalean **Ezarpenak → Kokapena → Kokapen-zerbitzuak → Kokapenaren zehaztasuna** atalean aurkituko dituzu gailuaren zehaztasun-ezarpenak. Android 9–11 bertsioetan, begiratu **Kokapena → Aurreratua → Kokapenaren zehaztasuna** atalean. Bertsio zaharragoetan, bilatu **Zehaztasun handia** aukera **Kokapen modua** atalean. Menuen izenak fabrikatzailearen araberakoak dira.
 
-Oharra: zure Android gailuan Google Play zerbitzuak instalatuta (gaituta) badituzu soilik ikus dezakezu. Google Play zerbitzuak kokapena zehatzago zehazteko erabiltzen dira; aukera desgaitu ondoren kokapenaren zehaztasunarekin arazoak badituzu, aktibatu.
+Kokapena eguneratzen ez bada, eguneratu lehenik Organic Maps. 2026ko abenduko bertsioak GPS bidezko kokapena berreskuratzeko modua hobetu zuen Google-ren kokapen-zerbitzuak erantzuteari uzten dionean. Arazoak jarraitzen badu, ireki **Ezarpenak → Pribatutasuna** aplikazioan. **Google Play Kokapen Zerbitzuak** aktibatuta badaude, saiatu desaktibatzen. Zehaztasunak okerrera egiten badu, aktibatu berriro. F-Droid bertsioan aukera hori desaktibatuta dago lehenespenez, eta gailuak zerbitzu bateragarririk ez badu ere ager daiteke.
 
-**iOS**
+Arazoa pantaila itzalita dagoenean soilik gertatzen bada, egiaztatu [atzeko planoko grabazioa eta kokapen-murrizketak](@/faq/bookmarks/android-track-recording/index.eu.md). Aplikazioa irekita dagoenean ere gertatzen bada, [eman arazoaren berri](@/faq/app/report-a-bug/index.eu.md) eta adierazi gailuaren modeloa, ezarpenak eta ikusitakoa.
 
-iPhone edo iPad erabiltzailea bazara, egiaztatu iOS ezarpenak → Pribatutasuna → Kokapen zerbitzuak. Geokokapen-datuak partekatzea gaituta egon behar da Organic Maps-en.
+## iPhone eta iPad gailuen kokapen-ezarpenak {#iphone-and-ipad-location-settings}
 
-**Kokapen okerra erakusten da mapan**
+Ireki **Ezarpenak → Pribatutasuna eta segurtasuna → Kokapen-zerbitzuak → Organic Maps**. Gaitu kokapenerako sarbidea eta **Kokapen zehatza**. Wi-Fi + Cellular iPad modeloek soilik dute GPSa integratuta.
 
-1. Mapan zure kokapen-geziaren inguruan zirkulu erdi-garden handi bat badago, zure posizioa zehaztasun txikiarekin zehazten dela esan nahi du, WiFi edo konexio zelularra erabiliz. Ziurtatu Organic Maps-erako kokapen-zehaztasun «Zehata» gaitu duzula sistemaren ezarpenetan, eta saiatu kanpora joaten, eraikin altuetatik eta zuhaitzetatik urrun, satelite bidezko GPS seinalearen harrera hobetzeko.
+## Zer esan nahi du nire kokapenaren inguruko zirkuluak? Zergatik ikusten dut puntu bat geziaren ordez? {#accuracy-circle}
 
-2. Zure posizioa gaizki zehazten bada (adibidez, hiri batean zaude, baina aplikazioak beste hiri bat erakusten du), ziurrenik GPS seinale faltsu batek (GPS spoofing) eragindako eremu batean zaude gerra elektronikoko (EW) neurrien ondorioz. Kasu horietan, irtenbide bakarra beste kokapen batera mugitzea da.
+Zirkuluak gailuak zure kokapena zenbateko zehaztasunez kalkula dezakeen erakusten du. Zenbat eta zirkulu handiagoa, orduan eta zehaztasun txikiagoa. Zure benetako kokapena zirkulutik kanpo ere egon daiteke.
 
-**Oharrak:**
+Gezirik gabeko puntu batek adieraz dezake gailuak bere kokapena badakiela baina ezin duela zehaztu nora begira dagoen. Puntuak bakarrik ez du esan nahi kokapena zehatza ez denik. Gailu batzuek, tableta batzuek barne, ez dute iparrorratzik.
 
-* Ibiltaritzan zaudenean nahi ez diren datuak saihesteko, datu mugikor guztiak desaktibatu, hegaldi modu bat aktibatu edo Organic Maps-erako datu mugikorrak desgai ditzakezu gailuaren ezarpenetan. Android eta iOS gailuek GPSa erabil dezakete hegaldi moduan.
-
-* Gailu mugikor batzuek ez dute GPS hargailu integraturik, hala nola iPod Touch, WiFi-a soilik den iPad, Amazon Kindle Fire/Kindle Fire HD 7 eta Android tableta batzuk. Gailu hauetan, aplikazio guztiek Wi-Fi sare bat erabiliz detektatutako gutxi gorabeherako kokapena erakutsiko dute, Internetera konektatuta bazaude.
-
-* GPS sateliteekin kokapena hautemateak (WiFi eta Sare Mugikorrak desgaituta daudenean) denbora pixka bat behar izan dezake. Zenbat eta denbora gehiago erabili ez den GPSa, orduan eta denbora gehiago behar da. Kokapena detektatzeko abiadura gailuaren araberakoa da, ez aplikazioaren arabera. GPSaren funtzionamendua eguraldiak ere eragiten du; zerua garbi dagoenean kanpoan funtzionatzen du hobekien. Arazoak sor daitezke barrualdean, kale estu batean edo auto bat gidatzen saiatzean, metal asko inguruan edo metal/iman bat gailuaren zorroan.
+Kokapena zuzena bada baina geziak norabide okerra adierazten badu, ikusi [iparrorratzaren arazoak konpontzeko gida](@/faq/location/compass-and-orientation/index.eu.md).

@@ -1,27 +1,29 @@
 ---
-title: Kaip importuoti žymes ir takelius KML, KMZ, KMB arba GPX, GeoJSON (JSON) formatu?
-slug: kaip-importuoti-žymes-ir-takelius-kml-kmz-kmb-geojson-json-arba-gpx-formatu
-description: Žingsnis po žingsnio instrukcijos, kaip importuoti žymes ir takelius, bendrinamus KML, KMZ, KMB arba GPX, GeoJSON (JSON) formatais
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Kaip importuoti žymas ir GPX trasas į Organic Maps?"
+description: "Importuokite KML, KMZ, GPX, GeoJSON ir palaikomus Google Takeout failus Android ir iOS įrenginiuose. Sužinokite, kaip perkelti sąrašą, išsaugotą kaip KMB failą, iš Android į iPhone."
+updated: "2026-12-31"
+slug: "kaip-importuoti-žymes-ir-takelius-kml-kmz-kmb-geojson-json-arba-gpx-formatu"
 aliases:
-  - /lt/faq/bookmarks/how-to-import/
-  - /lt/faq/bookmarks/kaip-importuoti-žymes-ir-takelius-kml-kmz-kmb-arba-gpx-formatu/
+  - "/lt/faq/bookmarks/how-to-import/"
+  - "/lt/faq/bookmarks/kaip-importuoti-žymes-ir-takelius-kml-kmz-kmb-arba-gpx-formatu/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Galite importuoti žymes, atsiųstas iš Organic Maps arba trečiųjų šalių programų, jei jos eksportuoja žymes KML, KMZ, KMB, GPX, GeoJSON (JSON) formatais.
+Organic Maps gali importuoti KML, KMZ, GPX ir GeoJSON failus, įskaitant Google Takeout **Saved Places.json** GeoJSON formatu. Gali reikėti konvertuoti kitus JSON failus. Žr. toliau, [kaip importuoti daugiakampes zonas](@/faq/bookmarks/how-to-import/index.lt.md#kml-polygons).
 
-Norėdami importuoti vieną failą:
+Atsisiųskite failą į įrenginį, tada naudokite **Atidaryti naudojant** arba **Bendrinti** ir pasirinkite Organic Maps. Taip pat galite atidaryti skiltį **Žymės ir trasos** ir paliesti **Importuoti žymes ir trasas**. Android sistemoje galite pasirinkti aplanką ir importuoti palaikomus failus iš to aplanko ir jo poaplankių. Android apriboja prieigą prie kai kurių aplankų. iOS sistemoje pasirinkite po vieną failą. Vienoje KMZ atsarginėje kopijoje gali būti keli sąrašai.
 
-1. Raskite bendrinamą KML, KMZ, KMB, GPX, GeoJSON (JSON) failą su žymėmis, išsiųstomis el. paštu, momentinių pranešimų programa arba debesies saugykla, pvz., „iCloud“ arba „Google“ diske.
-2. Bakstelėkite vieną kartą arba bakstelėkite ir palaikykite KML, KMZ, KMB, GPX, GeoJSON (JSON) failą su žymėmis ir iššokančiajame lange pasirinkite Atidaryti naudojant Organic Maps (Android) arba „Importuoti naudojant Organic Maps“ (iOS).
-3. Jis bus atidarytas naudojant Organic Maps ir pamatysite „Žymės įkeltos sėkmingai!“. Juos galite rasti žemėlapyje arba žymių meniu ekrane.
+Android sistemoje taip pat palaiko KMB failus. iOS failų pasirinkimo lange jie nerodomi. Norėdami perkelti sąrašą į iPhone, importuokite KMB failą Android įrenginyje, eksportuokite sąrašą kaip KMZ failą ir atidarykite KMZ failą savo iPhone.
 
-Taip pat galima importuoti žymes ir takelius paketu:
+Skiltyje **Žymės ir trasos** raskite importuotą sąrašą. Jei failas neatsidaro, įsitikinkite, kad jis yra jūsų įrenginyje, atnaujinkite programą ir pabandykite jį importuoti iš programos. Jei tai nepavyksta, [praneškite apie problemą](@/faq/app/report-a-bug/index.lt.md). Įtraukite failo formatą, klaidos pranešimą ir pavyzdinį failą be asmens duomenų. Prieš importuodami dar kartą patikrinkite sąrašą, kad išvengtumėte dublikatų.
 
-1. Atidarykite Organic Maps ir bakstelėkite žvaigždės mygtuką, kad atidarytumėte žymių ir takelių sąrašą. Paspauskite mygtuką „Importuoti žymes ir takelius“.
-2. Pasirinkite aplanką su KML, KMZ, KMB, GPX, GeoJSON (JSON) failais. Organic Maps nuskaitys jį, įskaitant poaplankius, ir importuos visus palaikomus failus su žymėmis ir takeliais. Galite pasirinkti šakninį aplanką, kad galėtumėte ieškoti visoje saugykloje.
+Sužinokite, [kaip perkelti išsaugotas vietas iš Google Maps arba MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.lt.md) arba [kaip sekti importuotą GPX trasą](@/faq/navigation/navigate-gpx-track/index.lt.md).
+
+## Ar galiu importuoti, rodyti ir eksportuoti daugiakampes zonas? {#kml-polygons}
+
+Taip. Galite importuoti daugiakampius, pvz., parkų ribas arba tyrimo sritis, iš KML, KMZ arba GeoJSON failų. Jie rodomi šalia jūsų išsaugotų vietų ir trasų ir gali turėti spalvotus kontūrus, užpildus ir vidines išpjovas.
+
+Eksportuokite sąrašą kaip KMZ arba GeoJSON, kad išsaugotumėte zonas. GPX negali saugoti daugiakampių, todėl parinktis **Eksportuoti GPX** nepasiekiama sąrašams, kuriuose yra bent viena zona.

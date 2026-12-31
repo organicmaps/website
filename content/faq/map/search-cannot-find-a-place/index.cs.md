@@ -1,20 +1,20 @@
 ---
-title: Vyhledávání nemůže najít místo na mapě
-slug: vyhledávání-nemůže-najít-místo-na-mapě
-description: Průvodce pro zlepšení výsledků vyhledávání a řešení problémů s hledáním
-  objektů na mapě
-updated: '2024-06-20'
+title: "Proč nemohu najít místo nebo adresu ve vyhledávání?"
+description: "Pokud v Organic Maps nenajdete místo nebo adresu, zkontrolujte stažené mapy, oblast hledání, pravopis a data OpenStreetMap."
+updated: "2026-12-31"
+slug: "vyhledávání-nemůže-najít-místo-na-mapě"
+aliases:
+  - "/cs/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["vyhledávání"]
 extra:
   order: 20
-aliases:
-  - /cs/faq/map/search-cannot-find-a-place/
 ---
 
-Pamatujte, že pro hledání místa v konkrétní oblasti si budete muset stáhnout relevantní mapu a přiblížit mapu na tuto oblast, nebo by se vaše poloha měla nacházet v blízkosti této oblasti, než začnete hledat. Pokud například chcete najít místo ve Vietnamu a vaše poloha je někde jinde, měli byste si nejprve stáhnout a otevřít mapu Vietnamu, nebo ve vyhledávacím poli výslovně uvést zemi (Vietnam) nebo požadované město/město/vesnici.
+Stáhněte nebo aktualizujte mapu pro danou oblast, poté posuňte mapu na dané místo a zadejte název místa spolu s městem nebo zemí. Zkuste kratší dotaz, jiný pravopis nebo kategorii. Je možné, že adresa nebo podnik v OpenStreetMap chybí nebo že je někdo přidal až po vytvoření vaší mapy.
 
-Místo navíc možná ještě nebylo přidáno do mapy na [OpenStreetMap.org](https://www.openstreetmap.org/). Pokud chcete pomoci a vylepšit mapu, podívejte se na [tuto příručku](https://wiki.openstreetmap.org/wiki/Contribute_map_data) a sami doplňte chybějící informace o mapě.
+Pokud se místo na mapě zobrazuje, ale ve vyhledávání se nenachází, nahlaste jeho souřadnice a přesně to, co jste zadali. Pokud chybí ve zdrojových datech, podívejte se, [jak mapu opravit](@/faq/editing/organic-maps-map-editing/index.cs.md).
 
-Pokud je místo zobrazeno na mapě v Organic Maps, ale naše vyhledávání ho nemůže najít, [nahlaste nám](mailto:support@organicmaps.app) souřadnice místa a příklad vašeho požadavku na vyhledávání.
+Aktualizace z prosince 2026 zrychlila vyhledávání po celém světě. Mapy USA a Kanady také obsahují více adres z OpenAddresses. Aktualizujte aplikaci a mapy oblastí, ve kterých chcete vyhledávat.
+
+Prohlédněte si [tipy a příklady vyhledávání podle kategorií, souřadnic a PSČ](@/faq/search/places-and-coordinates/index.cs.md), nebo [nahlaste problém s vyhledáváním](@/faq/app/report-a-bug/index.cs.md).

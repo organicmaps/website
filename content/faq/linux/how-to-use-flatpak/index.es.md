@@ -1,34 +1,34 @@
 ---
-title: ¿Cómo uso la versión flatpak de la aplicación?
-slug: cómo-uso-la-versión-flatpak-de-la-aplicación
-description: Preguntas frecuentes para la aplicación Organic Maps
+title: "¿Cómo instalo y uso Organic Maps en Linux con Flatpak?"
+description: "Instala Organic Maps con Flatpak en Linux, descarga mapas sin conexión, planifica rutas y gestiona tus marcadores con los controles del escritorio."
+updated: "2026-12-31"
+slug: "cómo-uso-la-versión-flatpak-de-la-aplicación"
+aliases:
+  - "/es/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /es/faq/linux/how-to-use-flatpak/
 ---
 
-Para instalar OM en Linux con flatpak, abre la terminal e ingresa `flatpak install flathub app.organicmaps.desktop`
+Una vez que tengas Flatpak y Flathub configurados, ejecuta el `flatpak install flathub app.organicmaps.desktop`. Abre Organic Maps desde el menú de aplicaciones.
 
-Una vez instalada la aplicación, puedes usar la rueda de desplazamiento del mouse o los controles en la barra de menú derecha para acercar el área en la que deseas navegar y descargar mapas para esa área. También puedes hacer clic en el icono «descargar» en la parte inferior derecha. Una vez que hayas descargado mapas de las regiones que te interesan, la aplicación debería funcionar incluso sin conexión a Internet.
+Acerca la imagen con la rueda de desplazamiento o la barra de herramientas y descárgate el mapa de cada región que necesites. También puedes hacer clic en **Descargar mapas** en la barra de herramientas. Una vez descargados, los mapas funcionan sin conexión.
 
-Puedes pasar el mouse sobre los distintos íconos para ver texto de ayuda.
+Pasa el cursor por encima de un botón para ver para qué sirve. Las versiones recientes de Linux usan GeoClue para localizar tu posición. Si tu ordenador es compatible con esta función y quieres ver tu posición en el mapa, autoriza el acceso a la ubicación cuando se te pida.
 
-Para realizar rutas y navegación paso a paso, tienes un par de opciones. Si conoces las coordenadas GPS de tus puntos inicial y final, puedes hacer clic en el ícono de configuración (arriba de la marca de verificación verde) e ingresar las coordenadas de tu punto inicial y destino. Para establecer el punto de inicio en el mapa, haz clic en el icono de navegación y selecciona «punto de inicio», luego mantén presionada la tecla Mayús y haz clic izquierdo en el mapa. Para establecer el destino, cambia a «punto final» y haz clic en una ubicación en el mapa.
+Para previsualizar una ruta, elige **Salida** en el menú de puntos de ruta y, a continuación, mantén pulsada la tecla Mayús y haz clic con el botón izquierdo en el punto de partida del mapa. Elige **Destino** (que aparece como «Finish point» en la captura de pantalla) y haz clic con la tecla Mayús pulsada en el punto final. Para navegar desde tu posición actual, empieza con una ruta vacía y establece solo el destino. Una vez que la app sepa dónde estás y la ruta esté lista, haz clic en **Seguir ruta**.
 
-![Configuración del punto de inicio y punto final](nav_points.png)
+![Menú de puntos de ruta que muestra el punto de partida, el punto intermedio y el punto de llegada](nav_points.png)
 
-Puedes hacer clic en el ícono azul directamente encima del ícono de configuración para borrar la navegación.
+Haz clic en **Borrar ruta** para eliminar la ruta y sus puntos.
 
-![borrar navegación](clear_route.png)
+![Botón «Borrar ruta» en la barra de herramientas](clear_route.png)
 
-Para buscar direcciones y destinos, haz clic en la lupa e ingresa la dirección o el término de búsqueda.
+Para buscar un lugar, haz clic en la lupa e introduce un nombre o una dirección.
 
-Para marcar una ubicación, mantén presionada la tecla Alt y haz clic derecho en el lugar que deseas marcar. Es posible que el marcador no sea visible de inmediato; para verlos y administrarlos, debes hacer clic en el ícono de estrella roja.
+Para guardar un marcador, mantén pulsada la tecla Alt y haz clic con el botón derecho en un lugar. Haz clic en la estrella de la barra de herramientas para ver tus marcadores y tus tracks.
 
-![ver marcadores](view_bookmarks.png)
+![Botón con forma de estrella para mostrar los marcadores y los tracks](view_bookmarks.png)
 
-La aplicación de escritorio de Linux se utiliza principalmente con fines de desarrollo (pruebas automatizadas y verificación de lógica sin tener que compilar para dispositivos móviles). ¡Cualquier voluntario para mejorar la usabilidad de la versión de Linux es bienvenido!
+La aplicación de escritorio está en fase beta. Sus controles y funciones son diferentes a los de las aplicaciones móviles. Nos encantaría que nos ayudaras a mejorar la interfaz para Linux.

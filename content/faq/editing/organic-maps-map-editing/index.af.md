@@ -1,37 +1,38 @@
 ---
-title: Hoe kan ek die kaart in Organic Maps wysig?
-slug: hoe-kan-ek-die-kaart-in-organic-maps-wysig
-description: Tutoriaal vir die redigering van OpenStreetMap vanuit die Organic Maps-toepassing
-  meer
-updated: '2025-01-05'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 35
+title: "Wat is OpenStreetMap? Hoe voeg ek ’n plek by of stel ek dit reg?"
+description: "Voeg plekke in Organic Maps by of stel dit reg, laai vanlyn wysigings na OpenStreetMap op en los probleme met wysiging en oplaai op."
+updated: "2026-12-31"
+slug: "hoe-kan-ek-die-kaart-in-organic-maps-wysig"
 aliases:
-  - /af/faq/editing/organic-maps-map-editing/
+  - "/af/faq/editing/organic-maps-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 20
 ---
 
-Met Organic Maps kan jy maklik ontbrekende plekke by die kaart voeg, bykomende besonderhede soos openingstye byvoeg of verkeerde inskrywings regmaak. Deur dit te doen, verbeter jy die kaartdata vir alle gebruikers.
+[OpenStreetMap](https://www.openstreetmap.org/) is ’n wêreldwye kaartdatabasis wat deur bydraers bygehou word. Organic Maps gebruik dié data om plekke, paaie en voetpaaie te wys en roetes te beplan. Jou bydraes tot OpenStreetMap help om Organic Maps en ander toepassings wat dieselfde data gebruik, te verbeter.
 
-Aangesien [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) die primêre bron van kaartdata in Organic Maps is, word die wysigings wat jy maak na OSM gestuur. OSM is 'n gemeenskapsprojek om 'n gratis en oop kaart te bou. Dit werk soortgelyk aan Wikipedia, so alles wat jy redigeer word beskikbaar vir miljoene gebruikers regoor die wêreld. Sluit aan by die gemeenskap en help om 'n beter kaart vir almal te maak!
+Volg hierdie stappe om ’n plek by te voeg of die besonderhede daarvan reg te stel.
 
-**Om OpenStreetMap vanaf jou Organic Maps-toepassing te wysig:**
-1. Skep 'n rekening by [OpenStreetMap.org](https://www.openstreetmap.org/user/new)
-2. Meld aan by jou rekening in Organic Maps (burger-ikoon -> *instellings* -> *OpenStreetMap-Profile*)
-3. Nou kan jy bestaande plekke wysig of nuwes byvoeg
-	- Wysig bestaande plek
-		- kies die plek deur op die kaartikoon te tik
-		- tik *wysig plek*
-		- Voeg bykomende inligting by
-		- Stoor jou veranderinge en gaan uit met die tjekpyltjie
-	- Voeg 'n plek by die kaart
-		- burger-ikoon -> *Voeg 'n plek by die OpenStreetMap*
-		- Kies die ligging so akkuraat as wat jy kan en druk die tjekpyltjie
-		- Kies 'n kategorie
-			> Kan jy nie 'n kategorie kry wat pas nie? Skep dan 'n [OSM-nota](@/faq/editing/advanced-map-editing/index.af.md#osm-note).
-		- Voeg bykomende inligting soos die naam, openingstye en webwerf by
-		- Stoor jou veranderinge en gaan uit met die tjekpyltjie
+1. Werk die afgelaaide kaart van die streek by.
+2. Skep ’n [OpenStreetMap-rekening](https://www.openstreetmap.org/user/new) as jy nog nie een het nie. Meld dan aan via die OpenStreetMap-instellings in Organic Maps.
+3. Kies ’n bestaande plek en tik op **Wysig plek** of kies **Voeg plek by OpenStreetMap** in die hoofkieslys en plaas die nuwe plek akkuraat op die kaart.
+4. Kies ’n kategorie vir ’n nuwe plek. Voer die naam, openingstye, webwerf en ander beskikbare besonderhede in of stel dit reg. Gebruik 0 vir die grondverdieping en −1 vir die eerste kelderverdieping in die veld **Verdieping**.
+5. Stoor jou veranderings. Koppel aan die internet sodat die toepassing dit kan oplaai.
 
-Let daarop dat die redigeerder ontwerp is as 'n eenvoudige PVB-redigeerder en dus beperk is tot PVB's. Jy kan bv. nie paaie, mere, bouomlyne, ens byvoeg nie. Verder is dit nie moontlik om plekke na 'n nuwe ligging te verskuif nie. As jy iets nie met Organic Maps kan wysig nie, kyk na die [Meer gevorderde kaartbewerking](@/faq/editing/advanced-map-editing/index.af.md)-bladsy.
+Wanneer jy ’n private boekmerk stoor, voeg dit nie ’n openbare plek by OpenStreetMap nie. Met die ingeboude redigeerder kan jy ondersteunde besienswaardighede en ander interessante plekke wysig. Gebruik ’n [OpenStreetMap-redigeerder](@/faq/editing/advanced-map-editing/index.af.md) om ’n plek te skuif of paaie, mere of geboue se buitelyne by te voeg. As die kategorie of veld wat jy nodig het ontbreek, [los ’n nota wat die regstelling beskryf](@/faq/editing/advanced-map-editing/index.af.md#osm-note).
+
+## Hoekom is **Wysig plek** nie beskikbaar nie? {#editing-disabled}
+
+Werk die toepassing by en laai dan die streek se kaart af of werk dit by. ’n Verouderde kaart kan verhoed dat jy wysigings aanbring. Selfs met die nuutste kaart kan sommige kaartelemente en velde nie in Organic Maps gewysig word nie.
+
+As die **Wysig plek**-knoppie ontbreek, kan jou OpenStreetMap-rekening steeds normaal werk. Gebruik ’n [OpenStreetMap-redigeerder](@/faq/editing/advanced-map-editing/index.af.md) of [voeg ’n nota by](@/faq/editing/advanced-map-editing/index.af.md#osm-note) vir veranderings wat die toepassing nie ondersteun nie.
+
+## Wanneer word vanlyn kaartwysigings opgelaai? Wat as die oplaai misluk? {#upload-edits}
+
+Wanneer jy vanlyn is, stoor Organic Maps ondersteunde wysigings op jou toestel. Om dit op te laai, koppel aan die internet, meld by OpenStreetMap aan en laat die toepassing oop totdat die oplaai voltooi is. Jou veranderings word openbaar wanneer die oplaai slaag.
+
+Tik `?edits` in die soekveld om hangende wysigings en foute na te gaan. As die oplaai misluk, gaan jou internetverbinding na en maak seker dat jy by OpenStreetMap aangemeld is. [Meld dan die foutboodskap aan](@/faq/app/report-a-bug/index.af.md). Moenie die toepassing deïnstalleer of die data daarvan uitvee terwyl jy nog wysigings het wat nie gestuur is nie.
+
+Ander gebruikers sal jou veranderings in Organic Maps sien wanneer hulle ’n [kaartbywerking aflaai wat jou wysigings bevat](@/faq/map/update-offline-maps/index.af.md#map-data-date).

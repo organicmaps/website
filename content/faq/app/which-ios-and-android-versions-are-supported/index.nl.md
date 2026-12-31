@@ -1,21 +1,16 @@
 ---
-title: Welke iOS- en Android-versies worden ondersteund?
-slug: welke-ios-en-android-versies-worden-ondersteund
-description: Minimale vereisten om Organic Maps op Android- en iOS-apparaten uit te voeren
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 10
+title: "Welke versies van iOS, iPadOS en Android worden ondersteund?"
+description: "Controleer de besturingssysteem- en grafische vereisten voor Organic Maps en ontdek of je Google Play-services nodig hebt."
+updated: "2026-12-31"
+slug: "welke-ios-en-android-versies-worden-ondersteund"
 aliases:
-  - /nl/faq/app/which-ios-and-android-versions-are-supported/
+  - "/nl/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-Om de app te kunnen gebruiken heb je minimaal iOS 15 of Android 5 nodig. Apparaten met latere versies kunnen Organic Maps uitvoeren.
+De minimale versies zijn iOS 15, iPadOS 15 en Android 5.0. Om Organic Maps vanaf Google Play te installeren, moet je apparaat OpenGL ES 3.0 of hoger ondersteunen. De app kan Vulkan ook gebruiken op compatibele apparaten. Controleer de winkelvermelding voor je apparaat.
 
-In Android kan Organic Maps werken op apparaten waarop Google Services is geïnstalleerd en zonder Google-ondersteuning.
-
-Android-toestellen moeten OpenGL ES 3.0 of hoger ondersteunen, of de Vulkan-API, om te kunnen werken.
-
-Als je OM met Android Auto wilt gebruiken, controleer je de vereisten [hier](@/faq/app/how-to-use-android-auto/index.nl.md).
+Organic Maps kan draaien op Android zonder Google Play-services. Als je Organic Maps met Android Auto wilt gebruiken, controleer je de [aanvullende vereisten voor je telefoon en auto](@/faq/app/how-to-use-android-auto/index.nl.md).

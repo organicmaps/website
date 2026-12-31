@@ -1,26 +1,22 @@
 ---
-title: Não consigo ouvir instruções de voz
-slug: não-consigo-ouvir-instruções-de-voz
-description: "Guia de solução de problemas para instruções de voz na navegação"
-updated: "2026-11-27"
-
+title: "Por que não ouço as instruções de navegação?"
+description: "Confira o volume, a conexão Bluetooth, as vozes offline e as permissões em segundo plano se não ouvir as instruções de voz no Organic Maps."
+updated: "2026-12-31"
+slug: "não-consigo-ouvir-instruções-de-voz"
+aliases:
+  - "/pt-BR/faq/voice/cant-hear-instructions/"
 taxonomies:
   faq: ["orientação-por-voz"]
-
 extra:
-  order: 20
-aliases:
-  - /pt-BR/faq/voice/cant-hear-instructions/
+  order: 10
 ---
 
-As instruções de voz estão disponíveis para trajetos de carro, a pé e de bicicleta. Elas podem continuar com a tela apagada se o celular permitir o acesso à localização e a reprodução de áudio em segundo plano.
+As instruções de voz estão disponíveis nos modos de carro, bicicleta e caminhada. Elas podem continuar com a tela apagada se o dispositivo permitir que o app use a localização e reproduza áudio em segundo plano. O modo de transporte público não tem instruções de voz curva a curva.
 
-Se você não consegue ouvir instruções de voz:
+Inicie a navegação e ative as instruções de voz no Organic Maps. Confira o volume da mídia ou da navegação e onde o som está sendo reproduzido. Ele pode estar saindo por um fone de ouvido Bluetooth ou pelos alto-falantes do carro. Para testar a voz sem dirigir, use a opção de teste ou prévia nas configurações do app.
 
-* Certifique-se de que o volume do seu dispositivo não esteja desativado. Você pode alterar o nível de volume com os botões de volume do seu dispositivo. Para fazer isso, você pode precisar desativar a opção “Regular com botões” (se habilitado) nas configurações do dispositivo → Sons.
+No Android, instale e selecione um mecanismo de conversão de texto em voz e baixe uma voz para seu idioma. Teste-a nas configurações do Android. Se trocar de mecanismo, reinicie o Organic Maps. No iOS, você pode escolher e ouvir uma amostra de uma voz de navegação instalada.
 
-* Relate qualquer problema com o Bluetooth, com os detalhes necessários, no nosso [GitHub](https://github.com/organicmaps/organicmaps/issues)
+Se as instruções pararem quando você bloquear a tela, confira as permissões de localização em segundo plano e as restrições de bateria. A configuração de acessibilidade do Android **Selecionar para ouvir → Ler em segundo plano** controla outro recurso. Ela não ativa as instruções de voz no Organic Maps.
 
-* Se você for um usuário do Android e a opção estiver desativada (ou se alguns dos idiomas suportados estiverem indisponíveis), verifique as [configurações de TTS](@/faq/voice/text-to-speech-android-tts/index.pt-BR.md).
-
-Confira as vozes disponíveis nas configurações de orientação por voz do aplicativo. Se o seu idioma não aparecer, instale uma voz para ele nas configurações de conversão de texto em fala do celular.
+No Android, saiba como [configurar a conversão de texto em voz e baixar uma voz offline](@/faq/voice/text-to-speech-android-tts/index.pt-BR.md). Para obter ajuda com a tela do carro, consulte [Android Auto](@/faq/app/how-to-use-android-auto/index.pt-BR.md) ou [Apple CarPlay](@/faq/app/carplay/index.pt-BR.md).

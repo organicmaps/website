@@ -4,10 +4,31 @@
   <h1>{{ resource.title }}</h1>
   {% if faq_section.extra.start_here %}
     {% set default_faq = get_taxonomy(kind="faq", lang=config.default_language) %}
-    {% set expected = ["faq-" ~ t.slug for t in default_faq.items] | sort %}
-    {% set actual = [topic.id for topic in faq_topics] | sort %}
-    {% if actual != expected %}
-      {{ throw(message="Check extra.faq_topic_ids for " ~ lang ~ ": expected " ~ (expected | join(sep=", ")) ~ ", found " ~ (actual | join(sep=", "))) }}
+    {% set expected = [t.slug for t in default_faq.items] | sort %}
+    {# Derive the fragment for each topic in display order. Check every
+        answer so a misplaced translation cannot silently change the link. -#}
+    {% set topic_ids = [] %}
+    {%- for topic in faq_topics %}
+      {%- for article in topic.articles %}
+        {%- set path = [t.path for t in article.translations if t.lang == config.default_language] | first %}
+        {%- if not path %}
+          {{ throw(message="No " ~ config.default_language ~ " source for " ~ article.relative_path) }}
+        {%- endif %}
+        {%- set source = get_page(path=path, lang=config.default_language) %}
+        {%- set name = source.taxonomies.faq[0] %}
+        {%- if name != name | slugify %}
+          {{ throw(message="FAQ category '" ~ name ~ "' must be a lowercase slug in " ~ source.relative_path) }}
+        {%- elif loop.first %}
+          {%- set_global topic_ids = [...topic_ids, name] %}
+        {%- elif name != topic_ids | last %}
+          {{ throw(message="Mixed FAQ topics for " ~ lang ~ "/" ~ topic.term.name ~ ": "
+              ~ topic.articles[0].relative_path ~ " (" ~ (topic_ids | last) ~ ") and "
+              ~ article.relative_path ~ " (" ~ name ~ ")") }}
+        {%- endif %}
+      {%- endfor %}
+    {%- endfor %}
+    {% if topic_ids | sort != expected %}
+      {{ throw(message="Check FAQ topics for " ~ lang ~ ": expected " ~ (expected | join(sep=", ")) ~ ", found " ~ (topic_ids | join(sep=", "))) }}
     {% endif %}
   <h2>{{ trans(key="faq-start-here", lang=lang) }}</h2>
   <ul>
@@ -20,13 +41,13 @@
   <nav aria-label="{{ trans(key="faq-topics", lang=lang) }}">
     <p><strong>{{ trans(key="faq-browse-topics", lang=lang) }}</strong>
       {% for topic in faq_topics %}
-      {% if not loop.first %} · {% endif %}<a href="#{{ topic.id }}">{{ topic.title }}</a>
+      {% if not loop.first %} · {% endif %}<a href="#faq-{{ topic_ids[loop.index0] }}">{{ topic.title }}</a>
       {% endfor %}
     </p>
   </nav>
   {% endif %}
   {%- for topic in faq_topics -%}
-  <h2{% if faq_section.extra.start_here %} id="{{ topic.id }}"{% endif %}><a href="{{ topic.term.path | safe }}">{{ topic.title }}</a></h2>
+  <h2{% if faq_section.extra.start_here %} id="faq-{{ topic_ids[loop.index0] }}"{% endif %}><a href="{{ topic.term.path | safe }}">{{ topic.title }}</a></h2>
   <ul>
     {%- for faq_page in topic.articles -%}
       <li><a href="{{ faq_page.path | safe }}">{{ faq_page.title }}</a>

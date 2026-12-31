@@ -1,41 +1,36 @@
 ---
-title: "Az alkalmazás nem találja a pozíciómat a térképen, vagy helytelen helyet mutat"
-slug: az-alkalmazás-nem-találja-a-pozíciómat-a-térképen
-description: "Hibaelhárítási útmutató a helymeghatározással és az aktuális GPS-pozícióval kapcsolatos problémák megoldásához a térképen iOS és Android eszközökön"
-updated: "2026-01-04"
+title: "Miért nem látszik vagy miért pontatlan a helyzetem az Organic Maps alkalmazásban?"
+description: "Tudd meg, mit ellenőrizz, ha az Organic Maps nem találja a GPS-helyzetedet, vagy pontatlanul jelzi, és mit jelent a kör és a nyíl a térképen."
+updated: "2026-12-31"
+slug: "az-alkalmazás-nem-találja-a-pozíciómat-a-térképen"
+aliases:
+  - "/hu/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["helyzet-és-iránytű"]
 extra:
   order: 10
-aliases:
-  - /hu/faq/map/can-not-find-position/
 ---
 
-Kérjük, győződj meg arról, hogy az eszközöd rendelkezik GPS-szel, a helymeghatározási szolgáltatások engedélyezve vannak, és az Organic Maps helymeghatározási engedélyekkel rendelkezik.
+Kapcsold be a helymeghatározási szolgáltatásokat a készülékeden, és engedélyezd az Organic Maps számára a pontos helyzeted használatát. Menj ki a szabadba olyan helyre, ahonnan jól látod az eget, és várd meg, amíg a készülék műholdjelet fog. Az épületek és a terep akadályozhatják a vételt. Az internetkapcsolat gyorsíthatja a helymeghatározást, de a GPS mobiladat-kapcsolat nélkül is működik.
 
-**Android**
+Ellenőrizd, hogy a készülékeden másik térképalkalmazásban is jelentkezik-e a probléma. Egyes táblagépekben nincs műholdvevő, ezért nézd meg a készüléked műszaki adatait. Tudd meg, [mit jelent a helyzeted körüli kör és a nyíl](@/faq/map/can-not-find-position/index.hu.md#accuracy-circle).
 
-Az eszközödön nyisd meg a Beállítások → Hely lehetőséget. Jobb, ha bekapcsolod a Nagy pontosságú módot, mivel ez lehetővé teszi a pontos GPS helymeghatározást.
+## Helymeghatározási beállítások Androidon {#android-location-settings}
 
-Ha az Android-eszközöd nem tudja meghatározni a tartózkodási helyedet, engedélyezd (vagy tiltsd le, ha engedélyezve van) a „Google Play Services” opciót az alkalmazás beállításainál.
+A készülék alkalmazásengedélyei között engedélyezd az Organic Maps számára a helyadatok használatát, és kapcsold be a **Pontos helymeghatározás** funkciót, ha elérhető. Android 12 vagy újabb verzió esetén a pontossági beállításokat általában a **Beállítások → Hely → Helyszolgáltatások → Helymeghatározás pontossága** menüben találod. Android 9–11 esetén nézd meg a **Hely → Speciális → Helymeghatározás pontossága** menüpontot. Régebbi verziókon a **Helymeghatározási mód** alatt keresd a **Nagy pontosság** lehetőséget. A menük neve gyártónként változhat.
 
-Megjegyzés: csak akkor láthatod, ha a Google Play-szolgáltatások telepítve (engedélyezve) vannak az Android-eszközödön. A Google Play szolgáltatásai a hely pontosabb meghatározására szolgálnak. Ha az opció letiltása után problémákat tapasztalsz a helymeghatározás pontosságával kapcsolatban, kapcsold be.
+Ha a helyzeted már nem frissül, először frissítsd az Organic Maps alkalmazást. A 2026. decemberi kiadás javította a GPS-helymeghatározás helyreállítását, ha a Google helyszolgáltatása nem válaszol. Ha a probléma továbbra is fennáll, nyisd meg a **Beállítások → Adatvédelem** menüt az alkalmazásban. Ha a **Google Play helymeghatározási szolgáltatások** be vannak kapcsolva, próbáld meg kikapcsolni őket. Kapcsold vissza őket, ha romlik a pontosság. Az F-Droid verziójában ez a beállítás alapból ki van kapcsolva, és akkor is megjelenhet, ha a készülékeden nincs kompatibilis szolgáltatás.
 
-**iOS**
+Ha a probléma csak kikapcsolt képernyőnél jelentkezik, ellenőrizd a [háttérben történő rögzítés és a helymeghatározás korlátozásait](@/faq/bookmarks/android-track-recording/index.hu.md). Ha nyitott alkalmazás mellett is előfordul, [jelentsd a problémát](@/faq/app/report-a-bug/index.hu.md), és írd meg a készülék típusát, a beállításaidat és a tapasztalataidat.
 
-Ha iPhone vagy iPad felhasználó vagy, kérjük, ellenőrizd az iOS beállításait → Adatvédelem → Helymeghatározási szolgáltatások. A földrajzi helyadatok megosztását engedélyezni kell az Organic Maps-hez.
+## Helymeghatározási beállítások iPhone-on és iPaden {#iphone-and-ipad-location-settings}
 
-**Helytelen hely jelenik meg a térképen**
+Nyisd meg a **Beállítások → Adatvédelem és biztonság → Helymeghatározás → Organic Maps** menüpontot. Engedélyezd a hozzáférést a helyadatokhoz, és kapcsold be a **Pontos helyzet** funkciót. Csak a Wi-Fi + Cellular iPad modellekben van beépített GPS.
 
-1. Ha a térképen a helyzetjelző nyíl körül egy nagy, félig átlátszó kör látható, az azt jelenti, hogy a pozíciód alacsony pontossággal, WiFi vagy mobilkapcsolat használatával került meghatározásra. Győződj meg arról, hogy a rendszerbeállításokban engedélyezted a „Pontos“ helymeghatározást az Organic Maps számára, és próbálj meg kimenni a szabadba, távol a magas épületektől és fáktól, hogy javítsd a műholdas GPS-jel vételét.
+## Mit jelent a helyzetemet körülvevő kör? Miért látok pontot nyíl helyett? {#accuracy-circle}
 
-2. Ha a pozíciód helytelenül van meghatározva (például az egyik városban tartózkodsz, de az alkalmazás egy másik várost mutat), akkor valószínűleg olyan területen tartózkodsz, amelyet elektronikus hadviselési (EW) intézkedések miatt hamis GPS-jel (GPS-hamisítás) érint. Ilyen esetekben az egyetlen megoldás az, ha másik helyre mész.
+A kör azt mutatja, milyen pontosan tudja megbecsülni a készüléked a helyzetedet. A nagyobb kör kisebb pontosságot jelent. A tényleges helyzeted akár a körön kívülre is eshet.
 
-**Megjegyzések:**
+A nyíl nélküli pont azt jelentheti, hogy a készülék ismeri a helyzetét, de nem tudja megállapítani, merre néz. A pont önmagában nem jelenti azt, hogy pontatlan a helymeghatározás. Egyes készülékekben, például bizonyos táblagépekben nincs iránytű.
 
-* A barangolás közbeni nem kívánt adatforgalom elkerülése érdekében az eszközöd beállításaiban kikapcsolhatod az összes mobiladat-forgalmat, aktiválhatsz egy repülési módot, vagy letilthatod a mobiladatokat az Organic Maps-hez. Az Android és iOS eszközök repülési módban használhatják a GPS-t.
-
-* Egyes mobileszközök nem rendelkeznek beépített GPS-vevővel, például az iPod Touch, a csak WiFi-t használó iPad, az Amazon Kindle Fire/Kindle Fire HD 7 és néhány Android táblagép. Ezeken az eszközökön minden alkalmazás megjeleníti a hozzávetőleges tartózkodási helyedet a Wi-Fi hálózaton keresztül, mindaddig, amíg csatlakozol az internethez.
-
-* A helyérzékelés GPS-műholdakkal (ha a WiFi és a mobilhálózatok le vannak tiltva) eltarthat egy ideig. Minél hosszabb ideig nem használod a GPS-t, annál több időt vesz igénybe. A helyérzékelés sebessége az eszköztől függ, nem az alkalmazástól. A GPS működését az időjárás is befolyásolja – szabadban működik a legjobban, ha tiszta az ég. Problémák adódhatnak, ha beltérben, szűk utcán próbálunk elhelyezkedni, vagy ha autót vezetünk, ha sok fém van körülötte, vagy fém/mágnes van a készülék házán.
+Ha a helyzeted pontos, de a nyíl rossz irányba mutat, nézd meg az [iránytű hibaelhárításáról szóló útmutatót](@/faq/location/compass-and-orientation/index.hu.md).

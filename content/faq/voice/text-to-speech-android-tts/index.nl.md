@@ -1,67 +1,62 @@
 ---
-title: Tekst-naar-spraak op Android
-slug: tekst-naar-spraak-op-android
-description: Handleiding voor het laten werken van TTS op Android
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Hoe stel ik offline tekst-naar-spraak in op Android?"
+description: "Kies een tekst-naar-spraak-engine op Android, download een stem en test deze offline in Organic Maps."
+updated: "2026-12-31"
+slug: "tekst-naar-spraak-op-android"
 aliases:
-  - /nl/faq/voice/text-to-speech-android-tts/
+  - "/nl/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Samenvatting
+<span id="summary"></span><span id="samenvatting"></span><span id="instructions"></span><span id="instructies"></span>Open de Android-instellingen en zoek naar **Tekst-naar-spraak**. Kies een geïnstalleerde spraakengine, download een stem voor je taal en speel een voorbeeld af. Selecteer in Organic Maps dezelfde taal voor gesproken aanwijzingen en test de stem. Als de nieuwe stem niet werkt nadat je de systeemengine hebt gewijzigd, start je Organic Maps opnieuw op.
 
-Organic Maps gebruikt de tekst-naar-spraak-engine (TTS) van het systeem voor gesproken instructies. De standaardengines variëren per apparaat. De keuzes kunnen bestaan ​​uit Google Text-to Speech, de engine van de apparaatfabrikant of een engine van derden.
+<details id="screenshots">
+<summary><span id="schermafbeeldingen"></span>Voorbeelden van Android-instellingen</summary>
 
-De officiële aanbeveling van Organic Maps is [RHVoice](https://rhvoice.org/), een gratis en open source spraakengine die kan worden gedownload van [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) en [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Deze schermafbeeldingen tonen **Toegankelijkheid → Tekst-naar-spraakuitvoer** op één Android-apparaat. Menunamen en locaties variëren per Android-versie en fabrikant. De eenvoudigste manier om de instelling te vinden is door te zoeken naar **Tekst-naar-spraak**.
 
-## Instructies
+| Android-instellingen | Toegankelijkheidsinstellingen |
+| --- | --- |
+| ![Android-instellingen met Toegankelijkheid gemarkeerd](tts_config_1.png) | ![Toegankelijkheidsinstellingen met tekst-naar-spraak-uitvoer gemarkeerd](tts_config_2.png) |
 
-- Open de app Instellingen op je Android-apparaat
-- Selecteer Aanvullende instellingen en selecteer vervolgens Toegankelijkheid
-- Kies de gewenste engine, spreeksnelheid en toonhoogte
-- **Start de Organic Maps-app opnieuw**
-- Open Instellingen => Gesproken instructies in Organic Maps en stel het in
-- Start de Organic Maps-app opnieuw (of start het apparaat opnieuw op) als de stem niet werkt
+</details>
 
-Als je de relevante instelling niet kunt vinden, open je de instellingen-app en zoek je naar Tekst-naar-spraak.
+## Welke spraakengines ondersteunen mijn taal? {#engines}
 
-P.S: Houd er rekening mee dat deze stappen variëren, afhankelijk van het telefoonmerk dat je gebruikt.
+Beschikbare spraakengines en offline taalpakketten variëren per apparaat. Je kunt Google Speech Services, de engine van je apparaatfabrikant, of een open-source engine zoals [RHVoice](https://rhvoice.org/) proberen. RHVoice is beschikbaar vanaf [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) en [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Open RHVoice en download een stem](https://rhvoice.org/installation/) voordat je RHVoice als systeemengine selecteert.
 
-Deze opties verschijnen mogelijk niet als er nog geen TTS op je apparaat is geïnstalleerd. Raadpleeg de onderstaande tabel om een ​​van deze programma's te installeren die je moedertaal ondersteunen.
+Gebruik de onderstaande tabel om spraakengines voor je taal te vinden. Controleer voordat je er een installeert de huidige lijst met stemmen en of ze offline werken. Ondersteuning varieert per apparaat en versie. Sommige vermeldingen beschrijven functies die gepland zijn voor een toekomstige release.
 
-## Schermafbeeldingen
-
-|             |             |
-| ----------- | ----------- |
-![Instellingen](tts_config_1.png "Instellingen") | ![Toegankelijkheid](tts_config_2.png "Toegankelijkheid")
-
-## Motoren {#engines}
-
-Hieronder vind je een uitgebreide lijst met verschillende zoekmachines en de talen die ze ondersteunen (downloadlinks vind je na de tabel):
+<details>
+<summary>Vergelijk spraakengines per taal</summary>
 
 {{ <tts_table lang /> }}
 
-## Oplossingen
+</details>
 
-Probeer deze oplossing als je problemen ondervindt bij het initialiseren van de RHVoice TTS-engine op LineageOS of andere aangepaste ROM's. RHVoice wordt mogelijk niet correct geïnitialiseerd en de app kan crashen, vooral als je nog niet eerder een TTS-engine op je telefoon hebt gebruikt (bijvoorbeeld nieuwe installatie, fabrieksreset, enz.). Als je een aangepast ROM zoals LineageOS <ins>zonder Google Play-services en spraakservices van Google</ins> gebruikt en je RHVoice als je favoriete TTS-engine wilt gebruiken, volg je de onderstaande instructies als tijdelijke oplossing:
+## Hoe test ik de stem offline? {#testing}
 
-1. Installeer de [eSpeak TTS-engine](https://f-droid.org/en/packages/com.reecedunn.espeak) beschikbaar op F-Droid
-2. Stel het in als de voorkeurssysteemengine
-    - Ga naar LineageOS hoofd **Instellingen**.
-    - Scroll naar beneden naar **Toegankelijkheid**.
-    - Selecteer **tekst-naar-spraakuitvoer** en **Voorkeursengine** (linkerkant) en zorg ervoor dat **eSpeak** is geselecteerd.
-3. Ga terug en druk op **play** om te zien of het werkt
-4. Installeer [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) beschikbaar op F-droid.
-    - Open het, selecteer de taal die je wilt gebruiken, tik op het cloudpictogram (uiterst links) om stemmen te downloaden.
-    - Druk op de afspeelknop om te controleren of deze werkt
-5. Stel **RHVoice** in als voorkeursmotor (zie stap 2)
-6. Nu zou je RHVoice zonder problemen moeten kunnen gebruiken
+<span id="testen"></span>Verbreek vóór je reis de verbinding met internet. Open in Organic Maps **Instellingen → Gesproken instructies** en schakel gesproken instructies in. Kies een taal die je hebt gedownload, controleer de volumeschuifregelaar en tik op **Test gesproken aanwijzingen (TTS, Text-To-Speech)**. Als de test ontbreekt of als je niets hoort, probeer dan een voorbeeld af te spelen in de instellingen van Android. Controleer de gedownloade stem, het mediavolume en de Bluetooth-verbinding. Als je nog steeds geen aanwijzingen kunt horen of als de aanwijzingen stoppen wanneer het scherm is uitgeschakeld, [lees dan hoe je problemen met gesproken aanwijzingen oplost](@/faq/voice/cant-hear-instructions/index.nl.md).
 
-## Testen
+<details>
+<summary>Voorbeeld van het scherm om de stem te testen in Organic Maps</summary>
 
-Om de gesproken instructies te testen, kun je tikken op “Test stemaanwijzingen (TTS, tekst-naar-spraak)” in het OM-menu “Instellingen → Gesproken instructies” of je kunt daadwerkelijk een navigatie starten om stemuitvoer te ontvangen. Organic Maps geeft je geen gesproken instructies terwijl je stilstaat.
+De schermafbeelding toont de knop voor het testen van gesproken aanwijzingen. Het kan er anders uitzien in je versie van de app.
 
-![TTS-test](tts_test.png "TTS-test")
+![Instellingen van Organic Maps met de knop Gesproken aanwijzingen testen gemarkeerd](tts_test.png)
+
+</details>
+
+## Wat moet ik doen als de instellingen crashen wanneer ik Tekst-naar-spraak open op LineageOS? {#workarounds}
+
+<span id="oplossingen"></span>Een LineageOS 18.1-gebruiker met slechts één tekst-naar-spraak-engine geïnstalleerd [meldde dat de instellingen crashten bij het openen van de tekst-naar-spraakuitvoer](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Als dit gebeurt met RHVoice, probeer dan de volgende stappen.
+
+1. Installeer een tweede engine, zoals [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), naast RHVoice.
+2. Open **Tekst-naar-spraakuitvoer** opnieuw, kies eSpeak als de voorkeursengine en speel een voorbeeld af.
+3. Open RHVoice, download en test een stem voor je taal en kies vervolgens RHVoice als de gewenste systeemengine.
+4. Test de spraak in de instellingen van Android en opnieuw in Organic Maps.
+
+Deze oplossing heeft sommige gebruikers geholpen, maar lost niet elk tekst-naar-spraak-probleem op. Als Instellingen nog steeds crasht, vermeld dan je apparaatmodel en systeemversie wanneer je het probleem rapporteert aan LineageOS. Als het voorbeeld wordt afgespeeld in de instellingen van Android maar Organic Maps stil blijft, [controleer dan de instellingen voor stembegeleiding](@/faq/voice/cant-hear-instructions/index.nl.md).

@@ -1,66 +1,62 @@
 ---
-title: Text-to-Speech auf Android
-slug: text-to-speech-auf-android
-description: Anleitung zur Einrichtung von TTS-Sprachanweisungen auf Android
+title: "Wie richte ich die Offline-Sprachausgabe unter Android ein?"
+description: "Wähle eine Text-to-Speech-Engine auf Android aus, lade eine Stimme herunter und teste sie offline in Organic Maps."
+updated: "2026-12-31"
+slug: "text-to-speech-auf-android"
+aliases:
+  - "/de/faq/voice/text-to-speech-android-tts/"
 taxonomies:
   faq: ["sprachanweisungen"]
 extra:
-  order: 10
-aliases:
-  - /de/faq/voice/text-to-speech-android-tts/
+  order: 20
 ---
 
-## Zusammenfassung
+<span id="summary"></span><span id="zusammenfassung"></span><span id="instructions"></span><span id="anleitung"></span>Öffne die Android-Einstellungen und suche nach **Text-to-Speech**. Wähle eine installierte Sprachausgabe aus, lade eine Stimme für deine Sprache herunter und spiele eine Hörprobe ab. Wähle in Organic Maps dieselbe Sprache für die Sprachansagen aus und teste die Stimme. Wenn die neue Stimme nach dem Wechsel der System-Sprachausgabe nicht funktioniert, starte Organic Maps neu.
 
-Organic Maps nutzt die TTS-Engine (Text-zu-Sprache) des Systems für Sprachanweisungen. Die Standard-Engines variieren je nach Gerät. Zur Auswahl stehen Google Text-to-Speech, die Engine des Geräteherstellers oder die Engine eines Drittanbieters.
+<details id="screenshots">
+<summary>Beispiele für Android-Einstellungen</summary>
 
-Die offizielle Empfehlung von Organic Maps ist [RHVoice](https://rhvoice.org/), eine kostenlose Open-Source-Sprach-Engine, die von [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) heruntergeladen werden kann [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Diese Screenshots zeigen den Menüpunkt **Barrierefreiheit → Text-to-Speech-Ausgabe** auf einem Android-Gerät. Die Bezeichnungen und Positionen der Menüpunkte variieren je nach Android-Version und Hersteller. Am einfachsten findest du die Einstellung in der Regel, indem du nach **Text-to-Speech** suchst.
 
-## Anleitung
+| Android-Einstellungen | Einstellungen für Barrierefreiheit |
+| --- | --- |
+| ![Android-Einstellungen mit hervorgehobener Barrierefreiheit](tts_config_1.png) | ![Barrierefreiheitseinstellungen mit hervorgehobener Text-to-Speech-Ausgabe](tts_config_2.png) |
 
-- Öffne die Einstellungen-App auf deinem Android-Gerät
-- Wähle „Allgemeine Verwaltung“ und dann „Text-zu-Sprache“
-- Wähle deine bevorzugte Engine, Sprechgeschwindigkeit und Tonhöhe
-- **Organic Maps neu starten**
-- Öffne in Organic Maps Einstellungen => „Sprachanweisungen“ und konfiguriere es
-- Starte Organic Maps erneut (oder starte das Gerät neu), wenn die Sprachanweisungen nicht funktionieren
+</details>
 
-Wenn du die entsprechende Einstellung nicht finden kannst, öffne die Einstellungs-App und suche nach Sprachausgabe/Text-zu-Sprache.
+## Welche Sprachausgabe-Engines unterstützen meine Sprache? {#engines}
 
-P.S.: Beachte, dass diese Schritte je nach Hersteller deines Geräts variieren können.
+Die verfügbaren Sprachengines und Offline-Sprachpakete variieren je nach Gerät. Du kannst Google Speech Services, die Engine deines Geräteherstellers oder eine Open-Source-Engine wie [RHVoice](https://rhvoice.org/) ausprobieren. RHVoice ist bei [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) und [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) erhältlich. [Öffne RHVoice und lade eine Stimme herunter](https://rhvoice.org/installation/), bevor du sie als System-Engine auswählst.
 
-Diese Optionen werden möglicherweise nicht angezeigt, wenn auf deinem Gerät noch keine TTS-Engine (Text-zu-Sprache) installiert ist. Bitte nutze die Tabelle unten, um eine TTS-Engine zu finden, die deine Muttersprache unterstützt.
+Nutze die Tabelle unten, um Sprachausgabe-Engines für deine Sprache zu finden. Bevor du eine installierst, überprüfe die aktuelle Liste der Stimmen und ob diese offline funktionieren. Welche Funktionen unterstützt werden, hängt vom Gerät und der Version ab. Einige Einträge beschreiben Funktionen, die für eine zukünftige Version geplant sind.
 
-## Screenshots
-
-|             |             |
-| ----------- | ----------- |
-![Einstellungen](tts_config_1.png "Einstellungen") | ![Barrierefreiheit](tts_config_2.png "Barrierefreiheit")
-
-## Engines {#engines}
-
-Nachfolgend findest du eine umfassende Liste mit mehreren Engines und den von ihnen unterstützten Sprachen (Download-Links findest du nach der Tabelle):
+<details>
+<summary>Sprach-Engines nach Sprache vergleichen</summary>
 
 {{ <tts_table lang /> }}
 
-## Problemumgehungen
+</details>
 
-Wenn du Probleme beim Initialisieren der RHVoice TTS-Engine unter LineageOS oder anderen benutzerdefinierten ROMs hast, versuche folgenden Problemumgehung. RHVoice wird möglicherweise nicht ordnungsgemäß initialisiert und die App kann abstürzen, insbesondere wenn du zuvor noch keine TTS-Engine auf deinem Telefon verwendet hast (z. B. Neuinstallation, Zurücksetzen auf Werkseinstellungen, usw.). Wenn du eine benutzerdefinierte ROM wie LineageOS <ins>ohne Google Play-Dienste und Sprachdienste von Google</ins> verwendest und RHVoice als deine bevorzugte TTS-Engine verwenden möchtest, befolge als Workaround die folgenden Anweisungen:
+## Wie teste ich die Sprachfunktion offline? {#testing}
 
-1. Installiere die [eSpeak TTS-Engine](https://f-droid.org/en/packages/com.reecedunn.espeak), die auf F-Droid verfügbar ist
-2. Lege sie als bevorzugte System-Engine fest
-    - Gehe zu den LineageOS-**Haupteinstellungen**
-    - Scrolle nach unten zu **Barrierefreiheit**
-    - Wähle **Text-to-Speech-Ausgabe** und **Bevorzugte Engine** (linke Seite) und stelle sicher, dass **eSpeak** ausgewählt ist
-3. Gehe zurück und drücke **Play**, um zu sehen, ob es funktioniert
-4. Installiere [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/), verfügbar auf F-droid
-    - Öffne es, wähle die Sprache aus, die du verwenden möchtest, und tippe auf das Cloud-Symbol (ganz links), um Stimmen herunterzuladen
-    - Drücke die Wiedergabetaste, um zu überprüfen, ob es funktioniert
-5. **RHVoice** als bevorzugte Engine festlegen (siehe Schritt 2)
-6. Nun solltest du RHVoice problemlos nutzen können
+<span id="testen"></span>Trenne dich vor deiner Reise vom Internet. Öffne in Organic Maps **Einstellungen → Sprachanweisungen** und aktiviere die Sprachanweisungen. Wähle eine Sprache aus, die du heruntergeladen hast, überprüfe den Lautstärkeregler und tippe auf **Sprachanweisungen testen (TTS, Text-To-Speech)**. Falls der Test fehlt oder du nichts hörst, versuche, in den Android-Einstellungen eine Hörprobe abzuspielen. Überprüfe die heruntergeladene Stimme, die Medienlautstärke und die Bluetooth-Verbindung. Wenn du die Anweisungen immer noch nicht hören kannst oder sie aufhören, sobald der Bildschirm ausgeschaltet ist, [führe eine Fehlerbehebung für die Sprachanweisungen durch](@/faq/voice/cant-hear-instructions/index.de.md).
 
-## Testen
+<details>
+<summary>Beispiel für einen Sprachtest in Organic Maps</summary>
 
-Um die Sprachanweisungen zu testen, kannst du im OM-Menü „Einstellungen → Sprachanweisungen“ auf „Sprachanweisungen testen (TTS, Text-zu-Sprache)“ tippen oder tatsächlich eine Navigation starten, um eine beliebige Sprachausgabe zu erhalten. Organic Maps gibt dir im Stillstand keine Sprachanweisungen.
+Der Screenshot zeigt die Schaltfläche zum Testen der Sprachanweisungen. In deiner App-Version sieht sie möglicherweise anders aus.
 
-![TTS-Test](tts_test.png "TTS-Test")
+![Einstellungen von Organic Maps, wobei „Sprachansagen testen“ hervorgehoben ist](tts_test.png)
+
+</details>
+
+## Was kann ich tun, wenn die Einstellungen beim Öffnen der Sprachausgabe unter LineageOS abstürzen? {#workarounds}
+
+<span id="problemumgehungen"></span>Ein LineageOS 18.1-Nutzer, bei dem nur eine Text-to-Speech-Engine installiert war, [berichtete von einem Absturz der Einstellungen, als er die Text-to-Speech-Ausgabe geöffnet hat](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Falls das bei RHVoice passiert, probier mal die folgenden Schritte aus.
+
+1. Installiere neben RHVoice eine zweite Sprach-Engine, zum Beispiel [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/).
+2. Öffne die **Text-to-Speech-Ausgabe** erneut, wähle „eSpeak“ als bevorzugte Engine aus und spiele ein Beispiel ab.
+3. Öffne RHVoice, lade eine Sprachdatei für deine Sprache herunter und teste sie. Wähle anschließend RHVoice als bevorzugte System-Engine aus.
+4. Teste die Sprachausgabe in den Android-Einstellungen und bei Organic Maps noch einmal.
+
+Diese Abhilfe hat einigen Nutzern geholfen, löst aber nicht jedes Problem mit der Text-to-Speech-Funktion. Falls es beim Programm „Einstellungen“ zu einem Absturz kommt, gib bitte dein Gerätemodell und deine Systemversion an, wenn du das Problem an LineageOS meldest. Wenn die Hörprobe in den Android-Einstellungen abgespielt wird, Organic Maps aber nichts sagt, [überprüfe die Einstellungen für die Sprachführung](@/faq/voice/cant-hear-instructions/index.de.md).

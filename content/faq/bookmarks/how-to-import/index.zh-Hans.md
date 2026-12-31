@@ -1,27 +1,28 @@
 ---
-title: 如何导入 KML、KMZ、KMB、GPX 或 GeoJSON（JSON）格式的书签和轨迹？
-slug: 如何导入书签
-description: 将他人共享给你的 KML、KMZ、KMB、GPX 或 GeoJSON（JSON）书签和轨迹文件导入 Organic Maps 的分步说明
-updated: "2026-01-03"
-
+title: "如何将书签和 GPX 轨迹导入 Organic Maps？"
+description: "在 Android 和 iOS 上导入 KML、KMZ、GPX、GeoJSON 和受支持的 Google Takeout 文件。了解如何将以 KMB 文件保存的列表从 Android 转移到 iPhone。"
+updated: "2026-12-31"
+slug: "如何导入书签"
+aliases:
+  - "/zh-Hans/faq/bookmarks/how-to-import/"
 taxonomies:
   faq: ["书签和轨迹"]
-
 extra:
-  order: 20
-aliases:
-  - /zh-Hans/faq/bookmarks/how-to-import/
+  order: 30
 ---
 
-你可以导入从 Organic Maps 或第三方应用发送的书签和/或轨迹，前提是这些应用能够以 KML、KMZ、KMB、GPX 或 GeoJSON（JSON）格式导出书签。
+Organic Maps 可以导入 KML、KMZ、GPX 和 GeoJSON 文件，包括 Google Takeout 导出的 GeoJSON 格式的 **Saved Places.json**。其他 JSON 文件可能需要转换格式。请参阅下文的[如何导入多边形区域](@/faq/bookmarks/how-to-import/index.zh-Hans.md#kml-polygons)。
 
-导入单个文件：
+将文件下载到设备上，然后使用**打开方式**或**分享**，选择 Organic Maps。也可以打开**书签和轨迹**，点按**导入书签和轨迹**。在 Android 上，你可以选择一个文件夹，导入其中及其子文件夹中受支持的文件。Android 会限制对某些文件夹的访问。在 iOS 上，每次只能选择一个文件。一份 KMZ 备份可以包含多个列表。
 
-1. 找到通过电子邮件、即时通讯软件或云存储（例如 iCloud 或 Google Drive）发送的已下载或已共享的 KML、KMZ、KMB、GPX、GeoJSON（JSON）文件。
-2. 轻触一次或长按该 KML、KMZ、KMB、GPX、GeoJSON（JSON）文件，并在弹出窗口中选择“使用 Organic Maps 打开”（Android）或“使用 Organic Maps 导入”（iOS 上是一个带箭头的方框图标）。
-3. Organic Maps 会随即启动，你会看到“书签加载成功！”的提示。你可以在地图上以及“书签和轨迹”界面中查看已导入的书签和/或轨迹。
+Android 还支持 KMB 文件，但 iOS 文件选择器不会显示这类文件。如要将列表转移到 iPhone，请先在 Android 上导入 KMB 文件，将列表导出为 KMZ 文件，再在 iPhone 上打开该 KMZ 文件。
 
-也可以批量导入书签和轨迹：
+在**书签和轨迹**中查找导入的列表。如果文件无法打开，请确认文件已保存在设备上，更新应用，然后尝试从应用内导入。如果仍然失败，请[报告问题](@/faq/app/report-a-bug/index.zh-Hans.md)，并附上文件格式、错误信息和一个不含个人数据的示例文件。再次导入前请检查列表，避免重复导入。
 
-1. 打开 Organic Maps，点击“带点的星星”按钮以打开书签和轨迹。点击“导入书签和轨迹”按钮。
-2. 选择一个包含 KML、KMZ、KMB、GPX、GeoJSON（JSON）文件的文件夹。在 Android 上，Organic Maps 会扫描该文件夹（包括子文件夹），并导入所有受支持的、含有书签和轨迹的文件。你可以选择根文件夹，以搜索整个存储空间。
+了解[如何从 Google Maps 或 MAPS.ME 转移已保存的地点](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.zh-Hans.md)，或[如何沿导入的 GPX 轨迹导航](@/faq/navigation/navigate-gpx-track/index.zh-Hans.md)。
+
+## 可以导入、显示和导出多边形区域吗？ {#kml-polygons}
+
+可以。你可以从 KML、KMZ 或 GeoJSON 文件中导入多边形，例如公园边界或测绘区域。它们会与已保存的地点和轨迹一起显示，可以带有彩色轮廓、填充色和内部空洞。
+
+如要保留这些区域，请将列表导出为 KMZ 或 GeoJSON。GPX 无法保存多边形，因此只要列表包含区域，**导出为 GPX** 选项就不可用。

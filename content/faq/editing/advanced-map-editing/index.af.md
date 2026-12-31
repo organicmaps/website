@@ -1,69 +1,43 @@
 ---
-title: Hoe kan ek meer gevorderde kaartbewerking doen?
-slug: hoe-kan-ek-meer-gevorderde-kaartbewerking-doen
-description: Handleiding vir die redigering van OpenStreetMap met meer gevorderde
-  instrumente soos iD, Go Map en Vespucci
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Hoe voeg ek paaie, geboue of voetpaaie by? Kan ek ’n plek skuif?"
+description: "Wysig paaie, voetpaaie en geboue in OpenStreetMap. Lees hoe ander bydraers wysigings nagaan en wat om te doen as veranderings bots."
+updated: "2026-12-31"
+slug: "hoe-kan-ek-meer-gevorderde-kaartbewerking-doen"
 aliases:
-  - /af/faq/editing/advanced-map-editing/
+  - "/af/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Organic Maps bevat 'n eenvoudige en maklik-om-te gebruik redigeerder wat jy kan gebruik om die kaart te wysig. Die redigeerder is egter beperk en laat slegs toe om eenvoudige puntkenmerke by te voeg, dit beteken geen gebouomtrek, paaie, mere, dorpe, ens. As jy iets wil verander wat nie met die ingeboude redigeerder geredigeer kan word nie, is hierdie die regte FAQ-bladsy om te lees.
+<span id="openstreetmap-editors"></span><span id="id-editor"></span>Gebruik ’n OpenStreetMap-redigeerder om ’n bestaande plek te skuif of paaie, voetpaaie en geboue se buitelyne by te voeg of te verander. Organic Maps ondersteun nie dié wysigings nie. Maak [iD Editor](https://www.openstreetmap.org/edit) op ’n rekenaar in jou blaaier oop.
 
-Aangesien alle kaartdata wat in Organic Maps gebruik word, afkomstig is van [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), kan jy die kaart direk daar bywerk. Jou wysigings sal dan by Organic Maps ingesluit word met die volgende kaartopdatering.
+1. Skep ’n rekening of meld aan op [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Gaan na die plek wat jy wil verander en klik op **Wysig**.
+3. As jy nog nie voorheen die kaart gewysig het nie, volg die stapsgewyse gids in iD Editor.
+4. Maak jou veranderings en stoor dit met ’n duidelike beskrywing.
 
-## OpenStreetMap Editors
+Op ’n foon kan jy [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) op iOS of [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) op Android gebruik. LearnOSM het tutoriale vir [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) en [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). Probeer [Every Door](https://every-door.app/) of [StreetComplete](https://streetcomplete.app/) vir eenvoudiger wysigings.
 
-Vir die redigering van OSM is daar verskeie opsies. As jy 'n skootrekenaar of rekenaar byderhand het, is dit beter om die [iD Editor](https://www.openstreetmap.org/edit) te gebruik wat in jou blaaier loop. Die iD Editor is maklik vir beginners, en 'n groter skerm, muis en sleutelbord maak kaartredigering makliker.
+## Hoe werk OpenStreetMap-etikette? {#tags-how-the-osm-data-model-works}
 
-Vir gevorderde kaartredigering vanaf 'n mobiele toestel, gebruik [Go Map](https://apps.apple.com/us/app/go-map/id592990211) vir iOS of [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) vir Android. Go Map is maklik vir beginners, terwyl Vespucci meer gevorderde gebruikers teiken. LearnOSM verskaf tutoriale vir [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) en [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="merkers-hoe-die-osm-datamodel-werk"></span>OpenStreetMap gebruik etikette om ’n kaartelement se tipe, toegangsreëls, oppervlak, openingstye en ander besonderhede te beskryf. Elke etiket koppel ’n sleutel aan ’n waarde. ’n Restaurant kan byvoorbeeld die etiket `amenity=restaurant` hê, met `cuisine=*` en `opening_hours=*` vir meer besonderhede. Die redigeerder bied vorms vir algemene etikette. Vou **Etikette** in die sypaneel van die kaartelement in iD Editor oop om die etikette te bekyk.
 
-Vir eenvoudiger wysigings met meer pret, kan jy ook [Every Door-toepassing](https://every-door.app/) vir iOS en Android en [StreetComplete-toepassing](https://streetcomplete.app/) vir Android probeer.
+<span id="community-and-wiki"></span><span id="gemeenskap-en-wiki"></span>As jy onseker is hoe om iets te karteer, raadpleeg die [OpenStreetMap-wiki](https://wiki.openstreetmap.org/) of vra op die [OpenStreetMap-gemeenskapsforum](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Wie gaan my wysigings na? Wat as iemand anders dieselfde plek verander? {#osm-review}
 
-Volg hierdie stappe om OpenStreetMap met iD te wysig:
+<span id="what-happens-with-my-edits"></span><span id="wat-gebeur-met-my-wysigings"></span>Bydraes tot OpenStreetMap is openbaar. Ander bydraers kan dit nagaan en regstel, maar wysigings word nie altyd voor publikasie nagegaan nie. Wanneer jy veranderings oplaai, probeer Organic Maps om ondersteunde wysigings met die huidige weergawe van die voorwerp in OpenStreetMap saam te voeg. As iemand anders die voorwerp verander of uitgevee het, kan die oplaai misluk. Gaan die status van jou wysiging na as dit nog nie verskyn het nie.
 
-1. Skep 'n nuwe rekening of meld aan by [OpenStreetMap.org](https://www.openstreetmap.org)
-2. Blaai na die ligging wat jy wil wysig op OpenStreetMap.org en klik *Redigeer* boaan
-3. *Begin die Walkthrough* en volg die kort tutoriaal wat die iD Editor verduidelik
-4. Wysig die kaart
-5. Laai jou veranderinge op
+Kyk in jou OpenStreetMap-boodskappe of ander bydraers vrae gevra het. Jou gebruikersnaam en bydraes is openbaar. Nadat jy jou veranderings suksesvol opgelaai het, sal ander gebruikers dit in Organic Maps sien sodra hulle ’n kaartbywerking aflaai wat die veranderings bevat. Lees [hoe kaartbywerkings werk en waar om die datum van jou kaartdata te kry](@/faq/map/update-offline-maps/index.af.md#map-data-date).
 
-Dit is dit, jy is nou deel van die OSM-gemeenskap.
+## Hoe voeg ek ’n nota by OpenStreetMap? {#osm-note}
 
-## Wat gebeur met my wysigings?
+As jy nie self die kaart kan wysig nie, kan jy ’n nota vir ’n ander bydraer los om die saak te ondersoek.
 
-Sodra jy op *Laai op* druk, word jou veranderinge onmiddellik by die publieke OSM-databasis gevoeg. Wees dus bedagsaam wanneer jy redigeer. In Organic Maps sal jou veranderinge sigbaar wees na die volgende maandelikse kaartopdatering.
+1. Maak [OpenStreetMap.org](https://www.openstreetmap.org/) oop en zoem in op die presiese plek. Meld aan as jy die antwoorde wil volg.
+2. Kies **Voeg ’n nota by die kaart** en plaas die merker op die regte plek.
+3. Beskryf wat verkeerd is, wat daar behoort te wees en hoe jy dit weet. Vir ’n onderneming, sluit die naam en die dienste wat dit lewer in. Kies **Voeg nota by**.
 
-Jou e-pos is nie gepubliseer nie, maar ander mense sal jou OSM-gebruikersnaam kan sien. Aangesien OSM die moontlikheid bied om veranderinge te bespreek, kan jy vrae oor jou wysigings van ander OSM-bydraers kry. Jy sal hieroor in kennis gestel word via die e-posadres wat jy gebruik het om jou OSM-rekening te registreer. Aangesien OSM 'n gemeenskapsprojek is wat op samewerking bou, moet jy altyd sulke vrae beantwoord.
-
-## Gemeenskap en Wiki
-
-OpenStreetMap is 'n gemeenskap. As jy hulp nodig het of enige vrae het, kan jy in die [OSM Forum](https://community.openstreetmap.org/c/help-and-support) vra of kyk na die [OSM Wiki](https://wiki.openstreetmap.org/) dokumentasie.
-
-## Merkers - Hoe die OSM-datamodel werk
-
-Die OpenStreetMap-databasis bevat voorwerpe soos nodusse, maniere, gebiede en verhoudings wat uit werklike kenmerke abstraheer. Hierdie voorwerpe het kenmerke, sogenaamde Tags om hulle verder te beskryf. 'n Merker is 'n sleutel-waarde kombinasie.
-
-Aangesien dit meer ingewikkeld klink as wat dit is, sal ons 'n voorbeeld gee:
-'n Restaurant is bv. gekarteer as 'n nota of area met die merker `amenity=restaurant`. Verdere etikette soos `cuisine=*` of `opening_hours=*` kan dan vir verdere besonderhede gebruik word.
-
-> Let daarop dat die iD-redigeerder die interne datastruktuur vir die gebruikers verberg om meer beginnersvriendelik te wees. Maar om die Wiki-dokumentasie te lees, is 'n kort oorsig van die datastruktuur nuttig.
-In die iD Editor kan jy die Merkers wat iD vir jou wegsteek, sien deur die *Tags*-afdeling in die *Redigeer-kenmerk*-sypaneel uit te brei.
-
-## OSM-notas {#osm-note}
-
-As jy nie tyd het nie of die probleem te ingewikkeld is om self die OSM-data te redigeer, is OSM Notes ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) die pad om te gaan. Jy kan so 'n nota in die ligging van die kaartfout plaas en die probleem in detail beskryf. Ander OSM-vrywilligers kan dan help en die probleem oplos. Jy sal e-poskennisgewings via jou OSM-rekening kry ingeval hulle verdere vrae het of die OSM-nota opgelos word.
-
-1. Skep 'n nuwe rekening of meld aan by [OpenStreetMap.org](https://www.openstreetmap.org)
-   > Jy kan ook anonieme notas oopmaak, maar dit word nie aanbeveel nie aangesien jy nie in kennis gestel sal word wanneer die probleem opgelos is of daar verdere vrae is nie.
-2. Zoem na die kaartligging op [OpenStreetMap.org](https://www.openstreetmap.org) en druk *Voeg 'n nota by die kaart* (tweede ikoon van onder op die regterkieslys). Sleep dan die blou kaartmerker na die presiese ligging.
-   > Probeer om so akkuraat te wees as wat jy kan.
-3. Verskaf 'n gedetailleerde beskrywing van die kaartprobleem en druk *Voeg Nota by*
-   > Vir winkels bv. verskaf die naam en noem wat daar verkoop word of watter dienste aangebied word.
+Notas is openbaar. Moet dus nie private kontakbesonderhede insluit nie. Dit kan ’n vrywilliger tyd neem om die saak te ondersoek. Wanneer jy ’n nota byvoeg, word die kaart nie onmiddellik verander of ’n private boekmerk gestoor nie. Jy kan ook [’n kaartfout in Organic Maps aanmeld](@/faq/editing/map-errors/index.af.md).

@@ -1,30 +1,16 @@
 ---
-title: Co mogę zrobić, jeśli aplikacja nie odpowiada/uległa awarii?
-slug: co-mogę-zrobić-jeśli-aplikacja-nie-odpowiadauległa-awarii
-description: Jakie działania podjąć w przypadku awarii aplikacji. Jak zgłaszać krytyczne błędy programistom.
-updated: "2026-01-04"
+title: "Co zrobić, gdy aplikacja Organic Maps niespodziewanie się zamyka lub działa wolno?"
+description: "Dowiedz się, jak rozwiązać problemy z awariami i powolnym działaniem Organic Maps, sprawdzić ilość wolnego miejsca i zabezpieczyć zakładki przed ponowną instalacją."
+updated: "2026-12-31"
+slug: "co-mogę-zrobić-jeśli-aplikacja-nie-odpowiadauległa-awarii"
+aliases:
+  - "/pl/faq/app/crash/"
 taxonomies:
   faq: ["aplikacja"]
 extra:
-  order: 30
-aliases:
-  - /pl/faq/app/crash/
+  order: 70
 ---
 
-W systemie Android, jeśli mapy są przechowywane na karcie SD, najprawdopodobniej przyczyną jest uszkodzona karta SD. Można:
-1. Usunąć wszystkie pobrane mapy i ponownie pobrać je na kartę SD (może nie zadziałać ponownie).
-2. Usunąć wszystkie pobrane mapy, wybrać opcję Pamięć wewnętrzna urządzenia i ponownie pobrać mapy.
-3. Sformatować kartę SD i ponownie pobrać mapy.
-4. Kupić nową kartę SD (zalecane).
+Zaktualizuj aplikację, uruchom ją ponownie i sprawdź, ile masz wolnego miejsca na urządzeniu. Czy problem występuje po wykonaniu konkretnej czynności, w określonym regionie lub po otwarciu zaimportowanego pliku? W systemie Android sprawdź, czy problem zależy od miejsca zapisu map. Jeśli są na karcie SD, spróbuj przenieść je do pamięci wewnętrznej i sprawdź, czy problem nadal występuje.
 
-Jeśli aplikacja nadal się zawiesza, sprawdź [nasz GitHub](https://github.com/organicmaps/organicmaps/issues/) pod kątem podobnych problemów i [skontaktuj się z nami](mailto:support@organicmaps.app), podając następujące informacje:
-
-* Szczegółowy opis problemu i kroki pozwalające go odtworzyć
-* Wersja Organic Maps
-* Model urządzenia i wersja systemu operacyjnego (Android lub iOS)
-
-Lub alternatywnie:
-1. Włącz rejestrowanie logów w ustawieniach aplikacji.
-2. Wymuś ponowne uruchomienie aplikacji.
-3. Zreprodukuje awarię.
-4. Wyślij nam plik logu za pomocą „Zgłoś błąd“ na ekranie O aplikacji i dodaj krótki opis awarii.
+Jeśli w systemie Android problem występuje na ekranie z treściami internetowymi, sprawdź, czy komponent Android System WebView jest włączony i aktualny. WebView i karty SD to tylko dwie z możliwych przyczyn. [Wyeksportuj zakładki i ślady](@/faq/bookmarks/how-to-export/index.pl.md) przed ponowną instalacją aplikacji lub wyczyszczeniem jej danych. Jeśli problem nie ustępuje, [wyślij zgłoszenie](@/faq/app/report-a-bug/index.pl.md) i opisz krok po kroku, jak go odtworzyć.

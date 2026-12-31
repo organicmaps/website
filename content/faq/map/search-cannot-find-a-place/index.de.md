@@ -1,20 +1,20 @@
 ---
-title: Die Suche kann einen Ort auf der Karte nicht finden
-slug: die-suche-kann-einen-ort-auf-der-karte-nicht-finden
-description: "Anleitung zur Verbesserung der Suchergebnisse und zur Behebung von Problemen beim Auffinden von Objekten auf der Karte"
-updated: "2025-12-31"
-
+title: "Warum finde ich einen Ort oder eine Adresse bei der Suche nicht?"
+description: "Finde fehlende Orte und Adressen in Organic Maps, indem du die heruntergeladenen Karten, den Suchort, die Schreibweise und die OpenStreetMap-Daten überprüfst."
+updated: "2026-12-31"
+slug: "die-suche-kann-einen-ort-auf-der-karte-nicht-finden"
+aliases:
+  - "/de/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq: ["karte"]
-
+  faq: ["suche"]
 extra:
   order: 20
-aliases:
-  - /de/faq/map/search-cannot-find-a-place/
 ---
 
-Zur Suche nach einem Ort in einer bestimmten Region musst du das relevante Kartengebiet herunterladen. Zudem solltest du vor Beginn der Suche entweder in der Karte zu diesem Gebiet zoomen oder dein Standort sollte sich in der Nähe dieser Region befinden. Wenn du beispielsweise einen Ort in Vietnam suchen möchtest und dich an einem anderen Ort befindest, solltest du zuerst die Karte von Vietnam herunterladen und öffnen, oder explizit den Namen der Region in der Suche verwenden.
+Lade die Karte für die Region herunter oder aktualisiere sie, verschiebe die Karte dann in diesen Bereich und gib den Ortsnamen zusammen mit der Stadt oder dem Land ein. Versuche es mit einer kürzeren Suche, einer anderen Schreibweise oder einer anderen Kategorie. Die Adresse oder das Unternehmen fehlt möglicherweise noch in OpenStreetMap oder wurde erst hinzugefügt, nachdem deine Karte erstellt wurde.
 
-Außerdem wurde der Ort möglicherweise noch nicht zur Karte auf [OpenStreetMap.org](https://www.openstreetmap.org/), unserer Kartendatenquelle, hinzugefügt. Wenn du helfen und die Karte verbessern möchtest, lies [diese Anleitung](https://wiki.openstreetmap.org/wiki/Contribute_map_data) und füge die fehlenden Informationen selbst hinzu.
+Wenn ein Ort auf der Karte erscheint, aber bei der Suche nicht auftaucht, gib bitte seine Koordinaten an und schreibe genau auf, was du eingegeben hast. Falls er in den Quelldaten fehlt, erfahre hier, [wie du die Karte korrigieren kannst](@/faq/editing/organic-maps-map-editing/index.de.md).
 
-Wenn der Ort auf der Karte in Organic Maps angezeigt wird, unsere Suche ihn jedoch nicht finden kann, [schicke uns](mailto:support@organicmaps.app) die Koordinaten des Ortes und ein Beispiel deiner Suchanfrage.
+Das Update vom Dezember 2026 hat die Suche weltweit beschleunigt. Die Karten der USA und Kanadas enthalten außerdem mehr Adressen aus OpenAddresses. Aktualisiere die App und die Karten für die Regionen, in denen du suchen möchtest.
+
+Schau dir [die Suchtipps und Beispiele](@/faq/search/places-and-coordinates/index.de.md) für Kategorien, Koordinaten und Postleitzahlen an oder [melde ein Suchproblem](@/faq/app/report-a-bug/index.de.md).

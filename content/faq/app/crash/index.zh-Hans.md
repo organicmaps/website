@@ -1,30 +1,16 @@
 ---
-title: 如果应用停止运行（或崩溃），我该怎么办
-slug: 如果应用停止运行或崩溃我该怎么办
-description: 应用程序崩溃时应采取的措施。如何向开发人员报告关键错误。
-updated: "2026-01-04"
+title: "Organic Maps 崩溃或运行缓慢怎么办？"
+description: "排查 Organic Maps 崩溃和运行缓慢的问题，检查可用存储空间，并在重新安装前保护好书签。"
+updated: "2026-12-31"
+slug: "如果应用停止运行或崩溃我该怎么办"
+aliases:
+  - "/zh-Hans/faq/app/crash/"
 taxonomies:
   faq: ["应用"]
 extra:
-  order: 30
-aliases:
-  - /zh-Hans/faq/app/crash/
+  order: 70
 ---
 
-在安卓设备上，若你将地图存储在SD卡中，最可能的原因是SD卡故障。你可以尝试以下操作：
-1. 删除所有已下载地图，并重新下载至SD卡（可能仍会失败）。
-2. 删除所有已下载地图，选择"内部设备存储"，然后重新下载地图。
-3. 格式化SD卡并重新下载地图。
-4. 购买新SD卡（推荐）。
+更新并重启应用，检查还剩多少存储空间。问题是在进行某个操作后、在特定地区，还是在打开导入的文件时出现的？在 Android 上，请检查问题是否与地图的存储位置有关。如果地图保存在 SD 卡上，试着移到内部存储空间，看看问题是否依然存在。
 
-若应用仍出现崩溃，请查阅[我们的GitHub](https://github.com/organicmaps/organicmaps/issues/)查看类似问题，并[联系我们](mailto:support@organicmaps.app)提供以下信息：
-
-* 问题详细描述及复现步骤
-* Organic Maps版本号
-* 设备型号及操作系统版本（Android或iOS）
-
-或者：
-1. 在应用程序设置中启用日志记录。
-2. 强制重启应用程序。
-3. 重现崩溃。
-4. 通过“关于”屏幕中的“报告错误”将日志文件发送给我们，并添加对崩溃的简短描述。
+在 Android 上，如果问题出现在显示网页内容的界面，请检查 Android System WebView 是否已启用并更新到最新版本。WebView 和 SD 卡只是两种可能的原因。重新安装应用或清除应用数据之前，请先[导出书签和轨迹](@/faq/bookmarks/how-to-export/index.zh-Hans.md)。如果问题仍未解决，请[发送报告](@/faq/app/report-a-bug/index.zh-Hans.md)并附上复现步骤。

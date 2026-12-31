@@ -1,34 +1,34 @@
 ---
-title: Sut mae defnyddio'r fersiwn flatpak o'r app?
-slug: sut-mae-defnyddior-fersiwn-flatpak-or-app
-description: Cwestiynau cyffredin ar gyfer cais Organic Maps
+title: "Sut mae gosod a defnyddio Organic Maps ar Linux gyda Flatpak?"
+description: "Gosoda Organic Maps gyda Flatpak ar Linux, lawrlwytha fapiau all-lein, cynllunia lwybrau a rheola nodau tudalen gyda rheolyddion yr ap bwrdd gwaith."
+updated: "2026-12-31"
+slug: "sut-mae-defnyddior-fersiwn-flatpak-or-app"
+aliases:
+  - "/cy/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /cy/faq/linux/how-to-use-flatpak/
 ---
 
-I osod OM ar Linux gyda flatpak, agora'r derfynell a mewnbynnu `flatpak install flathub app.organicmaps.desktop`
+Ar ôl gosod Flatpak a Flathub, rheda’r gorchymyn `flatpak install flathub app.organicmaps.desktop`. Cychwynna Organic Maps o’r ddewislen apiau.
 
-Unwaith y bydd yr ap wedi'i osod gelli ddefnyddio olwyn sgrolio dy lygoden neu'r rheolyddion ar y bar dewislen dde i chwyddo i mewn i'r ardal yr hoffet ei llywio er mwyn lawrlwytho mapiau ar gyfer yr ardal honno. Gelli hefyd glicio ar yr eicon ‘lawrlwytho’ yn y dde isaf. Unwaith y byddi wedi lawrlwytho mapiau ar gyfer y rhanbarthau sy'n bwysig i ti, dylai'r ap weithio hyd yn oed heb gysylltiad rhyngrwyd.
+Chwydda i mewn gydag olwyn sgrolio’r llygoden neu’r bar offer a lawrlwytha’r map ar gyfer pob rhanbarth sydd ei angen arnat. Gelli di hefyd glicio **Lawrlwytho mapiau** ar y bar offer. Mae’r mapiau’n gweithio all-lein ar ôl eu lawrlwytho.
 
-Gelli hofran dy lygoden dros yr eiconau amrywiol i weld rhywfaint o destun cymorth.
+Symuda’r pwyntydd dros fotwm i weld beth mae’n ei wneud. Mae fersiynau diweddar ar gyfer Linux yn defnyddio GeoClue i bennu dy leoliad. Os yw dy amgylchedd bwrdd gwaith yn cefnogi’r nodwedd hon a dy fod eisiau gweld dy leoliad ar y map, caniatâ fynediad i dy leoliad pan ofynnir i ti.
 
-I berfformio llwybro a llywio tro wrth dro, mae gennyt un neu ddau o opsiynau. os wyt ti'n gwybod cyfesurynnau GPS dy fannau cychwyn a gorffen, gelli glicio ar yr eicon gosodiadau (uwchben y marc gwirio gwyrdd) a mewnbynnu cyfesurynnau dy fan cychwyn a dy gyrchfan. I osod y man cychwyn ar y map, clicia ar yr eicon llywio a dewis ‘man cychwyn’, yna dal y fysell shift i lawr a chlicia ar y chwith ar y map. I osod y cyrchfan, newidia i ‘diwedd pwynt’ a chlicia ar leoliad ar y map.
+I weld rhagolwg o lwybr, dewisa **Man cychwyn** o ddewislen pwyntiau’r llwybr, yna dalia Shift i lawr a chlicia â botwm chwith y llygoden ar dy fan cychwyn ar y map. Dewisa **Pen y daith** (“Finish point” ar y sgrinlun) a chlicia ar y pwynt olaf gan ddal Shift i lawr. I lywio o dy leoliad presennol, dechreua gyda llwybr gwag a gosoda’r gyrchfan yn unig. Pan fydd yr ap wedi pennu dy leoliad a’r llwybr yn barod, clicia **Dilyn y llwybr**.
 
-![Gosod man cychwyn a diweddbwynt](nav_points.png)
+![Dewislen pwyntiau’r llwybr yn dangos y man cychwyn, y pwynt canolradd a’r pwynt olaf](nav_points.png)
 
-Gelli glicio ar yr eicon glas yn union uwchben yr eicon gosodiadau i glirio llywio.
+Clicia **Clirio’r llwybr** i dynnu’r llwybr a’i bwyntiau.
 
-![llywio clir](clear_route.png)
+![Botwm clirio’r llwybr ar y bar offer](clear_route.png)
 
-I chwilio am gyfeiriadau a chyrchfannau, clicia ar y chwyddwydr a rho'r cyfeiriad neu'r term chwilio.
+I chwilio am le, clicia’r chwyddwydr a theipia enw neu gyfeiriad.
 
-I roi nod tudalen ar leoliad, dal y fysell Alt i lawr a chlicia ar y dde ar y lle rwyt ti am nodi tudalen. Efallai na fydd y nod tudalen yn weladwy ar unwaith, i weld a rheoli nodau tudalen mae angen i ti glicio ar yr eicon seren goch.
+I gadw nod tudalen, dalia Alt i lawr a chlicia â botwm dde’r llygoden ar le. Clicia’r seren ar y bar offer i weld dy nodau tudalen a dy draciau.
 
-![weld nodau tudalen](view_bookmarks.png)
+![Botwm seren i ddangos nodau tudalen a thraciau](view_bookmarks.png)
 
-Defnyddir ap bwrdd gwaith Linux yn bennaf at ddibenion datblygu (rhesymeg profi a gwirio awtomataidd heb orfod llunio ar gyfer ffôn symudol). Croesewir unrhyw wirfoddolwyr i wella defnyddioldeb y fersiwn Linux!
+Mae’r ap bwrdd gwaith yn fersiwn beta. Mae ei reolyddion a’i nodweddion yn wahanol i rai’r apiau symudol. Mae croeso i ti helpu i wella’r rhyngwyneb ar gyfer Linux.

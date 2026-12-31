@@ -1,30 +1,16 @@
 ---
-title: Uygulama durdurulursa/çökerse ne yapabilirim?
-slug: uygulama-durdurulursaçökerse-ne-yapabilirim
-description: Uygulama çöktüğünde ne yapmalı? Önemli hataları geliştiricilere nasıl bildirmeli?
-updated: "2026-01-04"
+title: "Organic Maps çökerse veya yavaş çalışırsa ne yapmalıyım?"
+description: "Organic Maps’te çökme ve yavaşlama sorunlarını gider, boş depolama alanını kontrol et ve uygulamayı yeniden yüklemeden önce yer imlerini koru."
+updated: "2026-12-31"
+slug: "uygulama-durdurulursaçökerse-ne-yapabilirim"
+aliases:
+  - "/tr/faq/app/crash/"
 taxonomies:
   faq: ["uygulama"]
 extra:
-  order: 30
-aliases:
-  - /tr/faq/app/crash/
+  order: 70
 ---
 
-Android'de haritalarını SD karta kaydettiysen, en olası neden SD kartın arızalı olmasıdır. Şunları yapabilirsin:
-1. İndirilen tüm haritaları sil ve SD karta yeniden indir (tekrar çalışmayabilir).
-2. İndirilen tüm haritaları sil, Dahili cihaz depolama alanını seç ve haritaları yeniden indir.
-3. SD kartı biçimlendir ve haritaları yeniden indir.
-4. Yeni bir SD kart satın al (önerilir)
+Uygulamayı güncelle, yeniden başlat ve ne kadar boş depolama alanı kaldığını kontrol et. Sorun belirli bir işlemden sonra mı, belirli bir bölgede mi yoksa içe aktardığın bir dosyayı açtığında mı ortaya çıkıyor? Android’de sorunun haritalarını nerede sakladığına bağlı olup olmadığını kontrol et. Haritalar SD karttaysa dahili depolamaya taşımayı dene ve sorunun devam edip etmediğine bak.
 
-Uygulama hala çöküyorsa, lütfen [GitHub sayfamızı](https://github.com/organicmaps/organicmaps/issues/) ziyaret ederek benzer sorunları kontrol et ve [bizimle iletişime geç](mailto:support@organicmaps.app) ve aşağıdaki bilgileri sağla:
-
-* Sorunun ayrıntılı açıklaması ve sorunu yeniden oluşturmak için gerekli adımlar
-* Organic Maps sürümü
-* Cihaz modeli ve işletim sistemi sürümü (Android veya iOS)
-
-Veya alternatif olarak:
-1. Uygulama ayarlarında günlük kaydını etkinleştir.
-2. Uygulamayı zorla yeniden başlat.
-3. Çökmeyi yeniden oluştur.
-4. Hakkında ekranındaki "Hata bildir" aracılığıyla günlük dosyasını bize gönder ve çökme hakkında kısa bir açıklama ekle.
+Android’de sorun web içeriği gösteren bir ekranda ortaya çıkıyorsa Android System WebView’ın etkin ve güncel olup olmadığını kontrol et. WebView ve SD kartlar olası nedenlerden yalnızca ikisidir. Uygulamayı yeniden yüklemeden veya verilerini temizlemeden önce [yer imlerini ve izlerini dışa aktar](@/faq/bookmarks/how-to-export/index.tr.md). Sorun devam ederse sorunu tekrarlamak için gereken adımları içeren [bir rapor gönder](@/faq/app/report-a-bug/index.tr.md).

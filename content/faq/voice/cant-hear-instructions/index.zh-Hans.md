@@ -1,26 +1,22 @@
 ---
-title: 我无法听到语音指示
-slug: 我无法听到语音指示
-description: 导航语音提示故障排除指南
-updated: "2026-11-27"
-
+title: "为什么听不到导航指引？"
+description: "如果听不到 Organic Maps 的语音导航，请检查音量、蓝牙连接、离线语音和后台运行权限。"
+updated: "2026-12-31"
+slug: "我无法听到语音指示"
+aliases:
+  - "/zh-Hans/faq/voice/cant-hear-instructions/"
 taxonomies:
   faq: ["语音指导"]
-
 extra:
-  order: 20
-aliases:
-  - /zh-Hans/faq/voice/cant-hear-instructions/
+  order: 10
 ---
 
-驾车、步行和骑行路线都支持语音导航。如果手机允许应用在后台获取位置并播放音频，熄屏后也能继续听到导航提示。
+驾车、骑行或步行时都可以使用语音导航。如果设备允许应用在后台访问位置和播放音频，熄屏后也能继续播报。公共交通模式不提供逐向语音导航。
 
-如果你无法听到语音指示：
+在 Organic Maps 中开始导航并开启语音指引。检查媒体或导航音量，以及声音正在从哪里播放。声音可能会通过蓝牙耳机或车载扬声器播放。无需开车，在应用设置中使用测试或试听选项即可检查语音。
 
-- 请确保你设备的音量未被静音。 你可以使用设备音量按钮更改音量级别。 为此，你可能需要在设备设置 → 声音中禁用“随按钮更改”选项（如果已启用）。
+在 Android 上，安装并选择一个文字转语音引擎，然后下载你所用语言的语音。在 Android 设置中试听。如果更换了引擎，请重启 Organic Maps。在 iOS 上，你可以选择并试听已安装的导航语音。
 
-- 如遇任何蓝牙问题，请附上必要的细节，在我们的 [GitHub](https://github.com/organicmaps/organicmaps/issues) 上报告
+如果锁屏后播报停止，请检查后台位置权限和电池使用限制。Android 无障碍设置中的**随选朗读 → 在后台朗读**控制的是另一项功能，不会开启 Organic Maps 的语音导航。
 
-- 如果你是安卓用户并且该选项已禁用（或一些支持的语言不可用），请查看 [TTS 设置](@/faq/voice/text-to-speech-android-tts/index.zh-Hans.md)。
-
-你可以在应用的语音导航设置中查看可用的语音。如果没有你需要的语言，请在手机的文字转语音设置中安装该语言的语音。
+在 Android 上，了解如何[设置文字转语音并下载离线语音](@/faq/voice/text-to-speech-android-tts/index.zh-Hans.md)。有关车载屏幕的帮助，请参阅 [Android Auto](@/faq/app/how-to-use-android-auto/index.zh-Hans.md) 或 [Apple CarPlay](@/faq/app/carplay/index.zh-Hans.md)。

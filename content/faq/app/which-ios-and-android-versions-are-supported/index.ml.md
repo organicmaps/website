@@ -1,21 +1,16 @@
 ---
-title: ഏത് iOS, Android പതിപ്പുകൾ പിന്തുണയ്ക്കുന്നു?
-slug: ഏത-ios-android-പതപപകൾ-പനതണയകകനന
-description: Android, iOS ഉപകരണങ്ങളിൽ Organic Maps റൺ ചെയ്യുന്നതിനുള്ള ഏറ്റവും കുറഞ്ഞ ആവശ്യകതകൾ
-updated: "2026-11-27"
-taxonomies:
-  faq:
-    - app
-extra:
-  order: 10
+title: "iOS, iPadOS, Android എന്നിവയുടെ ഏതു പതിപ്പുകളാണ് പിന്തുണയ്‌ക്കുന്നത്?"
+description: "Organic Maps-ന് വേണ്ട ഓപ്പറേറ്റിങ് സിസ്റ്റവും ഗ്രാഫിക്‌സ് സൗകര്യങ്ങളും പരിശോധിക്കുക. Google Play സേവനങ്ങൾ ആവശ്യമാണോ എന്നും അറിയുക."
+updated: "2026-12-31"
+slug: "ഏത-ios-android-പതപപകൾ-പനതണയകകനന"
 aliases:
-  - /ml/faq/app/which-ios-and-android-versions-are-supported/
+  - "/ml/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-ആപ്പ് പ്രവർത്തിപ്പിക്കുന്നതിന് നിങ്ങൾക്ക് കുറഞ്ഞത് iOS 15 അല്ലെങ്കിൽ Android 5 എങ്കിലും ആവശ്യമാണ്. പിന്നീടുള്ള പതിപ്പുകളുള്ള ഉപകരണങ്ങൾക്ക് Organic Maps പ്രവർത്തിപ്പിക്കാൻ കഴിയും.
+കുറഞ്ഞത് iOS 15, iPadOS 15 അല്ലെങ്കിൽ Android 5.0 ആവശ്യമാണ്. Google Play-യിൽ നിന്ന് Organic Maps ഇൻസ്റ്റാൾ ചെയ്യാൻ ഉപകരണം OpenGL ES 3.0 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പ് പിന്തുണയ്‌ക്കണം. അനുയോജ്യമായ ഉപകരണങ്ങളിൽ ആപ്പിന് Vulkan ഉപയോഗിക്കാനും കഴിയും. നിങ്ങളുടെ ഉപകരണത്തിനുള്ള ആപ്പിന്റെ സ്റ്റോർ പേജ് പരിശോധിക്കുക.
 
-Android-ൽ, Google സേവനങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്തിട്ടുള്ള ഉപകരണങ്ങളിൽ Google പിന്തുണ കൂടാതെ Organic Maps ന് പ്രവർത്തിക്കാനാകും.
-
-പ്രവർത്തിക്കുന്നതിന്, Android ഉപകരണങ്ങൾ OpenGL ES 3.0 അല്ലെങ്കിൽ അതിന് മുകളിലുള്ളതോ, അല്ലെങ്കിൽ Vulkan API-യെ പിന്തുണയ്‌ക്കേണ്ടതുണ്ട്.
-
-Android Auto-യിൽ OM ഉപയോഗിക്കുന്നതിന്, ആവശ്യകതകൾ [ഇവിടെ](@/faq/app/how-to-use-android-auto/index.ml.md) പരിശോധിക്കുക.
+Google Play സേവനങ്ങളില്ലാതെയും Android-ൽ Organic Maps പ്രവർത്തിക്കും. Android Auto-യ്‌ക്കൊപ്പം Organic Maps ഉപയോഗിക്കാൻ [ഫോണിനും കാറിനുമുള്ള അധിക നിബന്ധനകൾ](@/faq/app/how-to-use-android-auto/index.ml.md) പരിശോധിക്കുക.

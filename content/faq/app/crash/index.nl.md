@@ -1,31 +1,16 @@
 ---
-title: Wat kan ik doen als de app is gestopt/gecrasht?
-slug: wat-kan-ik-doen-als-de-app-is-gestoptgecrasht
-description: Welke acties moeten worden ondernomen als de applicatie crasht. Hoe kritieke bugs aan ontwikkelaars te rapporteren
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Wat moet ik doen als Organic Maps crasht of langzaam werkt?"
+description: "Los problemen met crashes en trage prestaties op in Organic Maps, controleer de beschikbare opslagruimte en bescherm je bladwijzers voordat je de app opnieuw installeert."
+updated: "2026-12-31"
+slug: "wat-kan-ik-doen-als-de-app-is-gestoptgecrasht"
 aliases:
-  - /nl/faq/app/crash/
+  - "/nl/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Als je op Android je kaarten op een SD-kaart opslaat, is de meest waarschijnlijke oorzaak een defecte SD-kaart. Je kunt:
-1. Verwijder alle gedownloade kaarten en download ze opnieuw naar de SD-kaart (werkt mogelijk niet meer).
-2. Verwijder alle gedownloade kaarten, selecteer Interne apparaatopslag en download de kaarten opnieuw.
-3. Formatteer de SD-kaart en download de kaarten opnieuw.
-4. Koop een nieuwe SD-kaart (aanbevolen)
+Update de app, start hem opnieuw op en controleer hoeveel opslagruimte beschikbaar is. Treedt het probleem op na een bepaalde actie, in een specifieke regio of wanneer je een geïmporteerd bestand opent? Controleer op Android of dit afhangt van waar je je kaarten opslaat. Als ze op een SD-kaart staan, probeer ze dan naar de interne opslag te verplaatsen en kijk of het probleem zich blijft voordoen.
 
-Als de app nog steeds crasht, controleer dan [onze GitHub](https://github.com/organicmaps/organicmaps/issues/) op soortgelijke problemen en [neem contact met ons op](mailto:support@organicmaps.app) en geef het volgende op:
-
-* Een gedetailleerde beschrijving van het probleem en stappen om het te reproduceren
-* Organic Maps-versie
-* Apparaatmodel en besturingssysteemversie (Android of iOS)
-
-Of als alternatief:
-1. Schakel logboekregistratie in de app-instellingen in.
-2. Forceer het opnieuw opstarten van de app.
-3. Reproduceer de crash.
-4. Stuur ons het logbestand via “Een bug melden” in het scherm Over en voeg een korte beschrijving van de crash toe.
+Als het probleem zich op Android voordoet op een scherm dat webinhoud weergeeft, controleer dan of Android System WebView is ingeschakeld en up-to-date is. WebView en SD-kaarten zijn slechts twee mogelijke oorzaken. [Exporteer je bladwijzers en tracks](@/faq/bookmarks/how-to-export/index.nl.md) voordat je de app opnieuw installeert of de gegevens wist. Als het probleem zich blijft voordoen, [stuur je een rapport](@/faq/app/report-a-bug/index.nl.md) met stappen om het probleem te reproduceren.

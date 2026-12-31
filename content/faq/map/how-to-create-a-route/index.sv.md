@@ -1,28 +1,38 @@
 ---
-title: Hur man skapar en rutt och startar navigering
-slug: hur-man-skapar-en-rutt-och-startar-navigering
-description: Guide för att bygga en rutt och navigera med hjälp av kartan
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Hur planerar jag en rutt och startar navigering?"
+description: "Planera en rutt i Organic Maps, starta navigering, lägg till eller ordna om stopp och undvik vägtullar, motorvägar, färjor eller oasfalterade vägar."
+updated: "2026-12-31"
+slug: "hur-man-skapar-en-rutt-och-startar-navigering"
 aliases:
-  - /sv/faq/map/how-to-create-a-route/
+  - "/sv/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["rutter-och-navigering"]
+extra:
+  order: 10
 ---
 
-När din plats har fastställts på kartan väljer du din destination.
-Du kan använda något av följande sätt:
+Sök efter din destination, välj ett bokmärke eller tryck på en plats på kartan. Tryck på **Rutt till** för att förhandsgranska avståndet och beräknad restid. I kör-, gång- eller cykelläge trycker du på **Start** för att navigera från din nuvarande position. Med kollektivtrafikläget kan du förhandsgranska resplanen. För att avsluta navigeringen, öppna ruttmenyn och tryck på **Stopp**.
 
-* tryck på sökknappen
-* tryck på bokmärkesknappen
-* tryck på valfri plats på kartan
+För att förhandsgranska en rutt från någon annanstans, välj en startpunkt och tryck på **Rutt från**. Du kan planera resan innan du kommer dit. Navigeringen startar från din nuvarande position, så din telefon måste [bestämma din plats](@/faq/map/can-not-find-position/index.sv.md). Innan du åker bör du [ladda ner kartor för varje region längs rutten](@/faq/app/offline-maps/index.sv.md#download-maps).
 
-När du har valt destination trycker du på knappen “Rutt till” längst ner. Rutten kommer att skapas och du kommer att se avstånd och beräknad restid. Du kan ändra rutttyp genom att trycka på ikonen Bil, Fotgängare, Tunnelbana, Cykel eller Linjal högst upp på skärmen. Kollektivtrafikläget visar en förhandsvisning av resan. För att starta navigering med bil, till fots eller med cykel, tryck på ”Start”. Tryck på piltecknet i det nedre högra hörnet av skärmen och tryck på Stopp för att avsluta rutten.
+Lär dig [hur du lägger till eller ändrar ordning på stopp](@/faq/map/how-to-create-a-route/index.sv.md#route-stops) och [hur du undviker vissa typer av vägar](@/faq/map/how-to-create-a-route/index.sv.md#avoid-roads).
 
-Du kan välja en annan startpunkt (knappen “Rutt från”) för att förhandsgranska en rutt, men navigering är bara tillgänglig från din nuvarande plats.
+## Hur lägger jag till stopp, ändrar eller optimerar deras ordning eller vänder en rutt? {#route-stops}
 
-Du kan lägga till upp till 100 mellanliggande punkter till en rutt. För att lägga till en mellanliggande punkt, skapa en rutt mellan start och destination, tryck sedan på en punkt på kartan (eller välj den från bokmärken/använd sökningen) och tryck på “Lägg till stopp”.
+När du har planerat en rutt väljer du en annan plats och trycker på **Lägg till stopp**. Du kan lägga till upp till 100 mellanstopp med hjälp av punkter på kartan, sökresultat eller bokmärken.
 
-Du kan ändra inställningarna för bilrutten och välja vägtyper som du vill undvika (tullar, oasfalterade vägar, motorvägar, färjor). Öppna appinställningarna → Routningsalternativ → Aktivera nödvändiga alternativ. Undvik-alternativ visas också när rutten byggs om ändring av något av alternativen kan ändra rutten.
+På Android och iOS kan du ändra ordning på punkterna på din rutt eller ta bort valfri punkt, inklusive start eller destination. Tryck på **Vänd rutten** för att vända på hela rutten, inklusive alla stopp.
+
+Med **Ruttoptimering** på väljer Organic Maps var varje nytt stopp ska infogas och kan ändra ordningen på mellanstopp. Om du behöver besöka stopp i en specifik ordning, stäng av optimering innan du lägger till dem. Optimering tar inte hänsyn till trafik i realtid.
+
+## Hur undviker jag vissa vägar, trappor eller svåra stigar? {#avoid-roads}
+
+Öppna **Inställningar → Ruttinställningar** och välj ett reseläge. På Android har varje läge sin egen flik. Du kan undvika färjor i alla tre lägen.
+
+- **Bil** – undvik vägtullar, motorvägar och oasfalterade vägar.
+- **Cykel** – undvik trappor och oasfalterade vägar.
+- **Till fots** – undvik trappor, svåra stigar och oasfalterade vägar.
+
+Kontrollera rutten innan du ger dig av. Dessa inställningar är beroende av OpenStreetMap-taggar, och den faktiska vägytan kan skilja sig från vad kartan visar. Du kan inte markera ett anpassat område att undvika. För att ta en specifik omväg, lägg till stopp längs vägarna du vill använda.
+
+Se även [problem med ruttplaneringen och alternativa rutter](@/faq/navigation/routing-problems/index.sv.md), [täckning för kollektivtrafik](@/faq/navigation/public-transport/index.sv.md) och [hur man sparar en rutt för senare](@/faq/navigation/navigate-gpx-track/index.sv.md#save-route).

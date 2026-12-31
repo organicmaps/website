@@ -1,67 +1,62 @@
 ---
-title: Teks-ke-Ucapan di Android
-slug: teks-ke-ucapan-di-android
-description: Panduan cara membuat TTS berfungsi di Android
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Bagaimana cara menyiapkan pengubah teks menjadi ucapan secara luring di Android?"
+description: "Pilih mesin pengubah teks menjadi ucapan di Android, unduh suara, dan uji secara luring di Organic Maps."
+updated: "2026-12-31"
+slug: "teks-ke-ucapan-di-android"
 aliases:
-  - /id/faq/voice/text-to-speech-android-tts/
+  - "/id/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Ringkasan
+<span id="summary"></span><span id="ringkasan"></span><span id="instructions"></span><span id="petunjuk"></span>Buka pengaturan Android dan cari **Teks ke ucapan**. Pilih mesin suara yang terpasang, unduh suara untuk bahasamu, dan putar contohnya. Di Organic Maps, pilih bahasa yang sama untuk panduan suara lalu uji suaranya. Jika suara baru tidak berfungsi setelah kamu mengganti mesin sistem, mulai ulang Organic Maps.
 
-Organic Maps menggunakan mesin sistem text-to-speech (TTS) untuk instruksi suara. Mesin default berbeda-beda menurut perangkat. Pilihannya dapat mencakup Google Text-to Speech, mesin pabrikan perangkat, atau mesin pihak ketiga.
+<details id="screenshots">
+<summary><span id="tangkapan-layar"></span>Contoh layar pengaturan Android</summary>
 
-Rekomendasi resmi dari Organic Maps adalah [RHVoice](https://rhvoice.org/), yang merupakan mesin ucapan gratis dan bersumber terbuka yang dapat diunduh dari [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) dan [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Tangkapan layar ini menunjukkan **Aksesibilitas → Output teks ke ucapan** di salah satu perangkat Android. Nama dan lokasi menu berbeda menurut versi Android dan produsen. Cara termudah untuk menemukan pengaturan biasanya dengan mencari **Teks ke ucapan**.
 
-## Petunjuk
+| Pengaturan Android | Pengaturan aksesibilitas |
+| --- | --- |
+| ![Pengaturan Android dengan Aksesibilitas disorot](tts_config_1.png) | ![Pengaturan aksesibilitas dengan Output teks ke ucapan disorot](tts_config_2.png) |
 
-- Buka aplikasi Pengaturan di perangkat Android kamu
-- Pilih Pengaturan Tambahan lalu pilih Aksesibilitas
-- Pilih mesin, kecepatan bicara, dan nada pilihan kamu
-- **Mulai ulang aplikasi Organic Maps**
-- Buka Pengaturan => Petunjuk Suara di Organic Maps dan atur
-- Mulai ulang aplikasi Organic Maps (atau reboot perangkat) jika suaranya tidak berfungsi
+</details>
 
-Jika kamu tidak dapat menemukan pengaturan yang relevan, buka aplikasi pengaturan dan cari Text-to-speech.
+## Mesin suara mana yang mendukung bahasa saya? {#engines}
 
-P.S: Perlu diperhatikan bahwa langkah-langkah ini akan berbeda-beda berdasarkan merek ponsel yang kamu gunakan.
+Mesin suara dan paket bahasa luring yang tersedia berbeda menurut perangkat. Kamu bisa mencoba Google Speech Services, mesin dari produsen perangkat, atau mesin sumber terbuka seperti [RHVoice](https://rhvoice.org/). RHVoice tersedia di [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) dan [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Buka RHVoice dan unduh suara](https://rhvoice.org/installation/) sebelum memilihnya sebagai mesin sistem.
 
-Opsi tersebut mungkin tidak muncul jika kamu belum menginstal TTS di perangkat kamu. Silakan merujuk ke tabel di bawah untuk menginstal salah satu dari mereka yang mendukung bahasa ibu kamu.
+Gunakan tabel di bawah untuk menemukan mesin yang mendukung bahasamu. Sebelum memasangnya, periksa daftar suara terbaru dan apakah suara tersebut berfungsi saat luring. Dukungan berbeda menurut perangkat dan versi. Beberapa entri menjelaskan fitur yang direncanakan untuk rilis mendatang.
 
-## Tangkapan layar
-
-|             |             |
-| ----------- | ----------- |
-![Pengaturan](tts_config_1.png "Pengaturan") | ![Aksesibilitas](tts_config_2.png "Aksesibilitas")
-
-## Mesin {#engines}
-
-Di bawah ini adalah daftar lengkap yang menunjukkan beberapa mesin dan bahasa yang didukungnya (tautan unduhan dapat ditemukan setelah tabel):
+<details>
+<summary>Bandingkan mesin suara berdasarkan bahasa</summary>
 
 {{ <tts_table lang /> }}
 
-## Solusi
+</details>
 
-Jika kamu mengalami masalah saat menginisialisasi mesin RHVoice TTS di LineageOS atau ROM khusus lainnya, coba solusi ini. RHVoice mungkin tidak diinisialisasi dengan benar dan aplikasi mungkin mogok, terutama jika kamu belum pernah menggunakan mesin TTS apa pun di ponsel kamu sebelumnya (misalnya, instalasi baru, reset pabrik, dll.). Jika kamu menggunakan ROM khusus seperti LineageOS <ins>tanpa layanan Google Play dan Layanan Ucapan dari Google</ins>, dan kamu ingin menggunakan RHVoice sebagai mesin TTS pilihan kamu, ikuti petunjuk di bawah sebagai solusinya:
+## Bagaimana cara menguji suara saat luring? {#testing}
 
-1. Instal [mesin eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak) yang tersedia di F-Droid
-2. Tetapkan sebagai mesin sistem pilihan
-    - Buka **Pengaturan** utama LineageOS.
-    - Gulir ke bawah ke **Aksesibilitas**.
-    - Pilih **text-to-speech output** dan **Preferred engine** (sisi kiri) dan pastikan **eSpeak** dipilih.
-3. Kembali dan tekan **mainkan** untuk melihat apakah ini berfungsi
-4. Instal [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) yang tersedia di F-droid.
-    - Buka, pilih bahasa yang ingin kamu gunakan, ketuk ikon cloud (paling kiri) untuk mengunduh suara.
-    - Tekan tombol putar untuk memverifikasi apakah itu berfungsi
-5. Tetapkan **RHVoice** sebagai mesin pilihan (lihat langkah 2)
-6. Sekarang, kamu seharusnya dapat menggunakan RHVoice tanpa masalah apa pun
+<span id="pengujian"></span>Sebelum bepergian, putuskan koneksi internet. Di Organic Maps, buka **Pengaturan → Petunjuk Suara** dan aktifkan petunjuk suara. Pilih bahasa yang sudah diunduh, periksa penggeser volume, lalu ketuk **Menguji petunjuk suara (TTS, Text-To-Speech)**. Jika pengujian tidak ada atau tidak terdengar suara, coba putar contoh suara di pengaturan Android. Periksa suara yang diunduh, volume media, dan koneksi Bluetooth. Jika panduan tetap tidak terdengar atau berhenti saat layar mati, [atasi masalah panduan suara](@/faq/voice/cant-hear-instructions/index.id.md).
 
-## Pengujian
+<details>
+<summary>Contoh layar pengujian suara Organic Maps</summary>
 
-Untuk menguji instruksi suara, kamu dapat mengetuk “Uji Arah Suara (TTS, Text-To-Speech)” di menu OM “Pengaturan → Petunjuk Suara” atau kamu dapat memulai navigasi untuk menerima keluaran suara apa pun. Organic Maps tidak akan memberi kamu instruksi suara apa pun saat kamu diam.
+Tangkapan layar ini menunjukkan tombol untuk menguji panduan suara. Tampilannya mungkin berbeda di versi aplikasimu.
 
-![Tes TTS](tts_test.png "Tes TTS")
+![Pengaturan Organic Maps dengan Uji petunjuk suara disorot](tts_test.png)
+
+</details>
+
+## Apa yang harus saya lakukan jika Pengaturan tiba-tiba tertutup saat membuka Teks ke ucapan di LineageOS? {#workarounds}
+
+<span id="solusi"></span>Seorang pengguna LineageOS 18.1 yang hanya memasang satu mesin pengubah teks menjadi ucapan [melaporkan bahwa Pengaturan tiba-tiba tertutup saat membuka Output teks ke ucapan](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Jika ini terjadi dengan RHVoice, coba langkah berikut.
+
+1. Pasang mesin kedua, seperti [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), bersama RHVoice.
+2. Buka kembali **Output teks ke ucapan**, pilih eSpeak sebagai mesin pilihan, lalu putar contoh suara.
+3. Buka RHVoice, unduh dan uji suara untuk bahasamu, lalu pilih RHVoice sebagai mesin pilihan sistem.
+4. Uji lagi suara di pengaturan Android dan Organic Maps.
+
+Solusi ini telah membantu beberapa pengguna, tetapi tidak akan mengatasi semua masalah pengubahan teks menjadi ucapan. Jika Pengaturan masih tiba-tiba tertutup, sertakan model perangkat dan versi sistem saat melaporkan masalah ke LineageOS. Jika contoh suara terdengar di pengaturan Android tetapi Organic Maps tetap tidak bersuara, [periksa pengaturan panduan suara](@/faq/voice/cant-hear-instructions/index.id.md).

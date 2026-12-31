@@ -1,20 +1,20 @@
 ---
-title: A keresés nem talál helyet a térképen
-slug: a-keresés-nem-talál-helyet-a-térképen
-description: Útmutató a keresési eredmények javításához és az objektumok térképen
-  való megtalálásával kapcsolatos problémák megoldásához
-updated: '2024-06-20'
+title: "Miért nem találok egy helyet vagy címet a keresőben?"
+description: "Ha egy hely vagy cím hiányzik az Organic Maps találatai közül, ellenőrizd a letöltött térképeket, a keresés helyét, a helyesírást és az OpenStreetMap adatait."
+updated: "2026-12-31"
+slug: "a-keresés-nem-talál-helyet-a-térképen"
+aliases:
+  - "/hu/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["keresés"]
 extra:
   order: 20
-aliases:
-  - /hu/faq/map/search-cannot-find-a-place/
 ---
 
-Ne feledd, hogy egy adott területen lévő hely kereséséhez le kell töltened egy releváns térképet, és ki kell nagyítanod a térképet az adott területre, vagy a keresés megkezdése előtt a helynek az adott terület közelében kell lennie. Például, ha szeretnél helyet találni Vietnamban, és a tartózkodási helyed valahol máshol van, először töltsd le és nyisd meg Vietnam térképét, vagy kifejezetten említsd meg az országot (Vietnam) vagy a kívánt város/város/falu nevét a keresőmezőben.
+Töltsd le vagy frissítsd a régió térképét, majd húzd a térképet az adott területre, és írd be a hely nevét a település vagy az ország nevével együtt. Próbálkozz rövidebb keresőkifejezéssel, más írásmóddal vagy egy kategóriával. Lehet, hogy a cím vagy a vállalkozás hiányzik az OpenStreetMapről, vagy csak a térképed elkészülte után került fel rá.
 
-Ezenkívül előfordulhat, hogy a hely még nem került fel a térképre az [OpenStreetMap.org](https://www.openstreetmap.org/) oldalon. Ha szeretnél segíteni és javítani szeretnéd a térképet, tekintsd meg [ezt az útmutatót](https://wiki.openstreetmap.org/wiki/Contribute_map_data), és magad add meg a hiányzó térképinformációkat.
+Ha egy hely látszik a térképen, de a keresésben nem jelenik meg, írd meg a koordinátáit és azt, hogy pontosan mit gépeltél be. Ha a forrásadatokból hiányzik, nézd meg, [hogyan javíthatod a térképet](@/faq/editing/organic-maps-map-editing/index.hu.md).
 
-Ha a hely megjelenik a térképen az Organic Maps-ben, de a keresésünk nem találja, [jelentsd be](mailto:support@organicmaps.app) a hely koordinátáit és egy példát a keresési kérelmedre.
+A 2026. decemberi frissítés világszerte gyorsabbá tette a keresést. Az Egyesült Államok és Kanada térképei több címet tartalmaznak az OpenAddresses adatbázisából. Frissítsd az alkalmazást és azoknak a régióknak a térképeit, ahol keresni szeretnél.
+
+Nézd meg a [keresési tippeket és példákat](@/faq/search/places-and-coordinates/index.hu.md) a kategóriákhoz, koordinátákhoz és irányítószámokhoz, vagy [jelentsd be a keresési problémát](@/faq/app/report-a-bug/index.hu.md).

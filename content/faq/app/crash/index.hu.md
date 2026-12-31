@@ -1,31 +1,16 @@
 ---
-title: Mit tehetek, ha az alkalmazás leállt/összeomlott?
-slug: mit-tehetek-ha-az-alkalmazás-leálltösszeomlott
-description: Mi a teendő, ha az alkalmazás összeomlik. Hogyan jelentsd a kritikus hibákat a fejlesztőknek
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Mi a teendő, ha az Organic Maps összeomlik vagy lassan fut?"
+description: "Hárítsd el az Organic Maps összeomlását vagy lassulását okozó hibákat, ellenőrizd a szabad tárhelyet, és védd meg a könyvjelzőidet újratelepítés előtt."
+updated: "2026-12-31"
+slug: "mit-tehetek-ha-az-alkalmazás-leálltösszeomlott"
 aliases:
-  - /hu/faq/app/crash/
+  - "/hu/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Androidon, ha a térképeket SD-kártyán tárolod, a legvalószínűbb ok egy hibás SD-kártya. A következőket teheted:
-1. Töröld az összes letöltött térképet, és töltsd le újra az SD-kártyára (lehet, hogy nem működik újra).
-2. Töröld az összes letöltött térképet, válaszd a Belső eszköztár lehetőséget, és töltsd le újra a térképeket.
-3. Formázd meg az SD-kártyát, és töltsd le újra a térképeket.
-4. Vásárolj új SD-kártyát (ajánlott)
+Frissítsd az alkalmazást, indítsd újra, és ellenőrizd, mennyi a szabad tárhely. A probléma egy adott művelet után, egy adott régióban vagy egy importált fájl megnyitásakor jelentkezik? Androidon nézd meg, számít-e, hol tárolod a térképeket. Ha SD-kártyán vannak, próbáld áthelyezni őket a belső tárhelyre, és ellenőrizd, hogy a probléma továbbra is fennáll-e.
 
-Ha az alkalmazás továbbra is összeomlik, kérjük, ellenőrizd a [GitHubunkat](https://github.com/organicmaps/organicmaps/issues/) a hasonló problémákért, majd [vedd fel velünk a kapcsolatot](mailto:support@organicmaps.app), és add meg a következőket:
-
-* A probléma részletes leírása és a reprodukálásához szükséges lépések
-* Organic Maps verzió
-* Eszköz modell és operációs rendszer verziója (Android vagy iOS)
-
-Vagy alternatív megoldásként:
-1. Engedélyezd a naplózást az alkalmazás beállításaiban.
-2. Kényszerítsd az alkalmazás újraindítását.
-3. Reprodukáld az összeomlást.
-4. Küldd el nekünk a naplófájlt a „Hiba jelentése“ gombbal a Névjegy képernyőn, és adj hozzá egy rövid leírást az összeomlásról.
+Ha Androidon a probléma webes tartalmat megjelenítő képernyőn jelentkezik, ellenőrizd, hogy az Android System WebView engedélyezve van-e és naprakész-e. A WebView és az SD-kártya csak két lehetséges ok. Az alkalmazás újratelepítése vagy adatainak törlése előtt [exportáld a könyvjelzőidet és a nyomvonalaidat](@/faq/bookmarks/how-to-export/index.hu.md). Ha a probléma továbbra is fennáll, [küldj hibajelentést](@/faq/app/report-a-bug/index.hu.md) a hiba reprodukálásához szükséges lépésekkel.

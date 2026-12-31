@@ -1,9 +1,10 @@
 ---
 render: false
-title: 问题和解答
-description: 本常见问题回答了有关 Organic Maps 应用程序、我们的贡献者和我们项目的许多问题
+title: "Organic Maps 常见问题"
+description: "了解如何在 Organic Maps 中使用离线地图、导航、GPS、书签和轨迹。查看应用设置说明和故障排除步骤，找到你关心的问题的答案。"
 extra:
-  menu_title: 问题和解答
+  menu_title: "帮助"
+  start_here: true
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

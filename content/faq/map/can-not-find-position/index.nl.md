@@ -1,41 +1,36 @@
 ---
-title: "De app kan mijn positie op de kaart niet vinden of toont een onjuiste locatie"
-slug: de-app-kan-mijn-positie-op-de-kaart-niet-vinden
-description: "Gids voor probleemoplossing voor het oplossen van problemen met locatie en huidige GPS-positie op de kaart voor iOS- en Android-apparaten"
-updated: "2026-01-04"
+title: "Waarom ontbreekt mijn locatie of is deze onnauwkeurig in Organic Maps?"
+description: "Ontdek wat je moet controleren als Organic Maps je GPS-positie niet kan vinden of deze onnauwkeurig weergeeft, en wat de cirkel en de pijl op de kaart betekenen."
+updated: "2026-12-31"
+slug: "de-app-kan-mijn-positie-op-de-kaart-niet-vinden"
+aliases:
+  - "/nl/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["locatie-en-kompas"]
 extra:
   order: 10
-aliases:
-  - /nl/faq/map/can-not-find-position/
 ---
 
-Zorg ervoor dat je apparaat GPS heeft, locatieservices zijn ingeschakeld en locatierechten zijn gegeven aan Organic Maps.
+Schakel locatieservices in op je apparaat en sta toe dat Organic Maps je exacte locatie gebruikt. Ga naar buiten waar je vrij zicht op de lucht hebt en wacht tot je apparaat een satellietsignaal oppikt. Gebouwen en terrein kunnen het signaal blokkeren. Een internetverbinding kan je apparaat helpen zijn positie sneller te vinden, maar GPS werkt zonder mobiele data.
 
-**Android**
+Controleer of een andere kaartapp op je toestel hetzelfde probleem heeft. Sommige tablets hebben geen satellietontvanger, dus controleer de specificaties voor jouw model. Ontdek [wat de cirkel en de pijl rond je positie betekenen](@/faq/map/can-not-find-position/index.nl.md#accuracy-circle).
 
-Open op je apparaat Instellingen → Locatie. Het is beter om de modus Hoge nauwkeurigheid in te schakelen, omdat deze een nauwkeurige GPS-locatie mogelijk maakt.
+## Locatie-instellingen op Android {#android-location-settings}
 
-Als je Android-apparaat je locatie niet kan bepalen, schakel je de optie “Google Play Services” in de app-instellingen in (of schakel je deze uit, indien ingeschakeld).
+Geef in de app-rechten van je apparaat Organic Maps toestemming om je locatie te gebruiken en schakel **Precieze locatie** in, indien beschikbaar. Op Android 12 of later vind je de nauwkeurigheidsinstellingen van het apparaat doorgaans onder **Instellingen → Locatie → Locatieservices → Locatienauwkeurigheid**. Kijk op Android 9–11 onder **Locatie → Geavanceerd → Locatienauwkeurigheid**. Zoek in oudere versies naar **Hoge nauwkeurigheid** onder **Locatiemodus**. Menunamen variëren per fabrikant.
 
-Let op: je kunt het alleen zien als je Google Play-services hebt geïnstalleerd (ingeschakeld) op je Android-apparaat. Google Play-services worden gebruikt om de locatie nauwkeuriger te bepalen. Als je problemen ondervindt met de locatienauwkeurigheid nadat je de optie hebt uitgeschakeld, schakel je deze in.
+Als je positie niet meer wordt bijgewerkt, update dan eerst Organic Maps. De release van december 2026 verbeterde het herstel van GPS wanneer de locatieservice van Google niet meer reageert. Als het probleem zich blijft voordoen, open dan **Instellingen → Privacy** in de app. Als **Google Play-locatieservices** is ingeschakeld, kun je proberen deze uit te schakelen. Schakel de optie weer in als de nauwkeurigheid slechter wordt. In de F-Droid-build is deze optie standaard uitgeschakeld en kan deze zelfs verschijnen als je apparaat geen compatibele service heeft.
 
-**iOS**
+Als het probleem alleen optreedt als het scherm is uitgeschakeld, controleer dan de [achtergrondopname- en locatiebeperkingen](@/faq/bookmarks/android-track-recording/index.nl.md). Als dit ook gebeurt terwijl de app geopend is, [rapporteer het probleem](@/faq/app/report-a-bug/index.nl.md) en vermeld je apparaatmodel, instellingen en wat je hebt waargenomen.
 
-Als je een iPhone- of iPad-gebruiker bent, controleer dan de iOS-instellingen → Privacy → Locatieservices. Het delen van geolocatiegegevens moet zijn ingeschakeld voor Organic Maps.
+## Locatie-instellingen op iPhone en iPad {#iphone-and-ipad-location-settings}
 
-**Onjuiste locatie wordt op de kaart weergegeven**
+Open **Instellingen → Privacy en beveiliging → Locatievoorzieningen → Organic Maps**. Schakel locatietoegang en **Precieze locatie** in. Alleen iPad-modellen met Wi-Fi + Cellular hebben een ingebouwde GPS-ontvanger.
 
-1. Als er een grote halfdoorzichtige cirkel rond je locatiepijl op de kaart staat, betekent dit dat je positie met lage nauwkeurigheid wordt bepaald, met behulp van WiFi of mobiele verbinding. Zorg ervoor dat je “Precieze” locatienauwkeurigheid hebt ingeschakeld voor Organic Maps in de systeeminstellingen, en probeer naar buiten te gaan, weg van hoge gebouwen en bomen, om de ontvangst van het GPS-satellietsignaal te verbeteren.
+## Wat betekent de cirkel rond mijn positie? Waarom zie ik een punt in plaats van een pijl? {#accuracy-circle}
 
-2. Als je positie onjuist wordt bepaald (je bent bijvoorbeeld in de ene stad, maar de app toont een andere stad), bevind je je hoogstwaarschijnlijk in een gebied dat wordt beïnvloed door een vals GPS-signaal (GPS-spoofing) als gevolg van maatregelen voor elektronische oorlogsvoering (EW). In dergelijke gevallen is de enige oplossing om naar een andere locatie te gaan.
+De cirkel laat zien hoe nauwkeurig je toestel je positie kan inschatten. Een grotere cirkel betekent minder precisie. Je werkelijke positie kan nog steeds buiten de cirkel vallen.
 
-**Opmerkingen:**
+Een punt zonder pijl kan betekenen dat je apparaat zijn positie kent, maar niet kan bepalen welke kant het op wijst. De stip alleen betekent niet dat de positie onnauwkeurig is. Sommige apparaten, waaronder sommige tablets, hebben geen kompas.
 
-* Om ongewenste gegevens tijdens het roamen te voorkomen, kun je in je apparaatinstellingen alle mobiele gegevens uitschakelen, een vluchtmodus activeren of mobiele gegevens voor Organic Maps uitschakelen. Android- en iOS-apparaten kunnen GPS gebruiken in de vliegmodus.
-
-* Sommige mobiele apparaten hebben geen ingebouwde GPS-ontvangers, zoals de iPod Touch, iPad met alleen WiFi, Amazon Kindle Fire/Kindle Fire HD 7 en sommige Android-tablets. Op deze apparaten geven alle apps je geschatte locatie weer die is gedetecteerd via een Wi-Fi-netwerk, zolang je verbonden bent met internet.
-
-* Locatiedetectie met GPS-satellieten (wanneer WiFi en mobiele netwerken zijn uitgeschakeld) kan enige tijd duren. Hoe langer de GPS niet wordt gebruikt, hoe langer het duurt. De snelheid van locatiedetectie is afhankelijk van het apparaat, niet van de app. De werking van de GPS wordt ook beïnvloed door het weer; hij werkt het beste buitenshuis als de lucht helder is. Er kunnen zich problemen voordoen wanneer je probeert jezelf binnenshuis, in een smalle straat of tijdens het autorijden te lokaliseren, met veel metaal eromheen of met een metaal/magneet op de behuizing van het apparaat.
+Als je positie juist is, maar de pijl de verkeerde kant op wijst, raadpleeg je [problemen met het kompas oplossen](@/faq/location/compass-and-orientation/index.nl.md).

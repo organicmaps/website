@@ -1,41 +1,36 @@
 ---
-title: "A aplicación non pode atopar a miña posición no mapa ou mostra unha localización incorrecta"
-slug: a-aplicación-non-pode-atopar-a-miña-posición-no-mapa
-description: "Guía de resolución de problemas para resolver problemas coa localización e a posición GPS actual no mapa para dispositivos iOS e Android"
-updated: "2026-01-04"
+title: "Por que non aparece a miña localización ou é imprecisa en Organic Maps?"
+description: "Descubre que comprobar se Organic Maps non atopa a túa posición GPS ou a amosa de xeito impreciso e que significan o círculo e a frecha no mapa."
+updated: "2026-12-31"
+slug: "a-aplicación-non-pode-atopar-a-miña-posición-no-mapa"
+aliases:
+  - "/gl/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["localización-e-compás"]
 extra:
   order: 10
-aliases:
-  - /gl/faq/map/can-not-find-position/
 ---
 
-Asegúrate de que o teu dispositivo teña GPS, que os servizos de localización estean activados e que se outorguen permisos de localización a Organic Maps.
+Activa os servizos de localización do dispositivo e permite que Organic Maps use a túa localización precisa. Sae ao aire libre a un lugar cunha vista despexada do ceo e agarda a que o dispositivo capte un sinal de satélite. Os edificios e o relevo poden bloquear o sinal. Unha conexión a internet pode axudar o dispositivo a determinar a súa posición máis axiña, pero o GPS funciona sen datos móbiles.
 
-**Android**
+Comproba se outra aplicación de mapas do dispositivo ten o mesmo problema. Algunhas tabletas non teñen receptor de satélite, así que consulta as especificacións do teu modelo. Descubre [que significan o círculo e a frecha arredor da túa posición](@/faq/map/can-not-find-position/index.gl.md#accuracy-circle).
 
-No seu dispositivo abra Configuración → Localización. É mellor activar o modo de alta precisión, xa que permite unha localización GPS precisa.
+## Axustes de localización de Android {#android-location-settings}
 
-Se o teu dispositivo Android non pode determinar a túa localización, activa (ou desactiva, se está activada) a opción «Servizos de Google Play» na configuración da aplicación.
+Nos permisos da aplicación no dispositivo, permite que Organic Maps use a túa localización e activa a **Localización precisa**, se está dispoñible. En Android 12 ou posterior, adoitarás atopar os axustes de precisión en **Axustes → Localización → Servizos de localización → Precisión da localización**. En Android 9–11, busca en **Localización → Avanzado → Precisión da localización**. Nas versións anteriores, busca **Alta precisión** en **Modo de localización**. Os nomes dos menús varían segundo o fabricante.
 
-Nota: só podes velo se tes os servizos de Google Play instalados (activados) no teu dispositivo Android. Os servizos de Google Play utilízanse para determinar a localización con máis precisión. Se tes problemas coa precisión da localización despois de desactivar a opción, actívaa.
+Se a túa posición deixa de actualizarse, actualiza primeiro Organic Maps. A versión de decembro de 2026 mellorou a recuperación do GPS cando o servizo de localización de Google deixa de responder. Se o problema persiste, abre **Configuración → Privacidade** na aplicación. Se tes activados os **Servizos de localización de Google Play**, proba a desactivalos. Volve activalos se empeora a precisión. Na versión de F-Droid, esta opción está desactivada de forma predeterminada e pode aparecer aínda que o dispositivo non teña ningún servizo compatible.
 
-**iOS**
+Se o problema só ocorre coa pantalla apagada, comproba [a gravación en segundo plano e as restricións de localización](@/faq/bookmarks/android-track-recording/index.gl.md). Se tamén ocorre coa aplicación aberta, [informa do problema](@/faq/app/report-a-bug/index.gl.md) e inclúe o modelo do dispositivo, os axustes e o que observaches.
 
-Se es un usuario de iPhone ou iPad, comprobe a configuración de iOS → Privacidade → Servizos de localización. O uso compartido de datos de xeolocalización debería estar activado para Organic Maps.
+## Axustes de localización do iPhone e do iPad {#iphone-and-ipad-location-settings}
 
-**Móstrase unha localización incorrecta no mapa**
+Abre **Axustes → Privacidade e seguridade → Servizos de localización → Organic Maps**. Activa o acceso á localización e a **Localización precisa**. Só os modelos de iPad con Wi-Fi + Cellular teñen GPS integrado.
 
-1. Se hai un gran círculo semitransparente arredor da frecha da túa localización no mapa, significa que a túa posición se determina con baixa precisión, usando conexión WiFi ou móbil. Asegúrate de ter activada a precisión de localización «Precisa» para Organic Maps na configuración do sistema e proba a saír ao exterior, lonxe de edificios altos e árbores, para mellorar a recepción do sinal GPS por satélite.
+## Que significa o círculo arredor da miña posición? Por que vexo un punto no canto dunha frecha? {#accuracy-circle}
 
-2. Se a túa posición se determina incorrectamente (por exemplo, estás nunha cidade, pero a aplicación mostra outra cidade), o máis probable é que esteas nunha zona afectada por un sinal GPS falso (suplantación de GPS) debido a medidas de guerra electrónica (EW). Nestes casos, a única solución é moverse a outra localización.
+O círculo indica con que precisión pode estimar o dispositivo a túa posición. Canto maior sexa o círculo, menor será a precisión. A túa posición real pode quedar fóra do círculo.
 
-**Notas:**
+Un punto sen frecha pode indicar que o dispositivo sabe onde está, pero non pode determinar cara a onde apunta. O punto por si só non significa que a posición sexa imprecisa. Algúns dispositivos, entre eles certas tabletas, non teñen compás.
 
-* Para evitar datos non desexados durante a itinerancia, podes desactivar todos os datos móbiles, activar un modo de voo ou desactivar os datos móbiles para Organic Maps na configuración do teu dispositivo. Os dispositivos Android e iOS poden usar o GPS no modo voo.
-
-* Algúns dispositivos móbiles non teñen receptores GPS integrados, como o iPod Touch, o iPad só con WiFi, Amazon Kindle Fire/Kindle Fire HD 7 e algunhas tabletas Android. Nestes dispositivos, todas as aplicacións mostrarán a túa localización aproximada detectada mediante unha rede wifi, sempre que esteas conectado a Internet.
-
-* A detección de localización con satélites GPS (cando a WiFi e as redes móbiles están desactivadas) pode levar algún tempo. Canto máis tempo non se use o GPS, máis tempo leva. A velocidade de detección de localización depende do dispositivo, non da aplicación. O funcionamento do GPS tamén está influenciado polo tempo: funciona mellor ao aire libre cando o ceo está despexado. Poden xurdir problemas ao intentar localizarse no interior, nunha rúa estreita ou ao conducir un coche, con moito metal ao redor ou cun metal/imán na carcasa do dispositivo.
+Se a posición é correcta, pero a frecha apunta na dirección equivocada, consulta [como resolver problemas co compás](@/faq/location/compass-and-orientation/index.gl.md).

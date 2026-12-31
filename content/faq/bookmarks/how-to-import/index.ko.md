@@ -1,22 +1,25 @@
 ---
-title: KML, KMZ, KMB, GPX 또는 GeoJSON(JSON) 형식의 북마크와 트랙을 어떻게 가져오나요?
-description: 공유받은 KML, KMZ, KMB, GPX 또는 GeoJSON(JSON) 파일을 Organic Maps로 가져오는 방법입니다.
-updated: "2026-11-23"
+title: "북마크와 GPX 트랙을 Organic Maps로 가져오려면 어떻게 하나요?"
+description: "Android와 iOS에서 KML, KMZ, GPX, GeoJSON 및 지원되는 Google Takeout 파일을 가져오는 방법과 Android에서 KMB 파일로 저장한 목록을 iPhone으로 옮기는 방법을 알아보세요."
+updated: "2026-12-31"
 taxonomies:
   faq: ["북마크 및 트랙"]
 extra:
-  order: 20
+  order: 30
 ---
 
-Organic Maps나 다른 앱에서 내보낸 북마크와 트랙은 KML, KMZ, KMB, GPX 또는 GeoJSON(JSON) 형식으로 가져올 수 있습니다.
+Organic Maps는 KML, KMZ, GPX, GeoJSON 파일과 Google Takeout에서 제공하는 GeoJSON 형식의 **Saved Places.json** 파일을 가져올 수 있습니다. 다른 JSON 파일은 변환해야 할 수도 있습니다. 아래 [다각형 구역을 가져오는 방법](@/faq/bookmarks/how-to-import/index.ko.md#kml-polygons)을 확인하세요.
 
-파일 하나를 가져오려면 다음 단계를 따르세요.
+파일을 기기에 다운로드한 다음 **다른 앱으로 열기** 또는 **공유**를 누르고 Organic Maps를 선택하세요. **북마크 및 트랙**을 열고 **북마크 및 트랙 가져오기**를 눌러도 됩니다. Android에서는 폴더를 선택해 해당 폴더와 하위 폴더의 지원 파일을 가져올 수 있습니다. 일부 폴더는 Android에서 접근을 제한합니다. iOS에서는 한 번에 파일 하나만 선택하세요. KMZ 백업 하나에 여러 목록이 들어 있을 수 있습니다.
 
-1. 이메일, 메신저, iCloud나 Google Drive 같은 클라우드 저장소로 받았거나 다운로드한 KML, KMZ, KMB, GPX 또는 GeoJSON(JSON) 파일을 찾으세요.
-2. 파일을 누르거나 길게 누른 뒤, 표시되는 메뉴에서 Android는 ‘Organic Maps로 열기’를, iOS는 ‘Organic Maps로 가져오기’(화살표가 있는 사각형 아이콘)를 선택하세요.
-3. Organic Maps가 열리고 북마크를 불러왔다는 메시지가 표시됩니다. 가져온 북마크와 트랙은 지도와 ‘북마크 및 트랙’ 화면에서 확인할 수 있습니다.
+Android에서는 KMB 파일도 지원합니다. iOS의 파일 선택 화면에는 표시되지 않습니다. 목록을 iPhone으로 옮기려면 Android에서 KMB 파일을 가져온 다음 목록을 KMZ 파일로 내보내고 iPhone에서 KMZ 파일을 여세요.
 
-여러 파일을 한꺼번에 가져올 수도 있습니다.
+**북마크 및 트랙**에서 가져온 목록을 확인하세요. 파일이 열리지 않으면 기기에 저장되어 있는지 확인하고 앱을 업데이트한 다음 앱 안에서 가져와 보세요. 그래도 안 되면 [문제를 신고하세요](@/faq/app/report-a-bug/index.ko.md). 파일 형식과 오류 메시지, 개인정보가 없는 예시 파일을 포함해 주세요. 중복을 방지하려면 다시 가져오기 전에 목록을 확인하세요.
 
-1. Organic Maps를 열고 점이 있는 별 모양 버튼을 눌러 ‘북마크 및 트랙’ 화면으로 이동하세요. ‘북마크 및 트랙 가져오기’를 누르세요.
-2. KML, KMZ, KMB, GPX 또는 GeoJSON(JSON) 파일이 들어 있는 폴더를 선택하세요. Android에서는 Organic Maps가 하위 폴더까지 검색해 지원되는 모든 파일의 북마크와 트랙을 가져옵니다. 저장소 전체를 검색하려면 최상위 폴더를 선택하세요.
+[Google Maps나 MAPS.ME에서 저장한 장소를 옮기는 방법](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.ko.md)과 [가져온 GPX 트랙을 따라가는 방법](@/faq/navigation/navigate-gpx-track/index.ko.md)을 알아보세요.
+
+## 다각형 구역을 가져오고 표시하고 내보낼 수 있나요? {#kml-polygons}
+
+네. 공원 경계나 조사 구역 등의 다각형을 KML, KMZ 또는 GeoJSON 파일에서 가져올 수 있습니다. 다각형은 저장한 장소와 트랙 옆에 표시되며 색상이 있는 윤곽선과 채우기, 내부가 빈 부분을 포함할 수 있습니다.
+
+구역을 유지하려면 목록을 KMZ나 GeoJSON으로 내보내세요. GPX는 다각형을 저장할 수 없으므로 구역이 포함된 목록에서는 **GPX 내보내기**를 사용할 수 없습니다.

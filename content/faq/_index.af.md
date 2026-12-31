@@ -1,9 +1,16 @@
 ---
 render: false
-title: Gereelde Vrae
-description: Hierdie FAQ het antwoorde op baie vrae oor die Organic Maps-toepassing, ons bydraers en ons projek
+title: "Gereelde vrae oor Organic Maps"
+description: "Kry hulp met vanlyn kaarte, navigasie, GPS, boekmerke en spore in Organic Maps. Vind uit hoe om die toepassing op te stel en probleme op te los, en kry antwoorde op jou vrae."
 extra:
-  menu_title: Gereelde Vrae
+  menu_title: "Hulp"
+  start_here: true
+  topic_titles:
+    "app": "Toepassing"
+    "bookmarks-and-tracks": "Boekmerke en spore"
+    "map": "Kaart"
+    "map-editing": "Kaartredigering"
+    "voice-directions": "Steminstruksies"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

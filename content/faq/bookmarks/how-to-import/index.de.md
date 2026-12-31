@@ -1,27 +1,28 @@
 ---
-title: Wie kann ich Lesezeichen und Tracks importieren?
-slug: wie-kann-ich-lesezeichen-und-tracks-importieren
-description: "Schritt-für-Schritt-Anleitung zum Importieren von Lesezeichen und Tracks, die mit dir als KML-, KMZ-, KMB-, GPX- oder GeoJSON- (JSON-)Dateien geteilt wurden, in Organic Maps"
-updated: "2026-01-03"
-
+title: "Wie importiere ich Lesezeichen und GPX-Tracks in Organic Maps?"
+description: "Importiere KML-, KMZ-, GPX-, GeoJSON- und unterstützte Google Takeout-Dateien auf Android und iOS. Erfahre, wie du eine als KMB-Datei gespeicherte Liste von Android auf das iPhone überträgst."
+updated: "2026-12-31"
+slug: "wie-kann-ich-lesezeichen-und-tracks-importieren"
+aliases:
+  - "/de/faq/bookmarks/how-to-import/"
 taxonomies:
   faq: ["lesezeichen-und-tracks"]
-
 extra:
-  order: 20
-aliases:
-  - /de/faq/bookmarks/how-to-import/
+  order: 30
 ---
 
-Du kannst Lesezeichen und Tracks importieren, die mit Organic Maps oder anderen Apps im KML, KMZ, KMB, GeoJSON (JSON), GPX, GeoJSON (JSON)-Format geteilt oder exportiert wurden.
+Organic Maps kann KML-, KMZ-, GPX- und GeoJSON-Dateien importieren, darunter auch die Datei **Saved Places.json** von Google Takeout im GeoJSON-Format. Andere JSON-Dateien müssen möglicherweise erst konvertiert werden. Weiter unten erfährst du, [wie du Polygonflächen importierst](@/faq/bookmarks/how-to-import/index.de.md#kml-polygons).
 
-So importierst du eine einzelne Datei:
+Lade die Datei auf dein Gerät herunter, wähle dann **Öffnen mit** oder **Teilen** und wähle Organic Maps aus. Du kannst auch **Lesezeichen und Tracks** öffnen und auf **Lesezeichen und Tracks importieren** tippen. Auf Android kannst du einen Ordner auswählen, um unterstützte Dateien aus diesem Ordner und seinen Unterordnern zu importieren. Android schränkt den Zugriff auf einige Ordner ein. Auf iOS wählst du jeweils eine Datei aus. Ein KMZ-Backup kann mehrere Listen enthalten.
 
-1. Suche eine freigegebene KML-, KMZ-, KMB- oder GPX-Datei mit Lesezeichen, die per E-Mail, Instant Messenger oder Cloud-Speicher, z. B. iCloud oder Google Drive, gesendet wurde.
-2. Tippe einmal oder tippe und halte die KML-, KMZ-, KMB- oder GPX-Datei mit Lesezeichen und wähle im Pop-up-Fenster „Mit Organic Maps öffnen“ (Android) oder „Mit Organic Maps importieren“ (iOS).
-3. Die Datei wird mit Organic Maps geöffnet und es erscheint die Meldung „Lesezeichen erfolgreich geladen!“. Die importieren Lesezeichen und Tracks findest du auf der Karte oder im Lesezeichen-Menü.
+Android unterstützt ebenfalls KMB-Dateien. Der iOS-Datei-Picker zeigt sie jedoch nicht an. Um die Liste auf ein iPhone zu übertragen, importiere die KMB-Datei auf Android, exportiere die Liste als KMZ-Datei und öffne die KMZ-Datei auf deinem iPhone.
 
-Das Importieren von mehreren Lesezeichen und Tracks auf einmal ist ebenfalls möglich:
+Suche unter **Lesezeichen und Tracks** nach der importierten Liste. Wenn sich die Datei nicht öffnen lässt, vergewissere dich, dass sie auf deinem Gerät gespeichert ist, aktualisiere die App und versuche, sie direkt aus der App heraus zu importieren. Sollte das nicht funktionieren, [melde das Problem](@/faq/app/report-a-bug/index.de.md). Gib dabei das Dateiformat, die Fehlermeldung und eine Beispieldatei ohne persönliche Daten an. Überprüfe die Liste vor dem erneuten Import, um Duplikate zu vermeiden.
 
-1. Öffne Organic Maps und tippe auf das zweite Symbol von rechts (2 Sterne, 3 Punkte), um die Lesezeichen und Tracks Übersicht zu öffnen. Tippe auf „Lesezeichen und Tracks importieren“.
-2. Wähle einen Ordner mit KML, KMZ, KMB, GPX, GeoJSON (JSON) Dateien. Organic Maps durchsucht diesen Ordner einschließlich der Unterordner und importiert alle unterstützten Dateien mit Lesezeichen und Tracks. Wähle das Stammverzeichnis, um den gesamten Speicher zu durchsuchen.
+Erfahre, [wie du gespeicherte Orte aus Google Maps oder MAPS.ME überträgst](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.de.md) oder [einem importierten GPX-Track folgen kannst](@/faq/navigation/navigate-gpx-track/index.de.md).
+
+## Kann ich Polygonflächen importieren, anzeigen und exportieren? {#kml-polygons}
+
+Ja. Du kannst Polygone wie Parkgrenzen oder Vermessungsgebiete aus KML-, KMZ- oder GeoJSON-Dateien importieren. Die Flächen erscheinen neben deinen gespeicherten Orten und Tracks und können farbige Umrisse, Füllungen und Aussparungen haben.
+
+Exportiere die Liste als KMZ oder GeoJSON, um die Flächen zu behalten. Da GPX keine Polygone speichern kann, ist die Option **GPX exportieren** bei Listen mit Flächen nicht verfügbar.

@@ -1,34 +1,34 @@
 ---
-title: Uygulamanın Flatpak sürümünü nasıl kullanırım?
-slug: uygulamanın-flatpak-sürümünü-nasıl-kullanırım
-description: Organic Maps uygulaması için sık sorulan sorular
+title: "Organic Maps’i Linux’ta Flatpak ile nasıl kurar ve kullanırım?"
+description: "Linux’ta Organic Maps’i Flatpak ile yükle, çevrimdışı haritalar indir, masaüstü denetimleriyle rota planla ve yer imlerini yönet."
+updated: "2026-12-31"
+slug: "uygulamanın-flatpak-sürümünü-nasıl-kullanırım"
+aliases:
+  - "/tr/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /tr/faq/linux/how-to-use-flatpak/
 ---
 
-OM'yi Linux'a flatpak ile kurmak için terminali aç ve `flatpak install flathub app.organicmaps.desktop` yaz
+Flatpak ve Flathub’ı ayarladıktan sonra `flatpak install flathub app.organicmaps.desktop` komutunu çalıştır. Uygulamalar menüsünden Organic Maps’i başlat.
 
-Uygulama yüklendikten sonra farenin kaydırma tekerleğini veya sağ menü çubuğundaki kontrolleri kullanarak gezinmek istediğin alanı yakınlaştırıp o bölgeye ait haritaları indirebilirsin. Ayrıca sağ alt kısımdaki "indir" simgesine de tıklayabilirsin. İlgilendiğin bölgelerin haritalarını indirdikten sonra uygulama internet bağlantısı olmasa bile çalışmalıdır.
+Fare tekerleği veya araç çubuğuyla haritayı yakınlaştır ve ihtiyacın olan her bölgenin haritasını indir. Araç çubuğundaki **Harita İndir** düğmesine de tıklayabilirsin. İndirdiğin haritalar çevrimdışı çalışır.
 
-Bazı yardım metinlerini görmek için fareni çeşitli simgelerin üzerine getirebilirsin.
+Bir düğmenin ne işe yaradığını görmek için fare imlecini üzerine getir. Son Linux sürümleri konumunu bulmak için GeoClue kullanır. Masaüstü ortamın bu özelliği destekliyorsa ve konumunu haritada görmek istiyorsan istendiğinde konum erişimine izin ver.
 
-Yönlendirme gerçekleştirmek ve adım adım navigasyon yapmak için birkaç seçeneğin vardır. Başlangıç ​​ve bitiş noktalarının GPS koordinatlarını biliyorsan, ayarlar simgesine (yeşil onay işaretinin üstünde) tıklayıp başlangıç ​​noktanın ve varış noktanın koordinatlarını girebilirsin. Haritada başlangıç ​​noktasını ayarlamak için navigasyon simgesine tıkla ve "başlangıç ​​noktası"nı seç, ardından Shift tuşunu basılı tutarak haritaya sol tıkla. Hedefi belirlemek için "bitiş noktası" olarak değiştir ve haritada bir konuma tıkla.
+Bir rotanın önizlemesini görmek için rota noktası menüsünden **Başlangıç** seçeneğini belirle, ardından Shift tuşunu basılı tutarak haritadaki başlangıç noktasına sol tıkla. **Hedef** seçeneğini belirle (ekran görüntüsünde “Finish point” olarak gösterilir) ve Shift tuşunu basılı tutarak bitiş noktasına tıkla. Mevcut konumundan yol tarifi almak için boş bir rotayla başla ve yalnızca varış noktasını belirle. Uygulama konumunu bulduğunda ve rota hazır olduğunda **Rotayı takip et** düğmesine tıkla.
 
-![Başlangıç noktası ve bitiş noktasının ayarlanması](nav_points.png)
+![Başlangıç, ara ve bitiş noktalarını gösteren rota noktası menüsü](nav_points.png)
 
-Gezinmeyi temizlemek için ayarlar simgesinin hemen üzerindeki mavi simgeyi tıklayabilirsin.
+Rotayı ve noktalarını kaldırmak için **Rotayı temizle** düğmesine tıkla.
 
-![navigasyonu temizle](clear_route.png)
+![Araç çubuğundaki rotayı temizle düğmesi](clear_route.png)
 
-Adresleri ve varış noktalarını aramak için büyüteci tıkla ve adresi veya arama terimini gir.
+Bir yer aramak için büyütece tıkla ve bir ad veya adres gir.
 
-Bir konumu yer imlerine eklemek için Alt tuşunu basılı tut ve yer imlerine eklemek istediğin yeri sağ tıkla. Yer imi hemen görünmeyebilir; yer imlerini görüntülemek ve yönetmek için kırmızı yıldız simgesini tıklaman gerekir.
+Bir yer imi kaydetmek için Alt tuşunu basılı tut ve bir yere sağ tıkla. Yer imlerini ve izlerini görüntülemek için araç çubuğundaki yıldıza tıkla.
 
-![yer imlerini görüntüleme](view_bookmarks.png)
+![Yer imlerini ve izleri gösteren yıldız düğmesi](view_bookmarks.png)
 
-Linux masaüstü uygulaması çoğunlukla geliştirme amacıyla kullanılır (mobil cihazlar için derlemeye gerek kalmadan otomatik test etme ve mantığı kontrol etme). Linux sürümünün kullanılabilirliğini geliştirmek için gönüllü olan tüm gönüllüleri memnuniyetle karşılıyoruz!
+Masaüstü uygulaması beta aşamasında. Denetimleri ve özellikleri mobil uygulamalardakilerden farklıdır. Linux arayüzünü geliştirmemize yardımcı olursan seviniriz.

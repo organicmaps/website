@@ -1,67 +1,43 @@
 ---
-title: もっと高度な地図編集をするには？
-description: iD Editor、Go Map、Vespucci など、より高度なツールで OpenStreetMap を編集するためのチュートリアル
-slug: 高度な地図編集
-updated: "2026-08-23"
+title: "道路や建物、小道を追加するにはどうすればいいですか？ 場所を移動できますか？"
+description: "OpenStreetMap で道路、小道、建物を編集する方法、他の協力者が編集を確認する仕組み、変更が競合したときの対処法を紹介します。"
+updated: "2026-12-31"
+slug: "高度な地図編集"
+aliases:
+  - "/ja/faq/editing/advanced-map-editing/"
 taxonomies:
   faq: ["地図編集"]
 extra:
-  order: 40
-aliases:
-  - /ja/faq/editing/advanced-map-editing/
+  order: 30
 ---
 
-Organic Maps には、地図を編集できるシンプルで使いやすいエディタが用意されています。ただしこのエディタは機能が限られており、単純な点の地物しか追加できません。つまり、建物の輪郭や道路、湖、街などは追加できません。組み込みのエディタでは編集できないものを変更したい場合は、この FAQ ページが役に立ちます。
+<span id="openstreetmap-editors"></span><span id="openstreetmap-noedeita"></span><span id="id-editor"></span>既存の場所を移動したり、道路や小道、建物の輪郭を追加・変更したりするには、OpenStreetMap のエディターを使います。Organic Maps はこれらの編集に対応していません。パソコンではブラウザで [iD Editor](https://www.openstreetmap.org/edit) を開いてください。
 
-Organic Maps で使われている地図データはすべて [OpenStreetMap.org（OSM）](https://www.openstreetmap.org) から提供されているため、地図はそちらで直接更新できます。変更した内容は、次回の地図更新で Organic Maps にも反映されます。
+1. [OpenStreetMap.org](https://www.openstreetmap.org/) でアカウントを作成するかログインします。
+2. 変更したい場所に移動して**編集**をクリックします。
+3. 初めて編集する場合は iD Editor のチュートリアルに沿って操作します。
+4. 編集し、変更内容がわかる説明を添えて保存します。
 
-## OpenStreetMap のエディタ
+スマートフォンなら、iOS では [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211)、Android では [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) が使えます。LearnOSM に [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) と [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) のチュートリアルがあります。簡単な編集には [Every Door](https://every-door.app/) や [StreetComplete](https://streetcomplete.app/) もお試しください。
 
-OSM を編集する方法はいくつかあります。ノートパソコンやデスクトップパソコンが手元にあるなら、ブラウザ上で動く [iD Editor](https://www.openstreetmap.org/edit) を使うのがおすすめです。iD Editor は初心者にも扱いやすく、画面が大きくマウスとキーボードが使えるぶん、地図の編集がはかどります。
+## OpenStreetMap のタグとは何ですか？ {#tags-how-the-osm-data-model-works}
 
-モバイル端末で高度な地図編集を行うには、iOS 向けの [Go Map](https://apps.apple.com/us/app/go-map/id592990211) か、Android 向けの [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) を使いましょう。Go Map は初心者向け、Vespucci はより上級者向けです。LearnOSM には [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) と [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) のチュートリアルがあります。
+<span id="tagu-osm-nodetamoderunoshi-zu-mi"></span>OpenStreetMap では、地物の種類、通行条件、路面、営業時間などをタグで表します。各タグはキーと値の組です。たとえばレストランに `amenity=restaurant` というタグを付け、`cuisine=*` や `opening_hours=*` で詳細を示せます。よく使うタグには入力フォームがあります。iD Editor では地物のサイドバーで**タグ**を展開すると確認できます。
 
-もっと手軽に楽しく編集したい場合は、iOS と Android 向けの [Every Door アプリ](https://every-door.app/)や、Android 向けの [StreetComplete アプリ](https://streetcomplete.app/)も試してみてください。
+<span id="community-and-wiki"></span><span id="komiyuniteito-wiki"></span>何かを地図に登録する方法がわからない場合は [OpenStreetMap Wiki](https://wiki.openstreetmap.org/) を調べるか、[OpenStreetMap のコミュニティフォーラム](https://community.openstreetmap.org/c/help-and-support)で質問してください。
 
-#### iD Editor
+## 誰が編集内容を確認しますか？ 他の人が同じ場所を変更したらどうなりますか？ {#osm-review}
 
-iD Editor を使って OpenStreetMap を編集する手順は次のとおりです。
+<span id="what-happens-with-my-edits"></span><span id="bian-ji-sitanei-rong-hadounarimasuka"></span>OpenStreetMap への投稿は公開されます。他の協力者が確認、修正できますが、公開前に必ず審査されるわけではありません。変更をアップロードすると、Organic Maps は対応する編集内容を OpenStreetMap 上のオブジェクトの現行版に統合しようとします。他の人がそのオブジェクトを変更または削除した場合は、アップロードに失敗することがあります。反映されない場合は編集状況を確認してください。
 
-1. [OpenStreetMap.org](https://www.openstreetmap.org) でアカウントを新規作成するか、ログインします
-2. OpenStreetMap.org で編集したい場所を表示し、上部の *編集* をクリックします
-3. *ウォークスルーを開始* して、iD Editor を説明する短いチュートリアルに従います
-4. 地図を編集します
-5. 変更をアップロードします
+他の協力者から質問が届いていないか、OpenStreetMap のメッセージを確認してください。ユーザー名と投稿内容は公開されます。アップロードに成功した後、他のユーザーが変更を含む地図更新をダウンロードすると、その人の Organic Maps にも反映されます。[地図更新の仕組みと地図データの日付の確認方法](@/faq/map/update-offline-maps/index.ja.md#map-data-date)をご覧ください。
 
-これで完了です。あなたも OSM コミュニティの一員になりました。
+## OpenStreetMap にメモを追加するにはどうすればいいですか？ {#osm-note}
 
-## 編集した内容はどうなりますか？
+自分で地図を編集できない場合は、他の協力者が調査できるようにメモを残せます。
 
-*アップロード* を押すと、変更はただちに OSM の公開データベースに反映されます。編集するときは、周りへの配慮を忘れないようにしましょう。Organic Maps では、変更内容は次回の月次地図更新のあとに表示されます。
+1. [OpenStreetMap.org](https://www.openstreetmap.org/) を開き、正確な場所まで拡大します。返信を追いたい場合はログインしてください。
+2. **地図にメモを追加**を選び、マーカーを正しい位置に置きます。
+3. 何が間違っているか、実際には何があるはずか、なぜそうわかるのかを説明します。店舗や事業所の場合は名前と提供するサービスも書きます。**メモを追加**を選びます。
 
-メールアドレスは公開されませんが、OSM のユーザー名はほかの人にも見えます。OSM には変更内容について話し合う仕組みがあるため、ほかの OSM 貢献者から編集について質問が届くことがあります。その通知は、OSM アカウントの登録に使ったメールアドレスに送られます。OSM は協力によって成り立つコミュニティプロジェクトですから、こうした質問には必ず答えるようにしましょう。
-
-## コミュニティと Wiki
-
-OpenStreetMap はコミュニティです。助けが必要なときや質問があるときは、[OSM フォーラム](https://community.openstreetmap.org/c/help-and-support)で尋ねるか、[OSM Wiki](https://wiki.openstreetmap.org/) のドキュメントをご覧ください。
-
-## タグ - OSM のデータモデルの仕組み
-
-OpenStreetMap のデータベースには、現実世界の地物を抽象化したノード、ウェイ、エリア、リレーションといったオブジェクトが含まれています。これらのオブジェクトには、内容をさらに説明するための属性、いわゆるタグが付きます。タグはキーと値の組み合わせです。
-
-これは実際よりも複雑に聞こえるので、例を挙げましょう。
-たとえばレストランは、`amenity=restaurant` というタグを付けたノードまたはエリアとして地図に登録します。さらに `cuisine=*` や `opening_hours=*` などのタグを使えば、より詳しい情報を加えられます。
-
-> iD Editor は初心者にも扱いやすいよう、内部のデータ構造をユーザーから隠しています。ただし Wiki のドキュメントを読むうえでは、データ構造の概要を知っておくと役立ちます。
-iD Editor では、*地物を編集* サイドパネルの *タグ* セクションを開くと、エディタが隠しているタグを確認できます。
-
-## OSM ノート {#osm-note}
-
-自分で OSM のデータを編集する時間がない場合や、問題が複雑すぎる場合は、OSM ノート（[Wiki](https://wiki.openstreetmap.org/wiki/Notes)）を使いましょう。地図に誤りがある場所にノートを置き、問題を詳しく説明できます。すると、ほかの OSM ボランティアが手を貸して問題を解決してくれます。追加の質問があったときや OSM ノートが解決されたときは、OSM アカウント経由でメール通知が届きます。
-
-1. [OpenStreetMap.org](https://www.openstreetmap.org) でアカウントを新規作成するか、ログインします
-   > 匿名でノートを作成することもできますが、問題が解決したときや追加の質問があったときに通知が届かないため、おすすめしません。
-2. [OpenStreetMap.org](https://www.openstreetmap.org) で地図上のその場所までズームし、*地図にメモを追加*（右側メニューの下から 2 番目のアイコン）を押します。そのあと、青い地図マーカーを正確な位置までドラッグします。
-   > できるだけ正確に合わせてください。
-3. 地図の問題を詳しく説明し、*メモを追加* を押します
-   > たとえば店舗なら、店名を挙げ、そこで何が売られているか、どんなサービスが提供されているかを書き添えてください。
+メモは公開されるので、個人の連絡先は記載しないでください。ボランティアの調査には時間がかかる場合があります。メモの追加だけで地図がすぐに変わることはなく、非公開のブックマークも保存されません。[Organic Maps で地図の誤りを報告](@/faq/editing/map-errors/index.ja.md)することもできます。

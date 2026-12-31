@@ -1,67 +1,62 @@
 ---
-title: Testun-i-Leferydd ar Android
-slug: testun-i-leferydd-ar-android
-description: Canllaw ar sut i wneud i TTS weithio ar Android
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Sut mae gosod testun-i-lais all-lein ar Android?"
+description: "Dewisa beiriant testun-i-lais ar Android, lawrlwytha lais a phrofa ef all-lein yn Organic Maps."
+updated: "2026-12-31"
+slug: "testun-i-leferydd-ar-android"
 aliases:
-  - /cy/faq/voice/text-to-speech-android-tts/
+  - "/cy/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Crynodeb
+<span id="summary"></span><span id="crynodeb"></span><span id="instructions"></span><span id="cyfarwyddiadau"></span>Agora osodiadau Android a chwilia am **Testun-i-lais**. Dewisa beiriant llais sydd wedi’i osod, lawrlwytha lais ar gyfer dy iaith a chwarae sampl. Yn Organic Maps, dewisa’r un iaith ar gyfer y cyfarwyddiadau llais a phrofa’r llais. Os nad yw’r llais newydd yn gweithio ar ôl newid peiriant y system, ailgychwynna Organic Maps.
 
-Mae Organic Maps yn defnyddio'r peiriant testun-i-leferydd system (TTS) ar gyfer cyfarwyddiadau llais. Mae'r peiriannau rhagosodedig yn amrywio yn ôl dyfais. Gall y dewisiadau gynnwys Google Text-to Speech, injan gwneuthurwr dyfeisiau neu un trydydd parti.
+<details id="screenshots">
+<summary><span id="sgrinluniau"></span>Enghreifftiau o sgriniau gosodiadau Android</summary>
 
-Yr argymhelliad swyddogol gan Organic Maps yw [RHVoice](https://rhvoice.org/), sef peiriant lleferydd ffynhonnell agored am ddim y gellir ei lawrlwytho o [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) a [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Mae’r sgrinluniau hyn yn dangos **Hygyrchedd → Allbwn testun-i-lais** ar un ddyfais Android. Mae enwau a lleoliadau’r dewislenni’n amrywio yn ôl fersiwn Android a’r gwneuthurwr. Fel arfer, y ffordd hawsaf o ddod o hyd i’r gosodiad yw chwilio am **Testun-i-lais**.
 
-## Cyfarwyddiadau
+| Gosodiadau Android | Gosodiadau hygyrchedd |
+| --- | --- |
+| ![Gosodiadau Android gyda Hygyrchedd wedi’i amlygu](tts_config_1.png) | ![Gosodiadau hygyrchedd gydag Allbwn testun-i-lais wedi’i amlygu](tts_config_2.png) |
 
-- Agora'r app Gosodiadau ar dy ddyfais Android
-- Dewisa Gosodiadau Ychwanegol ac yna dewisa Hygyrchedd
-- Dewisa dy hoff injan, cyfradd lleferydd a thraw
-- **Ailgychwyn ap Organic Maps**
-- Gosodiadau Agored => Cyfarwyddiadau Llais yn Organic Maps a'i osod
-- Ailgychwyn ap Organic Maps eto (neu ailgychwyn y ddyfais) os nad yw'r llais yn gweithio
+</details>
 
-Os na elli ddod o hyd i'r gosodiad perthnasol, agora'r ap gosodiadau a chwilia am Testun-i-leferydd.
+## Pa beiriannau llais sy’n cefnogi fy iaith? {#engines}
 
-PS: Sylwa y bydd y camau hyn yn amrywio yn seiliedig ar y brand ffôn rwyt ti'n ei ddefnyddio.
+Mae’r peiriannau llais a’r pecynnau iaith all-lein sydd ar gael yn amrywio yn ôl y ddyfais. Gelli di roi cynnig ar Google Speech Services, peiriant gwneuthurwr dy ddyfais neu beiriant cod agored fel [RHVoice](https://rhvoice.org/). Mae RHVoice ar gael o [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) ac [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Agora RHVoice a lawrlwytha lais](https://rhvoice.org/installation/) cyn ei ddewis fel peiriant y system.
 
-Mae'n bosibl na fydd yr opsiynau a ddywedwyd yn ymddangos os nad oes gennyt TTS eisoes wedi'i osod ar dy ddyfais. Cyfeiria at y tabl isod i osod unrhyw un ohonynt sy'n cefnogi dy iaith frodorol.
+Defnyddia’r tabl isod i ddod o hyd i beiriannau ar gyfer dy iaith. Cyn gosod un, gwiria ei restr gyfredol o leisiau ac a ydyn nhw’n gweithio all-lein. Mae’r gefnogaeth yn amrywio yn ôl y ddyfais a’r fersiwn. Mae rhai cofnodion yn disgrifio nodweddion sydd ar y gweill ar gyfer datganiad yn y dyfodol.
 
-## Sgrinluniau
-
-|             |             |
-| ----------- | ----------- |
-![Gosodiadau](tts_config_1.png "Gosodiadau") | ![Hygyrchedd](tts_config_2.png "Hygyrchedd")
-
-## Peiriannau {#engines}
-
-Isod mae rhestr gynhwysfawr yn dangos nifer o beiriannau a'r ieithoedd y maent yn eu cefnogi (gellir dod o hyd i ddolenni lawrlwytho ar ôl y tabl):
+<details>
+<summary>Cymharu peiriannau llais yn ôl iaith</summary>
 
 {{ <tts_table lang /> }}
 
-## Workarounds
+</details>
 
-Os wyt ti'n cael trafferth cychwyn yr injan RHVoice TTS ar LineageOS neu ROMs arferol eraill, rho gynnig ar y datrysiad hwn. Efallai na fydd RHVoice yn cychwyn yn iawn a gall yr ap chwalu, yn enwedig os nad wyt wedi defnyddio unrhyw injan TTS ar dy ffôn o'r blaen (e.e., gosodiad newydd, ailosod ffatri, ac ati). Os wyt ti'n defnyddio ROM personol fel LineageOS <ins>heb wasanaethau Google Play a Gwasanaethau Lleferydd gan Google</ins>, a dy fod am ddefnyddio RHVoice fel dy beiriant TTS dewisol, dilyna'r cyfarwyddiadau isod fel ateb:
+## Sut mae profi’r llais all-lein? {#testing}
 
-1. Gosoda'r [injan eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak) sydd ar gael ar F-Droid
-2. Gosoda ef fel yr injan system a ffefrir
-    - Dos i brif **Gosodiadau** LineageOS.
-    - Sgrolia i lawr i **Hygyrchedd**.
-    - Dewisa **allbwn testun-i-leferydd** a **Injan a ffefrir** (ochr chwith) a gwna'n siŵr bod **eSpeak** yn cael ei ddewis.
-3. Dos yn ôl a gwasga **chwarae** i weld a yw'n gweithio
-4. Gosod [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) ar gael ar F-droid.
-    - Agora hi, dewisa'r iaith rwyt ti am ei defnyddio, tapia eicon y cwmwl (chwith pellaf) i lawrlwytho lleisiau.
-    - Pwysa'r botwm chwarae i wirio a yw'n gweithio
-5. Gosod **RHVoice** fel yr injan ddewisol (gweler cam 2)
-6. Nawr, dylet allu defnyddio RHVoice heb unrhyw broblemau
+<span id="profi"></span>Cyn dy daith, datgysyllta o’r rhyngrwyd. Yn Organic Maps, agora **Gosodiadau → Cyfarwyddiadau llais** a thro’r cyfarwyddiadau llais ymlaen. Dewisa iaith rwyt ti wedi’i lawrlwytho, gwiria’r llithrydd sain a thapia **Profi cyfarwyddiadau llais (TTS, testun-i-leferydd)**. Os yw’r prawf ar goll neu os nad wyt ti’n clywed dim, rho gynnig ar chwarae sampl yng ngosodiadau Android. Gwiria’r llais wedi’i lawrlwytho, lefel sain y cyfryngau a’r cysylltiad Bluetooth. Os nad wyt ti’n clywed y cyfarwyddiadau o hyd neu os ydyn nhw’n stopio pan fydd y sgrin i ffwrdd, [dilyna’r camau i ddatrys problemau cyfarwyddiadau llais](@/faq/voice/cant-hear-instructions/index.cy.md).
 
-## Profi
+<details>
+<summary>Enghraifft o sgrin profi llais Organic Maps</summary>
 
-Er mwyn profi'r cyfarwyddiadau llais, gelli di tapio ar ‘Test Voice Directions (TTS, Text-To-Speech)’ yn newislen OM ‘Settings → Voice Instructions’ neu gelli di ddechrau llywio i dderbyn unrhyw allbwn llais. Ni fydd Organic Maps yn rhoi unrhyw gyfarwyddiadau llais i ti tra byddi'n sefyll yn llonydd.
+Mae’r sgrinlun yn dangos y botwm ar gyfer profi cyfarwyddiadau llais. Gall edrych yn wahanol yn dy fersiwn di o’r ap.
 
-![TTS Prawf](tts_test.png "Prawf TTS")
+![Gosodiadau Organic Maps gyda Profi cyfarwyddiadau llais wedi’i amlygu](tts_test.png)
+
+</details>
+
+## Beth os yw Gosodiadau’n chwalu pan fydda i’n agor Testun-i-lais ar LineageOS? {#workarounds}
+
+Dywedodd defnyddiwr LineageOS 18.1 a oedd ag un peiriant testun-i-lais yn unig wedi’i osod [fod Gosodiadau wedi chwalu wrth agor Allbwn testun-i-lais](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Os bydd hyn yn digwydd gyda RHVoice, rho gynnig ar y camau canlynol.
+
+1. Gosoda ail beiriant, fel [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), ochr yn ochr â RHVoice.
+2. Agora **Allbwn testun-i-lais** eto, dewisa eSpeak fel y peiriant a ffefrir a chwarae sampl.
+3. Agora RHVoice, lawrlwytha a phrofa lais ar gyfer dy iaith, yna dewisa RHVoice fel y peiriant a ffefrir gan y system.
+4. Profa’r lleferydd yng ngosodiadau Android ac yn Organic Maps eto.
+
+Mae’r ateb dros dro hwn wedi helpu rhai defnyddwyr, ond ni fydd yn datrys pob problem testun-i-lais. Os yw Gosodiadau’n dal i chwalu, noda fodel dy ddyfais a fersiwn y system wrth adrodd am y broblem i LineageOS. Os yw’r sampl yn chwarae yng ngosodiadau Android ond bod Organic Maps yn aros yn dawel, [gwiria’r gosodiadau cyfarwyddiadau llais](@/faq/voice/cant-hear-instructions/index.cy.md).

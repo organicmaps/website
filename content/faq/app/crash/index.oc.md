@@ -1,31 +1,16 @@
 ---
-title: Que pòdi far se l'aplicacion s'es arrestada o plantada?
-slug: que-pòdi-far-se-laplicacion-ses-arrestada-o-plantada
-description: Quines accions cal prendre si l'aplicacion s'es arrestada. Com reportar errors crítics als desvolopaires
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "De qué far se Organic Maps se planta o fonciona lentament ?"
+description: "Resòlv los problèmas de plantatge e de lentor d’Organic Maps, verifica l’espaci disponible e protegís tos marcapaginas abans de tornar installar l’aplicacion."
+updated: "2026-12-31"
+slug: "que-pòdi-far-se-laplicacion-ses-arrestada-o-plantada"
 aliases:
-  - /oc/faq/app/crash/
+  - "/oc/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Sus Android, s'enregistratz vòstras mapas sus una carta SD, la causa mai probabla es una carta SD defectuosa. Podètz :
-1. Suprimir totas las mapas telecargadas e las telecargar tornarmai sus la carta SD (foncionarà benlèu pas tornarmai).
-2. Suprimir totas las mapas telecargadas, seleccionar l'emmagazinatge del dispositiu intèrne, e telecargar tornarmai las mapas.
-3. Formatjar la carta SD e telecargar tornarmai las mapas.
-4. Crompar una carta SD nòva (recommandat).
+Met l’aplicacion a jorn, torna-la aviar e verifica quant d’espaci d’emmagazinatge demòra disponible. Lo problèma arriba après una accion particulara, dins una region determinada o quand dobrisses un fichièr importat ? Sus Android, verifica s’aquò depend de l’emplaçament ont gardas tas mapas. Se son sus una carta SD, ensaja de las desplaçar cap a la memòria intèrna e agacha se lo problèma persistís.
 
-Se l'aplicacion s'arrèsta totjorn, mercé de consultar [nòstre GitHub](https://github.com/organicmaps/organicmaps/issues/) per de problèmas similars, e de [nos contactar](mailto:support@organicmaps.app) en fornissent las informacions seguentas:
-
-* Una descripcion detalhada del problèma e las estapas per lo reproduire
-* Version de Organic Maps
-* Modèl de l'aparelh e version del sistèma d'explotacion (Android o iOS)
-
-O alternativament :
-1. Activatz l'enregistrament dels jornals dins los paramètres de l'aplicacion.
-2. Forçatz la reaviada de l'aplicacion.
-3. Reprodusètz lo plantatge.
-4. Mandatz-nos lo fichièr jornal via «Senhalar un bug» dins l'ecran A prepaus e apondètz una brèva descripcion del plantatge.
+Sus Android, se lo problèma arriba sus un ecran qu’aficha de contengut web, verifica qu’Android System WebView siá activat e a jorn. WebView e las cartas SD son sonque doas causas possiblas. [Expòrta tos marcapaginas e tas traças](@/faq/bookmarks/how-to-export/index.oc.md) abans de tornar installar l’aplicacion o d’escafar sas donadas. Se lo problèma contunha, [manda un rapòrt](@/faq/app/report-a-bug/index.oc.md) amb las etapas per lo reproduire.

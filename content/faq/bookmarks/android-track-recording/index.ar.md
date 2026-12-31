@@ -1,27 +1,20 @@
 ---
-title: لماذا لا يتم تسجيل المسارات بشكل موثوق في الخلفية على نظام Android؟
-slug: لماذا-لا-يتم-تسجيل-المسارات-بشكل-موثوق-في-الخلفية-على-نظام-android
-description: قد تؤدي إعدادات تحسين البطارية الافتراضية على أجهزة Samsung وHuawei وGoogle
-  وXiaomi وOnePlus وMeizu وAsus وWiko وLenovo وOppo وVivo وRealme وSony وMotorola
-  وHTC والأجهزة الأخرى إلى إيقاف تطبيق Organic Maps أو إيقافه في الخلفية.
-updated: '2024-10-05'
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 30
+title: "لماذا يتوقف تسجيل المسار أو تظهر فيه فجوات عند إطفاء الشاشة؟"
+description: "إذا ظهرت فجوات في مسارك المسجل عند إطفاء الشاشة، فتحقق من إذن وصول Organic Maps إلى الموقع وقيود البطارية في Android واستقبال إشارة GPS."
+updated: "2026-12-31"
+slug: "لماذا-لا-يتم-تسجيل-المسارات-بشكل-موثوق-في-الخلفية-على-نظام-android"
 aliases:
-  - /ar/faq/bookmarks/android-track-recording/
+  - "/ar/faq/bookmarks/android-track-recording/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 70
 ---
 
-قد تؤدي إعدادات تحسين البطارية الافتراضية على أجهزة Samsung وHuawei وGoogle وXiaomi وOnePlus وMeizu وAsus وWiko وLenovo وOppo وVivo وRealme وSony وMotorola وHTC والأجهزة الأخرى إلى إيقاف تطبيق Organic Maps أو إيقافه في الخلفية.
+على Android، اسمح لتطبيق Organic Maps باستخدام موقعك الدقيق. إذا أشار إشعار التسجيل إلى أن موقعك غير متاح، فاضغط على **محاولة مرة أخرى**.
 
-هذا ينطبق بشكل خاص على إصدارات Android الحديثة:
-- أندرويد 16
-- أندرويد 15
-- أندرويد 14
-- أندرويد 13
-- أندرويد 12
-- أندرويد 11
+قد توقف قيود البطارية أو العمل في الخلفية التسجيل عند إطفاء الشاشة. لإزالة هذه القيود عن Organic Maps، افتح الإعدادات من تحذير «قد يتوقف تسجيل المسار» أو انتقل إلى إعدادات التطبيقات في جهازك. تختلف أسماء القوائم حسب الشركة المصنّعة. يقدم موقع [Don’t kill my app](https://dontkillmyapp.com/) تعليمات لأجهزة Samsung وHuawei وXiaomi وغيرها من أجهزة Android.
 
-الخطوات الدقيقة حول كيفية جعل Organic Maps (والتطبيقات الأخرى) تعمل في الخلفية مدرجة هنا: [dontkillmyapp.com](https://dontkillmyapp.com)
+على كل من Android وiOS، أبقِ خدمات الموقع مفعّلة وتجنب فرض إغلاق التطبيق أثناء التسجيل. قد تؤدي إشارة الأقمار الصناعية الضعيفة إلى فقدان نقاط أو تسجيل نقاط غير دقيقة. قبل تسجيل رحلة طويلة، جرّب تسجيلًا قصيرًا والهاتف مقفل. إذا استمر فشل التسجيل، [أخبرنا بالمشكلة](@/faq/app/report-a-bug/index.ar.md). اذكر طراز الجهاز وإصدار نظام التشغيل والأذونات التي منحتها وما إذا كانت المشكلة تحدث في الخلفية فقط.
+
+تعرّف على [كيفية تسجيل مسار وحفظه](@/faq/bookmarks/record-a-track/index.ar.md) على Android أو iPhone. إذا كان موقعك غير دقيق حتى والتطبيق مفتوح، [تحقق من إعدادات الموقع](@/faq/map/can-not-find-position/index.ar.md).

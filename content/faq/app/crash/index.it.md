@@ -1,30 +1,16 @@
 ---
-title: Cosa posso fare se l'app si è fermata/si è bloccata?
-slug: cosa-posso-fare-se-lapp-si-è-fermatasi-è-bloccata
-description: Quali azioni intraprendere se l'applicazione si blocca. Come segnalare bug critici agli sviluppatori
-updated: "2026-01-04"
+title: "Cosa devo fare se Organic Maps si chiude inaspettatamente o rallenta?"
+description: "Risolvi i problemi relativi agli arresti anomali e al rallentamento delle prestazioni in Organic Maps, controlla lo spazio di archiviazione disponibile e proteggi i tuoi segnalibri prima della reinstallazione."
+updated: "2026-12-31"
+slug: "cosa-posso-fare-se-lapp-si-è-fermatasi-è-bloccata"
+aliases:
+  - "/it/faq/app/crash/"
 taxonomies:
   faq: ["applicazione"]
 extra:
-  order: 30
-aliases:
-  - /it/faq/app/crash/
+  order: 70
 ---
 
-Su Android, se memorizzi le tue mappe su una scheda SD, la causa più probabile è una scheda SD difettosa. Puoi:
-1. Elimina tutte le mappe scaricate e scaricale nuovamente sulla scheda SD (potrebbe non funzionare più).
-2. Elimina tutte le mappe scaricate, seleziona Memoria interna del dispositivo e scarica nuovamente le mappe.
-3. Formattare la scheda SD e scaricare nuovamente le mappe.
-4. Acquista una nuova scheda SD (consigliato)
+Aggiorna l'app, riavviala e controlla quanto spazio di archiviazione è disponibile. Il problema si verifica dopo un'azione particolare, in una regione specifica o quando apri un file importato? Su Android, controlla se dipende da dove memorizzi le tue mappe. Se si trovano su una scheda SD, prova a spostarle nella memoria interna e verifica se il problema persiste.
 
-Se l'app continua a bloccarsi, controlla [il nostro GitHub](https://github.com/organicmaps/organicmaps/issues/) per problemi simili e [contattaci](mailto:support@organicmaps.app) e fornisci quanto segue:
-
-* Una descrizione dettagliata del problema e i passaggi per riprodurlo
-* Versione di Organic Maps
-* Modello del dispositivo e versione del sistema operativo (Android o iOS)
-
-O in alternativa:
-1. Abilita la registrazione dei log nelle impostazioni dell'app.
-2. Forza il riavvio dell'app.
-3. Riproduci l'arresto anomalo.
-4. Inviaci il file di log tramite "Segnala un bug" nella schermata Info e aggiungi una breve descrizione dell'arresto anomalo.
+Su Android, se il problema si verifica su una schermata che visualizza contenuti web, controlla che Android System WebView sia abilitato e aggiornato. WebView e le schede SD sono solo due possibili cause. [Esporta i tuoi segnalibri e le tue tracce](@/faq/bookmarks/how-to-export/index.it.md) prima di reinstallare l'app o cancellarne i dati. Se il problema persiste, [invia una segnalazione](@/faq/app/report-a-bug/index.it.md) con i passaggi per riprodurlo.

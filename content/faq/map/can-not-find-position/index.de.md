@@ -1,41 +1,37 @@
 ---
-title: "Die App kann meine Position auf der Karte nicht finden oder zeigt einen falschen Standort an"
-slug: die-app-kann-meinen-standort-nicht-bestimmen-oder-zeigt-einen-falschen-standort-an
-description: "Anleitung zur Fehlerbehebung bei Problemen mit dem Standort und der aktuellen GPS-Position auf der Karte für iOS- und Android-Geräte"
-updated: "2026-01-04"
+title: "Warum fehlt mein Standort in Organic Maps oder ist er ungenau?"
+description: "Erfahre, was du überprüfen solltest, wenn Organic Maps deinen GPS-Standort nicht finden kann oder ihn ungenau anzeigt, und was der Kreis und der Pfeil auf der Karte bedeuten."
+updated: "2026-12-31"
+slug: "die-app-kann-meinen-standort-nicht-bestimmen-oder-zeigt-einen-falschen-standort-an"
+aliases:
+  - "/de/faq/map/can-not-find-position/"
+  - "/de/faq/map/die-app-kann-meinen-standort-nicht-bestimmen/"
 taxonomies:
-  faq: ["karte"]
+  faq: ["standort-und-kompass"]
 extra:
   order: 10
-aliases:
-  - /de/faq/map/can-not-find-position/
-  - /de/faq/map/die-app-kann-meinen-standort-nicht-bestimmen/
 ---
 
-Bitte stelle sicher, dass dein Gerät über GPS verfügt, die Standorteinstellungen aktiviert sind und Organic Maps die Standortberechtigungen erteilt wurden.
+Aktiviere die Ortungsdienste auf deinem Gerät und erlaube Organic Maps, deinen genauen Standort zu nutzen. Geh nach draußen, wo du freie Sicht auf den Himmel hast, und warte, bis dein Gerät ein Satellitensignal empfängt. Gebäude und Gelände können das Signal blockieren. Eine Internetverbindung kann deinem Gerät helfen, seine Position schneller zu bestimmen, aber GPS funktioniert auch ohne mobile Daten.
 
-**Android**
+Prüfe, ob eine andere Karten-App auf deinem Gerät das gleiche Problem hat. Manche Tablets haben keinen Satellitenempfänger – schau dir also die technischen Daten deines Modells an. Erfahre, [was der Kreis und der Pfeil um deinen Standort herum bedeuten](@/faq/map/can-not-find-position/index.de.md#accuracy-circle).
 
-Öffne auf deinem Gerät Einstellungen → Standort. Es ist besser, den Modus Hohe Genauigkeit einzuschalten.
+## Standort-Einstellungen bei Android {#android-location-settings}
 
-Wenn dein Android-Gerät deinen Standort nicht bestimmen kann, aktiviere (oder deaktiviere, falls aktiviert) „Google Play-Dienste“ in den App-Einstellungen.
+Erlaube Organic Maps in den App-Berechtigungen deines Geräts, deinen Standort zu nutzen, und aktiviere **Präziser Standort**, falls verfügbar. Unter Android 12 oder höher findest du die Genauigkeitseinstellungen des Geräts in der Regel unter **Einstellungen → Standort → Standortdienste → Standortgenauigkeit**. Bei Android 9–11 suchst du unter **Standort → Erweitert → Standortgenauigkeit**. Bei älteren Versionen suchst du unter **Standortmodus** nach **Hohe Genauigkeit**. Die Menünamen variieren je nach Hersteller.
 
-Hinweis: Die Einstellung kannst du nur sehen, wenn auf deinem Android-Gerät Google Play-Dienste installiert (und aktiviert) sind. Google Play-Dienste werden verwendet, um den Standort genauer zu bestimmen. Wenn Probleme mit der Ortsgenauigkeit auftreten, nachdem du die Option deaktiviert hast, aktiviere sie.
+Wenn sich dein Standort auf der Karte nicht mehr ändert, bring zunächst Organic Maps auf den neuesten Stand. Mit der Version vom Dezember 2026 wurde die GPS-Wiederherstellung verbessert, wenn der Standortdienst von Google nicht mehr reagiert. Wenn das Problem weiterhin besteht, öffne in der App **Einstellungen → Privatsphäre**. Wenn **Google Play-Standortdienste** aktiviert ist, versuche, diese Funktion zu deaktivieren. Schalte sie wieder ein, falls die Genauigkeit nachlässt. In der F-Droid-Version ist diese Option standardmäßig deaktiviert und wird möglicherweise auch dann angezeigt, wenn dein Gerät keinen kompatiblen Dienst hat.
 
-**iOS**
+Wenn das Problem nur auftritt, wenn der Bildschirm ausgeschaltet ist, überprüfe [die Hintergrundaufzeichnung und die Standortbeschränkungen](@/faq/bookmarks/android-track-recording/index.de.md). Wenn es auch bei geöffneter App auftritt, [melde das Problem](@/faq/app/report-a-bug/index.de.md) und gib dabei dein Gerätemodell, die Einstellungen und deine Beobachtungen an.
 
-Wenn du ein iPhone oder iPad Nutzer bist, überprüfe bitte iOS-Einstellungen → Datenschutz → Standortdienste. Geolocation-Datenfreigabe sollte für Organic Maps aktiviert sein.
+## Standort-Einstellungen für iPhone und iPad {#iphone-and-ipad-location-settings}
 
-**Falscher Standort wird auf der Karte angezeigt**
+Öffne **Einstellungen → Datenschutz & Sicherheit → Ortungsdienste → Organic Maps**. Aktiviere den Zugriff auf den Standort und **Präziser Standort**. Nur iPad-Modelle mit WLAN und Mobilfunk verfügen über ein integriertes GPS.
 
-1. Wenn sich ein großer halbtransparenter Kreis um deinen Standortpfeil auf der Karte befindet, bedeutet dies, dass deine Position mit geringer Genauigkeit unter Verwendung von WLAN oder Mobilfunkverbindung bestimmt wird. Stelle sicher, dass du in den Systemeinstellungen die Standortgenauigkeit „Genau“ für Organic Maps aktiviert hast, und versuche, nach draußen zu gehen, weg von hohen Gebäuden und Bäumen, um den Empfang des GPS-Satellitensignals zu verbessern.
+## Was bedeutet der Kreis um meinen Standort? Warum sehe ich einen Punkt statt eines Pfeils? {#accuracy-circle}
 
-2. Wenn deine Position falsch bestimmt wird (zum Beispiel bist du in einer Stadt, aber die App zeigt eine andere Stadt an), befindest du dich höchstwahrscheinlich in einem Gebiet, das von einem falschen GPS-Signal (GPS-Spoofing) aufgrund von Maßnahmen der elektronischen Kriegsführung (EW) betroffen ist. In solchen Fällen ist die einzige Lösung, sich an einen anderen Ort zu begeben.
+Der Kreis zeigt an, wie genau dein Gerät deinen Standort schätzen kann. Ein größerer Kreis bedeutet geringere Genauigkeit. Dein tatsächlicher Standort kann trotzdem außerhalb des Kreises liegen.
 
-**Anmerkungen:**
+Ein Punkt ohne Pfeil kann bedeuten, dass dein Gerät zwar seine Position kennt, aber nicht erkennen kann, in welche Richtung es zeigt. Der Punkt allein bedeutet nicht, dass die Position ungenau ist. Manche Geräte, darunter auch einige Tablets, haben keinen Kompass.
 
-* Um beim Roaming unerwünschte Datennutzung zu vermeiden, kannst du in den Geräteeinstellungen alle mobilen Daten ausschalten, einen Flugmodus aktivieren oder mobile Datennutzung für Organic Maps deaktivieren. Android- und iOS-Geräte können GPS im Flugmodus verwenden.
-
-* Einige Mobilgeräte verfügen nicht über integrierte GPS-Empfänger. Dies betrifft z.B. iPod Touch, reine Wlan-iPads, Amazon Kindle Fire/Kindle Fire HD 7, und einige Android-Tablets. Auf diesen Geräten zeigen alle Anwendungen deinen ungefähren Standort basierend auf WLAN-Netzwerken an, solange du mit dem Internet verbunden bist.
-
-* Die Standortbestimmung mit GPS (wenn WLAN und Mobilfunknetz deaktiviert sind) kann einige Zeit dauern. Je länger das GPS nicht genutzt wurde, desto mehr Zeit wird benötigt. Die Geschwindigkeit der Standortbestimmung hängt vom Gerät ab, nicht der App. Die GPS-Funktion wird auch vom Wetter beeinflusst - am besten funktioniert es draußen bei freiem Himmel. Probleme können auftreten wenn du dich versuchst zu orten in Gebäuden, in engen Straße, beim Fahren eines Autos mit einer Menge Metall um dich herum, oder sich Metall/Magneten in der Schützhülle des Geräts befinden.
+Wenn deine Position stimmt, der Pfeil aber in die falsche Richtung zeigt, lies dir die Tipps [zur Fehlerbehebung beim Kompass](@/faq/location/compass-and-orientation/index.de.md) durch.

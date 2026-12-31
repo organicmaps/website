@@ -1,31 +1,16 @@
 ---
-title: Vad kan jag göra om appen har stannat/kraschat?
-slug: vad-kan-jag-göra-om-appen-har-stannatkraschat
-description: Vilka åtgärder du ska vidta om programmet kraschar. Hur man rapporterar kritiska buggar till utvecklare
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Vad ska jag göra om Organic Maps kraschar eller går långsamt?"
+description: "Felsök krascher och dålig prestanda i Organic Maps, kontrollera tillgängligt lagringsutrymme och skydda dina bokmärken innan du installerar om appen."
+updated: "2026-12-31"
+slug: "vad-kan-jag-göra-om-appen-har-stannatkraschat"
 aliases:
-  - /sv/faq/app/crash/
+  - "/sv/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-På Android, om du lagrar dina kartor på ett SD-kort, är den mest troliga orsaken ett felaktigt SD-kort. Du kan:
-1. Radera alla nedladdade kartor och ladda ner dem igen till SD-kortet (kanske inte fungerar igen).
-2. Ta bort alla nedladdade kartor, välj Intern enhetslagring och ladda ner kartor igen.
-3. Formatera SD-kort och ladda ner kartor igen.
-4. Köp ett nytt SD-kort (rekommenderas)
+Uppdatera appen, starta om den och kontrollera hur mycket lagringsutrymme som finns tillgängligt. Uppstår problemet efter en viss åtgärd, i en specifik region eller när du öppnar en importerad fil? På Android, kontrollera om det beror på var du lagrar dina kartor. Om de finns på ett SD-kort, försök att flytta dem till internminnet och se om problemet kvarstår.
 
-Om appen fortfarande kraschar, kontrollera [vår GitHub](https://github.com/organicmaps/organicmaps/issues/) för liknande problem och [kontakta oss](mailto:support@organicmaps.app) och ange följande:
-
-* En detaljerad beskrivning av problemet och steg för att återskapa det
-* Organic Maps version
-* Enhetsmodell och OS-version (Android eller iOS)
-
-Eller alternativt:
-1. Aktivera logginspelning i appinställningarna.
-2. Tvinga omstart av appen.
-3. Reproducera kraschen.
-4. Skicka loggfilen till oss via “Rapportera ett fel” på Om-skärmen och lägg till en kort beskrivning av kraschen.
+Om problemet uppstår på en Android-skärm som visar webbinnehåll bör du kontrollera att Android System WebView är aktiverat och uppdaterat. WebView och SD-kort är bara två möjliga orsaker. [Exportera dina bokmärken och spår](@/faq/bookmarks/how-to-export/index.sv.md) innan du installerar om appen eller rensar dess data. Om problemet kvarstår kan du [skicka en rapport](@/faq/app/report-a-bug/index.sv.md) med steg för att återskapa problemet.

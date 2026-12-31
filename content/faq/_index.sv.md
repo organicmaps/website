@@ -1,9 +1,15 @@
 ---
 render: false
-title: Vanliga frågor
-description: Denna FAQ har svar på många frågor om appen Organic Maps, våra bidragsgivare och vårt projekt
+title: "Vanliga frågor om Organic Maps"
+description: "Få hjälp med offlinekartor, navigering, GPS, bokmärken och spår i Organic Maps. Här hittar du anvisningar för att ställa in appen och lösa problem samt svar på dina frågor om appen."
 extra:
-  menu_title: FAQ
+  menu_title: "Hjälp"
+  start_here: true
+  topic_titles:
+    "bookmarks-and-tracks": "Bokmärken och spår"
+    "map": "Karta"
+    "map-editing": "Kartredigering"
+    "voice-directions": "Röstanvisningar"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

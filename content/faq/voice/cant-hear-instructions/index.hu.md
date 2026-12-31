@@ -1,25 +1,22 @@
 ---
-title: Nem hallom a hangutasításokat
-slug: nem-hallom-a-hangutasításokat
-description: Hibaelhárítási útmutató a navigáció hangutasításaihoz
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 20
+title: "Miért nem hallom a navigációs utasításokat?"
+description: "Ha nem hallod a hangutasításokat az Organic Maps alkalmazásban, ellenőrizd a hangerőt, a Bluetooth-kapcsolatot, az offline hangokat és a háttérben futás engedélyeit."
+updated: "2026-12-31"
+slug: "nem-hallom-a-hangutasításokat"
 aliases:
-  - /hu/faq/voice/cant-hear-instructions/
+  - "/hu/faq/voice/cant-hear-instructions/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 10
 ---
 
-Autós, gyalogos és kerékpáros útvonalakon is használhatsz hangutasításokat. Kikapcsolt képernyővel is hallhatod őket, ha a telefon engedélyezi a helyadatok használatát és a hanglejátszást a háttérben.
+Autózás, kerékpározás és gyaloglás közben is kaphatsz hangutasításokat. Kikapcsolt képernyőnél is folytatódhatnak, ha a készüléked engedi az alkalmazásnak a helyadatok használatát és a hanglejátszást a háttérben. Tömegközlekedési módban nincs kanyarról kanyarra szóló hangos útbaigazítás.
 
-Ha nem hallod a hangutasításokat:
+Indítsd el a navigációt, és kapcsold be a hangutasításokat az Organic Maps alkalmazásban. Ellenőrizd a média vagy a navigáció hangerejét és azt, hogy hol szól a hang. Lehet, hogy Bluetooth-fülhallgatóra vagy az autód hangszóróira jut. Vezetés nélkül az alkalmazás beállításaiban található teszttel vagy előnézettel ellenőrizheted a hangot.
 
-* Győződj meg arról, hogy az eszköz hangereje nincs némítva. A hangerőt a készülék hangerőgombjaival módosíthatod. Ehhez előfordulhat, hogy le kell tiltanod a „Módosítás gombokkal” opciót (ha engedélyezve van) az eszközbeállítások → Hangok menüpontban.
+Androidon telepíts és válassz ki egy szövegfelolvasó motort, majd tölts le egy hangot a nyelvedhez. Próbáld ki az Android beállításaiban. Ha motort váltottál, indítsd újra az Organic Maps alkalmazást. iOS-en kiválaszthatsz egy telepített navigációs hangot, és meghallgathatod a mintáját.
 
-* Kérjük, jelentsd a Bluetooth-problémákat a szükséges részletekkel a [GitHubon](https://github.com/organicmaps/organicmaps/issues)
+Ha a képernyő lezárásakor elhallgatnak az utasítások, ellenőrizd a háttérbeli helymeghatározási engedélyeket és az akkumulátorkímélő korlátozásokat. Az Android **Felolvasás kijelöléssel → Olvasás a háttérben** kisegítő beállítása egy másik funkciót vezérel. Nem kapcsolja be az Organic Maps hangutasításait.
 
-* Ha Android-felhasználó vagy, és az opció le van tiltva (vagy a támogatott nyelvek egy része nem érhető el), ellenőrizd a [TTS-beállításokat](@/faq/voice/text-to-speech-android-tts/index.hu.md).
-
-Az elérhető hangokat az alkalmazás hangutasításainak beállításainál találod. Ha hiányzik a nyelved, telepíts hozzá hangot a telefon beszédbeállításaiban.
+Tudd meg, hogyan [állíthatod be a szövegfelolvasást és tölthetsz le offline hangot](@/faq/voice/text-to-speech-android-tts/index.hu.md) Androidon. Az autó kijelzőjéhez az [Android Auto](@/faq/app/how-to-use-android-auto/index.hu.md) vagy az [Apple CarPlay](@/faq/app/carplay/index.hu.md) útmutatójában találsz segítséget.

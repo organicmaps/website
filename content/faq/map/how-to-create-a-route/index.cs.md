@@ -1,28 +1,38 @@
 ---
-title: Jak vytvořit trasu a spustit navigaci
-slug: jak-vytvořit-trasu-a-spustit-navigaci
-description: Průvodce pro stavbu trasy a navigaci pomocí mapy
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Jak naplánuji trasu a spustím navigaci?"
+description: "Naplánujte trasu v Organic Maps, spusťte navigaci, přidejte nebo přeuspořádejte zastávky a vyhněte se zpoplatněným úsekům, dálnicím, trajektům nebo nezpevněným silnicím."
+updated: "2026-12-31"
+slug: "jak-vytvořit-trasu-a-spustit-navigaci"
 aliases:
-  - /cs/faq/map/how-to-create-a-route/
+  - "/cs/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["trasy-a-navigace"]
+extra:
+  order: 10
 ---
 
-Jakmile je vaše poloha určena na mapě, vyberte cíl.
-Můžete použít jeden z následujících způsobů:
+Vyhledejte svůj cíl, vyberte záložku nebo klepněte na místo na mapě. Klepnutím na **Trasa do** si můžete prohlédnout vzdálenost a odhadovanou dobu cesty. V režimu jízdy autem, chůze nebo jízdy na kole spustíte navigaci z aktuální polohy klepnutím na **Start**. Režim veřejné dopravy umožňuje nahlédnout do itineráře. Pro ukončení navigace otevřete menu trasy a klepněte na **Zastavit**.
 
-* klepněte na tlačítko vyhledávání
-* klepněte na tlačítko záložek
-* klepněte na libovolné místo na mapě
+Chcete-li si prohlédnout trasu z jiného místa, vyberte výchozí bod a klepněte na **Trasa z**. Cestu si můžete naplánovat ještě před příjezdem. Navigace se spouští z vaší aktuální polohy, takže váš telefon musí [určit vaši polohu](@/faq/map/can-not-find-position/index.cs.md). Před odjezdem si [stáhněte mapy pro všechny oblasti podél trasy](@/faq/app/offline-maps/index.cs.md#download-maps).
 
-Jakmile vyberete cílový bod, stiskněte tlačítko „Route to“ ve spodní části. Trasa se vytvoří a uvidíte vzdálenost a odhadovanou dobu cesty. Typ trasy můžete změnit stisknutím ikony Auto, Chodec, Metro, Kolo nebo Pravítko v horní části obrazovky. V režimu veřejné dopravy si můžete zobrazit náhled trasy. Chcete-li spustit navigaci autem, pěšky nebo na kole, klepněte na tlačítko „Start“. Stiskněte šipku v pravém dolním rohu obrazovky a dokončete trasu klepnutím na Zastavit.
+Zjistěte, [jak přidat nebo přeuspořádat zastávky](@/faq/map/how-to-create-a-route/index.cs.md#route-stops) a [jak se vyhnout určitým typům silnic](@/faq/map/how-to-create-a-route/index.cs.md#avoid-roads).
 
-Chcete-li zobrazit náhled trasy, můžete si vybrat jiný výchozí bod (tlačítko „Trasa z“), ale navigace je dostupná pouze z vaší aktuální polohy.
+## Jak přidám zastávky, změním nebo optimalizuji jejich pořadí, nebo obrátím trasu? {#route-stops}
 
-Do trasy můžete přidat až 100 mezilehlých bodů. Chcete-li přidat mezilehlý bod, vytvořte trasu mezi začátkem a cílem, poté klepněte na bod na mapě (nebo jej vyberte ze záložek/pomocí vyhledávání) a klepněte na „Přidat zastávku“.
+Po naplánování trasy vyberte jiné místo a klepněte na **Přidat zastávku**. Jako zastávky můžete zvolit až 100 míst na mapě, ve výsledcích vyhledávání nebo v záložkách.
 
-Můžete změnit nastavení trasy pro auto a vybrat typy silnic, kterým se chcete vyhnout (mýtné, nezpevněné silnice, dálnice, trajekty). Otevřete nastavení aplikace → Možnosti směrování → Zapnout potřebné možnosti. Při vytváření trasy se také zobrazují možnosti Vyhnout se, pokud změna některé z možností může změnit trasu.
+V systémech Android a iOS můžete přeuspořádat body na vaší trase nebo odstranit jakýkoli bod, včetně výchozího bodu nebo cíle. Klepnutím na **Obrátit trasu** obrátíte celou trasu, včetně všech zastávek.
+
+Pokud je zapnuta **Optimalizace trasy**, Organic Maps vybere, kam vložit každou novou zastávku, a může změnit pořadí průjezdních bodů. Pokud potřebujete navštívit zastávky v konkrétním pořadí, vypněte optimalizaci před jejich přidáním. Optimalizace nezohledňuje aktuální provoz.
+
+## Jak se vyhnout určitým silnicím, schodům nebo náročným stezkám? {#avoid-roads}
+
+Otevřete **Nastavení → Možnosti trasy** a vyberte režim cestování. V systému Android má každý režim vlastní kartu. Všechny tři režimy umožňují vyhýbat se trajektům.
+
+- **Autem** — vyhýbejte se zpoplatněným úsekům, dálnicím a nezpevněným silnicím.
+- **Na kole** — vyhýbejte se schodům a nezpevněným silnicím.
+- **Pěšky** — vyhýbejte se schodům, náročným stezkám a nezpevněným silnicím.
+
+Zkontrolujte trasu před odjezdem. Tato nastavení se opírají o štítky v OpenStreetMap a skutečný povrch silnice se může lišit od toho, co mapy zobrazují. Nelze označit vlastní oblast, které se chcete vyhnout. Chcete-li jet konkrétní objížďkou, přidejte zastávky podél silnic, které chcete použít.
+
+Viz také [problémy s plánováním tras a alternativní trasy](@/faq/navigation/routing-problems/index.cs.md), [pokrytí veřejné dopravy](@/faq/navigation/public-transport/index.cs.md) a [jak uložit trasu na později](@/faq/navigation/navigate-gpx-track/index.cs.md#save-route).

@@ -1,27 +1,28 @@
 ---
-title: Hoe bladwijzers en tracks in KML-, KMZ-, KMB- of GPX-formaat importeren?
-slug: hoe-bladwijzers-en-tracks-in-kml-kmz-kmb-of-gpx-formaat-importeren
-description: Stapsgewijze instructies voor het importeren van bladwijzers en tracks
-  die met je zijn gedeeld in de formaten KML, KMZ, KMB of GPX, GeoJSON (JSON)
-updated: "2024-06-20"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Hoe importeer ik bladwijzers en GPX-tracks in Organic Maps?"
+description: "Importeer KML, KMZ, GPX, GeoJSON en ondersteunde Google Takeout-bestanden op Android en iOS. Leer hoe je een lijst die is opgeslagen als KMB-bestand overzet van Android naar iPhone."
+updated: "2026-12-31"
+slug: "hoe-bladwijzers-en-tracks-in-kml-kmz-kmb-of-gpx-formaat-importeren"
 aliases:
-  - /nl/faq/bookmarks/how-to-import/
+  - "/nl/faq/bookmarks/how-to-import/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Je kunt bladwijzers importeren die zijn verzonden vanuit Organic Maps of apps van derden als deze bladwijzers exporteren in KML-, KMZ-, KMB- en GPX-indelingen.
+Organic Maps kan KML-, KMZ-, GPX- en GeoJSON-bestanden importeren, inclusief **Saved Places.json** van Google Takeout in GeoJSON-formaat. Andere JSON-bestanden moeten mogelijk worden geconverteerd. Zie [hoe je polygoongebieden importeert](@/faq/bookmarks/how-to-import/index.nl.md#kml-polygons) hieronder.
 
-Eén bestand importeren:
+Download het bestand naar je apparaat, gebruik vervolgens **Openen met** of **Deel** en kies Organic Maps. Je kunt ook **Bladwijzers en tracks** openen en op **Importeer bladwijzers en tracks** tikken. Op Android kun je een map selecteren om ondersteunde bestanden uit die map en de submappen ervan te importeren. Android beperkt de toegang tot bepaalde mappen. Selecteer op iOS één bestand tegelijk. Eén KMZ-back-up kan meerdere lijsten bevatten.
 
-1. Zoek een gedeeld KML-, KMZ-, KMB-, GPX-bestand met bladwijzers verzonden per e-mail, instant messenger of cloudopslag, bijvoorbeeld iCloud of Google Drive.
-2. Tik één keer of houd het KML-, KMZ-, KMB-, GPX-bestand met bladwijzers ingedrukt en kies Openen met Organic Maps (Android) of “Importeren met Organic Maps” (iOS) in het pop-upvenster.
-3. Het wordt geopend met Organic Maps en je ziet 'Bladwijzers succesvol geladen!'. Je kunt ze vinden op de kaart of in het bladwijzermenuscherm.
+Android ondersteunt ook KMB-bestanden. De bestandskiezer van iOS toont ze niet. Om de lijst naar een iPhone te verplaatsen, importeer je het KMB-bestand op Android, exporteer je de lijst als een KMZ-bestand en open je het KMZ-bestand op je iPhone.
 
-Het is ook mogelijk om bladwijzers en tracks in batch te importeren:
+Controleer **Bladwijzers en tracks** voor de geïmporteerde lijst. Als het bestand niet kan worden geopend, controleer dan of het op je apparaat staat, update de app en probeer het vanuit de app te importeren. Als dat niet lukt, [rapporteer het probleem](@/faq/app/report-a-bug/index.nl.md). Voeg het bestandsformaat, het foutbericht en een voorbeeldbestand zonder persoonlijke gegevens toe. Controleer de lijst voordat je opnieuw importeert om duplicaten te voorkomen.
 
-1. Open Organic Maps en tik op de sterknop om de lijst met bladwijzers en nummers te openen. Druk op de knop “Bladwijzers en nummers importeren”.
-2. Selecteer een map met KML-, KMZ-, KMB-, GPX-bestanden. Organic Maps scant het inclusief submappen en importeert alle ondersteunde bestanden met bladwijzers en tracks. Je kunt de hoofdmap kiezen om alle opslagruimte te doorzoeken.
+Leer [hoe je opgeslagen plaatsen van Google Maps of MAPS.ME kunt overbrengen](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.nl.md) of [hoe je een geïmporteerde GPX-track kunt volgen](@/faq/navigation/navigate-gpx-track/index.nl.md).
+
+## Kan ik polygoongebieden importeren, weergeven en exporteren? {#kml-polygons}
+
+Ja. Je kunt polygonen zoals parkgrenzen of onderzoeksgebieden importeren uit KML, KMZ of GeoJSON-bestanden. Ze verschijnen naast je opgeslagen plaatsen en tracks en kunnen gekleurde contouren, vullingen en gaten hebben.
+
+Exporteer de lijst als KMZ of GeoJSON om de gebieden te behouden. GPX kan geen polygonen opslaan, dus **Exporteer GPX** is niet beschikbaar voor lijsten die een gebied bevatten.

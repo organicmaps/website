@@ -1,29 +1,38 @@
 ---
-title: Hoe je een route kunt maken en de navigatie kunt starten
-slug: hoe-u-een-route-kunt-maken-en-de-navigatie-kunt-starten
-description: Gids voor het samenstellen van een route en navigeren met behulp van
-  de kaart
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Hoe plan ik een route en start ik de navigatie?"
+description: "Plan een route in Organic Maps, start de navigatie, voeg tussenstops toe of herschik ze en vermijd tolwegen, snelwegen, veerboten of onverharde wegen."
+updated: "2026-12-31"
+slug: "hoe-u-een-route-kunt-maken-en-de-navigatie-kunt-starten"
 aliases:
-  - /nl/faq/map/how-to-create-a-route/
+  - "/nl/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["routes-en-navigatie"]
+extra:
+  order: 10
 ---
 
-Zodra je locatie op de kaart is bepaald, kies je je bestemming.
-Je kunt een van de volgende manieren gebruiken:
+Zoek naar je bestemming, selecteer een bladwijzer of tik op een plaats op de kaart. Tik op **Route naar** om een voorbeeld van de afstand en geschatte reistijd te bekijken. Tik in de rij-, loop- of fietsmodus op **Start** om vanaf je huidige positie te navigeren. Met de openbaarvervoermodus kun je een voorbeeld van de route bekijken. Om de navigatie te beëindigen, open je het routemenu en tik je op **Stop**.
 
-* tik op de zoekknop
-* tik op de bladwijzerknop
-* tik op een willekeurige plaats op de kaart
+Als je een route vanaf een andere plek wilt bekijken, selecteer je een startpunt en tik je op **Route van**. Je kunt de reis plannen voordat je er aankomt. De navigatie begint vanaf je huidige positie, dus je telefoon moet [je locatie bepalen](@/faq/map/can-not-find-position/index.nl.md). Voordat je vertrekt, [download je kaarten voor elke regio langs de route](@/faq/app/offline-maps/index.nl.md#download-maps).
 
-Nadat je het bestemmingspunt hebt gekozen, druk je onderaan op de knop 'Route naar'. De route wordt aangemaakt en je ziet de afstand en de geschatte reistijd. Je kunt het routetype wijzigen door bovenaan het scherm op het pictogram Auto, Voetganger, Metro, Fiets of Liniaal te drukken. In de modus voor openbaar vervoer krijg je een overzicht van de reisroute. Tik bij een auto-, wandel- of fietsroute op ‘Start’ om te navigeren. Druk op het pijlteken in de rechterbenedenhoek van het scherm en tik op Stop om de route te voltooien.
+Leer [hoe je tussenstops toevoegt of opnieuw rangschikt](@/faq/map/how-to-create-a-route/index.nl.md#route-stops) en [hoe je bepaalde typen wegen vermijdt](@/faq/map/how-to-create-a-route/index.nl.md#avoid-roads).
 
-Je kunt een ander startpunt kiezen (knop 'Route vanaf') om een ​​voorbeeld van een route te bekijken, maar navigatie is alleen beschikbaar vanaf je huidige locatie.
+## Hoe kan ik tussenstops toevoegen, de volgorde ervan wijzigen of optimaliseren, of een route omkeren? {#route-stops}
 
-Je kunt maximaal 100 tussenpunten aan een route toevoegen. Om een ​​tussenpunt toe te voegen, maak je een route aan tussen het beginpunt en de bestemming, tik je vervolgens op een punt op de kaart (of selecteer je dit uit bladwijzers/met behulp van de zoekopdracht) en tik je op “Tussenstop toevoegen”.
+Nadat je een route hebt gepland, selecteer je een andere plaats en tik je op **Stop toevoegen**. Je kunt maximaal 100 tussenstops toevoegen met behulp van punten op de kaart, zoekresultaten of bladwijzers.
 
-Je kunt de instellingen van de autoroute wijzigen en wegtypen selecteren die je wilt vermijden (tol, onverharde wegen, snelwegen, veerboten). Open de app-instellingen → Routeopties → Schakel de benodigde opties in. Vermijdopties worden ook weergegeven wanneer de route wordt opgebouwd, als het wijzigen van een van de opties de route kan veranderen.
+Op Android en iOS kun je de punten op je route opnieuw ordenen of een punt verwijderen, inclusief het begin of de bestemming. Tik op **Route omkeren** om de hele route om te keren, inclusief alle tussenstops.
+
+Als **Routeoptimalisatie** is ingeschakeld, kiest Organic Maps waar elke nieuwe stop wordt ingevoegd en kan de volgorde van tussenstops worden gewijzigd. Als je tussenstops in een specifieke volgorde wilt bezoeken, schakel je de optimalisatie uit voordat je deze toevoegt. Bij optimalisatie wordt geen rekening gehouden met live verkeer.
+
+## Hoe vermijd ik bepaalde wegen, trappen of moeilijke paden? {#avoid-roads}
+
+Open **Instellingen → Route instellingen** en selecteer een reismodus. Op Android heeft elke modus zijn eigen tabblad. In alle drie de modi kun je veerboten vermijden.
+
+- **Auto**: vermijd tolwegen, snelwegen en onverharde wegen.
+- **Fiets**: vermijd trappen en onverharde wegen.
+- **Lopen**: vermijd trappen, moeilijke paden en onverharde wegen.
+
+Controleer de route voordat je vertrekt. Deze instellingen zijn afhankelijk van OpenStreetMap-tags en het werkelijke wegdek kan afwijken van wat de kaart laat zien. Je kunt een aangepast gebied niet markeren om te vermijden. Als je een specifieke omweg wilt maken, voeg je tussenstops toe langs de wegen die je wilt gebruiken.
+
+Zie ook [routeringsproblemen en alternatieve routes](@/faq/navigation/routing-problems/index.nl.md), [dekking van het openbaar vervoer](@/faq/navigation/public-transport/index.nl.md) en [hoe je een route kunt opslaan voor later](@/faq/navigation/navigate-gpx-track/index.nl.md#save-route).

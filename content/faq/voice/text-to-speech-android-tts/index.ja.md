@@ -1,67 +1,62 @@
 ---
-title: Android のテキスト読み上げ（TTS）と音声案内
-description: Android で TTS の音声案内を設定する方法のガイド
-slug: androidのテキスト読み上げtts
-updated: "2026-08-23"
+title: "Android でオフラインの音声読み上げを設定するにはどうすればいいですか？"
+description: "Android で音声合成エンジンを選び、音声をダウンロードして Organic Maps でオフラインで試す方法を紹介します。"
+updated: "2026-12-31"
+slug: "androidのテキスト読み上げtts"
+aliases:
+  - "/ja/faq/voice/text-to-speech-android-tts/"
 taxonomies:
   faq: ["音声案内"]
 extra:
-  order: 10
-aliases:
-  - /ja/faq/voice/text-to-speech-android-tts/
+  order: 20
 ---
 
-## 概要
+<span id="summary"></span><span id="gai-yao"></span><span id="instructions"></span><span id="shou-shun"></span>Android の設定を開いて**テキスト読み上げ**を検索します。インストール済みの音声合成エンジンを選び、使いたい言語の音声をダウンロードしてサンプルを再生します。Organic Maps の音声案内で同じ言語を選んで試してみてください。システムのエンジンを変更しても新しい音声が使えない場合は Organic Maps を再起動します。
 
-Organic Maps は、音声案内にシステムのテキスト読み上げ（TTS）エンジンを使います。既定のエンジンは端末によって異なり、Google Text-to-Speech、端末メーカー製のエンジン、サードパーティ製のエンジンなどが選べます。
+<details id="screenshots">
+<summary><span id="sukurinsiyotuto"></span>Android の設定画面の例</summary>
 
-Organic Maps が公式におすすめしているのは [RHVoice](https://rhvoice.org/) です。これは無料でオープンソースの音声エンジンで、[Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) と [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) からダウンロードできます。
+以下はある Android 端末の**ユーザー補助 → テキスト読み上げの出力**の画面です。メニュー名や場所は Android のバージョンやメーカーによって異なります。通常は**テキスト読み上げ**で検索するのが一番簡単です。
 
-## 手順
+| Android の設定 | ユーザー補助の設定 |
+| --- | --- |
+| ![ユーザー補助を強調表示した Android の設定](tts_config_1.png) | ![テキスト読み上げの出力を強調表示したユーザー補助の設定](tts_config_2.png) |
 
-- Android 端末で「設定」アプリを開きます
-- 「その他の設定」を選び、続いて「ユーザー補助」を選びます
-- 好みのエンジン、読み上げ速度、声の高さを選びます
-- **Organic Maps アプリを再起動します**
-- Organic Maps で「設定」→「音声指示」を開いて設定します
-- 音声が出ない場合は、Organic Maps アプリをもう一度再起動します（または端末を再起動します）
+</details>
 
-該当する設定が見つからない場合は、設定アプリを開いて「テキスト読み上げ」を検索してください。
+## どの音声合成エンジンが自分の言語に対応していますか？ {#engines}
 
-追伸：これらの手順は、お使いのスマートフォンのメーカーによって異なりますのでご注意ください。
+利用できる音声合成エンジンやオフライン言語パックは端末によって異なります。Google の音声サービス、端末メーカーのエンジン、[RHVoice](https://rhvoice.org/) などのオープンソースのエンジンを試せます。RHVoice は [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) と [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) から入手できます。システムのエンジンに指定する前に、[RHVoice を開いて音声をダウンロード](https://rhvoice.org/installation/)してください。
 
-端末に TTS がまだインストールされていない場合、これらの項目は表示されないことがあります。下の表を参考に、お使いの言語に対応したものをいずれかインストールしてください。
+下の表で使いたい言語のエンジンを探してください。インストール前に、現在提供されている音声の一覧とオフラインで使えるかどうかを確認しましょう。対応状況は端末やバージョンによって異なります。将来のリリースで予定されている機能も一部含まれています。
 
-## スクリーンショット
-
-|             |             |
-| ----------- | ----------- |
-![設定](tts_config_1.png "設定") | ![ユーザー補助](tts_config_2.png "ユーザー補助")
-
-## エンジン {#engines}
-
-いくつかのエンジンと、それぞれが対応する言語をまとめた一覧です（ダウンロードリンクは表のあとにあります）。
+<details>
+<summary>言語別に音声合成エンジンを比較する</summary>
 
 {{ <tts_table lang /> }}
 
-## 回避策
+</details>
 
-LineageOS などのカスタム ROM で RHVoice TTS エンジンの初期化がうまくいかない場合は、次の回避策を試してください。特に、その端末でこれまで TTS エンジンを使ったことがない場合（新規インストールや初期化の直後など）、RHVoice が正しく初期化されず、アプリがクラッシュすることがあります。<ins>Google Play 開発者サービスと Speech Services by Google が入っていない</ins> LineageOS のようなカスタム ROM を使っていて、RHVoice を優先エンジンにしたい場合は、次の手順を回避策としてお試しください。
+## オフラインで音声を試すにはどうすればいいですか？ {#testing}
 
-1. F-Droid で配布されている [eSpeak TTS エンジン](https://f-droid.org/en/packages/com.reecedunn.espeak)をインストールします
-2. これをシステムの優先エンジンに設定します
-    - LineageOS の**設定**を開きます。
-    - **ユーザー補助**まで画面をスクロールします。
-    - **テキスト読み上げの出力**と**優先エンジン**（左側）を選び、**eSpeak** が選択されていることを確認します。
-3. 前の画面に戻り、**再生**を押して動作するか確認します
-4. F-Droid で配布されている [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) をインストールします。
-    - アプリを開き、使いたい言語を選び、クラウドのアイコン（左端）をタップして音声をダウンロードします。
-    - 再生ボタンを押して、動作するか確認します
-5. **RHVoice** を優先エンジンに設定します（手順 2 を参照）
-6. これで RHVoice を問題なく使えるはずです
+<span id="tesuto"></span>旅行前にインターネット接続を切ります。Organic Maps で**設定 → 音声指示**を開き、音声案内をオンにします。ダウンロードした言語を選び、音量スライダーを確認して、**音声案内をテストする**（TTS、Text-To-Speech）をタップします。テストがない場合や音が出ない場合は Android の設定でサンプルを再生してみてください。ダウンロードした音声、メディアの音量、Bluetooth 接続を確認します。それでも案内が聞こえない、または画面を消すと止まる場合は、[音声案内の問題への対処法](@/faq/voice/cant-hear-instructions/index.ja.md)をご覧ください。
 
-## テスト
+<details>
+<summary>Organic Maps の音声テスト画面の例</summary>
 
-音声案内をテストするには、Organic Maps の「設定 → 音声指示」メニューで「音声案内をテストする（TTS、Text-To-Speech）」をタップするか、実際にナビゲーションを開始して音声が流れるかどうかを確認します。Organic Maps は、止まっている間は音声案内を行いません。
+画像は音声案内をテストするボタンを示しています。アプリのバージョンによって見た目が違う場合があります。
 
-![TTS のテスト](tts_test.png "TTS のテスト")
+![音声案内をテストする項目を強調表示した Organic Maps の設定](tts_test.png)
+
+</details>
+
+## LineageOS でテキスト読み上げを開くと設定アプリが異常終了する場合はどうすればいいですか？ {#workarounds}
+
+<span id="hui-bi-ce"></span>音声合成エンジンが 1 つしか入っていない LineageOS 18.1 のユーザーから、[テキスト読み上げの出力を開くと設定アプリが異常終了するとの報告](https://gitlab.com/LineageOS/issues/android/-/issues/3678)がありました。RHVoice で同じ問題が起きたら次の手順を試してください。
+
+1. RHVoice に加えて [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/) など 2 つ目のエンジンをインストールします。
+2. **テキスト読み上げの出力**を開き直し、eSpeak を優先エンジンにしてサンプルを再生します。
+3. RHVoice を開き、使いたい言語の音声をダウンロードしてテストします。その後、システムの優先エンジンに RHVoice を選びます。
+4. Android の設定と Organic Maps でもう一度音声をテストします。
+
+この回避策で直った例もありますが、すべての読み上げの問題が解決するとは限りません。設定アプリがまだ異常終了する場合は、LineageOS に報告するときに端末の機種とシステムのバージョンも含めてください。Android の設定でサンプルを再生できても Organic Maps では音が出ない場合は、[音声案内の設定を確認](@/faq/voice/cant-hear-instructions/index.ja.md)してください。

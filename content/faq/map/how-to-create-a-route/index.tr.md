@@ -1,28 +1,38 @@
 ---
-title: Nasıl rota oluşturulur ve navigasyonu başlatma
-slug: nasıl-rota-oluşturulur-ve-navigasyonu-başlatma
-description: "Harita kullanarak rota oluşturma ve yol bulma kılavuzu"
-updated: "2026-11-27"
-
-taxonomies:
-  faq: ["harita"]
-
-extra:
-  order: 40
+title: "Rota nasıl planlanır ve navigasyon nasıl başlatılır?"
+description: "Organic Maps’te rota planla, navigasyonu başlat, durak ekle veya durakları yeniden sırala ve ücretli geçişlerden, otoyollardan, feribotlardan veya kaplamasız yollardan kaçın."
+updated: "2026-12-31"
+slug: "nasıl-rota-oluşturulur-ve-navigasyonu-başlatma"
 aliases:
-  - /tr/faq/map/how-to-create-a-route/
+  - "/tr/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["rotalar-ve-navigasyon"]
+extra:
+  order: 10
 ---
 
-Haritada konumun belirlendikten sonra hedefini seç. Aşağıdaki yollardan birini kullanabilirsin:
+Varış noktanı ara, bir yer imi seç veya haritada bir yere dokun. Mesafeyi ve tahmini yolculuk süresini görmek için **Varış yeri** düğmesine dokun. Araç, yaya veya bisiklet modunda bulunduğun konumdan yol tarifi almak için **Başla** düğmesine dokun. Toplu taşıma modunda yolculuk planının önizlemesini görebilirsin. Navigasyonu sonlandırmak için rota menüsünü aç ve **Dur** düğmesine dokun.
 
-* arama düğmesine dokun
-* yer imleri düğmesine dokun
-* haritada herhangi bir yere dokun (boş alanlar için basılı tut)
+Başka bir yerden başlayan rotanın önizlemesini görmek için bir başlangıç noktası seç ve **Başlangıç** düğmesine dokun. Oraya varmadan önce yolculuğu planlayabilirsin. Navigasyon mevcut konumundan başladığı için telefonunun [konumunu belirlemesi](@/faq/map/can-not-find-position/index.tr.md) gerekir. Yola çıkmadan önce [rotadaki her bölgenin haritasını indir](@/faq/app/offline-maps/index.tr.md#download-maps).
 
-Varış noktasını seçtikten sonra, yer bilgileri sayfasındaki “Varış Yeri” düğmesine bas. Rota oluşturulacak ve mesafeyi ve tahmini seyahat süresini göreceksin. Ekranın üst kısmındaki Araba, Yaya, Metro, Bisiklet veya Cetvel simgesine basarak rota türünü değiştirebilirsin. Toplu taşıma modu güzergâhın önizlemesini gösterir. Arabayla, yürüyerek veya bisikletle navigasyonu başlatmak için “Başla” düğmesine dokun. Rotayı bitirmek için ekranın sağ alt köşesindeki ok işaretine bas ve Durdur'a dokun.
+[Durak eklemeyi veya durakları yeniden sıralamayı](@/faq/map/how-to-create-a-route/index.tr.md#route-stops) ve [belirli yol türlerinden nasıl kaçınacağını](@/faq/map/how-to-create-a-route/index.tr.md#avoid-roads) öğren.
 
-Bir rotayı önizlemek için farklı bir başlangıç noktası (Başlangıç Yeri düğmesi) seçebilirsin, ancak navigasyon yalnızca mevcut konumundan kullanılabilir.
+## Nasıl durak eklerim, sıralarını değiştirir veya optimize ederim? Rotayı nasıl tersine çeviririm? {#route-stops}
 
-Bir rotaya en fazla 100 ara nokta ekleyebilirsin. Bir ara nokta eklemek için: başlangıç ve hedef arasında bir rota oluştur → ardından haritada bir yere dokun ve “Ara Nokta Ekle”ye dokun.
+Bir rota planladıktan sonra başka bir yer seç ve **Ara nokta ekle** düğmesine dokun. Haritadaki noktaları, arama sonuçlarını veya yer imlerini kullanarak en fazla 100 ara durak ekleyebilirsin.
 
-Araba rotasının ayarlarını değiştirebilir ve kaçınmak istediğin yol türlerini seçebilirsin (paralı yollar, asfaltsız yollar, otoyollar, feribotlar). Uygulama ayarlarını aç → Sürüş seçenekleri → gerekli seçenekleri aç.
+Android ve iOS’ta rotandaki noktaları yeniden sıralayabilir veya başlangıç ve varış noktaları dahil herhangi bir noktayı kaldırabilirsin. Rotanın tamamını tüm duraklarıyla tersine çevirmek için **Rotayı tersine çevir** düğmesine dokun.
+
+**Rota optimizasyonu** açıkken Organic Maps her yeni durağın nereye ekleneceğini seçer ve ara durakların sırasını değiştirebilir. Duraklara belirli bir sırayla uğraman gerekiyorsa durakları eklemeden önce optimizasyonu kapat. Optimizasyon anlık trafiği hesaba katmaz.
+
+## Belirli yollardan, merdivenlerden veya zorlu patikalardan nasıl kaçınırım? {#avoid-roads}
+
+**Ayarlar → Yönlendirme seçenekleri** bölümünü aç ve bir ulaşım modu seç. Android’de her modun ayrı bir sekmesi vardır. Her üç modda da feribotlardan kaçınabilirsin.
+
+- **Araba** — ücretli geçişlerden, otoyollardan ve kaplamasız yollardan kaçın.
+- **Bisiklet** — merdivenlerden ve kaplamasız yollardan kaçın.
+- **Yürüyüş** — merdivenlerden, zorlu patikalardan ve kaplamasız yollardan kaçın.
+
+Yola çıkmadan önce rotayı kontrol et. Bu ayarlar OpenStreetMap etiketlerine dayanır ve gerçek yol yüzeyi haritada gösterilenden farklı olabilir. Kaçınılacak özel bir alan işaretleyemezsin. Belirli bir yoldan dolaşmak için kullanmak istediğin yollar üzerine duraklar ekle.
+
+Ayrıca [rota hesaplama sorunları ve alternatif rotalar](@/faq/navigation/routing-problems/index.tr.md), [toplu taşıma kapsamı](@/faq/navigation/public-transport/index.tr.md) ve [rotayı daha sonra kullanmak üzere kaydetme](@/faq/navigation/navigate-gpx-track/index.tr.md#save-route) konularına bak.

@@ -1,20 +1,20 @@
 ---
-title: Ni all Chwilio ddod o hyd i le ar y map
-slug: ni-all-chwilio-ddod-o-hyd-i-le-ar-y-map
-description: Canllaw ar gyfer Gwella canlyniadau chwilio a datrys problemau gyda dod
-  o hyd i wrthrychau ar y map
-updated: '2024-06-20'
+title: "Pam na alla i ddod o hyd i le neu gyfeiriad wrth chwilio?"
+description: "Chwilia am lefydd a chyfeiriadau coll yn Organic Maps drwy wirio’r mapiau wedi’u lawrlwytho, yr ardal chwilio, y sillafu a data OpenStreetMap."
+updated: "2026-12-31"
+slug: "ni-all-chwilio-ddod-o-hyd-i-le-ar-y-map"
+aliases:
+  - "/cy/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["chwilio"]
 extra:
   order: 20
-aliases:
-  - /cy/faq/map/search-cannot-find-a-place/
 ---
 
-Cofia, i chwilio am le mewn ardal benodol, bydd angen i ti lawrlwytho map perthnasol a chwyddo'r map i'r ardal honno, neu dylai dy leoliad fod yn agos at yr ardal honno cyn i ti ddechrau'r chwiliad. Er enghraifft, os wyt ti am ddod o hyd i le yn Fietnam a bod dy leoliad yn rhywle arall, dylet lawrlwytho ac agor y map o Fietnam yn gyntaf, neu sôn yn benodol am y wlad (Fietnam) neu'r enw dinas / tref / pentref a ddymunir yn y maes chwilio.
+Lawrlwytha neu ddiweddara fap y rhanbarth, yna symuda’r map i’r ardal honno a theipia enw’r lle gyda’r dref neu’r wlad. Rho gynnig ar chwiliad byrrach, sillafiad gwahanol neu gategori. Efallai fod y cyfeiriad neu’r busnes ar goll o OpenStreetMap neu ei fod wedi’i ychwanegu ers creu dy fap.
 
-Yn ogystal, efallai nad yw’r lle wedi’i ychwanegu at y map eto yn [OpenStreetMap.org]( https://www.openstreetmap.org/ ). Os wyt ti eisiau helpu a gwella'r map, gwiria [y canllaw hwn](https://wiki.openstreetmap.org/wiki/Contribute_map_data) ac ychwanegu gwybodaeth map coll dy hun.
+Os yw lle’n ymddangos ar y map ond nid yn y canlyniadau chwilio, rho wybod am ei gyfesurynnau a beth yn union wnest ti ei deipio. Os yw ar goll o’r data gwreiddiol, dysga [sut i gywiro’r map](@/faq/editing/organic-maps-map-editing/index.cy.md).
 
-Os dangosir y lle ar y map yn Organic Maps, ond ni all ein chwiliad ddod o hyd iddo, [rho wybod i ni](mailto:support@organicmaps.app) cyfesurynnau'r lle ac enghraifft o dy gais am chwiliad.
+Gwnaeth diweddariad Rhagfyr 2026 y chwilio’n gyflymach ledled y byd. Mae mapiau UDA a Chanada hefyd yn cynnwys mwy o gyfeiriadau o OpenAddresses. Diweddara’r ap a mapiau’r rhanbarthau rwyt ti am chwilio ynddyn nhw.
+
+Gweler yr [awgrymiadau ac enghreifftiau chwilio](@/faq/search/places-and-coordinates/index.cy.md) ar gyfer categorïau, cyfesurynnau a chodau post, neu [rho wybod am broblem chwilio](@/faq/app/report-a-bug/index.cy.md).

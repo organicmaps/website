@@ -1,26 +1,20 @@
 ---
-title: Kai kurių vietų žemėlapyje trūksta arba jos pavadintos neteisingai
-slug: kai-kurių-vietų-žemėlapyje-trūksta-arba-jos-pavadintos-neteisingai
-description: Patarimai, kaip ištaisyti žemėlapių klaidas, atlikti objektų pakeitimus
-  ir atnaujinimus tiesiogiai Organic Maps programėlėje arba per OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Kaip pranešti apie trūkstamą vietą arba klaidą žemėlapyje?"
+description: "Praneškite apie trūkstamas vietas arba neteisingą žemėlapio informaciją palikdami pastabą OpenStreetMap svetainėje arba pasirinkite redaktorių, kad pataisytumėte patys."
+updated: "2026-12-31"
+slug: "kai-kurių-vietų-žemėlapyje-trūksta-arba-jos-pavadintos-neteisingai"
 aliases:
-  - /lt/faq/editing/map-errors/
+  - "/lt/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-Mūsų žemėlapio duomenų šaltinis yra [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Tai žemėlapių projektas, panašus į Vikipediją, bet skirtas žemėlapiams, kur bet kas gali sukurti ir redaguoti pasaulio žemėlapį.
+Tikslioje vietoje pridėkite OpenStreetMap pastabą. Apibūdinkite, kas negerai ir kaip žinote. Naudokite [OpenStreetMap.org](https://www.openstreetmap.org/) arba pasirinkite vietą programoje Organic Maps ir pasirinkite pranešimo apie klaidą parinktį, jei ji rodoma. Įtraukite išsamią informaciją, kurią gali patikrinti kitas žemėlapių sudarytojas, pvz., teisingą įmonės pavadinimą arba vietą, kur turėtų susijungti du takai. Žr., [kaip pridėti pastabą](@/faq/editing/advanced-map-editing/index.lt.md#osm-note).
 
-Jei matote neteisingą informaciją arba pastebėsite, kad žemėlapyje trūksta kai kurių objektų, galite [palikti pastabą](https://www.openstreetmap.org/note/new) OSM savanoriams arba [užsiregistruoti](https://www.openstreetmap.org/user/new) ir redaguoti žemėlapį.
+Pastabos yra viešos. Gali prireikti laiko, kol savanoris išspręs nurodytą problemą. Norėdami įkelti pastabą iš Organic Maps, prisijunkite prie OpenStreetMap ir prisijunkite prie interneto. Svetainėje OpenStreetMap galite palikti pastabą be paskyros. Prisijunkite, jei norite sekti atsakymus. Nenurodykite asmeninių kontaktinių duomenų. Norėdami išsaugoti vietą sau, naudokite žymą.
 
-Kuo daugiau žmonių prisideda, tuo detalesnius žemėlapius visi gaus. Manome, kad detaliausias viso pasaulio žemėlapis, sukurtas atviros bendruomenės, yra tik laiko klausimas.
+Jei žinote, ką reikia pakeisti, galite [redaguoti arba pridėti vietą programoje Organic Maps](@/faq/editing/organic-maps-map-editing/index.lt.md). Jei norite redaguoti kelią, taką ar pastato kontūrą arba perkelti esamą vietą, naudokite [OpenStreetMap redaktorių](@/faq/editing/advanced-map-editing/index.lt.md).
 
-**Pastabos:**
-
-* Taip pat galite pridėti naujų vietų, redaguoti esamą LV ir pastato informaciją (adresus, darbo valandas, pavadinimus) tiesiogiai Organic Maps programėlėje. Kai prisijungsite naudodami OSM paskyrą, jūsų pakeitimai bus automatiškai įkelti į OSM. Būkite atsargūs redaguodami, nes jūsų pakeitimai bus matomi visiems kitiems naudotojams.
-
-* OpenStreetMap duomenų bazė atnaujinama kas minutę. Siekiame atnaujinti žemėlapius programėlėje 1-4 kartus per mėnesį. Jei ką nors pakeitėte OSM, jūsų pakeitimai bus rodomi būsimuose žemėlapių atnaujinimuose.
+Prieš pranešdami apie klaidą atnaujinkite atsisiųstą žemėlapį. Organic Maps naudoja tam tikros datos OpenStreetMap duomenų kopiją. Galbūt kažkas jau ištaisė klaidą internete, todėl gali prireikti [naujesnio žemėlapio](@/faq/map/update-offline-maps/index.lt.md#map-data-date), kad pamatytumėte pakeitimą.

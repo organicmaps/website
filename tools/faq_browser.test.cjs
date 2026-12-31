@@ -103,7 +103,8 @@ test('offline FAQ jumps scroll to the selected language', async t => {
 test('embedded FAQ scrolls to legacy fragments in the visible language', async t => {
   const page = await openPage(t, { offline: true });
   for (const [url, target] of [
-    ['?lang=de#id-editor', 'dd[lang="de"] #id-editor'],
+    // The old heading is now an empty anchor at the start of the translated paragraph.
+    ['?lang=de#id-editor', 'dd[lang="de"] p:has(#id-editor)'],
     ['?lang=uk#osm-note', 'dd[lang="uk"] #uk-osm-note'],
     // Same document, new fragment. The load handler does not run again.
     ['?lang=uk#route-stops', 'dd[lang="uk"] #uk-route-stops'],
@@ -161,13 +162,11 @@ test('language choices keep shared FAQ topics and heading targets', async t => {
       page.waitForURL(destination),
       page.locator('.lang-menu-link[lang="' + lang + '"]').click(),
     ]);
-    if (lang !== 'de') {
-      assert.ok(await page.locator(fragment).isVisible());
-      await page.waitForFunction(hash => {
-        const top = document.querySelector(hash).getBoundingClientRect().top;
-        return top >= -2 && top < innerHeight;
-      }, fragment);
-    }
+    assert.ok(await page.locator(fragment).isVisible());
+    await page.waitForFunction(hash => {
+      const top = document.querySelector(hash).getBoundingClientRect().top;
+      return top >= -2 && top < innerHeight;
+    }, fragment);
   }
 
   const settings = '#android-location-settings';

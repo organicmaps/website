@@ -1,68 +1,43 @@
 ---
-title: Daha gelişmiş harita düzenlemeyi nasıl yapabilirim?
-slug: daha-gelişmiş-harita-düzenlemeyi-nasıl-yapabilirim
-description: iD, Go Map ve Vespucci gibi daha gelişmiş araçlarla OpenStreetMap'i düzenleme
-  eğitimi
-updated: '2024-06-20'
+title: "Yolları, binaları veya patikaları nasıl eklerim? Bir yerin konumunu değiştirebilir miyim?"
+description: "Yolları, patikaları ve binaları OpenStreetMap’te düzenle. Diğer katkıcıların düzenlemeleri nasıl incelediğini ve değişiklikler çakışırsa ne yapman gerektiğini öğren."
+updated: "2026-12-31"
+slug: "daha-gelişmiş-harita-düzenlemeyi-nasıl-yapabilirim"
+aliases:
+  - "/tr/faq/editing/advanced-map-editing/"
 taxonomies:
   faq: ["harita-düzenleme"]
 extra:
-  order: 40
-aliases:
-  - /tr/faq/editing/advanced-map-editing/
+  order: 30
 ---
 
-Organic Maps, haritayı düzenlemek için kullanabileceğin basit ve kullanımı kolay bir düzenleyici içerir. Ancak düzenleyici sınırlıdır ve yalnızca basit nokta özellikleri eklemeye izin verir; bu, bina taslakları, yollar, göller, kasabalar vb. olmadığı anlamına gelir. Yerleşik düzenleyiciyle düzenlenemeyen bir şeyi değiştirmek istiyorsan, bu, okunacak doğru SSS sayfasıdır.
+<span id="openstreetmap-editors"></span><span id="openstreetmap-duzenleyicileri"></span><span id="id-editor"></span>Mevcut bir yerin konumunu değiştirmek ya da yol, patika ve bina sınırlarını eklemek veya değiştirmek için bir OpenStreetMap düzenleyicisi kullan. Organic Maps bu düzenlemeleri desteklemez. Bilgisayarda tarayıcından [iD Editor](https://www.openstreetmap.org/edit) uygulamasını aç.
 
-Organic Maps'te kullanılan tüm harita verileri [OpenStreetMap.org (OSM)](https://www.openstreetmap.org) adresinden geldiğinden, haritayı doğrudan buradan güncelleyebilirsin. Değişikliklerin bir sonraki harita güncellemesiyle birlikte Organic Maps'e dahil edilecektir.
+1. [OpenStreetMap.org](https://www.openstreetmap.org/) adresinde hesap oluştur veya oturum aç.
+2. Değiştirmek istediğin konuma git ve **Düzenle** düğmesine tıkla.
+3. Düzenleme yapmaya yeni başlıyorsan iD Editor’ın adım adım kılavuzunu izle.
+4. Değişikliklerini yap ve anlaşılır bir açıklamayla kaydet.
 
-## OpenStreetMap Düzenleyicileri
+Telefonda iOS için [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) veya Android için [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) kullanabilirsin. LearnOSM’de [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) ve [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) için eğitimler var. Daha basit düzenlemeler için [Every Door](https://every-door.app/) veya [StreetComplete](https://streetcomplete.app/) uygulamasını dene.
 
-OSM'yi düzenlemek için çeşitli seçenekler vardır. Elinde bir dizüstü veya masaüstü bilgisayarın varsa, tarayıcında çalışan [iD Editor'ü](https://www.openstreetmap.org/edit) kullanmak daha iyidir. iD Editor yeni başlayanlar için kolaydır ve daha büyük bir ekran, fare ve klavye harita düzenlemeyi kolaylaştırır.
+## OpenStreetMap etiketleri nasıl çalışır? {#tags-how-the-osm-data-model-works}
 
-Mobil cihazdan gelişmiş harita düzenleme için iOS için [Haritaya Git](https://apps.apple.com/us/app/go-map/id592990211) veya Android için [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) kullan. Go Map yeni başlayanlar için kolaydır, Vespucci ise daha ileri düzey kullanıcıları hedefler. LearnOSM, [Haritaya Git](https://learnosm.org/en/mobile-mapping/gomap/) ve [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) için eğitimler sağlar.
+<span id="etiketler-osm-veri-modeli-nasil-calisir"></span>OpenStreetMap bir öğenin türünü, erişim kurallarını, yüzeyini, çalışma saatlerini ve diğer ayrıntılarını tanımlamak için etiketler kullanır. Her etiket bir anahtarı bir değerle eşleştirir. Örneğin bir restoranda `amenity=restaurant` etiketi bulunabilir. `cuisine=*` ve `opening_hours=*` etiketleri daha fazla ayrıntı sağlar. Düzenleyici, yaygın etiketler için formlar sunar. iD Editor’da etiketleri incelemek için öğenin kenar çubuğundaki **Etiketler** bölümünü genişlet.
 
-Daha eğlenceli ve daha basit düzenlemeler yapmak için iOS ve Android için [Every Door uygulamasını](https://every-door.app/) ve Android için [StreetComplete uygulamasını](https://streetcomplete.app/) deneyebilirsin.
+<span id="community-and-wiki"></span><span id="topluluk-ve-wiki"></span>Bir şeyi nasıl haritalayacağından emin değilsen [OpenStreetMap Wiki](https://wiki.openstreetmap.org/) sayfasına bak veya [OpenStreetMap topluluk forumunda](https://community.openstreetmap.org/c/help-and-support) sor.
 
-#### iD Editor
+## Düzenlemelerimi kim inceliyor? Başka biri aynı yeri değiştirirse ne olur? {#osm-review}
 
-OpenStreetMap'i iD ile düzenlemek için şu adımları izle:
+<span id="what-happens-with-my-edits"></span><span id="duzenlemelerime-ne-olacak"></span>OpenStreetMap’e yapılan katkılar herkese açıktır. Diğer katkıcılar bunları inceleyip düzeltebilir ancak düzenlemeler her zaman yayımlanmadan önce incelemeden geçmez. Değişikliklerini gönderdiğinde Organic Maps, desteklenen düzenlemeleri nesnenin OpenStreetMap’teki güncel sürümüyle birleştirmeye çalışır. Başka biri nesneyi değiştirmiş veya silmişse gönderme işlemi başarısız olabilir. Düzenlemen görünmüyorsa durumunu kontrol et.
 
-1. Yeni bir hesap oluştur veya [OpenStreetMap.org](https://www.openstreetmap.org) adresinden oturum aç.
-2. OpenStreetMap.org'da düzenlemek istediğin konuma göz at ve üstteki *Düzenle* seçeneğine tıkla
-3. *İzlenecek Yolu başlat* ve iD Editor'ü açıklayan kısa eğitimi izle
-4. Haritayı düzenle
-5. Değişikliklerini yükle
+Diğer katkıcılardan soru gelip gelmediğini görmek için OpenStreetMap mesajlarını kontrol et. Kullanıcı adın ve katkıların herkese açıktır. Gönderme işlemi başarılı olursa diğer kullanıcılar, değişikliklerini içeren bir harita güncellemesini indirdiklerinde bu değişiklikleri Organic Maps’te görebilir. [Harita güncellemelerinin nasıl işlediğini ve harita verilerinin tarihini nerede bulacağını](@/faq/map/update-offline-maps/index.tr.md#map-data-date) öğren.
 
-İşte bu, artık OSM topluluğunun bir parçasısın.
+## OpenStreetMap’e nasıl not eklerim? {#osm-note}
 
-## Düzenlemelerime ne olacak?
+Haritayı kendin düzenleyemiyorsan başka bir katkıcının incelemesi için not bırakabilirsin.
 
-*Yükle* tuşuna bastığında değişikliklerin anında genel OSM veritabanına eklenir. Bu nedenle düzenleme yaparken dikkatli ol. Organic Maps'te değişikliklerin bir sonraki aylık harita güncellemesinden sonra görünür olacaktır.
+1. [OpenStreetMap.org](https://www.openstreetmap.org/) sitesini aç ve haritayı tam konuma yakınlaştır. Yanıtları takip etmek istiyorsan oturum aç.
+2. **Haritaya not ekle** seçeneğini belirle ve işaretçiyi doğru konuma yerleştir.
+3. Hatayı, orada ne olması gerektiğini ve bunu nereden bildiğini açıkla. Bir işletmeyse adını ve sunduğu hizmetleri belirt. **Not Ekle** seçeneğini seç.
 
-E-postan yayınlanmaz ancak OSM kullanıcı adını başkaları görebilir. OSM değişiklikleri tartışma olanağı sunduğundan, diğer OSM katılımcılarından düzenlemelerin hakkında sorular alabilirsin. Bu konuda OSM hesabını kaydederken kullandığın e-posta adresi aracılığıyla bilgilendirileceksin. OSM işbirliğine dayanan bir topluluk projesi olduğundan bu tür soruları her zaman yanıtlamalısın.
-
-## Topluluk ve Wiki
-
-OpenStreetMap bir topluluktur. Yardıma ihtiyacın varsa veya soruların varsa [OSM Forumunda](https://community.openstreetmap.org/c/help-and-support) sorabilirsin veya [OSM Wiki](https://wiki.openstreetmap.org/) belgelerine göz atabilirsin.
-
-## Etiketler - OSM veri modeli nasıl çalışır?
-
-OpenStreetMap veritabanı, gerçek dünyadaki özelliklerden soyutlayan Düğümler, Yollar, Alanlar ve İlişkiler gibi Nesneleri içerir. Bu Nesnelerin, onları daha ayrıntılı açıklamak için Etiketler adı verilen Nitelikleri vardır. Etiket bir Anahtar-Değer birleşimidir.
-
-Bu, olduğundan daha karmaşık göründüğü için bir örnek vereceğiz:
-Bir Restoran ör. `amenity=restaurant` Etiketi ile Not veya Alan olarak eşlenir. Daha sonra daha fazla ayrıntı için `cuisine=*` veya `opening_hours=*` gibi diğer Etiketler kullanılabilir.
-
-> Yeni başlayanlara daha uygun olması için iD düzenleyicinin dahili veri yapısını kullanıcılardan gizlediğini unutma. Ancak Wiki belgelerini okumak için veri yapısına kısa bir genel bakış yararlı olacaktır.
-iD Editor'de, *Düzenleme özelliği* yan panelindeki *Etiketler* bölümünü genişleterek iD'nin senden sakladığı Etiketleri görebilirsin.
-
-## OSM Notları {#osm-note}
-
-Zamanın yoksa veya sorun OSM verilerini kendin düzenleyemeyecek kadar karmaşıksa OSM Notları ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) gidilecek yoldur. Harita hatasının olduğu yere böyle bir not yerleştirip sorunu detaylı bir şekilde anlatabilirsin. Daha sonra diğer OSM gönüllüleri yardımcı olabilir ve sorunu çözebilir. Başka soruları olması veya OSM Notunun çözülmesi durumunda OSM hesabın aracılığıyla e-posta bildirimleri alacaksın.
-
-1. Yeni bir hesap oluştur veya [OpenStreetMap.org](https://www.openstreetmap.org) adresinden oturum aç.
-   > Ayrıca anonim Notlar'ı da açabilirsin, ancak sorun çözüldüğünde veya başka sorular olduğunda bildirim almayacağın için bu önerilmez.
-2. [OpenStreetMap.org](https://www.openstreetmap.org) adresinde harita konumunu yakınlaştır ve *Haritaya not ekle* seçeneğine bas (sağ menüde alttan ikinci simge). Ardından mavi harita işaretçisini tam konuma sürükle.
-   > Olabildiğince hassas olmaya çalış.
-3. Harita sorununun ayrıntılı bir açıklamasını sağla ve *Not Ekle*'ye bas
-   > Mağazalar için örn. adı ver ve orada nelerin satıldığını veya hangi hizmetlerin sunulduğunu belirt.
+Notlar herkese açıktır, bu yüzden özel iletişim bilgilerini ekleme. Bir gönüllünün konuyu incelemesi zaman alabilir. Not eklediğinde harita hemen değişmez ve özel bir yer imi kaydedilmez. Ayrıca [Organic Maps’te bir harita hatası bildirebilirsin](@/faq/editing/map-errors/index.tr.md).

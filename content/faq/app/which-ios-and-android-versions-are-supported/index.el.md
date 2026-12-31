@@ -1,21 +1,16 @@
 ---
-title: Ποιες εκδόσεις iOS και Android υποστηρίζονται;
-slug: ποιες-εκδόσεις-ios-και-android-υποστηρίζονται
-description: Ελάχιστες απαιτήσεις για την εκτέλεση του Organic Maps σε συσκευές Android και iOS
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 10
+title: "Ποιες εκδόσεις iOS, iPadOS και Android υποστηρίζονται;"
+description: "Έλεγξε τις απαιτήσεις του Organic Maps για λειτουργικό σύστημα και γραφικά και μάθε αν χρειάζεσαι τις υπηρεσίες Google Play."
+updated: "2026-12-31"
+slug: "ποιες-εκδόσεις-ios-και-android-υποστηρίζονται"
 aliases:
-  - /el/faq/app/which-ios-and-android-versions-are-supported/
+  - "/el/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-Χρειάζεστε τουλάχιστον iOS 15 ή Android 5 για να εκτελέσετε την εφαρμογή. Οι συσκευές με νεότερες εκδόσεις μπορούν να εκτελούν το Organic Maps.
+Οι ελάχιστες εκδόσεις είναι iOS 15, iPadOS 15 και Android 5.0. Για να εγκαταστήσεις το Organic Maps από το Google Play, η συσκευή σου πρέπει να υποστηρίζει OpenGL ES 3.0 ή νεότερο. Η εφαρμογή μπορεί επίσης να χρησιμοποιήσει το Vulkan σε συμβατές συσκευές. Έλεγξε την καταχώριση στο κατάστημα για τη συσκευή σου.
 
-Στο Android, το Organic Maps μπορεί να λειτουργήσει σε συσκευές με εγκατεστημένες τις Υπηρεσίες Google και χωρίς υποστήριξη της Google.
-
-Για να λειτουργήσουν, οι συσκευές Android πρέπει να υποστηρίζουν το OpenGL ES 3.0 ή νεότερη έκδοση, ή το API Vulkan.
-
-Για να χρησιμοποιήσεις το OM με το Android Auto, έλεγξε τις απαιτήσεις [εδώ](@/faq/app/how-to-use-android-auto/index.el.md).
+Το Organic Maps λειτουργεί στο Android και χωρίς τις υπηρεσίες Google Play. Για να χρησιμοποιήσεις το Organic Maps με το Android Auto, έλεγξε τις [πρόσθετες απαιτήσεις για το τηλέφωνο και το αυτοκίνητό σου](@/faq/app/how-to-use-android-auto/index.el.md).

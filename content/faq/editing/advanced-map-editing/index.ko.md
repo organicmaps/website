@@ -1,66 +1,40 @@
 ---
-title: 더 복잡한 지도 편집은 어떻게 하나요?
-description: iD Editor, Go Map, Vespucci 등 고급 도구로 OpenStreetMap을 편집하는 방법입니다.
-updated: "2026-11-23"
-
+title: "도로, 건물, 오솔길을 어떻게 추가하나요? 장소를 옮길 수 있나요?"
+description: "OpenStreetMap에서 도로, 오솔길, 건물을 편집하는 방법과 다른 기여자의 검토 방식, 변경 사항이 충돌할 때 대처하는 방법을 알아보세요."
+updated: "2026-12-31"
 taxonomies:
   faq: ["지도 편집"]
-
 extra:
-  order: 40
+  order: 30
 ---
 
-Organic Maps에는 간단하고 쓰기 쉬운 지도 편집기가 있습니다. 지도 위의 점으로 표시되는 장소만 편집할 수 있으므로 건물 윤곽, 도로, 호수, 마을 등은 추가할 수 없습니다. Organic Maps의 내장 편집기로 수정할 수 없는 항목을 편집하는 방법을 소개합니다.
+<span id="openstreetmap-editors"></span><span id="openstreetmap-pyeonjib-dogu"></span><span id="id-editor"></span>기존 장소를 옮기거나 도로, 오솔길, 건물 외곽선을 추가하거나 변경하려면 OpenStreetMap 편집기를 사용하세요. Organic Maps에서는 이런 편집을 지원하지 않습니다. 컴퓨터에서는 브라우저에서 [iD Editor](https://www.openstreetmap.org/edit)를 여세요.
 
-Organic Maps의 모든 지도 데이터는 [OpenStreetMap.org(OSM)](https://www.openstreetmap.org)에서 가져오므로 해당 사이트에서 직접 지도를 수정할 수 있습니다. 수정 사항은 다음 지도 업데이트에 반영됩니다.
+1. [OpenStreetMap.org](https://www.openstreetmap.org/)에서 계정을 만들거나 로그인하세요.
+2. 변경할 위치로 이동해 **편집**을 클릭하세요.
+3. 편집이 처음이라면 iD Editor의 튜토리얼을 따라 하세요.
+4. 변경한 후 내용을 명확하게 설명하는 글을 덧붙여 저장하세요.
 
-## OpenStreetMap 편집 도구
+휴대전화에서는 iOS용 [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) 또는 Android용 [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android)를 사용할 수 있습니다. LearnOSM에 [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/)과 [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) 튜토리얼이 있습니다. 간단한 편집에는 [Every Door](https://every-door.app/)나 [StreetComplete](https://streetcomplete.app/)를 사용해 보세요.
 
-OSM을 편집하는 방법은 여러 가지입니다. 노트북이나 데스크톱이 있다면 브라우저에서 작동하는 [iD Editor](https://www.openstreetmap.org/edit)를 사용해 보세요. iD Editor는 처음 쓰는 사람도 쉽게 익힐 수 있고 큰 화면, 마우스, 키보드로 편하게 편집할 수 있습니다.
+## OpenStreetMap 태그는 어떻게 작동하나요? {#tags-how-the-osm-data-model-works}
 
-모바일 기기에서 고급 편집을 하려면 iOS용 [Go Map](https://apps.apple.com/us/app/go-map/id592990211) 또는 Android용 [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android)를 사용하세요. Go Map은 초보자도 쉽게 사용할 수 있고, Vespucci는 숙련된 사용자를 위한 도구입니다. LearnOSM에서 [Go Map](https://learnosm.org/en/mobile-mapping/gomap/)과 [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) 사용법을 확인할 수 있습니다.
+<span id="taegeuwa-osm-deiteo-gujo"></span>OpenStreetMap은 태그로 지물의 종류, 통행 규칙, 노면, 영업시간 등 세부 정보를 나타냅니다. 각 태그는 키와 값 한 쌍으로 구성됩니다. 예를 들어 식당에는 `amenity=restaurant` 태그를 붙일 수 있고, `cuisine=*`와 `opening_hours=*`로 자세한 정보를 추가할 수 있습니다. 편집기에는 자주 쓰는 태그의 입력 양식이 있습니다. iD Editor에서 지물의 사이드바에 있는 **태그**를 펼쳐 확인하세요.
 
-더 간단하고 재미있게 편집하려면 iOS와 Android에서 [Every Door 앱](https://every-door.app/)을, Android에서 [StreetComplete 앱](https://streetcomplete.app/)을 써 보세요.
+<span id="community-and-wiki"></span><span id="keomyunitiwa-wiki"></span>지도에 어떻게 표시할지 모르겠다면 [OpenStreetMap 위키](https://wiki.openstreetmap.org/)를 참고하거나 [OpenStreetMap 커뮤니티 포럼](https://community.openstreetmap.org/c/help-and-support)에 물어보세요.
 
-#### iD Editor
+## 누가 내 편집 내용을 검토하나요? 다른 사람이 같은 장소를 바꾸면 어떻게 되나요? {#osm-review}
 
-OpenStreetMap을 편집하려면 다음 단계를 따르세요.
+<span id="what-happens-with-my-edits"></span><span id="sujeong-sahangeun-eoddeohge-banyeongdoenayo"></span>OpenStreetMap 기여 내용은 공개됩니다. 다른 기여자가 검토하고 수정할 수 있지만 모든 편집 내용이 공개 전에 검토되는 것은 아닙니다. 변경 사항을 업로드하면 Organic Maps는 지원되는 편집 내용을 OpenStreetMap에 있는 해당 객체의 현재 버전과 병합하려고 시도합니다. 다른 사람이 객체를 바꾸거나 삭제했다면 업로드가 실패할 수 있습니다. 편집 내용이 보이지 않으면 편집 상태를 확인하세요.
 
-1. [OpenStreetMap.org](https://www.openstreetmap.org)에서 계정을 만들거나 로그인하세요.
-2. OpenStreetMap.org에서 편집할 위치로 이동하고 화면 상단의 *편집*을 누르세요.
-3. *연습 시작하기*를 눌러 iD Editor의 기본 사용법을 익히세요.
-4. 지도를 편집하세요.
-5. 변경 사항을 업로드하세요.
+다른 기여자가 보낸 질문이 있는지 OpenStreetMap 메시지를 확인하세요. 사용자 이름과 기여 내용은 공개됩니다. 업로드가 성공한 후 다른 사용자가 변경 내용이 포함된 지도 업데이트를 다운로드하면 그 사람의 Organic Maps에도 변경 사항이 표시됩니다. [지도 업데이트 방식과 지도 데이터 날짜 확인 방법](@/faq/map/update-offline-maps/index.ko.md#map-data-date)을 알아보세요.
 
-이제 OSM 커뮤니티의 일원입니다.
+## OpenStreetMap에 메모를 추가하려면 어떻게 하나요? {#osm-note}
 
-## 수정 사항은 어떻게 반영되나요?
+지도를 직접 편집할 수 없으면 다른 기여자가 조사할 수 있도록 메모를 남기세요.
 
-*올리기*를 누르면 수정 사항이 공개 OSM 데이터베이스에 즉시 추가되므로 신중하게 편집하세요. Organic Maps에는 다음 월간 지도 업데이트 이후 수정 사항이 표시됩니다.
+1. [OpenStreetMap.org](https://www.openstreetmap.org/)를 열고 정확한 위치까지 확대하세요. 답변을 계속 확인하려면 로그인하세요.
+2. **지도에 메모 추가**를 선택한 뒤 마커를 정확한 위치에 놓으세요.
+3. 무엇이 잘못됐고 실제로 어떤 정보가 있어야 하며 어떻게 알았는지 설명하세요. 업체라면 이름과 제공하는 서비스도 적으세요. **메모 추가**를 선택하세요.
 
-이메일 주소는 공개되지 않지만 다른 사용자가 OSM 사용자 이름을 볼 수 있습니다. 다른 OSM 기여자가 변경 사항에 대한 토론 기능으로 편집 내용에 대해 질문할 수 있습니다. 알림은 OSM 계정에 등록된 이메일 주소로 전송됩니다. OSM은 함께 만드는 프로젝트이므로 질문을 받으면 답변해 주세요.
-
-## 커뮤니티와 위키
-
-OpenStreetMap은 커뮤니티가 함께 만드는 지도입니다. 도움이 필요하거나 질문이 있다면 [OSM 포럼](https://community.openstreetmap.org/c/help-and-support)에 문의하거나 [OSM 위키](https://wiki.openstreetmap.org/) 문서를 읽어 보세요.
-
-## 태그와 OSM 데이터 구조
-
-OpenStreetMap 데이터베이스는 실제 지형/지물을 노드, 길, 영역, 관계 등의 객체로 표현합니다. 태그는 각 객체의 속성을 설명합니다. 태그 하나는 키와 값의 조합입니다.
-
-복잡하게 느껴진다면 다음 예를 보세요.
-음식점은 `amenity=restaurant` 태그가 붙은 노드 또는 영역으로 표시할 수 있습니다. `cuisine=*`이나 `opening_hours=*` 같은 태그로 세부 정보를 추가할 수 있습니다.
-
-> 처음 사용하는 사람을 위해 편집기에서 내부 데이터 구조를 숨깁니다. 이 구조를 간단히 알아 두면 위키 설명서를 읽을 때 도움이 됩니다.
-iD Editor에서 편집기가 숨긴 태그를 보려면 사이드 패널에서 *지물 편집* 섹션의 *태그* 항목을 펼치세요.
-
-## OSM 메모 {#osm-note}
-
-시간이 없거나 수정하기에 너무 복잡한 문제라면 OSM 메모([위키](https://wiki.openstreetmap.org/wiki/Notes))를 남기세요. 지도에서 오류가 있는 위치에 메모를 추가하고 문제를 자세히 적으면 OSM 자원봉사자가 해결할 수 있습니다. 추가 질문이 있거나 OSM 메모가 해결되면 OSM 계정을 통해 이메일 알림을 받습니다.
-
-1. [OpenStreetMap.org](https://www.openstreetmap.org)에서 계정을 만들거나 로그인하세요.
-   > 익명으로 메모를 남길 수도 있지만 문제가 해결되거나 추가 질문이 있어도 알림을 받을 수 없기 때문에 권장하지 않습니다.
-2. [OpenStreetMap.org](https://www.openstreetmap.org)에서 해당 위치를 확대하고 *지도에 '노트'하기*(오른쪽 메뉴에서 아래에서 두 번째 아이콘)를 누르세요. 그런 다음 파란색 마커를 정확한 위치로 끌어 놓으세요.
-   > 위치를 가능한 한 정확히 표시하세요.
-3. 지도 문제를 자세히 설명하고 *참고 추가*를 누르세요.
-   > 상점의 경우 이름과 판매하는 상품 또는 제공하는 서비스를 적으세요.
+메모는 공개되므로 개인 연락처를 적지 마세요. 자원봉사자가 조사하는 데 시간이 걸릴 수 있습니다. 메모를 추가해도 지도가 바로 바뀌거나 비공개 북마크가 저장되지는 않습니다. [Organic Maps에서 지도 오류를 신고](@/faq/editing/map-errors/index.ko.md)할 수도 있습니다.

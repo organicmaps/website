@@ -1,41 +1,36 @@
 ---
-title: "Aplikace nemůže najít mou polohu na mapě nebo ukazuje nesprávnou polohu"
-slug: aplikace-nemůže-najít-moji-polohu-na-mapě
-description: "Průvodce řešením problémů s polohou a aktuální GPS pozicí na mapě pro zařízení iOS a Android"
-updated: "2026-01-04"
+title: "Proč se má poloha v Organic Maps nezobrazuje nebo je nepřesná?"
+description: "Zjistěte, co je třeba zkontrolovat, pokud Organic Maps nenajde vaši GPS polohu nebo ji zobrazuje nepřesně, a co znamenají kruh a šipka na mapě."
+updated: "2026-12-31"
+slug: "aplikace-nemůže-najít-moji-polohu-na-mapě"
+aliases:
+  - "/cs/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["poloha-a-kompas"]
 extra:
   order: 10
-aliases:
-  - /cs/faq/map/can-not-find-position/
 ---
 
-Ujistěte se prosím, že vaše zařízení má GPS, že jsou povoleny služby určování polohy a že aplikaci Organic Maps jsou udělena oprávnění k poloze.
+Zapněte služby pro určení polohy na svém zařízení a povolte Organic Maps používání vaší přesné polohy. Vyjděte ven, kde máte volný výhled na oblohu, a počkejte, až vaše zařízení zachytí signál satelitů. Budovy a terén mohou signál blokovat. Připojení k internetu může pomoci vašemu zařízení najít polohu rychleji, ale GPS funguje i bez mobilních dat.
 
-**Android**
+Zkontrolujte, zda má jiná mapová aplikace na vašem zařízení stejný problém. Některé tablety nemají vestavěný satelitní přijímač, proto si zkontrolujte specifikace vašeho modelu. Zjistěte, [co znamenají kruh a šipka kolem vaší polohy](@/faq/map/can-not-find-position/index.cs.md#accuracy-circle).
 
-Na svém zařízení otevřete Nastavení → Umístění. Je lepší zapnout režim vysoké přesnosti, protože umožňuje přesnou polohu GPS.
+## Nastavení polohy v systému Android {#android-location-settings}
 
-Pokud vaše zařízení Android nedokáže určit vaši polohu, povolte (nebo deaktivujte, pokud je povoleno) možnost „Služby Google Play“ v nastavení aplikace.
+V oprávněních aplikací vašeho zařízení povolte Organic Maps používání vaší polohy a zapněte **Přesná poloha**, pokud je tato možnost k dispozici. V systému Android 12 a novějších verzích obvykle najdete nastavení přesnosti zařízení v sekci **Nastavení → Poloha → Služby pro určení polohy → Přesnost polohy**. V systému Android 9–11 hledejte v sekci **Poloha → Rozšířená nastavení → Přesnost polohy**. Ve starších verzích hledejte **Vysoká přesnost** v sekci **Režim polohy**. Názvy položek v menu se liší podle výrobce.
 
-Poznámka: Zobrazí se pouze v případě, že máte na svém zařízení Android nainstalované (povolené) služby Google Play. Služby Google Play slouží k přesnějšímu určení polohy. Pokud po deaktivaci této možnosti zaznamenáte problémy s přesností polohy, zapněte ji.
+Pokud se vaše poloha přestane aktualizovat, nejprve aktualizujte Organic Maps. Aktualizace z prosince 2026 zlepšila obnovení určování polohy pomocí GPS, když služba pro určení polohy Google přestane reagovat. Pokud problém přetrvává, otevřete v aplikaci **Nastavení → Soukromí**. Pokud jsou **Služby určování polohy Google Play** zapnuté, zkuste je vypnout. Pokud se přesnost zhorší, zapněte je znovu. Ve verzi z F-Droid je tato možnost ve výchozím nastavení vypnutá a může se zobrazit i v případě, že vaše zařízení nemá kompatibilní službu.
 
-**iOS**
+Pokud se problém objevuje pouze při vypnuté obrazovce, zkontrolujte [záznam na pozadí a omezení polohy](@/faq/bookmarks/android-track-recording/index.cs.md). Pokud se to děje i při otevřené aplikaci, [nahlaste problém](@/faq/app/report-a-bug/index.cs.md) a uveďte model svého zařízení, nastavení a to, co jste pozorovali.
 
-Pokud používáte iPhone nebo iPad, zkontrolujte nastavení iOS → Soukromí → Služby určování polohy. Pro Organic Maps by mělo být povoleno sdílení geolokačních dat.
+## Nastavení polohy na iPhonu a iPadu {#iphone-and-ipad-location-settings}
 
-**Na mapě se zobrazuje nesprávná poloha**
+Otevřete **Nastavení → Soukromí a zabezpečení → Služby pro určení polohy → Organic Maps**. Povolte přístup k poloze a zapněte možnost **Přesná poloha**. Vestavěný přijímač GPS mají pouze modely iPad Wi-Fi + Cellular.
 
-1. Pokud je kolem šipky vaší polohy na mapě velký poloprůhledný kruh, znamená to, že vaše poloha je určena s nízkou přesností pomocí WiFi nebo mobilního připojení. Ujistěte se, že jste v nastavení systému povolili „Přesnou“ polohu pro Organic Maps, a zkuste jít ven, pryč od vysokých budov a stromů, abyste zlepšili příjem satelitního signálu GPS.
+## Co znamená kruh kolem mé polohy? Proč vidím tečku místo šipky? {#accuracy-circle}
 
-2. Pokud je vaše poloha určena nesprávně (například jste v jednom městě, ale aplikace ukazuje jiné město), pak jste s největší pravděpodobností v oblasti postižené falešným signálem GPS (GPS spoofing) v důsledku opatření elektronického boje (EW). V takových případech je jediným řešením přesunout se na jiné místo.
+Kruh ukazuje, jak přesně vaše zařízení dokáže odhadnout vaši polohu. Větší kruh znamená nižší přesnost. Vaše skutečná poloha může stále ležet mimo kruh.
 
-**Poznámky:**
+Tečka bez šipky může znamenat, že vaše zařízení zná svou polohu, ale nedokáže určit, kterým směrem je orientováno. Samotná tečka neznamená, že poloha je nepřesná. Některá zařízení, včetně některých tabletů, nemají kompas.
 
-* Chcete-li se vyhnout nechtěným datům při roamingu, můžete v nastavení zařízení vypnout všechna mobilní data, aktivovat letový režim nebo deaktivovat mobilní data pro Organic Maps. Zařízení Android a iOS mohou používat GPS v režimu letu.
-
-* Některá mobilní zařízení nemají vestavěné GPS přijímače, jako je iPod Touch, iPad pouze s WiFi, Amazon Kindle Fire/Kindle Fire HD 7 a některé tablety Android. Na těchto zařízeních budou všechny aplikace zobrazovat vaši přibližnou polohu zjištěnou pomocí sítě Wi-Fi, pokud jste připojeni k internetu.
-
-* Detekce polohy pomocí satelitů GPS (když jsou WiFi a mobilní sítě vypnuté) může nějakou dobu trvat. Čím déle se GPS nepoužívá, tím déle to trvá. Rychlost zjišťování polohy závisí na zařízení, nikoli na aplikaci. Provoz GPS je ovlivněn i počasím – nejlépe funguje venku, když je jasná obloha. Problémy mohou nastat, když se snažíte najít svou polohu v interiéru, na úzké ulici nebo při řízení auta, když je kolem hodně kovu nebo když je na krytu zařízení kov/magnet.
+Pokud je vaše poloha správná, ale šipka ukazuje špatným směrem, viz [odstraňování problémů s kompasem](@/faq/location/compass-and-orientation/index.cs.md).

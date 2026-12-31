@@ -1,27 +1,28 @@
 ---
-title: Jak zaimportować zakładki i ślady w formatach KML, KMZ, KMB, GPX lub GeoJSON (JSON)?
-slug: jak-importować-zakładki
-description: Instrukcja krok po kroku, jak zaimportować do Organic Maps zakładki i ślady udostępnione ci w formatach KML, KMZ, KMB, GPX lub GeoJSON (JSON)
-updated: "2026-01-03"
-
+title: "Jak importować zakładki i ślady GPX do Organic Maps?"
+description: "Importuj pliki KML, KMZ, GPX, GeoJSON oraz obsługiwane pliki Google Takeout w systemach Android i iOS. Dowiedz się, jak przenieść listę zapisaną jako plik KMB z urządzenia z Androidem na iPhone’a."
+updated: "2026-12-31"
+slug: "jak-importować-zakładki"
+aliases:
+  - "/pl/faq/bookmarks/how-to-import/"
 taxonomies:
   faq: ["zakładki-i-trasy"]
-
 extra:
-  order: 20
-aliases:
-  - /pl/faq/bookmarks/how-to-import/
+  order: 30
 ---
 
-Możesz zaimportować zakładki i/lub ślady przesłane z Organic Maps lub aplikacji innych firm, o ile eksportują one zakładki w formatach KML, KMZ, KMB, GPX lub GeoJSON (JSON).
+Organic Maps może importować pliki KML, KMZ, GPX i GeoJSON, w tym plik **Saved Places.json** z Google Takeout w formacie GeoJSON. Inne pliki JSON mogą wymagać konwersji. Poniżej znajdziesz instrukcję [importowania obszarów w formie wielokątów](@/faq/bookmarks/how-to-import/index.pl.md#kml-polygons).
 
-Aby zaimportować pojedynczy plik:
+Pobierz plik na urządzenie, użyj opcji **Otwórz za pomocą** lub **Udostępnij** i wybierz Organic Maps. Możesz też otworzyć sekcję **Zakładki i trasy** i wybrać **Importuj zakładki i trasy**. W systemie Android możesz wybrać folder, aby zaimportować obsługiwane pliki z niego i jego podfolderów. Android ogranicza dostęp do niektórych folderów. W iOS wybieraj po jednym pliku. Jedna kopia zapasowa KMZ może zawierać kilka list.
 
-1. Znajdź pobrany lub udostępniony plik KML, KMZ, KMB, GPX, GeoJSON (JSON) przesłany e-mailem, przez komunikator lub przez chmurę, na przykład iCloud czy Google Drive.
-2. Dotknij raz lub naciśnij i przytrzymaj plik KML, KMZ, KMB, GPX, GeoJSON (JSON), a następnie w wyskakującym okienku wybierz „Otwórz w Organic Maps” (Android) albo „Importuj do Organic Maps” (ikona z kwadratem i strzałką w iOS).
-3. Powinna uruchomić się aplikacja Organic Maps i powinien pojawić się komunikat „Zakładki załadowano pomyślnie!”. Zaimportowane zakładki i/lub ślady możesz zobaczyć na mapie oraz na ekranie „Zakładki i ślady”.
+Android obsługuje również pliki KMB. W systemie iOS nie są one widoczne w oknie wyboru pliku. Aby przenieść listę na iPhone’a, zaimportuj plik KMB w systemie Android, wyeksportuj listę jako plik KMZ i otwórz go na iPhonie.
 
-Można też importować zakładki i ślady zbiorczo:
+Poszukaj zaimportowanej listy w sekcji **Zakładki i trasy**. Jeśli nie możesz otworzyć pliku, upewnij się, że znajduje się on na urządzeniu, zaktualizuj aplikację i spróbuj zaimportować go z jej poziomu. Jeśli to nie pomoże, [zgłoś problem](@/faq/app/report-a-bug/index.pl.md). Podaj format pliku i komunikat o błędzie oraz dołącz przykładowy plik bez danych osobowych. Przed ponownym importem sprawdź listę, aby uniknąć duplikatów.
 
-1. Otwórz Organic Maps i dotknij przycisku „gwiazdki z kropkami”, aby wyświetlić zakładki i ślady. Naciśnij przycisk „Importuj zakładki i ślady”.
-2. Wybierz folder z plikami KML, KMZ, KMB, GPX, GeoJSON (JSON). Na Androidzie Organic Maps przeszuka go wraz z podfolderami i zaimportuje wszystkie obsługiwane pliki z zakładkami i śladami. Możesz wybrać folder główny, aby przeszukać całą pamięć.
+Sprawdź, [jak przenieść zapisane miejsca z Google Maps lub MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.pl.md) albo [jak podążać za zaimportowanym śladem GPX](@/faq/navigation/navigate-gpx-track/index.pl.md).
+
+## Czy mogę importować, wyświetlać i eksportować obszary w formie wielokątów? {#kml-polygons}
+
+Tak. Z plików KML, KMZ lub GeoJSON możesz importować wielokąty, na przykład granice parków lub obszary pomiarowe. Są widoczne obok zapisanych miejsc i śladów. Mogą mieć kolorowe obrysy, wypełnienia oraz otwory.
+
+Aby zachować obszary, wyeksportuj listę w formacie KMZ lub GeoJSON. Format GPX nie obsługuje wielokątów, więc opcja **Eksport GPX** jest niedostępna dla list zawierających choć jeden obszar.

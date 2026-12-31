@@ -1,34 +1,34 @@
 ---
-title: Como uso a versión flatpak da aplicación?
-slug: como-uso-a-versión-flatpak-da-aplicación
-description: Preguntas frecuentes para a aplicación Organic Maps
+title: "Como instalo e uso Organic Maps en Linux con Flatpak?"
+description: "Instala Organic Maps con Flatpak en Linux, descarga mapas para usalos sen conexión, planifica rutas e xestiona marcadores cos controis da versión de escritorio."
+updated: "2026-12-31"
+slug: "como-uso-a-versión-flatpak-da-aplicación"
+aliases:
+  - "/gl/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /gl/faq/linux/how-to-use-flatpak/
 ---
 
-Para instalar OM en Linux con flatpak, abra o terminal e introduza `flatpak install flathub app.organicmaps.desktop`
+Unha vez configurados Flatpak e Flathub, executa `flatpak install flathub app.organicmaps.desktop`. Abre Organic Maps desde o menú de aplicacións.
 
-Unha vez instalada a aplicación, pode usar a roda de desprazamento do rato ou os controis da barra de menú da dereita para ampliar a área pola que desexa navegar e descargar mapas para esa área. Tamén podes facer clic na icona «descargar» na parte inferior dereita. Unha vez que descargues os mapas das rexións que che importan, a aplicación debería funcionar mesmo sen conexión a Internet.
+Amplía o mapa coa roda do rato ou coa barra de ferramentas e descarga o mapa de cada rexión que precises. Tamén podes premer en **Descargar mapas** na barra de ferramentas. Unha vez descargados, os mapas funcionan sen conexión.
 
-Podes pasar o rato sobre as distintas iconas para ver algún texto de axuda.
+Sitúa o punteiro sobre un botón para ver para que serve. As versións recentes para Linux usan GeoClue para determinar a túa posición. Se o teu escritorio admite esta función e queres ver a túa posición no mapa, permite o acceso á localización cando se che pida.
 
-Para realizar rutas e navegar paso a paso, tes un par de opcións. se coñeces as coordenadas GPS dos teus puntos de partida e de chegada, podes facer clic na icona de configuración (enriba da marca de verificación verde) e introducir as coordenadas do teu punto de partida e destino. Para establecer o punto de partida no mapa, fai clic na icona de navegación e selecciona «punto de inicio», despois manteña premida a tecla Maiúsculas e fai clic co botón esquerdo no mapa. Para definir o destino, cambia a «punto final» e fai clic nunha localización no mapa.
+Para consultar a vista previa dunha ruta, escolle **Saída** no menú de puntos da ruta, mantén premida a tecla Maiús e preme co botón esquerdo do rato no punto de partida no mapa. Escolle **Destino** (na captura aparece como «Finish point») e preme no punto final coa tecla Maiús premida. Para navegar desde a posición actual, comeza cunha ruta baleira e define só o destino. Cando a aplicación coñeza a túa posición e a ruta estea lista, preme en **Seguir ruta**.
 
-![Configurar o punto de inicio e o punto final](nav_points.png)
+![Menú de puntos da ruta co punto de partida, o punto intermedio e o punto de chegada](nav_points.png)
 
-Podes facer clic na icona azul directamente enriba da icona de configuración para borrar a navegación.
+Preme en **Limpar ruta** para quitar a ruta e os seus puntos.
 
-![borrar navegación](clear_route.png)
+![Botón Limpar ruta na barra de ferramentas](clear_route.png)
 
-Para buscar enderezos e destinos, fai clic na lupa e introduce o enderezo ou o termo de busca.
+Para buscar un lugar, preme na lupa e escribe un nome ou un enderezo.
 
-Para marcar unha localización como favorito, manteña premida a tecla Alt e prema co botón dereito do rato no lugar que desexa marcar. É posible que o marcador non estea visible inmediatamente; para ver e xestionar os marcadores, cómpre facer clic na icona da estrela vermella.
+Para gardar un marcador, mantén premida a tecla Alt e preme co botón dereito do rato nun lugar. Preme na estrela da barra de ferramentas para ver os teus marcadores e tracks.
 
-![visualización de marcadores](view_bookmarks.png)
+![Botón coa estrela para amosar os marcadores e tracks](view_bookmarks.png)
 
-A aplicación de escritorio de Linux úsase principalmente para fins de desenvolvemento (probas automatizadas e verificación da lóxica sen necesidade de compilar para móbiles). Calquera voluntario para mellorar a usabilidade da versión de Linux é benvido!
+A aplicación de escritorio está en fase beta. Os controis e as funcións son distintos dos das aplicacións móbiles. Agradecemos a túa axuda para mellorar a interface da aplicación para Linux.

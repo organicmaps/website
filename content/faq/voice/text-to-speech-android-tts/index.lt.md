@@ -1,67 +1,62 @@
 ---
-title: Teksto į kalbą funkcija „Android“.
-slug: teksto-į-kalbą-funkcija-android
-description: Vadovas, kaip priversti TTS veikti „Android“.
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Kaip Android įrenginyje nustatyti kalbos sintezę be interneto ryšio?"
+description: "Android įrenginyje pasirinkite kalbos sintezės variklį, atsisiųskite balsą ir be interneto ryšio išbandykite jį programoje Organic Maps."
+updated: "2026-12-31"
+slug: "teksto-į-kalbą-funkcija-android"
 aliases:
-  - /lt/faq/voice/text-to-speech-android-tts/
+  - "/lt/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Santrauka
+<span id="summary"></span><span id="santrauka"></span><span id="instructions"></span><span id="instrukcijos"></span>Atidarykite Android nustatymus ir ieškokite **Kalbos sintezė**. Pasirinkite įdiegtą kalbos sintezės (TTS) variklį, atsisiųskite savo kalbos balsą ir paleiskite pavyzdį. Programoje Organic Maps pasirinkite tą pačią nurodymų balsu kalbą ir išbandykite balsą. Jei pakeitus sistemos variklį naujas balsas neveikia, iš naujo paleiskite Organic Maps.
 
-Organic Maps naudoja sistemos teksto į kalbą (TTS) variklį, kad pateiktų nurodymus balsu. Numatytieji varikliai skiriasi priklausomai nuo įrenginio. Galimi pasirinkimai: „Google“ tekstas į kalbą, įrenginio gamintojo variklis arba trečiosios šalies variklis.
+<details id="screenshots">
+<summary><span id="ekrano-nuotraukos"></span>Android nustatymų ekranų pavyzdys</summary>
 
-Oficiali Organic Maps rekomendacija yra [RHVoice](https://rhvoice.org/), kuri yra nemokama atvirojo kodo kalbos variklis, kurį galima atsisiųsti iš [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) ir [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Šios ekrano kopijos rodo **Prieinamumas → Kalbos sintezės išvestis** viename Android įrenginyje. Meniu pavadinimai ir vietos skiriasi priklausomai nuo Android versijos ir gamintojo. Lengviausias būdas rasti nustatymą paprastai yra ieškoti **Kalbos sintezė**.
 
-## Instrukcijos
+| Android nustatymai | Prieinamumo nustatymai |
+| --- | --- |
+| ![Android nustatymai su paryškintu pritaikymu neįgaliesiems](tts_config_1.png) | ![Pritaikymo neįgaliesiems nustatymai su paryškinta kalbos sintezės išvestimi](tts_config_2.png) |
 
-- „Android“ įrenginyje atidarykite nustatymų programą
-- Pasirinkite Papildomi nustatymai, tada – Prieinamumas
-- Pasirinkite pageidaujamą variklį, kalbos greitį ir toną
-- **Iš naujo paleiskite Organic Maps programą**
-- Atidarykite Nustatymai => Balso instrukcijos Organic Maps programėlėje ir nustatykite
-- Jei balsas neveikia, iš naujo paleiskite Organic Maps programą (arba iš naujo paleiskite įrenginį).
+</details>
 
-Jei nerandate atitinkamo nustatymo, atidarykite nustatymų programą ir ieškokite Tekstas į kalbą.
+## Kurie kalbos sintezės varikliai palaiko mano kalbą? {#engines}
 
-P.S. Atminkite, kad šie veiksmai skirsis priklausomai nuo jūsų naudojamo telefono prekės ženklo.
+Galimi kalbos sintezės varikliai ir kalbų paketai neprisijungus priklauso nuo įrenginio. Galite išbandyti Google kalbos paslaugas, įrenginio gamintojo variklį arba atvirojo kodo variklį, pvz., [RHVoice](https://rhvoice.org/). RHVoice pasiekiama iš [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) ir [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Atidarykite RHVoice ir atsisiųskite balsą](https://rhvoice.org/installation/) prieš pasirinkdami jį kaip sistemos variklį.
 
-Minėtos parinktys gali nebūti rodomos, jei jūsų įrenginyje dar neįdiegta TTS. Norėdami įdiegti bet kurį iš jų, palaikančių jūsų gimtąją kalbą, žr. toliau pateiktą lentelę.
+Norėdami rasti savo kalbai skirtus variklius, naudokite toliau pateiktą lentelę. Prieš įdiegdami patikrinkite dabartinį balsų sąrašą ir ar jie veikia neprisijungę. Palaikymas skiriasi priklausomai nuo įrenginio ir versijos. Kai kuriuose įrašuose aprašomos funkcijos, kurias planuojama išleisti ateityje.
 
-## Ekrano nuotraukos
-
-|             |             |
-| ------------ | ------------ |
-![Nustatymai](tts_config_1.png "Nustatymai") ​​| ![Accessibility](tts_config_2.png "Prieinamumas")
-
-## Varikliai {#engines}
-
-Žemiau pateikiamas išsamus sąrašas, kuriame rodomi keli varikliai ir jų palaikomos kalbos (atsisiuntimo nuorodas rasite po lentele):
+<details>
+<summary>Palyginkite kalbos sintezės variklius pagal kalbą</summary>
 
 {{ <tts_table lang /> }}
 
-## Sprendimai
+</details>
 
-Jei kyla problemų inicijuojant RHVoice TTS variklį LineageOS ar kituose tinkintuose ROM, išbandykite šį sprendimą. „RHVoice“ gali netinkamai inicijuoti ir programa gali sugesti, ypač jei anksčiau savo telefone nenaudojote jokio TTS variklio (pvz., naujai įdiegėte, atkūrėte gamyklinius nustatymus ir pan.). Jei naudojate tinkintą ROM, pvz., „LineageOS“, <ins>be Google Play paslaugų ir „Google“ kalbėjimo paslaugų</ins> ir norite naudoti „RHVoice“ kaip pageidaujamą TTS variklį, vadovaukitės toliau pateiktomis instrukcijomis.
+## Kaip patikrinti balsą neprisijungus? {#testing}
 
-1. Įdiekite [eSpeak TTS modulį](https://f-droid.org/en/packages/com.reecedunn.espeak), pasiekiamą F-Droid
-2. Nustatykite jį kaip pageidaujamą sistemos variklį
-    - Eikite į pagrindinį „LineageOS“ **Nustatymai**.
-    - Slinkite žemyn iki **Prieinamumas**.
-    - Pasirinkite **teksto į kalbą išvestis** ir **Preferred engine** (kairėje pusėje) ir įsitikinkite, kad pasirinkta **eSpeak**.
-3. Grįžkite atgal ir paspauskite **play**, kad pamatytumėte, ar jis veikia
-4. Įdiekite [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/), pasiekiamą F-droid.
-    - Atidarykite jį, pasirinkite kalbą, kurią norite naudoti, bakstelėkite debesies piktogramą (kairėje), kad atsisiųstumėte balsus.
-    - Paspauskite paleidimo mygtuką, kad patikrintumėte, ar jis veikia
-5. Nustatykite **RHVoice** kaip pageidaujamą variklį (žr. 2 veiksmą)
-6. Dabar turėtumėte galėti naudoti RHVoice be jokių problemų
+<span id="testavimas"></span>Prieš kelionę atsijunkite nuo interneto. Programoje Organic Maps atidarykite **Nustatymai → Balso instrukcijos** ir įjunkite nurodymus balsu. Pasirinkite atsisiųstą kalbą, patikrinkite garsumo slankiklį ir palieskite **Išbandyti balso instrukcijas (kalbos sintezę)**. Jei nėra bandymo parinkties arba nieko negirdite, pabandykite paleisti pavyzdį Android nustatymuose. Patikrinkite atsisiųstą balsą, medijos garsumą ir Bluetooth ryšį. Jei vis tiek negirdite nurodymų arba jie nutyla, kai ekranas išjungtas, [šalinkite nurodymų balsu triktis](@/faq/voice/cant-hear-instructions/index.lt.md).
 
-## Testavimas
+<details>
+<summary>Organic Maps balso bandymo ekrano pavyzdys</summary>
 
-Norėdami išbandyti balso instrukcijas, OM meniu „Nustatymai → Balso instrukcijos“ galite bakstelėti „Balso nurodymų tikrinimas (TTS, tekstas į kalbą)“ arba iš tikrųjų galite pradėti navigaciją, kad gautumėte bet kokią balso išvestį. Organic Maps neduos jokių nurodymų balsu, kol stovite vietoje.
+Ekrano kopijoje rodomas nurodymų balsu testavimo mygtukas. Tai gali atrodyti kitaip jūsų programos versijoje.
 
-![TTS testas](tts_test.png "TTS testas")
+![Organic Maps nustatymai su paryškintu nurodymų balsu bandymo mygtuku](tts_test.png)
+
+</details>
+
+## Ką daryti, jei nustatymai užstringa, kai sistemoje LineageOS atidarau kalbos sintezės funkciją? {#workarounds}
+
+<span id="sprendimai"></span>LineageOS 18.1 versijos naudotojas, įdiegęs tik vieną kalbos sintezės variklį, [pranešė, kad nustatymai užstrigo atidarius kalbos sintezės išvestį](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Jei taip nutinka su RHVoice, pabandykite atlikti šiuos veiksmus.
+
+1. Įdiekite antrąjį variklį, pvz., [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), šalia RHVoice.
+2. Iš naujo atidarykite **Kalbos sintezės išvestį**, pasirinkite eSpeak kaip pageidaujamą variklį ir paleiskite pavyzdį.
+3. Atidarykite RHVoice, atsisiųskite ir patikrinkite savo kalbos balsą, tada pasirinkite RHVoice kaip pageidaujamą sistemos variklį.
+4. Dar kartą išbandykite balsą Android nustatymuose ir programoje Organic Maps.
+
+Šis sprendimas padėjo kai kuriems vartotojams, tačiau jis neišspręs visų kalbos sintezės problemų. Jei nustatymai vis tiek stringa, nurodykite įrenginio modelį ir sistemos versiją, kai pranešate apie problemą LineageOS kūrėjams. Jei pavyzdys leidžiamas Android nustatymuose, bet Organic Maps tyli, [patikrinkite nurodymų balsu nustatymus](@/faq/voice/cant-hear-instructions/index.lt.md).

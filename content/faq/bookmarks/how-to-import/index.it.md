@@ -1,27 +1,29 @@
 ---
-title: Come importare segnalibri e tracce in formato KML, KMZ, KMB o GPX, GeoJSON (JSON)?
-slug: come-importare-segnalibri-e-tracce-in-formato-kml-kmz-kmb-geojson-json-o-gpx
-description: Istruzioni passo passo per importare segnalibri e tracce condivise con te nei formati KML, KMZ, KMB o GPX, GeoJSON (JSON)
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Come posso importare i segnalibri e le tracce GPX in Organic Maps?"
+description: "Importa file KML, KMZ, GPX, GeoJSON e i file supportati di Google Takeout su Android e iOS. Scopri come trasferire un elenco salvato come file KMB da Android a iPhone."
+updated: "2026-12-31"
+slug: "come-importare-segnalibri-e-tracce-in-formato-kml-kmz-kmb-geojson-json-o-gpx"
 aliases:
-  - /it/faq/bookmarks/how-to-import/
-  - /it/faq/bookmarks/come-importare-segnalibri-e-tracce-in-formato-kml-kmz-kmb-o-gpx/
+  - "/it/faq/bookmarks/how-to-import/"
+  - "/it/faq/bookmarks/come-importare-segnalibri-e-tracce-in-formato-kml-kmz-kmb-o-gpx/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Puoi importare segnalibri inviati da Organic Maps o app di terze parti se esportano segnalibri nei formati KML, KMZ, KMB, GPX, GeoJSON (JSON).
+Organic Maps può importare file KML, KMZ, GPX e GeoJSON, incluso **Saved Places.json** di Google Takeout nel formato GeoJSON. Potrebbe essere necessario convertire altri file JSON. Vedi [come importare aree poligonali](@/faq/bookmarks/how-to-import/index.it.md#kml-polygons) di seguito.
 
-Per importare un singolo file:
+Scarica il file sul tuo dispositivo, quindi utilizza **Apri con** o **Condividi** e scegli Organic Maps. Puoi anche aprire **Preferiti e tracce** e toccare **Importa preferiti e tracce**. Su Android puoi selezionare una cartella per importare i file supportati da quella cartella e dalle sue sottocartelle. Android limita l'accesso ad alcune cartelle. Su iOS, seleziona un file alla volta. Un backup KMZ può contenere diversi elenchi.
 
-1. Individua il file KML, KMZ, KMB, GPX, GeoJSON (JSON) condiviso con i segnalibri inviati tramite e-mail, messaggistica istantanea o archiviazione cloud, ad esempio iCloud o Google Drive.
-2. Tocca una volta o tocca e tieni premuto il file KML, KMZ, KMB, GPX, GeoJSON (JSON) con i segnalibri e scegli Apri con Organic Maps (Android) o "Importa con Organic Maps" (iOS) nella finestra pop-up.
-3. Si aprirà con Organic Maps e vedrai "Segnalibri caricati con successo!". Puoi trovarli sulla mappa o nella schermata del menu Segnalibri.
+Android supporta anche i file KMB. Il selettore file iOS non li mostra. Per spostare l'elenco su iPhone, importa il file KMB su Android, esporta l'elenco come file KMZ e apri il file KMZ sul tuo iPhone.
 
-È anche possibile importare segnalibri e tracce in batch:
+Controlla **Preferiti e tracce** per l'elenco importato. Se il file non si apre, assicurati che sia sul tuo dispositivo, aggiorna l'app e prova a importarlo dall'interno dell'app. Se il problema persiste, [segnala il problema](@/faq/app/report-a-bug/index.it.md). Includi il formato del file, il messaggio di errore e un file di esempio senza dati personali. Controlla l'elenco prima di importare nuovamente per evitare duplicati.
 
-1. Apri Organic Maps e tocca il pulsante stella per aprire l'elenco di segnalibri e tracce. Premi il pulsante "Importa segnalibri e tracce".
-2. Seleziona una cartella con file KML, KMZ, KMB, GPX, GeoJSON (JSON). Organic Maps lo scansionerà includendo le sottocartelle e importerà tutti i file supportati con segnalibri e tracce. Puoi scegliere la cartella principale per eseguire la ricerca in tutto lo spazio di archiviazione.
+Scopri [come trasferire i luoghi salvati da Google Maps o MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.it.md) o [come seguire una traccia GPX importata](@/faq/navigation/navigate-gpx-track/index.it.md).
+
+## Posso importare, visualizzare ed esportare aree poligonali? {#kml-polygons}
+
+Sì. Puoi importare poligoni come confini di parchi o aree di rilevamento da file KML, KMZ o GeoJSON. Appaiono accanto ai luoghi e alle tracce salvate e possono avere contorni e riempimenti colorati, oltre a fori interni.
+
+Esporta l'elenco come KMZ o GeoJSON per mantenere le aree. GPX non può memorizzare poligoni, quindi **Esporta GPX** non è disponibile per nessun elenco che contiene un'area.

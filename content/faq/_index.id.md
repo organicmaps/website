@@ -1,9 +1,16 @@
 ---
 render: false
-title: Pertanyaan yang Sering Diajukan
-description: FAQ ini memiliki jawaban atas banyak pertanyaan tentang aplikasi Organic Maps, kontributor kami, dan proyek kami
+title: "Pertanyaan umum tentang Organic Maps"
+description: "Dapatkan bantuan untuk menggunakan peta luring, navigasi, GPS, penanda, dan trek di Organic Maps. Temukan panduan penyiapan, langkah untuk mengatasi masalah, dan jawaban atas pertanyaanmu tentang aplikasi ini."
 extra:
-  menu_title: FAQ
+  menu_title: "Bantuan"
+  start_here: true
+  topic_titles:
+    "app": "Aplikasi"
+    "bookmarks-and-tracks": "Penanda dan trek"
+    "map": "Peta"
+    "map-editing": "Penyuntingan peta"
+    "voice-directions": "Panduan suara"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

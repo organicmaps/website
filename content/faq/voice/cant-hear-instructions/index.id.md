@@ -1,25 +1,22 @@
 ---
-title: Saya tidak dapat mendengar instruksi suara
-slug: saya-tidak-dapat-mendengar-instruksi-suara
-description: Panduan pemecahan masalah untuk instruksi suara dalam navigasi
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 20
+title: "Mengapa petunjuk navigasi tidak terdengar?"
+description: "Periksa volume, koneksi Bluetooth, suara luring, dan izin latar belakang jika panduan suara tidak terdengar di Organic Maps."
+updated: "2026-12-31"
+slug: "saya-tidak-dapat-mendengar-instruksi-suara"
 aliases:
-  - /id/faq/voice/cant-hear-instructions/
+  - "/id/faq/voice/cant-hear-instructions/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 10
 ---
 
-Panduan suara tersedia untuk rute berkendara, berjalan kaki, dan bersepeda. Panduan ini bisa tetap terdengar saat layar mati jika ponsel mengizinkan akses lokasi dan pemutaran audio di latar belakang.
+Panduan suara tersedia saat berkendara, bersepeda, atau berjalan kaki. Panduan bisa tetap terdengar saat layar mati jika perangkat mengizinkan aplikasi menggunakan lokasi dan memutar audio di latar belakang. Mode transportasi umum tidak memiliki petunjuk suara di setiap belokan.
 
-Jika kamu tidak dapat mendengar instruksi suara:
+Mulai navigasi dan aktifkan petunjuk suara di Organic Maps. Periksa volume media atau navigasi serta perangkat pemutar audio. Suara mungkin diarahkan ke headset Bluetooth atau pengeras suara mobil. Untuk menguji suara tanpa berkendara, gunakan opsi pengujian atau pratinjau di pengaturan aplikasi.
 
-* Harap pastikan volume perangkat kamu tidak dimatikan. Kamu dapat mengubah level volume dengan tombol volume perangkat kamu. Untuk melakukan itu, kamu mungkin perlu menonaktifkan opsi “Ubah dengan Tombol” (jika diaktifkan) di pengaturan perangkat → Suara.
+Di Android, pasang dan pilih mesin pengubah teks menjadi ucapan, lalu unduh suara untuk bahasamu. Uji di pengaturan Android. Jika mengganti mesin, mulai ulang Organic Maps. Di iOS, kamu bisa memilih dan mendengarkan contoh suara navigasi yang sudah terpasang.
 
-* Silakan laporkan masalah Bluetooth apa pun dengan detail yang diperlukan di [GitHub kami](https://github.com/organicmaps/organicmaps/issues)
+Jika petunjuk berhenti saat layar dikunci, periksa izin lokasi di latar belakang dan pembatasan baterai. Pengaturan aksesibilitas Android **Pilih untuk Diucapkan → Baca di latar belakang** mengontrol fitur terpisah. Pengaturan itu tidak mengaktifkan panduan suara di Organic Maps.
 
-* Jika kamu pengguna Android dan opsi ini dinonaktifkan (atau beberapa bahasa yang didukung tidak tersedia), silakan periksa [Pengaturan TTS](@/faq/voice/text-to-speech-android-tts/index.id.md).
-
-Lihat pilihan suara di pengaturan panduan suara aplikasi. Jika bahasamu belum tersedia, pasang suara untuk bahasa tersebut melalui pengaturan ucapan di ponsel.
+Di Android, pelajari cara [menyiapkan pengubah teks menjadi ucapan dan mengunduh suara luring](@/faq/voice/text-to-speech-android-tts/index.id.md). Untuk bantuan dengan layar mobil, lihat [Android Auto](@/faq/app/how-to-use-android-auto/index.id.md) atau [Apple CarPlay](@/faq/app/carplay/index.id.md).

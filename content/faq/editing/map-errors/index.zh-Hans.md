@@ -1,26 +1,20 @@
 ---
-title: 地图上有些地方缺失或名称有误
-slug: 地图上有些地方缺失或名称有误
-description: "关于在 Organic Maps 中直接或通过 OpenStreetMap.org 更正地图错误、修改和更新对象的提示"
-updated: "2024-06-12"
-
+title: "如何报告地图上缺失的地点或错误？"
+description: "通过 OpenStreetMap 备注报告缺失的地点或不正确的地图信息，也可以选择编辑器自行更正。"
+updated: "2026-12-31"
+slug: "地图上有些地方缺失或名称有误"
+aliases:
+  - "/zh-Hans/faq/editing/map-errors/"
 taxonomies:
   faq: ["地图编辑"]
-
 extra:
-  order: 30
-aliases:
-  - /zh-Hans/faq/editing/map-errors/
+  order: 10
 ---
 
-我们的地图数据源是 [OpenStreetMap](https://welcome.openstreetmap.org/)（简称 OSM）。这是一个类似维基百科的地图项目，任何人都可以创建和编辑地图。
+在准确的位置添加 OpenStreetMap 备注。说明哪里有误以及你是如何得知的。可以使用 [OpenStreetMap.org](https://www.openstreetmap.org/)，也可以在 Organic Maps 中选择地点，使用报告选项（如果有）。请提供其他制图者可以核实的细节，例如商家的正确名称，或两条小径应该在哪里相交。查看[如何添加备注](@/faq/editing/advanced-map-editing/index.zh-Hans.md#osm-note)。
 
-如果你发现不准确的信息，或者发现地图上缺少某些对象，你可以给 OSM 编辑者 [留言](https://www.openstreetmap.org/note/new)，或者 [注册](https://www.openstreetmap.org/user/new) 并编辑地图。
+备注是公开的，志愿者可能需要一些时间来处理。要从 Organic Maps 上传备注，请登录 OpenStreetMap 并连接互联网。在 OpenStreetMap 网站上，无需账号也能添加备注。如果想跟进回复，请先登录。请勿填写私人联系方式。如要为自己保存地点，请使用书签。
 
-参与的人越多，我们就能得到更详细的地图。我们相信，由开放社区创建的全球最详细地图只是时间的问题。
+如果知道需要修改什么，你可以[在 Organic Maps 中编辑或添加地点](@/faq/editing/organic-maps-map-editing/index.zh-Hans.md)。如需编辑道路、小径或建筑物轮廓，或移动现有地点，请使用 [OpenStreetMap 编辑器](@/faq/editing/advanced-map-editing/index.zh-Hans.md)。
 
-**请注意：**
-
-* 你还可以通过 Organic Maps 直接添加新地点，编辑现有兴趣点和建筑信息（地址、营业时间、名称）。 一旦使用 OSM 账户登录，你的编辑将自动上传到OSM。请在编辑时小心，因为你的编辑将对所有其他用户可见。
-
-* OpenStreetMap 数据库每分钟更新一次。 我们的目标是每月 1 到 4 次更新应用中的地图。 如果你在 OSM中进行了修改，你的编辑将出现在未来的地图更新中。
+报告错误前，请先更新已下载的地图。Organic Maps 使用的是 OpenStreetMap 在特定日期的数据副本。可能已经有人在线修正了错误，你需要下载[更新的地图](@/faq/map/update-offline-maps/index.zh-Hans.md#map-data-date)才能看到变化。

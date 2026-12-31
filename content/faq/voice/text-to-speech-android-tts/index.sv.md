@@ -1,67 +1,62 @@
 ---
-title: Text-till-tal på Android
-slug: text-till-tal-på-android
-description: Guide om hur du får TTS att fungera på Android
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Hur ställer jag in text-till-tal för användning offline på Android?"
+description: "Välj en text-till-tal-motor på Android, ladda ner en röst och testa den offline i Organic Maps."
+updated: "2026-12-31"
+slug: "text-till-tal-på-android"
 aliases:
-  - /sv/faq/voice/text-to-speech-android-tts/
+  - "/sv/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Sammanfattning
+<span id="summary"></span><span id="sammanfattning"></span><span id="instructions"></span><span id="instruktioner"></span>Öppna Android-inställningarna och sök efter **Text-till-tal**. Välj en installerad talmotor, ladda ner en röst för ditt språk och spela upp ett röstprov. I Organic Maps, välj samma språk för röstanvisningar och testa rösten. Om den nya rösten inte fungerar efter att du har bytt systemmotor, starta om Organic Maps.
 
-Organic Maps använder systemets text-till-tal-motor (TTS) för röstinstruktioner. Standardmotorerna varierar beroende på enhet. Alternativen kan inkludera Google Text-to Speech, enhetstillverkarens motor eller en tredjepartsmotor.
+<details id="screenshots">
+<summary><span id="skarmdumpar"></span>Exempel på inställningsskärmar i Android</summary>
 
-Den officiella rekommendationen från Organic Maps är [RHVoice](https://rhvoice.org/), som är en gratis talmotor med öppen källkod som kan laddas ner från [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) och [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Dessa skärmdumpar visar **Tillgänglighet → Text-till-tal-utdata** på en Android-enhet. Menynamn och platser varierar beroende på Android-version och tillverkare. Det enklaste sättet att hitta inställningen är vanligtvis att söka efter **Text-till-tal**.
 
-## Instruktioner
+| Android-inställningar | Tillgänglighetsinställningar |
+| --- | --- |
+| ![Android-inställningar med tillgänglighet markerad](tts_config_1.png) | ![Tillgänglighetsinställningar med text-till-tal-utgång markerad](tts_config_2.png) |
 
-- Öppna appen Inställningar på din Android-enhet
-- Välj Ytterligare inställningar och välj sedan Tillgänglighet
-- Välj önskad motor, talhastighet och tonhöjd
-- **Starta om appen Organic Maps**
-- Öppna Inställningar => Röstinstruktioner i Organic Maps och ställ in det
-- Starta om appen Organic Maps igen (eller starta om enheten) om rösten inte fungerar
+</details>
 
-Om du inte kan hitta den relevanta inställningen, öppna inställningsappen och sök efter Text-till-tal.
+## Vilka talmotorer stöder mitt språk? {#engines}
 
-P.S: Observera att dessa steg kommer att variera beroende på vilket telefonmärke du använder.
+Tillgängliga talmotorer och offlinespråkpaket varierar beroende på enhet. Du kan prova Google Speech Services, din enhetstillverkares motor eller en talmotor med öppen källkod som [RHVoice](https://rhvoice.org/). RHVoice är tillgängligt från [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) och [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Öppna RHVoice och ladda ner en röst](https://rhvoice.org/installation/) innan du väljer RHVoice som systemmotor.
 
-Nämnda alternativ kanske inte visas om du inte redan har en TTS installerad på din enhet. Se tabellen nedan för att installera någon av dem som stöder ditt modersmål.
+Använd tabellen nedan för att hitta motorer för ditt språk. Innan du installerar en, kontrollera dess nuvarande lista över röster och om de fungerar offline. Supporten varierar beroende på enhet och version. Vissa poster beskriver funktioner som planeras för en framtida utgåva.
 
-## Skärmdumpar
-
-|             |             |
-| ----------- | ----------- |
-![Inställningar](tts_config_1.png "Inställningar") | ![Tillgänglighet](tts_config_2.png "Tillgänglighet")
-
-## Motorer {#engines}
-
-Nedan finns en omfattande lista som visar flera motorer och de språk de stöder (nedladdningslänkar finns efter tabellen):
+<details>
+<summary>Jämför talmotorer efter språk</summary>
 
 {{ <tts_table lang /> }}
 
-## Lösningar
+</details>
 
-Om du har problem med att initiera RHVoice TTS-motorn på LineageOS eller andra anpassade ROM, prova den här lösningen. RHVoice kanske inte initieras ordentligt och appen kan krascha, särskilt om du inte har använt någon TTS-motor på din telefon tidigare (t.ex. nyinstallation, fabriksåterställning, etc.). Om du använder en anpassad ROM som LineageOS <ins>utan Google Play-tjänster och taltjänster från Google</ins> och du vill använda RHVoice som din föredragna TTS-motor, följ instruktionerna nedan som en lösning:
+## Hur testar jag rösten offline? {#testing}
 
-1. Installera [eSpeak TTS-motorn](https://f-droid.org/en/packages/com.reecedunn.espeak) tillgänglig på F-Droid
-2. Ställ in den som den föredragna systemmotorn
-    - Gå till LineageOS huvud **Inställningar**.
-    - Scrolla ner till **Tillgänglighet**.
-    - Välj **text-till-tal-utdata** och **Önskad motor** (vänster sida) och se till att **eSpeak** är valt.
-3. Gå tillbaka och tryck på **spela** för att se om det fungerar
-4. Installera [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) tillgängligt på F-droid.
-    - Öppna den, välj det språk du vill använda, tryck på molnikonen (längst till vänster) för att ladda ner röster.
-    - Tryck på play-knappen för att kontrollera om det fungerar
-5. Ställ in **RHVoice** som önskad motor (se steg 2)
-6. Nu bör du kunna använda RHVoice utan problem
+<span id="testning"></span>Koppla från internet innan din resa. I Organic Maps, öppna **Inställningar → Röstinstruktioner** och aktivera röstinstruktioner. Välj ett språk du har laddat ner, kontrollera volymreglaget och tryck på **Testa röstinstruktioner (TTS, text-till-tal)**. Om testet saknas eller om du inte hör något, försök spela upp ett röstprov i Android-inställningarna. Kontrollera den nedladdade rösten, mediavolymen och Bluetooth-anslutningen. Om du fortfarande inte kan höra vägbeskrivningar eller om de stannar när skärmen är avstängd, [felsöker du röstanvisningar](@/faq/voice/cant-hear-instructions/index.sv.md).
 
-## Testning
+<details>
+<summary>Exempel på skärmen för att testa rösten i Organic Maps</summary>
 
-För att testa röstinstruktionerna kan du trycka på “Testa röstanvisningar (TTS, text-till-tal)” i OM-menyn “Inställningar → Röstinstruktioner” eller så kan du faktiskt starta en navigering för att ta emot röstutdata. Organic Maps ger dig inga röstinstruktioner medan du står still.
+Skärmdumpen visar knappen för att testa röstanvisningar. Det kan se annorlunda ut i din version av appen.
 
-![TTS-test](tts_test.png "TTS-test")
+![Inställningarna i Organic Maps med knappen för att testa röstanvisningar markerad](tts_test.png)
+
+</details>
+
+## Vad händer om Inställningar kraschar när jag öppnar Text-till-tal på LineageOS? {#workarounds}
+
+<span id="losningar"></span>En LineageOS 18.1-användare med bara en text-till-tal-motor installerad [rapporterade att Inställningar kraschade när användaren öppnade text-till-tal-utdata](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Om detta händer med RHVoice, prova följande steg.
+
+1. Installera en andra motor, till exempel [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), bredvid RHVoice.
+2. Öppna **Text-till-tal-utdata** igen, välj eSpeak som önskad motor och spela upp ett röstprov.
+3. Öppna RHVoice, ladda ner och testa en röst för ditt språk och välj sedan RHVoice som den föredragna systemmotorn.
+4. Testa tal i Android-inställningarna och Organic Maps igen.
+
+Den här lösningen har hjälpt vissa användare, men den löser inte alla text-till-tal-problem. Om inställningarna fortfarande kraschar, inkludera din enhetsmodell och systemversion när du rapporterar problemet till LineageOS. Om röstprovet spelas upp i Android-inställningarna men Organic Maps förblir tyst, [kontrollera inställningarna för röstvägledning](@/faq/voice/cant-hear-instructions/index.sv.md).

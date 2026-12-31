@@ -1,28 +1,38 @@
 ---
-title: Ibilbide bat nola sortu eta nabigazioa abiarazi
-slug: ibilbide-bat-nola-sortu-eta-nabigazioa-abiarazi
-description: Ibilbidea eraikitzeko eta mapa erabiliz nabigatzeko gida
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Nola planifikatu ibilbide bat eta hasi nabigazioa?"
+description: "Planifikatu ibilbidea Organic Maps aplikazioan, hasi nabigazioa, gehitu edo berrantolatu geldialdiak eta saihestu bidesariak, autobideak, ferryak edo zolatu gabeko bideak."
+updated: "2026-12-31"
+slug: "ibilbide-bat-nola-sortu-eta-nabigazioa-abiarazi"
 aliases:
-  - /eu/faq/map/how-to-create-a-route/
+  - "/eu/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["ibilbideak-eta-nabigazioa"]
+extra:
+  order: 10
 ---
 
-Zure kokapena mapan zehaztu ondoren, aukeratu helmuga.
-Modu hauetako bat erabil dezakezu:
+Bilatu helmuga, hautatu laster-marka bat edo sakatu mapako leku bat. Sakatu **Helmuga** distantzia eta bidaiaren iraupen zenbatetsia ikusteko. Autoz, oinez edo bizikletaz joateko moduan, sakatu **Hasi** zure uneko kokapenetik nabigatzeko. Garraio publikoaren moduan bidaiaren aurrebista ikus dezakezu. Nabigazioa amaitzeko, ireki ibilbidearen menua eta sakatu **Gelditu**.
 
-* Sakatu bilaketa botoia
-* sakatu laster-marken botoia
-* Sakatu mapako edozein leku
+Beste toki batetik abiatzen den ibilbidearen aurrebista ikusteko, hautatu abiapuntu bat eta sakatu **Abiapuntua**. Iritsi aurretik planifika dezakezu bidaia. Nabigazioa zure uneko kokapenetik hasten da, eta beraz telefonoak [zure kokapena zehaztu](@/faq/map/can-not-find-position/index.eu.md) behar du. Abiatu aurretik, [deskargatu ibilbideko eskualde guztien mapak](@/faq/app/offline-maps/index.eu.md#download-maps).
 
-Helmuga-puntua aukeratu ondoren, sakatu beheko «Ibilbidea» botoia. Ibilbidea sortuko da eta distantzia eta bidaiaren denbora estimatua ikusiko dituzu. Ibilbide mota alda dezakezu pantailaren goialdean dagoen Kotxea, Oinezkoa, Metroa, Bizikleta edo Erregela ikonoa sakatuta. Garraio publikoaren moduan, ibilbidearen aurrebista ikus dezakezu. Autoz, oinez edo bizikletaz nabigatzen hasteko, sakatu «Hasi» botoia. Sakatu pantailaren beheko eskuineko izkinan dagoen gezi-ikurra eta ukitu Gelditu ibilbidea amaitzeko.
+Ikasi [geldialdiak nola gehitu edo berrantolatu](@/faq/map/how-to-create-a-route/index.eu.md#route-stops) eta [bide mota jakin batzuk nola saihestu](@/faq/map/how-to-create-a-route/index.eu.md#avoid-roads).
 
-Beste abiapuntu bat aukera dezakezu («Ibilbidetik» botoia) ibilbide bat aurreikusteko, baina nabigazioa zure uneko kokapenetik soilik dago erabilgarri.
+## Nola gehitu geldialdiak, haien ordena aldatu edo optimizatu, edo ibilbidea alderantzikatu? {#route-stops}
 
-Gehienez 100 tarteko puntu gehi ditzakezu ibilbide bati. Tarteko puntu bat gehitzeko, sortu ibilbide bat hasieraren eta helmugaren artean, gero sakatu mapako puntu bat (edo hautatu laster-marketatik/bilaketa erabiliz) eta sakatu «Gehitu geltokia».
+Ibilbidea planifikatu ondoren, hautatu beste leku bat eta sakatu **Gehitu geldialdia**. Gehienez 100 tarteko geldialdi gehi ditzakezu mapako puntuak, bilaketaren emaitzak edo laster-markak erabilita.
 
-Autoaren ibilbidearen ezarpenak alda ditzakezu eta saihestu nahi dituzun errepide motak hauta ditzakezu (bidesaria, asfaltatu gabeko errepideak, autobideak, ferryak). Ireki aplikazioaren ezarpenak > Bideratze-aukerak > Aktibatu behar diren aukerak. Saihesteko aukerak ere bistaratzen dira ibilbidea eraikitzen denean, aukeraren bat aldatzeak ibilbidea alda dezake.
+Android-en eta iOS-en, ibilbideko puntuak berrantola ditzakezu edo edozein puntu kendu, baita abiapuntua edo helmuga ere. Sakatu **Ibilbidea alderantzikatu** ibilbide osoa alderantzikatzeko, geldialdi guztiak barne.
+
+**Ibilbidearen optimizazioa** aktibatuta dagoenean, Organic Maps aplikazioak aukeratzen du non sartu geldialdi berri bakoitza eta tarteko geldialdien ordena alda dezake. Geldialdiak ordena jakin batean egin behar badituzu, desaktibatu optimizazioa gehitu aurretik. Optimizazioak ez du kontuan hartzen uneko trafikoa.
+
+## Nola saihestu zenbait errepide, eskailera edo bidezidor zail? {#avoid-roads}
+
+Ireki **Ezarpenak → Bideratzeko aukerak** eta hautatu bidaia-modua. Android-en, modu bakoitzak bere fitxa du. Hiru moduetan saihestu ditzakezu ferryak.
+
+- **Autoz** — saihestu bidesariak, autobideak eta zolatu gabeko bideak.
+- **Bizikletaz** — saihestu eskailerak eta zolatu gabeko bideak.
+- **Oinez** — saihestu eskailerak, bidezidor zailak eta zolatu gabeko bideak.
+
+Egiaztatu ibilbidea abiatu aurretik. Ezarpen hauek OpenStreetMap-eko etiketen araberakoak dira, eta bidearen benetako zorua mapak adierazitakoaren desberdina izan daiteke. Ezin duzu nahieran markatu saihestu beharreko eremu bat. Desbideratze jakin bat hartzeko, gehitu geldialdiak erabili nahi dituzun bideetan.
+
+Ikusi, halaber, [ibilbide-arazoak eta ordezko ibilbideak](@/faq/navigation/routing-problems/index.eu.md), [garraio publikoaren estaldura](@/faq/navigation/public-transport/index.eu.md) eta [ibilbide bat gerorako nola gorde](@/faq/navigation/navigate-gpx-track/index.eu.md#save-route).

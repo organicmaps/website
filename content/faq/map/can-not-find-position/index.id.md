@@ -1,41 +1,36 @@
 ---
-title: "Aplikasi tidak dapat menemukan posisi saya di peta atau menunjukkan lokasi yang salah"
-slug: aplikasi-tidak-dapat-menemukan-posisi-saya-di-peta
-description: "Panduan pemecahan masalah untuk menyelesaikan masalah dengan lokasi dan posisi GPS saat ini di peta untuk perangkat iOS dan Android"
-updated: "2026-01-04"
+title: "Mengapa lokasi saya hilang atau tidak akurat di Organic Maps?"
+description: "Pelajari apa yang perlu diperiksa jika Organic Maps tidak menemukan posisi GPS atau menampilkannya secara tidak akurat, serta arti lingkaran dan panah di peta."
+updated: "2026-12-31"
+slug: "aplikasi-tidak-dapat-menemukan-posisi-saya-di-peta"
+aliases:
+  - "/id/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["lokasi-dan-kompas"]
 extra:
   order: 10
-aliases:
-  - /id/faq/map/can-not-find-position/
 ---
 
-Pastikan perangkat kamu memiliki GPS, layanan lokasi diaktifkan, dan izin lokasi diberikan ke Organic Maps.
+Aktifkan layanan lokasi di perangkat dan izinkan Organic Maps menggunakan lokasi presisimu. Pergilah ke luar ruangan dengan pandangan jelas ke langit dan tunggu sampai perangkat menerima sinyal satelit. Bangunan dan kondisi medan bisa menghalangi sinyal. Koneksi internet bisa membantu perangkat menemukan posisi lebih cepat, tetapi GPS berfungsi tanpa data seluler.
 
-**Android**
+Periksa apakah aplikasi peta lain di perangkat mengalami masalah yang sama. Beberapa tablet tidak memiliki penerima sinyal satelit, jadi periksa spesifikasi modelmu. Pelajari [arti lingkaran dan panah di sekitar posisimu](@/faq/map/can-not-find-position/index.id.md#accuracy-circle).
 
-Di perangkat kamu, buka Pengaturan → Lokasi. Lebih baik mengaktifkan mode Akurasi tinggi, karena memungkinkan lokasi GPS yang tepat.
+## Pengaturan lokasi Android {#android-location-settings}
 
-Jika perangkat Android kamu tidak dapat menentukan lokasi kamu, aktifkan (atau nonaktifkan, jika diaktifkan) opsi “Layanan Google Play” di pengaturan aplikasi.
+Di izin aplikasi pada perangkat, izinkan Organic Maps menggunakan lokasimu dan aktifkan **Lokasi presisi** jika tersedia. Di Android 12 atau lebih baru, pengaturan akurasi perangkat biasanya ada di **Pengaturan → Lokasi → Layanan lokasi → Akurasi Lokasi**. Di Android 9–11, cari di **Lokasi → Lanjutan → Akurasi Lokasi**. Pada versi lama, cari **Akurasi tinggi** di **Mode lokasi**. Nama menu berbeda menurut produsen.
 
-Catatan: Kamu hanya dapat melihatnya jika kamu menginstal (mengaktifkan) layanan Google Play di perangkat Android kamu. Layanan Google play digunakan untuk menentukan lokasi dengan lebih tepat, jika kamu mengalami masalah dengan keakuratan lokasi setelah kamu menonaktifkan opsi tersebut, aktifkan.
+Jika posisimu berhenti diperbarui, perbarui Organic Maps terlebih dahulu. Rilis Desember 2026 meningkatkan pemulihan GPS saat layanan lokasi Google berhenti merespons. Jika masalah terus terjadi, buka **Pengaturan → Privasi** di aplikasi. Jika **Layanan Lokasi Google Play** aktif, coba nonaktifkan. Aktifkan kembali jika akurasi memburuk. Di versi F-Droid, opsi ini nonaktif secara default dan mungkin muncul meski perangkat tidak memiliki layanan yang kompatibel.
 
-**iOS**
+Jika masalah hanya terjadi saat layar mati, periksa [pembatasan perekaman latar belakang dan lokasi](@/faq/bookmarks/android-track-recording/index.id.md). Jika juga terjadi saat aplikasi terbuka, [laporkan masalahnya](@/faq/app/report-a-bug/index.id.md) dan sertakan model perangkat, pengaturan, dan apa yang kamu amati.
 
-Jika kamu pengguna iPhone atau iPad, silakan periksa pengaturan iOS → Privasi → Layanan lokasi. Berbagi data geolokasi harus diaktifkan untuk Organic Maps.
+## Pengaturan lokasi iPhone dan iPad {#iphone-and-ipad-location-settings}
 
-**Lokasi yang salah ditampilkan di peta**
+Buka **Pengaturan → Privasi & Keamanan → Layanan Lokasi → Organic Maps**. Aktifkan akses lokasi dan **Lokasi Tepat**. Hanya model iPad Wi-Fi + Cellular yang memiliki GPS bawaan.
 
-1. Jika ada lingkaran semi-transparan besar di sekitar panah lokasi kamu di peta, itu berarti posisi kamu ditentukan dengan akurasi rendah, menggunakan koneksi WiFi atau seluler. Pastikan kamu mengaktifkan akurasi lokasi “Tepat” untuk Organic Maps di pengaturan sistem, dan cobalah pergi ke luar, jauh dari gedung tinggi dan pohon, untuk meningkatkan penerimaan sinyal GPS satelit.
+## Apa arti lingkaran di sekitar posisi saya? Mengapa saya melihat titik, bukan panah? {#accuracy-circle}
 
-2. Jika posisi kamu ditentukan secara tidak benar (misalnya, kamu berada di satu kota, tetapi aplikasi menunjukkan kota lain), maka kamu kemungkinan besar berada di area yang terpengaruh oleh sinyal GPS palsu (spoofing GPS) karena tindakan peperangan elektronik (EW). Dalam kasus seperti itu, satu-satunya solusi adalah pindah ke lokasi lain.
+Lingkaran menunjukkan tingkat ketelitian perangkat dalam memperkirakan posisimu. Lingkaran yang lebih besar berarti akurasi lebih rendah. Posisi sebenarnya masih mungkin berada di luar lingkaran.
 
-**Catatan:**
+Titik tanpa panah bisa berarti perangkat mengetahui posisinya tetapi tidak bisa menentukan arah hadapnya. Titik saja tidak berarti posisi tidak akurat. Beberapa perangkat, termasuk sejumlah tablet, tidak memiliki kompas.
 
-* Untuk menghindari data yang tidak diinginkan saat roaming, kamu dapat mematikan semua data seluler, mengaktifkan mode penerbangan, atau menonaktifkan data seluler untuk Organic Maps di pengaturan perangkat kamu. Perangkat Android dan iOS dapat menggunakan GPS dalam mode penerbangan.
-
-* Beberapa perangkat seluler tidak memiliki penerima GPS internal, seperti iPod Touch, iPad khusus WiFi, Amazon Kindle Fire/Kindle Fire HD 7, dan beberapa tablet Android. Di perangkat ini, semua aplikasi akan menampilkan perkiraan lokasi kamu yang terdeteksi menggunakan jaringan Wi-Fi, selama kamu terhubung ke internet.
-
-* Deteksi lokasi dengan satelit GPS (saat WiFi dan Jaringan Seluler dinonaktifkan) mungkin memerlukan waktu. Semakin lama GPS tidak digunakan, semakin lama waktu yang dibutuhkan. Kecepatan deteksi lokasi bergantung pada perangkat, bukan aplikasi. Pengoperasian GPS juga dipengaruhi oleh cuaca – ini berfungsi paling baik di luar ruangan saat langit cerah. Masalah mungkin muncul ketika mencoba menemukan lokasi kamu di dalam ruangan, di jalan sempit, atau ketika mengendarai mobil, dengan banyak logam di sekitarnya atau dengan logam/magnet pada casing perangkat.
+Jika posisimu benar tetapi panah menunjuk ke arah yang salah, lihat [pemecahan masalah kompas](@/faq/location/compass-and-orientation/index.id.md).

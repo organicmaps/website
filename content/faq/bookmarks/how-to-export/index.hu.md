@@ -1,18 +1,18 @@
 ---
-title: Hogyan lehet megosztani (exportálni) könyvjelzőket és számokat?
-slug: hogyan-lehet-megosztani-exportálni-könyvjelzőket-és-számokat
-description: Lépésről lépésre szóló útmutató könyvjelzők és számok exportálásához
-  az Organic Maps-ből más alkalmazásokba, valamint a névjegyekkel való megosztáshoz
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 10
+title: "Hogyan exportálhatom, oszthatom meg vagy menthetem biztonságba a könyvjelzőket és a nyomvonalakat?"
+description: "Ossz meg egy helyet, exportálj egy listát, vagy telefoncsere előtt készíts biztonsági mentést az Organic Maps összes könyvjelzőjéről és nyomvonaláról egyetlen KMZ-archívumba."
+updated: "2026-12-31"
+slug: "hogyan-lehet-megosztani-exportálni-könyvjelzőket-és-számokat"
 aliases:
-  - /hu/faq/bookmarks/how-to-export/
+  - "/hu/faq/bookmarks/how-to-export/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 20
 ---
 
-Koppints egy könyvjelzőre a térképen vagy a listában, majd érintsd meg a „Megosztás” gombot a hely oldalán.
+Nyisd meg a **Könyvjelzők és nyomvonalak** nézetet, és koppints az **Összes könyvjelző és nyomvonal exportálása** lehetőségre, hogy az összes listádat egyetlen KMZ-archívumba mentsd. Az archívumot az Organic Maps alkalmazáson kívülre mentsd, például egy felhőtárhelyre. Ha telefont cserélsz, nyisd meg az archívumot az új telefonon az Organic Maps alkalmazásban. Mielőtt eltávolítod az alkalmazást a régi telefonodról, ellenőrizd, hogy minden listád megvan-e.
 
-Ha meg szeretnéd osztani az összes könyvjelzőt és zeneszámot egy listában a Könyvjelzők és számok oldalon, érintsd meg a három ponttal rendelkező ikont a lista nevétől jobbra, és válaszd a „KMZ exportálása” vagy a „GPX exportálása” lehetőséget.
+Egy helyre mutató hivatkozás megosztásához válaszd ki a helyet, és koppints a **Megosztás** gombra. Egy teljes lista exportálásához nyisd meg a lista menüjét a **Könyvjelzők és nyomvonalak** nézetben. Ha meg szeretnéd őrizni egy mentett útvonal megállóit, közlekedési módját és útvonaltervezési beállításait, válaszd az **Exportálás KMZ-fájlba** lehetőséget. A GPX- és GeoJSON-export külön pontokként tartalmazza a megállókat. Ha a listádban sokszög alakú területek is vannak, használj KMZ vagy GeoJSON formátumot. Az ilyen listák nem exportálhatók GPX formátumban.
+
+Az adatok visszaállításához vagy másik készülékre való átviteléhez [importáld a mentett fájlt](@/faq/bookmarks/how-to-import/index.hu.md). Az iCloud-szinkronizáláshoz és a törölt listák visszaállításához a [biztonsági mentés és szinkronizálás](@/faq/bookmarks/backup-and-sync/index.hu.md) című részben találsz segítséget.

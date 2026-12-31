@@ -1,9 +1,16 @@
 ---
 render: false
-title: پرسش‌های متداول
-description: این بخش شامل پاسخ‌هایی به بسیاری از سوالات در مورد برنامه Organic Maps، مشارکت‌کنندگان و پروژه ما است
+title: "پرسش‌های متداول دربارهٔ Organic Maps"
+description: "برای استفاده از نقشه‌های آفلاین، ناوبری، GPS، نشانک‌ها و مسیرهای ثبت‌شده در Organic Maps راهنمایی بگیرید. اینجا می‌توانید راهنمای تنظیم برنامه، مراحل رفع مشکلات و پاسخ پرسش‌هایتان دربارهٔ برنامه را پیدا کنید."
 extra:
-  menu_title: پرسش‌های متداول
+  menu_title: "راهنما"
+  start_here: true
+  topic_titles:
+    "app": "برنامه"
+    "bookmarks-and-tracks": "نشانک‌ها و مسیرهای ثبت‌شده"
+    "map": "نقشه"
+    "map-editing": "ویرایش نقشه"
+    "voice-directions": "راهنمای صوتی"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

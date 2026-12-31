@@ -1,18 +1,23 @@
 ---
-title: Nie mogę pobrać (zaktualizować) map
-slug: nie-mogę-pobrać-zaktualizować-map
-description: Co zrobić, jeśli aplikacja Organic Maps nie może pobrać lub zaktualizować map z internetu?
-updated: "2024-06-20"
-
+title: "Co zrobić, jeśli nie mogę pobrać lub zaktualizować mapy?"
+description: "Dowiedz się, jak rozwiązać problemy z pobieraniem i aktualizacją map w Organic Maps. Sprawdź połączenie, ilość wolnego miejsca, filtry sieciowe oraz ustawienia pamięci w systemie Android."
+updated: "2026-12-31"
+slug: "nie-mogę-pobrać-zaktualizować-map"
+aliases:
+  - "/pl/faq/map/cant-download-maps/"
 taxonomies:
   faq: ["mapa"]
-
 extra:
-  order: 30
-aliases:
-  - /pl/faq/map/cant-download-maps/
+  order: 20
 ---
 
-Pobieranie może się nie powieść z powodu tymczasowego błędu sieci lub określonych ustawień dostawcy internetu / routera (blokada przez zaporę sieciową). Spróbuj ponownie później lub użyj innego punktu dostępu Wi-Fi. Ponadto upewnij się, że masz wystarczającą ilość wolnego miejsca do pobrania map.
+1. Zaktualizuj Organic Maps. W najnowszych wersjach rozwiązaliśmy problemy ze sprawdzaniem ilości wolnego miejsca i ponawianiem nieudanych pobrań.
+2. Sprawdź połączenie i ilość wolnego miejsca, a następnie spróbuj pobierać mapy po jednym regionie.
+3. Połącz się z inną siecią Wi-Fi lub spróbuj użyć transmisji danych komórkowych, aby sprawdzić, czy problem leży po stronie sieci.
+4. Sprawdź, czy VPN, zapora sieciowa, prywatna usługa DNS lub filtr sieciowy nie blokuje pobierania.
+5. W systemie Android pozostaw aplikację otwartą podczas testów. Jeśli przechowujesz mapy na karcie SD, spróbuj użyć pamięci wewnętrznej.
+6. W systemie iOS wybierz **Powtórz** na liście map. Jeśli pojawi się prośba o zgodę, zezwól na transmisję danych komórkowych lub ponownie połącz się z Wi-Fi.
 
-Ponadto, jeśli masz bardzo nieaktualne mapy i aplikacja nie może ich zaktualizować, może pomóc usunięcie nieaktualnych map i ponowne ich pobranie.
+Jeśli problem nadal występuje, [skontaktuj się z pomocą techniczną](@/faq/app/report-a-bug/index.pl.md). Podaj nazwę regionu, dokładny komunikat o błędzie, wersję aplikacji, model urządzenia i typ połączenia. [Wyeksportuj zakładki i ślady](@/faq/bookmarks/how-to-export/index.pl.md) przed odinstalowaniem aplikacji lub wyczyszczeniem jej danych.
+
+Dowiedz się, jak [aktualizować aplikację i mapy offline](@/faq/map/update-offline-maps/index.pl.md) lub [wybrać miejsce zapisu map w systemie Android](@/faq/map/map-storage/index.pl.md).

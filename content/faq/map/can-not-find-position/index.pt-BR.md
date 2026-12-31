@@ -1,40 +1,36 @@
 ---
-title: "O aplicativo não consegue encontrar minha posição no mapa ou mostra uma localização incorreta"
-slug: o-aplicativo-não-pode-determinar-minha-localização
-description: "Guia de solução de problemas para resolver problemas com localização e posição atual do GPS no mapa para dispositivos iOS e Android"
-updated: "2026-01-04"
+title: "Por que minha localização não aparece ou está imprecisa no Organic Maps?"
+description: "Saiba o que verificar se o Organic Maps não encontrar sua posição de GPS ou mostrar uma posição imprecisa e entenda o significado do círculo e da seta no mapa."
+updated: "2026-12-31"
+slug: "o-aplicativo-não-pode-determinar-minha-localização"
+aliases:
+  - "/pt-BR/faq/map/can-not-find-position/"
 taxonomies:
-  faq: ["mapa"]
+  faq: ["localização-e-bússola"]
 extra:
   order: 10
-aliases:
-  - /pt-BR/faq/map/can-not-find-position/
 ---
 
-Por favor, verifique se o seu dispositivo tem GPS, se os serviços de localização estão ativados e se o Organic Maps tem permissão de acesso à localização.
+Ative os serviços de localização no dispositivo e permita que o Organic Maps use sua localização exata. Vá para um lugar ao ar livre com uma visão desobstruída do céu e aguarde até o dispositivo captar um sinal de satélite. Prédios e o relevo podem bloquear o sinal. Uma conexão com a internet pode ajudar o dispositivo a determinar sua posição mais rapidamente, mas o GPS funciona sem dados móveis.
 
-**Android**
+Veja se outro app de mapas no dispositivo apresenta o mesmo problema. Alguns tablets não têm receptor de satélite, então confira as especificações do seu modelo. Entenda [o que significam o círculo e a seta em torno da sua posição](@/faq/map/can-not-find-position/index.pt-BR.md#accuracy-circle).
 
-No seu dispositivo, abra Configurações → Localização. É melhor ligar o modo de alta precisão (GPS assistido, A-GPS).
+## Configurações de localização do Android {#android-location-settings}
 
-Se tiver dificuldade em determinar a sua localização com o GPS, ative (desative, se ativada) o “Google Play Services” nas configurações da aplicação.
+Nas permissões do app no dispositivo, permita que o Organic Maps use sua localização e ative a **Localização exata**, se disponível. No Android 12 ou posterior, as opções de precisão geralmente ficam em **Configurações → Localização → Serviços de localização → Precisão de local**. No Android 9–11, procure em **Localização → Avançado → Precisão de local**. Em versões mais antigas, procure **Alta precisão** em **Modo de localização**. Os nomes dos menus variam conforme o fabricante.
 
-Nota: só pode ver se tiver o Google Play Services instalado (ativado) no seu dispositivo Android. Os serviços de reprodução do Google são usados para determinar a localização com mais precisão. Se você tiver problemas com a precisão da localização depois de desativar a opção, ative-a.
+Se a localização parar de ser atualizada, primeiro atualize o Organic Maps. A versão de dezembro de 2026 melhorou a recuperação do GPS quando o serviço de localização do Google para de responder. Se o problema persistir, abra **Configurações → Privacidade** no app. Se a opção **Serviços de localização do Google Play** estiver ativada, tente desativá-la. Ative-a de novo se a precisão piorar. Na versão do F-Droid, essa opção fica desativada por padrão e pode aparecer mesmo que o dispositivo não tenha um serviço compatível.
 
-**iOS**
+Se o problema só ocorrer com a tela apagada, confira [a gravação em segundo plano e as restrições de localização](@/faq/bookmarks/android-track-recording/index.pt-BR.md). Se também ocorrer com o app aberto, [relate o problema](@/faq/app/report-a-bug/index.pt-BR.md) e inclua o modelo do dispositivo, as configurações e o que você observou.
 
-Se você é um usuário de iPhone ou iPad, Por favor, verifique as configurações do iOS → Privacidade → Serviços de localização. O compartilhamento de dados de geolocalização deve ser ativado para o Organic Maps.
+## Ajustes de localização do iPhone e iPad {#iphone-and-ipad-location-settings}
 
-**Localização incorreta é mostrada no mapa**
+Abra **Ajustes → Privacidade e Segurança → Serviços de Localização → Organic Maps**. Ative o acesso à localização e a **Localização Precisa**. Apenas os modelos de iPad com Wi-Fi + Cellular têm GPS integrado.
 
-1. Se houver um grande círculo semitransparente ao redor da seta de sua localização no mapa, isso significa que sua posição está sendo determinada com baixa precisão, usando conexão WiFi ou celular. Certifique-se de ter ativado a precisão de localização “Precisa” para o Organic Maps nas configurações do sistema e tente ir para fora, longe de edifícios altos e árvores, para melhorar a recepção do sinal de GPS via satélite.
+## O que significa o círculo em torno da minha posição? Por que vejo um ponto em vez de uma seta? {#accuracy-circle}
 
-2. Se sua posição for determinada incorretamente (por exemplo, você está em uma cidade, mas o aplicativo mostra outra cidade), é muito provável que você esteja em uma área afetada por um sinal de GPS falso (GPS spoofing) devido a medidas de guerra eletrônica (EW). Nesses casos, a única solução é mudar para outro local.
+O círculo mostra com que precisão o dispositivo consegue estimar sua posição. Um círculo maior indica menor precisão. Sua posição real ainda pode ficar fora do círculo.
 
-**Notas:**
+Um ponto sem seta pode indicar que o dispositivo sabe onde está, mas não consegue determinar para que lado está apontando. O ponto por si só não significa que a posição esteja imprecisa. Alguns dispositivos, inclusive certos tablets, não têm bússola.
 
-* Para evitar dados indesejados durante o roaming, você pode desativar todos os dados móveis, ativar um modo de voo ou desativar os dados móveis do Organic Maps nas configurações do dispositivo. Dispositivos Android e iOS podem usar GPS no modo de voo.
-
-* Alguns dispositivos móveis não possuem receptores GPS integrados, como o iPod Touch, o iPad apenas com WiFi, o Kindle Fire Kindle HD 7 da Amazon e alguns tablets Android. Nesses dispositivos, nosso aplicativo mostrará sua localização aproximada, desde que você esteja conectado à Internet.
-
-* Finalmente, por favor se lembre que determinar sua localização com GPS (com rede Wi-Fi e rede móvel desligados) pode demorar algum tempo. Quanto mais tempo tiver decorrido desde a última vez que usou o GPS, mais tempo demora fazer uma nova localização. A velocidade de localização depende do dispositivo e não do aplicativo. A operação GPS também depende das condições metereológicas – funciona melhor em exterior e com o céu limpo. Os problemas surgem usando no interior de edifícios, numa rua estreita ladeada por prédios altos ou dentro de um veículo em movimento.
+Se a posição estiver correta, mas a seta apontar para o lado errado, veja [como resolver problemas com a bússola](@/faq/location/compass-and-orientation/index.pt-BR.md).

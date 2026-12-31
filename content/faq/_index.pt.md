@@ -1,9 +1,12 @@
 ---
 render: false
-title: Perguntas frequentes
-description: Esta FAQ contém respostas a muitas perguntas sobre a aplicação Organic Maps, os nossos colaboradores e o nosso projeto
+title: "Perguntas frequentes sobre o Organic Maps"
+description: "Encontra ajuda sobre mapas offline, navegação, GPS, favoritos e trilhos no Organic Maps. Consulta as instruções de configuração, os passos para resolver problemas e as respostas às tuas perguntas sobre a aplicação."
 extra:
-  menu_title: Perguntas frequentes
+  menu_title: "Ajuda"
+  start_here: true
+  topic_titles:
+    "favoritos-e-trilhas": "Favoritos e trilhos"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

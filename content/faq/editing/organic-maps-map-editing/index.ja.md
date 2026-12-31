@@ -1,35 +1,38 @@
 ---
-title: Organic Maps で地図を編集するには？
-description: Organic Maps アプリから OpenStreetMap を編集するためのチュートリアル
-slug: organic-mapsでの地図編集
-updated: "2026-08-23"
+title: "OpenStreetMap とは何ですか？ 場所を追加、修正するにはどうすればいいですか？"
+description: "Organic Maps で場所を追加、修正し、オフラインで編集した内容を OpenStreetMap にアップロードする方法と、編集やアップロードの問題への対処法を紹介します。"
+updated: "2026-12-31"
+slug: "organic-mapsでの地図編集"
+aliases:
+  - "/ja/faq/editing/organic-maps-map-editing/"
 taxonomies:
   faq: ["地図編集"]
 extra:
-  order: 35
-aliases:
-  - /ja/faq/editing/organic-maps-map-editing/
+  order: 20
 ---
 
-Organic Maps では、地図に載っていない場所を簡単に追加したり、営業時間などの詳しい情報を書き加えたり、誤った記載を直したりできます。そうすることで、すべてのユーザーのために地図データが良くなります。
+[OpenStreetMap](https://www.openstreetmap.org/) は世界中の協力者が維持する地図データベースです。Organic Maps はそのデータを使って場所、道路、小道を表示し、ルートを計画します。OpenStreetMap に投稿すると、Organic Maps や同じデータを使う他のアプリの改善に役立ちます。
 
-Organic Maps の地図データは主に [OpenStreetMap（OSM）](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) から来ているため、行った編集は OSM に送信されます。OSM は、自由でオープンな地図を作るためのコミュニティプロジェクトです。仕組みは Wikipedia に似ていて、編集した内容は世界中の何百万人ものユーザーが利用できるようになります。コミュニティに参加して、みんなのためのより良い地図作りに協力しましょう！
+場所の追加や詳細の修正は次の手順で行います。
 
-**Organic Maps アプリから OpenStreetMap を編集するには：**
-1. [OpenStreetMap.org](https://www.openstreetmap.org/user/new) でアカウントを作成します
-2. Organic Maps でアカウントにログインします（ハンバーガーアイコン → *設定* → *OpenStreetMap プロフィール*）
-3. これで既存の場所を編集したり、新しい場所を追加したりできます
-	- 既存の場所を編集する
-		- 地図上のアイコンをタップして場所を選ぶ
-		- *場所を編集* をタップする
-		- 情報を追加する
-		- 変更を保存し、チェックマークで画面を閉じる
-	- 地図に場所を追加する
-		- ハンバーガーアイコン → *OpenStreetMap に場所を追加*
-		- できるだけ正確に位置を選び、チェックマークを押す
-		- カテゴリを選ぶ
-			> 合うカテゴリが見つかりませんか？ その場合は [OSM ノート](@/faq/editing/advanced-map-editing/index.ja.md#osm-note)を作成しましょう。
-		- 名称、営業時間、ウェブサイトなどの情報を追加する
-		- 変更を保存し、チェックマークで画面を閉じる
+1. ダウンロード済みの地域の地図を更新します。
+2. [OpenStreetMap アカウント](https://www.openstreetmap.org/user/new)がなければ作成し、Organic Maps の OpenStreetMap 設定からログインします。
+3. 既存の場所を選んで**場所を編集**をタップするか、メインメニューで**OpenStreetMap に場所を追加**を選んで新しい場所の位置を正確に指定します。
+4. 新しい場所にはカテゴリを選びます。名前、営業時間、ウェブサイトなど、わかる情報を入力または修正します。**階**の欄には地上階なら 0、地下 1 階なら −1 を入力します。
+5. 変更を保存します。インターネットに接続するとアプリが変更をアップロードできます。
 
-このエディタはシンプルな POI エディタとして設計されているため、扱えるのは POI に限られます。たとえば道路や湖、建物の輪郭などは追加できません。また、場所を別の位置に移動することもできません。Organic Maps で編集できないものがある場合は、「[もっと高度な地図編集](@/faq/editing/advanced-map-editing/index.ja.md)」のページをご覧ください。
+非公開のブックマークを保存しても、OpenStreetMap に場所が公開されることはありません。内蔵エディターで編集できるのは対応する施設などの地点です。場所を移動したり、道路、湖、建物の輪郭を追加したりするには [OpenStreetMap のエディター](@/faq/editing/advanced-map-editing/index.ja.md)を使ってください。必要なカテゴリや入力欄がない場合は[修正内容をメモに残して](@/faq/editing/advanced-map-editing/index.ja.md#osm-note)ください。
+
+## **場所を編集**が使えないのはなぜですか？ {#editing-disabled}
+
+アプリを更新し、該当地域の地図をダウンロードまたは更新してください。地図が古いと編集できないことがあります。最新の地図でも Organic Maps で編集できない地物や項目があります。
+
+**場所を編集**ボタンがなくても、OpenStreetMap アカウントは正常に機能している場合があります。アプリが対応していない変更には [OpenStreetMap のエディター](@/faq/editing/advanced-map-editing/index.ja.md)を使うか、[メモを追加](@/faq/editing/advanced-map-editing/index.ja.md#osm-note)してください。
+
+## オフラインで編集した地図はいつアップロードされますか？ 失敗したらどうすればいいですか？ {#upload-edits}
+
+オフラインでは、Organic Maps が対応する編集内容を端末に保存します。アップロードするには、インターネットに接続し、OpenStreetMap にログインして、完了までアプリを開いたままにします。アップロードに成功すると変更は公開されます。
+
+保留中の編集やエラーは検索欄に `?edits` と入力して確認できます。アップロードに失敗した場合はインターネット接続と OpenStreetMap のログイン状態を確認し、[エラーメッセージを報告](@/faq/app/report-a-bug/index.ja.md)してください。未送信の編集がある間は、アプリのアンインストールやデータの消去をしないでください。
+
+他のユーザーが[変更を含む地図更新](@/faq/map/update-offline-maps/index.ja.md#map-data-date)をダウンロードすると、その人の Organic Maps にも反映されます。

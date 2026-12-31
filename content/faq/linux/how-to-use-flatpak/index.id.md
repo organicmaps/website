@@ -1,34 +1,34 @@
 ---
-title: Bagaimana cara menggunakan aplikasi versi flatpak?
-slug: bagaimana-cara-menggunakan-aplikasi-versi-flatpak
-description: Pertanyaan yang sering diajukan untuk aplikasi Organic Maps
+title: "Bagaimana cara memasang dan menggunakan Organic Maps di Linux dengan Flatpak?"
+description: "Pasang Organic Maps menggunakan Flatpak di Linux, unduh peta luring, rencanakan rute, dan kelola penanda dengan kontrol desktop."
+updated: "2026-12-31"
+slug: "bagaimana-cara-menggunakan-aplikasi-versi-flatpak"
+aliases:
+  - "/id/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /id/faq/linux/how-to-use-flatpak/
 ---
 
-Untuk menginstal OM di Linux dengan flatpak, buka terminal dan masukkan `flatpak install flathub app.organicmaps.desktop`
+Setelah menyiapkan Flatpak dan Flathub, jalankan `flatpak install flathub app.organicmaps.desktop`. Buka Organic Maps dari menu aplikasi.
 
-Setelah aplikasi terinstal, kamu dapat menggunakan roda gulir mouse atau kontrol di bilah menu kanan untuk memperbesar area yang ingin kamu navigasi guna mengunduh peta untuk area tersebut. Kamu juga dapat mengklik ikon “unduh” di kanan bawah. Setelah kamu mengunduh peta untuk wilayah yang kamu minati, aplikasi akan berfungsi bahkan tanpa koneksi internet.
+Perbesar peta dengan roda gulir atau bilah alat dan unduh peta tiap wilayah yang diperlukan. Kamu juga bisa mengeklik **Unduh Peta** di bilah alat. Setelah diunduh, peta bisa digunakan saat luring.
 
-Kamu dapat mengarahkan mouse ke berbagai ikon untuk melihat beberapa teks bantuan.
+Arahkan penunjuk ke tombol untuk melihat fungsinya. Versi Linux terbaru menggunakan GeoClue untuk menemukan posisimu. Jika lingkungan desktop mendukung fitur ini dan kamu ingin melihat posisimu di peta, izinkan akses lokasi saat diminta.
 
-Untuk melakukan perutean dan navigasi belokan demi belokan, kamu memiliki beberapa opsi. jika kamu mengetahui koordinat GPS titik awal dan akhir, kamu dapat mengklik ikon pengaturan (di atas tanda centang hijau) dan memasukkan koordinat titik awal dan tujuan kamu. Untuk menetapkan titik awal pada peta, klik ikon navigasi dan pilih “titik awal”, lalu tahan tombol shift dan klik kiri pada peta. Untuk menetapkan tujuan, ubah ke “titik akhir” dan klik lokasi di peta.
+Untuk melihat pratinjau rute, pilih **Titik awal** di menu titik rute, lalu tahan Shift dan klik kiri titik awal di peta. Pilih **Tujuan** (tertulis “Finish point” pada tangkapan layar) dan klik titik akhir sambil menahan Shift. Untuk bernavigasi dari posisi saat ini, mulai dengan rute kosong dan tentukan tujuan saja. Setelah aplikasi menemukan posisimu dan rute siap, klik **Ikuti rute**.
 
-![Mengatur titik awal dan titik akhir](nav_points.png)
+![Menu titik rute yang menampilkan titik awal, titik antara, dan titik akhir](nav_points.png)
 
-Kamu dapat mengklik ikon biru tepat di atas ikon pengaturan untuk menghapus navigasi.
+Klik **Hapus rute** untuk menghapus rute dan titik-titiknya.
 
-![hapus navigasi](clear_route.png)
+![Tombol Hapus rute di bilah alat](clear_route.png)
 
-Untuk mencari alamat dan tujuan, klik kaca pembesar dan masukkan alamat atau istilah pencarian.
+Untuk mencari tempat, klik kaca pembesar lalu masukkan nama atau alamat.
 
-Untuk menandai suatu lokasi, tahan tombol Alt dan klik kanan tempat yang ingin kamu tandai. Bookmark mungkin tidak langsung terlihat, untuk melihat dan mengelola bookmark kamu perlu mengklik ikon bintang merah.
+Untuk menyimpan penanda, tahan Alt dan klik kanan tempat. Klik bintang di bilah alat untuk melihat penanda dan trek.
 
-![melihat bookmark](view_bookmarks.png)
+![Tombol bintang untuk menampilkan penanda dan trek](view_bookmarks.png)
 
-Aplikasi desktop Linux sebagian besar digunakan untuk tujuan pengembangan (pengujian otomatis dan pemeriksaan logika tanpa harus dikompilasi untuk seluler). Setiap sukarelawan yang ingin meningkatkan kegunaan versi Linux dipersilakan!
+Aplikasi desktop masih dalam versi beta. Kontrol dan fiturnya berbeda dari aplikasi seluler. Kami menyambut bantuanmu untuk meningkatkan antarmuka Linux.

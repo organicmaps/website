@@ -1,41 +1,36 @@
 ---
-title: "Appen kan inte hitta min position på kartan eller visar felaktig plats"
-slug: appen-kan-inte-hitta-min-position-på-kartan
-description: "Felsökningsguide för att lösa problem med plats och aktuell GPS-position på kartan för iOS- och Android-enheter"
-updated: "2026-01-04"
+title: "Varför visas inte min position i Organic Maps eller varför är den felaktig?"
+description: "Lär dig vad du ska kontrollera om Organic Maps inte kan hitta din GPS-position eller visar den felaktigt, och vad cirkeln och pilen på kartan betyder."
+updated: "2026-12-31"
+slug: "appen-kan-inte-hitta-min-position-på-kartan"
+aliases:
+  - "/sv/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["plats-och-kompass"]
 extra:
   order: 10
-aliases:
-  - /sv/faq/map/can-not-find-position/
 ---
 
-Se till att din enhet har GPS, att platstjänster är aktiverade och att platsbehörigheter ges till Organic Maps.
+Slå på platstjänster på din enhet och låt Organic Maps använda din exakta plats. Gå ut där du har fri sikt över himlen och vänta på att din enhet ska ta emot en satellitsignal. Byggnader och terräng kan blockera signalen. En internetanslutning kan hjälpa din enhet att hitta sin position snabbare, men GPS fungerar utan mobildata.
 
-**Android**
+Kontrollera om en annan kartapp på din enhet har samma problem. Vissa surfplattor saknar satellitmottagare, så kontrollera specifikationerna för din modell. Lär dig [vad cirkeln och pilen runt din position betyder](@/faq/map/can-not-find-position/index.sv.md#accuracy-circle).
 
-Öppna Inställningar → Plats på din enhet. Det är bättre att slå på högprecisionsläget, eftersom det möjliggör exakt GPS-position.
+## Platsinställningar på Android {#android-location-settings}
 
-Om din Android-enhet inte kan fastställa din plats, aktivera (eller inaktivera, om aktiverat) alternativet “Google Play Services” i appinställningarna.
+I enhetens appbehörigheter, tillåt Organic Maps att använda din plats och aktivera **Exakt plats** om tillgängligt. På Android 12 eller senare hittar du vanligtvis enhetens noggrannhetsinställningar under **Inställningar → Plats → Platstjänster → Platsnoggrannhet**. På Android 9–11, titta under **Plats → Avancerat → Platsnoggrannhet**. På äldre versioner letar du efter **Hög noggrannhet** under **Platsläge**. Menynamnen varierar beroende på tillverkare.
 
-Obs: du kan bara se det om du har Google Play-tjänster installerade (aktiverade) på din Android-enhet. Google play-tjänster används för att bestämma plats mer exakt. Om du upplever problem med platsnoggrannheten efter att du inaktiverat alternativet, aktivera det.
+Om din position slutar uppdateras, uppdatera först Organic Maps. Uppdateringen i december 2026 gjorde det lättare att återfå GPS-positionen när Googles platstjänst slutar svara. Om problemet kvarstår öppnar du **Inställningar → Integritet** i appen. Om **Google Play platstjänster** är aktiverade kan du prova att stänga av dem. Slå på dem igen om noggrannheten försämras. I F-Droid-versionen är det här alternativet avstängt som standard och kan visas även om din enhet inte har någon kompatibel tjänst.
 
-**iOS**
+Om problemet bara uppstår när skärmen är avstängd, kontrollera [bakgrundsinspelning och platsbegränsningar](@/faq/bookmarks/android-track-recording/index.sv.md). Om det också händer med appen öppen, [rapportera problemet](@/faq/app/report-a-bug/index.sv.md) och inkludera din enhetsmodell, inställningar och vad du har observerat.
 
-Om du använder iPhone eller iPad, kontrollera iOS-inställningar → Sekretess → Platstjänster. Geolokaliseringsdatadelning bör aktiveras för Organic Maps.
+## Platsinställningar på iPhone och iPad {#iphone-and-ipad-location-settings}
 
-**Felaktig plats visas på kartan**
+Öppna **Inställningar → Sekretess och säkerhet → Platstjänster → Organic Maps**. Aktivera platsåtkomst och **Exakt plats**. Endast iPad-modeller med Wi-Fi + Cellular har inbyggd GPS.
 
-1. Om det finns en stor halvgenomskinlig cirkel runt din platspil på kartan betyder det att din position bestäms med låg noggrannhet, med hjälp av WiFi eller mobilanslutning. Se till att du har aktiverat “Exakt” platsnoggrannhet för Organic Maps i systeminställningarna, och försök att gå utomhus, bort från höga byggnader och träd, för att förbättra mottagningen av satellit-GPS-signaler.
+## Vad betyder cirkeln runt min position? Varför ser jag en prick istället för en pil? {#accuracy-circle}
 
-2. Om din position bestäms felaktigt (till exempel är du i en stad, men appen visar en annan stad), befinner du dig troligen i ett område som påverkas av en falsk GPS-signal (GPS-spoofing) på grund av åtgärder för elektronisk krigföring (EW). I sådana fall är den enda lösningen att flytta till en annan plats.
+Cirkeln visar hur exakt din enhet kan uppskatta din position. En större cirkel betyder mindre precision. Din faktiska position kan fortfarande falla utanför cirkeln.
 
-**Anmärkningar:**
+En prick utan en pil kan betyda att din enhet vet sin position men inte kan se åt vilket håll den är vänd. Enbart pricken betyder inte att positionen är felaktig. Vissa enheter, inklusive vissa surfplattor, har ingen kompass.
 
-* För att undvika oönskad data under roaming kan du stänga av all mobildata, aktivera ett flygläge eller inaktivera mobildata för Organic Maps i dina enhetsinställningar. Android- och iOS-enheter kan använda GPS i flygläget.
-
-* Vissa mobila enheter har inte inbyggda GPS-mottagare, som iPod Touch, iPad med endast WiFi, Amazon Kindle Fire/Kindle Fire HD 7 och vissa Android-surfplattor. På dessa enheter kommer alla appar att visa din ungefärliga plats som identifierats med hjälp av ett Wi-Fi-nätverk, så länge du är ansluten till internet.
-
-* Platsdetektering med GPS-satelliter (när WiFi och mobilnät är inaktiverade) kan ta lite tid. Ju längre GPS:en inte har använts, desto längre tid tar det. Hastigheten för platsdetektering beror på enheten, inte appen. GPS-driften påverkas också av vädret – den fungerar bäst utomhus när himlen är klar. Problem kan uppstå när du försöker lokalisera dig inomhus, på en smal gata, eller när du kör bil, med mycket metall runt eller med en metall/magnet på enhetens hölje.
+Om din position är korrekt men pilen pekar åt fel håll, se [kompassfelsökning](@/faq/location/compass-and-orientation/index.sv.md).

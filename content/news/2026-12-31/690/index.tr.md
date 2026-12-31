@@ -6,7 +6,7 @@ slug: "organic-maps-2026-year-in-review"
 extra:
   poll_alt: "Telegram anketine 1 010 kişi katıldı. Toplu taşıma 432 oyla ilk sıradaydı. Onu trafik ve kaza bilgileri (388) ile daha iyi arama ve rota planlama (360) izledi."
   media_alt:
-    "01-openstreetmap-edits.webp": "Organic Maps ile yapılan yıllık OpenStreetMap düzenlemeleri 2021'de 32 921'den 20 Aralık 2026 itibarıyla 266 931'e yükseldi."
+    "01-openstreetmap-edits.webp": "Organic Maps ile yapılan yıllık OpenStreetMap düzenlemeleri 2021’de 32 921’den 20 Aralık 2026 itibarıyla 266 931’e yükseldi."
     "02-community-growth.webp": "11 hesapta yaklaşık 60 700 takip ve abonelik. Yaklaşık 3 000 Matrix kullanıcısı, son 30 günde 8 000 Reddit görüntülemesi, 16 537 GitHub yıldızı ve 1 837 fork ayrı ayrı sayılıyor."
 ---
 
@@ -14,7 +14,7 @@ Hiçbir fikrimiz yok. [Yolculuklarını takip etmiyoruz](@/privacy/index.tr.md).
 
 Altı yıl önce [birkaçımız Noel tatilini](@/news/2024-12-20/411/index.md) sonradan Organic Maps adını alacak uygulama üzerinde çalışarak geçirdik. 2023’te [ilk bir milyon kullanıcıya ulaşmamızı](@/news/2023-12-23/281/index.md) kutladık. Tahminimize göre 2024 Noel’inde bu sayı üç milyona çıkmıştı.
 
-[2025'in sonu](@/news/2025-12-31/500/index.tr.md) itibarıyla Organic Maps tüm platformlarda yaklaşık altı milyon indirmeye ulaştı. App Store ve Google Play verileri artık **15 milyondan fazla yükleme** ve **2 milyondan fazla aylık aktif kullanıcı** gösteriyor.
+[2025’in sonu](@/news/2025-12-31/500/index.tr.md) itibarıyla Organic Maps tüm platformlarda yaklaşık altı milyon indirmeye ulaştı. App Store ve Google Play verileri artık **15 milyondan fazla yükleme** ve **2 milyondan fazla aylık aktif kullanıcı** gösteriyor.
 
 Organic Maps’i bir arkadaşına öneren herkese teşekkürler!
 
@@ -53,14 +53,14 @@ Eylül 2025’te bir durağa dokunarak [oradan hangi otobüslerin geçtiğini](@
 
 ## Organic Maps’i başka nerelerde görebilirsin?
 
-MAPS.ME kaynak kodunun yayınlanması Organic Maps'i mümkün kıldı. İşte başkalarının artık uygulamamızı ve [kodumuzu][github] nasıl kullandığına dair sadece birkaç örnek.
+MAPS.ME kaynak kodunun yayınlanması Organic Maps’i mümkün kıldı. İşte başkalarının artık uygulamamızı ve [kodumuzu][github] nasıl kullandığına dair sadece birkaç örnek.
 
-- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) yürüyüşçülerin patikaya çıkmadan önce seyahat programlarını Organic Maps'e yüklemelerine yardımcı oluyor.
-- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/), Organic Maps'i Matrix telefonlarına önceden yüklüyor.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java), Organic Maps'te geocache'leri ve bunların ara noktalarını açmak için [API][api]'mızı kullanır.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) harita motorumuzu Android uygulaması ve Flutter SDK'sı için uyarladı.
+- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) yürüyüşçülerin patikaya çıkmadan önce seyahat programlarını Organic Maps’e yüklemelerine yardımcı oluyor.
+- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/), Organic Maps’i Matrix telefonlarına önceden yüklüyor.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java), Organic Maps’te geocache’leri ve bunların ara noktalarını açmak için [API][api]’mızı kullanır.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) harita motorumuzu Android uygulaması ve Flutter SDK’sı için uyarladı.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation), internet bağlantısı olmadan sürücülere adım adım yol tarifleri vermek için motorumuzu kullanır.
-- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) geliştiricilerin Organic Maps'te yerleri, aramaları ve rotaları açan bağlantılar oluşturmasına yardımcı olur.
+- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) geliştiricilerin Organic Maps’te yerleri, aramaları ve rotaları açan bağlantılar oluşturmasına yardımcı olur.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) renkleri ve yol genişliklerini açık ve koyu harita stillerimizden uyarladı.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt), çevrimdışı harita indirme sırasını yönetmek için Android kodumuzu uyarladı.
 
@@ -72,7 +72,7 @@ Projende Organic Maps’i veya [Android SDK’mızı](https://github.com/organic
 
 2026’da [Organic Maps][github] projesine **2 232 commit** yapıldı. 2025’te bu sayı 1 506’ydı. Fork sayısı %48 artarak **1 837** oldu. Kod yazan, kod inceleyen, beta sürümünü deneyen, menü çeviren, soruları yanıtlayan veya uygulamayı bir arkadaşına öneren herkese teşekkürler.
 
-11 hesapta toplamda **yaklaşık 60 700 takipçimiz ve aboneliğimiz** var.
+11 hesapta toplamda **yaklaşık 60 700 takipçimiz ve abonemiz** var.
 
 | Topluluk | 2025 Sonu | 31 Aralık 2026 |
 | --- | ---: | ---: |
@@ -96,7 +96,7 @@ Projende Organic Maps’i veya [Android SDK’mızı](https://github.com/organic
 
 Haritan çevrimdışı çalışır. Sen indirmeden önce son OpenStreetMap düzenlemelerini harita dosyalarına dönüştürür, test eder ve tüm dünyaya sunarız. 2026’da sunucularımız **10 petabayttan** fazla harita verisi aktardı. Harita indirenlerin sayısı arttıkça daha fazla bant genişliğine ihtiyaç duyuyoruz.
 
-Şimdiden bağışta bulunan herkese, harita indirmelerine ev sahipliği yaptığı için [Mythic Beasts][mythic_beasts_donation]'e ve çalışmalarımızı desteklediği için [Proton](@/news/2026-11-27/660/index.tr.md)'a teşekkür ederiz.
+Şimdiden bağışta bulunan herkese, harita indirmelerine ev sahipliği yaptığı için [Mythic Beasts][mythic_beasts_donation]’e ve çalışmalarımızı desteklediği için [Proton](@/news/2026-11-27/660/index.tr.md)’a teşekkür ederiz.
 
 Organic Maps bu yıl sana yardımcı olduysa [bir kerelik veya düzenli bağışta bulunmayı](@/donate/index.tr.md) düşünebilirsin. 🎁 Düzenli bağışlar sayesinde geliştirme çalışmalarını planlayabiliyor, hataları düzeltebiliyor, sunucu ve bant genişliği giderlerini karşılayabiliyoruz. Böylece Organic Maps bağımsız ve herkes için ücretsiz kalıyor.
 

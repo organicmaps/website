@@ -35,9 +35,9 @@ Sedert 2021 het die gemeenskap **948 170 wysigings** met Organic Maps aan [Ope
 
 OpenStreetMap groepeer wysigings in veranderingsstelle. Teen 20 Desember het **67% meer rekeninge** veranderingsstelle in Organic Maps oopgemaak as in die hele 2025. Van dié 214 521 veranderingsstelle het 167 047 minstens een wysiging bevat. Dié wysigings het van 32 256 verskillende rekeninge gekom.
 
-*Die tabel sluit leë veranderingsstelle in en tel elke rekening een keer per jaar. Ons het die [21 Desember-argief](https://planet.openstreetmap.org/planet/2026/) gebruik en [OpenStreetMap se metode om wysigings per app te tel](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) gevolg. Die 2026-syfers dek 1 Januarie tot 20 Desember.*
+*Die tabel sluit leë veranderingsstelle in en tel elke rekening een keer per jaar. Ons het die [21 Desember-argief](https://planet.openstreetmap.org/planet/2026/) gebruik en [OpenStreetMap se metode om wysigings per toepassing te tel](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) gevolg. Die 2026-syfers dek 1 Januarie tot 20 Desember.*
 
-## Van busnommers tot ’n rit oor Lissabon
+## Van busnommers tot ’n rit deur Lissabon
 
 In ons November 2025 se [Telegram-peiling](https://t.me/OrganicMapsApp/568) het **432 van 1 010 kiesers** openbare vervoer gekies. Dit was jou topversoek, voor verkeers- en ongelukinligting (388) en beter soektog en roetering (360). Jy kon meer as een antwoord kies.
 
@@ -45,7 +45,7 @@ In ons November 2025 se [Telegram-peiling](https://t.me/OrganicMapsApp/568) het 
 
 In September 2025 kon jy op ’n halte tik om te sien [watter busse dit bedien](@/news/2025-09-01/430/index.af.md). In Mei 2026 het ons die opsie bygevoeg om [die hele lyn op die kaart te sien](@/news/2026-05-08/580/index.af.md). Sedert Junie 2026 kan jy [’n reis per bus, trem, ligte spoor of moltrein beplan](@/news/2026-06-29/610/index.af.md).
 
-Ons [opdatering van November 2026](@/news/2026-11-11/650/index.af.md) wys ’n reis oor Lissabon. Op Android vertel Organic Maps jou waar om op trem 18E te klim, hoe om die Groenlyn by Cais do Sodré te bereik en waar om af te klim om die laaste 470 meter na Graça te stap.
+Ons [opdatering van November 2026](@/news/2026-11-11/650/index.af.md) wys ’n rit deur Lissabon. Op Android vertel Organic Maps jou waar om op trem 18E te klim, hoe om die Groenlyn by Cais do Sodré te bereik en waar om af te klim om die laaste 470 meter na Graça te stap.
 
 Ons werk nou aan intydse roosters met behulp van GTFS-data van openbare vervoermaatskappye.
 

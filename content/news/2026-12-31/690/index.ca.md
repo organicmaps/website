@@ -6,7 +6,7 @@ slug: "organic-maps-2026-year-in-review"
 extra:
   poll_alt: "Enquesta de Telegram amb 1 010 participants. El transport públic va ser l’opció més votada (432 vots), seguida de la informació sobre trànsit i accidents (388) i de les millores en la cerca i el càlcul de rutes (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Les edicions anuals d’OpenStreetMap fetes amb Organic Maps van passar de 32 921 el 2021 a 266 931 el 20 de desembre de 2026."
+    "01-openstreetmap-edits.webp": "Les edicions anuals d’OpenStreetMap fetes amb Organic Maps van passar de 32 921 el 2021 a 266 931 fins al 20 de desembre de 2026."
     "02-community-growth.webp": "Uns 60 700 seguidors i subscripcions en 11 comptes. Uns 3 000 usuaris de Matrix, 8 000 visualitzacions de Reddit en els darrers 30 dies, 16 537 estrelles de GitHub i 1 837 bifurcacions es compten per separat."
 ---
 
@@ -57,8 +57,8 @@ El llançament del codi font de MAPS.ME va fer possible Organic Maps. Aquests s�
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda els excursionistes a carregar els seus itineraris a Organic Maps abans de sortir al camí.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstal·la Organic Maps als seus telèfons Matrix.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utilitza la nostra [API][api] per obrir els amagatalls de geocerca i els seus punts de pas a Organic Maps.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) va adaptar el nostre motor de mapes per a la seva aplicació per a Android i l’SDK Flutter.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utilitza la nostra [API][api] per obrir els geocatxés i els seus punts de pas a Organic Maps.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) va adaptar el nostre motor de mapes per a la seva aplicació per a Android i el seu SDK de Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utilitza el nostre motor per oferir als conductors indicacions pas a pas sense connexió a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda els desenvolupadors a crear enllaços que obrin llocs, cerques i rutes a Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) va adaptar els colors i l’amplada de les carreteres dels nostres estils de mapa clar i fosc.
@@ -98,7 +98,7 @@ El teu mapa funciona fora de línia. Abans que el puguis descarregar, convertim 
 
 Gràcies a tothom qui ja fa donacions, a [Mythic Beasts][mythic_beasts_donation] per allotjar les descàrregues de mapes i a [Proton](@/news/2026-11-27/660/index.ca.md) per donar suport al nostre treball.
 
-Si Organic Maps t’ha ajudat aquest any, considera [fer una donació única o recurrent](@/donate/index.ca.md). 🎁 Les donacions periòdiques ens ajuden a planificar el desenvolupament, corregir errors i pagar els servidors i l’ample de banda alhora que mantenen Organic Maps independent i gratuït per a tothom.
+Si Organic Maps t’ha ajudat aquest any, considera [fer una donació única o recurrent](@/donate/index.ca.md). 🎁 Les donacions periòdiques ens ajuden a planificar el desenvolupament, corregir errors i pagar els servidors i l’amplada de banda alhora que mantenen Organic Maps independent i gratuït per a tothom.
 
 També pots [ajudar d’altres maneres](@/contribute/index.ca.md). La propera vegada que omplis l’ampolla d’aigua, comprova si la font és al mapa. El proper viatger assedegat t’ho agrairà!
 

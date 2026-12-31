@@ -43,7 +43,7 @@ Na [sondagem no Telegram de novembro de 2025](https://t.me/OrganicMapsApp/568), 
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-Em setembro de 2025, podias tocar numa paragem para veres [quais os autocarros que por lá passavam](@/news/2025-09-01/430/index.pt.md). Em maio de 2026, adicionámos a opção de [veres o percurso completo no mapa](@/news/2026-05-08/580/index.pt.md). Desde junho de 2026 que já podes [planear uma viagem de autocarro, elétrico, metro ligeiro ou metro](@/news/2026-06-29/610/index.pt.md).
+Em setembro de 2025, podias tocar numa paragem para veres [quais os autocarros que por lá passavam](@/news/2025-09-01/430/index.pt.md). Em maio de 2026, adicionámos a opção de [veres a linha completa no mapa](@/news/2026-05-08/580/index.pt.md). Desde junho de 2026 que já podes [planear uma viagem de autocarro, elétrico, metro ligeiro ou metro](@/news/2026-06-29/610/index.pt.md).
 
 A nossa [atualização de novembro de 2026](@/news/2026-11-11/650/index.pt.md) mostra um passeio por Lisboa. No Android, o Organic Maps diz-te onde apanhar o elétrico 18E, como chegar à Linha Verde no Cais do Sodré e onde sair para percorrer a pé os últimos 470 metros até à Graça.
 
@@ -58,7 +58,7 @@ A divulgação do código-fonte do MAPS.ME tornou possível o Organic Maps. Aqui
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda os caminhantes a carregar os seus percursos no Organic Maps antes de partirem para o trilho.
 - A [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) pré-instala o Organic Maps nos seus telemóveis Matrix.
 - O [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) usa a nossa [API][api] para abrir geocaches e os seus pontos de passagem no Organic Maps.
-- A [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptou o nosso motor de mapas para a sua aplicação Android e para o SDK do Flutter.
+- A [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptou o nosso motor de mapas para a sua aplicação Android e para o seu SDK para Flutter.
 - O [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) usa o nosso motor para dar aos condutores indicações passo a passo sem ligação à Internet.
 - O [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda os programadores a criar links que abrem locais, pesquisas e rotas no Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptou as cores e as larguras das estradas a partir dos nossos estilos de mapa claro e escuro.
@@ -94,7 +94,7 @@ Em 11 contas, temos, no total, **cerca de 60 700 seguidores e subscrições**.
 
 ## Ajuda-nos a lançar a próxima atualização do mapa
 
-O teu mapa funciona offline. Antes de o poderes descarregar, transformamos as últimas alterações do OpenStreetMap em ficheiros de mapas, testamo-los e disponibilizamo-los em todo o mundo. Em 2026, os nossos servidores forneceram mais de **10 petabytes** de dados cartográficos. À medida que mais pessoas descarregam mapas, precisamos de mais largura de banda.
+O teu mapa funciona offline. Antes de o poderes descarregar, transformamos as últimas edições do OpenStreetMap em ficheiros de mapas, testamo-los e disponibilizamo-los em todo o mundo. Em 2026, os nossos servidores forneceram mais de **10 petabytes** de dados cartográficos. À medida que mais pessoas descarregam mapas, precisamos de mais largura de banda.
 
 Obrigado a todos os que já contribuíram, à [Mythic Beasts][mythic_beasts_donation] por alojar os ficheiros dos mapas para download e à [Proton](@/news/2026-11-27/660/index.pt.md) por apoiar o nosso trabalho.
 

@@ -6,13 +6,13 @@ slug: "organic-maps-2026-year-in-review"
 extra:
   poll_alt: "Enquete no Telegram com 1 010 participantes. O transporte público ficou em primeiro lugar, com 432 votos, seguido de informações sobre trânsito e acidentes (388) e melhorias na busca e no cálculo de rotas (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "As edições anuais do OpenStreetMap feitas com Organic Maps aumentaram de 32 921 em 2021 para 266 931 em 20 de dezembro de 2026."
+    "01-openstreetmap-edits.webp": "As edições anuais do OpenStreetMap feitas com o Organic Maps aumentaram de 32 921 em 2021 para 266 931 até 20 de dezembro de 2026."
     "02-community-growth.webp": "Cerca de 60 700 seguidores e inscrições em 11 contas. Cerca de 3 000 usuários do Matrix, 8 000 visualizações do Reddit nos últimos 30 dias, 16 537 estrelas do GitHub e 1 837 forks são contados separadamente."
 ---
 
 Não temos ideia. Nós [não rastreamos suas viagens](@/privacy/index.pt-BR.md). 😊
 
-Seis anos atrás, [alguns de nós passamos as férias de Natal](@/news/2024-12-20/411/index.md) trabalhando no que se tornaria Organic Maps. Em 2023, comemoramos [nosso primeiro milhão de usuários](@/news/2023-12-23/281/index.md). No Natal de 2024, esse número cresceu para cerca de três milhões.
+Seis anos atrás, [alguns de nós passamos as férias de Natal](@/news/2024-12-20/411/index.md) trabalhando no que se tornaria o Organic Maps. Em 2023, comemoramos [nosso primeiro milhão de usuários](@/news/2023-12-23/281/index.md). No Natal de 2024, esse número cresceu para cerca de três milhões.
 
 No [final de 2025](@/news/2025-12-31/500/index.pt-BR.md), o Organic Maps atingiu cerca de seis milhões de downloads em todas as plataformas. Os dados da App Store e do Google Play agora mostram **mais de 15 milhões de instalações** e **mais de 2 milhões de usuários ativos mensais**.
 
@@ -51,26 +51,26 @@ Agora estamos trabalhando nos horários em tempo real com dados GTFS das empresa
 
 Saindo da cidade? Agora você pode explorar o terreno em 3D, [seguir uma trilha salva em qualquer direção](@/news/2026-12-02/670/index.pt-BR.md) e [evitar estradas não pavimentadas a pé](@/news/2026-12-22/680/index.pt-BR.md).
 
-## Onde mais você encontrará Organic Maps?
+## Onde mais você encontrará o Organic Maps?
 
 O lançamento do código-fonte do MAPS.ME tornou possível o Organic Maps. Aqui estão apenas alguns exemplos de como outras pessoas agora usam nosso aplicativo e [nosso código][github].
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda os caminhantes a carregar seus itinerários no Organic Maps antes de partirem para a trilha.
-- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) pré-instala Organic Maps em seus telefones Matrix.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) usa nossa [API][api] para abrir geocaches e seus waypoints em Organic Maps.
+- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) pré-instala o Organic Maps em seus telefones Matrix.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) usa nossa [API][api] para abrir geocaches e seus waypoints no Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptou nosso mecanismo de mapas para seu aplicativo Android e seu SDK para Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) usa nosso mecanismo para fornecer aos motoristas instruções passo a passo sem conexão com a Internet.
-- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda os desenvolvedores a criar links que abrem locais, pesquisas e rotas em Organic Maps.
+- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda os desenvolvedores a criar links que abrem locais, pesquisas e rotas no Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptou as cores e larguras das estradas de nossos estilos de mapas claros e escuros.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) adaptou nosso código Android para gerenciar sua fila de downloads de mapas offline.
 
-Você está usando Organic Maps ou nosso [Android SDK](https://github.com/organicmaps/sdk-android) em seu projeto? [Conte-nos sobre isso](mailto:hello@organicmaps.app)!
+Você está usando o Organic Maps ou nosso [Android SDK](https://github.com/organicmaps/sdk-android) em seu projeto? [Conte-nos sobre isso](mailto:hello@organicmaps.app)!
 
 Se o seu negócio depende do Organic Maps, considere [patrocinar o desenvolvimento](@/donate/index.pt-BR.md) ou contribuir com melhorias para o projeto. Juntos podemos fazer os melhores mapas!
 
 ## As pessoas por trás de 14 atualizações
 
-Em 2026, os contribuidores fizeram **2 232 commits** para [Organic Maps][github], contra 1 506 em 2025. O número de forks cresceu 48% para **1 837**. Obrigado a todos que escreveram ou revisaram código, testaram uma versão beta, traduziram um menu, responderam a uma pergunta ou recomendaram o aplicativo a um amigo.
+Em 2026, os contribuidores fizeram **2 232 commits** para o [Organic Maps][github], contra 1 506 em 2025. O número de forks cresceu 48% para **1 837**. Obrigado a todos que escreveram ou revisaram código, testaram uma versão beta, traduziram um menu, responderam a uma pergunta ou recomendaram o aplicativo a um amigo.
 
 Em 11 contas, temos **cerca de 60 700 seguidores e inscrições** no total.
 

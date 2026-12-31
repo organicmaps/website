@@ -62,7 +62,7 @@ Udostępnienie kodu źródłowego MAPS.ME umożliwiło powstanie Organic Maps. O
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) korzysta z naszego silnika, aby udzielać kierowcom szczegółowych wskazówek bez połączenia z Internetem.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) pomaga programistom tworzyć linki otwierające miejsca, wyszukiwania i trasy w Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) dostosował kolory i szerokości dróg z naszych jasnych i ciemnych stylów map.
-- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) dostosował nasz kod Androida do zarządzania kolejką pobrań map offline.
+- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) dostosował nasz kod na Androida do zarządzania kolejką pobrań map offline.
 
 Czy używasz Organic Maps lub naszego [Android SDK](https://github.com/organicmaps/sdk-android) w swoim projekcie? [Opowiedz nam o tym](mailto:hello@organicmaps.app)!
 

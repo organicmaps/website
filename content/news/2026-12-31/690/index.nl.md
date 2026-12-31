@@ -39,7 +39,7 @@ OpenStreetMap groepeert bewerkingen in wijzigingssets. Op 20 december hadden **6
 
 ## Van busnummers tot een tocht door Lissabon
 
-In [onze Telegram-enquête van november 2025](https://t.me/OrganicMapsApp/568) kozen **432 van de 1 010 stemmers** voor het openbaar vervoer. Dat was jullie belangrijkste wens, nog voor verkeers- en ongevalsinformatie (388) en betere zoek- en routefuncties (360). Je kon meer dan één antwoord kiezen.
+In [onze Telegram-enquête van november 2025](https://t.me/OrganicMapsApp/568) kozen **432 van de 1 010 stemmers** voor het openbaar vervoer. Dat was je belangrijkste wens, nog voor verkeers- en ongevalleninformatie (388) en betere zoek- en routefuncties (360). Je kon meer dan één antwoord kiezen.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 

@@ -4,7 +4,7 @@ description: "2026 erreichte Organic Maps 15 Millionen Installationen und mehr a
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Telegram-Umfrage unter 1 010 Teilnehmern. Die öffentlichen Verkehrsmittel lagen mit 432 Stimmen an der Spitze, gefolgt von Verkehrs- und Unfallinformationen (388) sowie einer besseren Suche und Routenplanung (360)."
+  poll_alt: "Telegram-Umfrage mit 1 010 Teilnehmenden. Der öffentliche Nahverkehr lag mit 432 Stimmen an der Spitze, gefolgt von Verkehrs- und Unfallmeldungen (388) sowie einer besseren Suche und Routenplanung (360)."
   media_alt:
     "01-openstreetmap-edits.webp": "Die jährliche Anzahl der mit Organic Maps vorgenommenen OpenStreetMap-Änderungen stieg von 32 921 im Jahr 2021 auf 266 931 bis zum 20. Dezember 2026."
     "02-community-growth.webp": "Etwa 60 700 Follower und Abonnenten auf 11 Konten. Etwa 3 000 Matrix-Nutzer, 8 000 Reddit-Aufrufe in den letzten 30 Tagen, 16 537 GitHub-Sterne und 1 837 Forks werden separat gezählt."
@@ -58,8 +58,8 @@ Die Veröffentlichung des MAPS.ME-Quellcodes hat Organic Maps erst möglich gema
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) hilft Wanderern dabei, ihre Routen in Organic Maps zu laden, bevor sie sich auf den Weg machen.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) installiert Organic Maps bereits werkseitig auf seinen Matrix-Handys.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) nutzt unsere [API][api], um Geocaches und deren Wegpunkte in Organic Maps zu öffnen.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) hat unsere Karten-Engine für seine Android-App und das Flutter-SDK angepasst.
-- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) nutzt unsere Navigationssoftware, um Autofahrern auch ohne Internetverbindung vor jeder Abbiegung den Weg zu weisen.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) hat unsere Karten-Engine für seine Android-App und sein Flutter-SDK angepasst.
+- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) nutzt unsere Karten-Engine, um Autofahrern auch ohne Internetverbindung vor jeder Abbiegung den Weg zu weisen.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) hilft Entwicklern, Links zu erstellen, die Orte, Suchergebnisse und Routen in Organic Maps öffnen.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) hat die Farben und Straßenbreiten aus unseren hellen und dunklen Kartenstilen übernommen und angepasst.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) hat unseren Android-Code angepasst, um die Warteschlange für Offline-Karten-Downloads zu verwalten.

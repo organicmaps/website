@@ -4,7 +4,7 @@ description: "2026an, Organic Maps 15 milioi aldiz instalatu zen guztira, eta hi
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "1 010 lagunek parte hartu zuten Telegrameko inkestan. Garraio publikoa izan zen lehena 432 botorekin. Ondoren etorri ziren trafikoari eta istripuei buruzko informazioa (388) eta bilaketa eta ibilbideen kalkulua hobetzea (360)."
+  poll_alt: "1 010 lagunek parte hartu zuten Telegram-eko inkestan. Garraio publikoa izan zen lehena 432 botorekin. Ondoren etorri ziren trafikoari eta istripuei buruzko informazioa (388) eta bilaketa eta ibilbideen kalkulua hobetzea (360)."
   media_alt:
     "01-openstreetmap-edits.webp": "Organic Maps-ekin egindako urteko OpenStreetMap-en aldaketak 2021ean 32 921etik 266 931era igo ziren 2026ko abenduaren 20rako."
     "02-community-growth.webp": "60 700 jarraitzaile eta harpidetza inguru 11 kontutan. 3 000 Matrix erabiltzaile inguru, 8 000 Reddit-en ikustaldi azken 30 egunetan, 16 537 GitHub izar eta 1 837 fork bereizita zenbatzen dira."
@@ -39,13 +39,13 @@ OpenStreetMap-ek multzotan biltzen ditu aldaketak. Abenduaren 20ra arte, 2025 os
 
 ## Autobus zenbakietatik Lisboan zehar egindako bidaiara
 
-[2025eko azaroko Telegram inkestan](https://t.me/OrganicMapsApp/568), **1 010 hautesleetatik 432k** garraio publikoa aukeratu zuten. Zure eskaera nagusia izan zen, trafikoaren eta istripuen informazioaren (388) eta bilaketa eta bideratze hobearen aurretik (360). Erantzun bat baino gehiago hauta ditzakezu.
+[2025eko azaroko Telegram-eko inkestan](https://t.me/OrganicMapsApp/568), **1 010 parte-hartzaileetatik 432k** garraio publikoa aukeratu zuten. Hori izan zen eskaera nagusia. Ondoren etorri ziren trafikoari eta istripuei buruzko informazioa (388) eta bilaketa eta ibilbideen kalkulua hobetzea (360). Erantzun bat baino gehiago hauta zenitzakeen.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-2025eko irailean, geltoki bat sakatu zenezakeen [zein autobusek zerbitzatzen zuten ikusteko](@/news/2025-09-01/430/index.eu.md). 2026ko maiatzean, [lerro osoa mapan ikusi](@/news/2026-05-08/580/index.eu.md) aukera gehitu genuen. 2026ko ekainetik aurrera [autobusez, tranbiaz, tren arinean edo metroan bidaia bat antolatzeko](@/news/2026-06-29/610/index.eu.md) aukera duzu.
+2025eko irailean, geltoki bat sakatuta [bertan zein autobus gelditzen ziren ikus zenezakeen](@/news/2025-09-01/430/index.eu.md). 2026ko maiatzean, [lerro osoa mapan ikusteko](@/news/2026-05-08/580/index.eu.md) aukera gehitu genuen. 2026ko ekainetik [autobusez, tranbiaz, tren arinez edo metroz bidaia bat antolatzeko](@/news/2026-06-29/610/index.eu.md) aukera duzu.
 
-[2026ko azaroko eguneratzean](@/news/2026-11-11/650/index.eu.md) Lisboan zeharreko bidaia bat erakutsi genuen. Androiden, Organic Maps-ek esaten dizu non hartu 18E tranbia, nola iritsi Cais do Sodré-ko linea berdera eta non jaitsi Graçarainoko azken 470 metroak oinez egiteko.
+[2026ko azaroko eguneratzean](@/news/2026-11-11/650/index.eu.md) Lisboan zeharreko bidaia bat erakutsi genuen. Androiden, Organic Maps-ek esaten dizu non hartu 18E tranbia, nola iritsi Cais do Sodré-ko lerro berdera eta non jaitsi Graçarainoko azken 470 metroak oinez egiteko.
 
 Orain, denbora errealeko ordutegiak lantzen ari gara, garraio publikoko erakundeen GTFS datuak erabiliz.
 
@@ -60,13 +60,13 @@ MAPS.ME iturburu kodea kaleratzeak Organic Maps posible egin zuen. Hona hemen be
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java)-k gure [API][api] erabiltzen du geocacheak eta haien bide-puntuak Organic Maps-en irekitzeko.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps)-ek gure mapa-motorra egokitu du bere Android aplikaziorako eta Flutter SDKrako.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation)-ek gure motorra erabiltzen du gidariei bidea urratsez urrats adierazteko, Interneteko konexiorik gabe.
-- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md)-ek garatzaileei lekuak, bilaketak eta ibilbideak irekitzen dituzten estekak sortzen laguntzen die Organic Maps-en.
-- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE)-ek koloreak eta errepideen zabalerak egokitu ditu gure mapa argi eta iluneko estiloetatik.
+- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md)-ek garatzaileei Organic Maps-en lekuak, bilaketak eta ibilbideak irekitzen dituzten estekak sortzen laguntzen die.
+- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE)-ek gure mapa-estilo argi eta ilunetatik hartu ditu koloreak eta errepideen zabalerak, eta bere beharretara egokitu ditu.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt)-ek gure Android kodea egokitu zuen lineaz kanpoko mapen deskarga-ilara kudeatzeko.
 
 Organic Maps edo gure [Android SDK](https://github.com/organicmaps/sdk-android) erabiltzen ari al zara zure proiektuan? [Konta iezaguzu](mailto:hello@organicmaps.app)!
 
-Zure negozioa Organic Maps-en oinarritzen bada, kontuan hartu [garapena babestea](@/donate/index.eu.md) edo proiektuari hobekuntzak laguntzea. Elkarrekin mapa onenak egin ditzakegu!
+Zure negozioa Organic Maps-en oinarritzen bada, kontuan hartu [garapena babestea](@/donate/index.eu.md) edo proiektuari hobekuntzak ekartzea. Elkarrekin mapa onenak egin ditzakegu!
 
 ## 14 eguneratzeen atzean dauden pertsonak
 

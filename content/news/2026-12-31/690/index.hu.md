@@ -6,7 +6,7 @@ slug: "organic-maps-2026-year-in-review"
 extra:
   poll_alt: "Telegram-szavazás 1 010 résztvevővel. A tömegközlekedés vezetett 432 szavazattal, ezt követték a forgalmi és baleseti információk (388), valamint a jobb keresés és útvonaltervezés (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Az Organic Maps segítségével végzett OpenStreetMap éves szerkesztések száma a 2021-es 32 921-ről 266 931-re emelkedett 2026. december 20-ig."
+    "01-openstreetmap-edits.webp": "Az Organic Maps segítségével végzett éves OpenStreetMap-szerkesztések száma a 2021-es 32 921-ről 266 931-re emelkedett 2026. december 20-ig."
     "02-community-growth.webp": "Körülbelül 60 700 követés és feliratkozás 11 fiókban. Körülbelül 3 000 Matrix-felhasználó, 8 000 Reddit-megtekintés az elmúlt 30 napban, 16 537 GitHub-csillag és 1 837 fork külön számítva."
 ---
 
@@ -58,7 +58,7 @@ A MAPS.ME forráskódjának közzététele tette lehetővé az Organic Maps lét
 - A [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) segít a túrázóknak az útvonalakat az Organic Mapsbe tölteni, mielőtt elindulnának az ösvényen.
 - A [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) előre telepíti az Organic Maps alkalmazást a Matrix telefonjaira.
 - A [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) az [API][api] segítségével nyitja meg a geoládákat és útpontjaikat az Organic Mapsben.
-- Az [EdgeZ](https://github.com/edgez-ai/organicmaps) az Android-alkalmazásához és a Flutter SDK-hoz igazította térképmotorunkat.
+- Az [EdgeZ](https://github.com/edgez-ai/organicmaps) a saját Android-alkalmazásához és Flutter SDK-jához igazította térképmotorunkat.
 - Az [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) a motorunk segítségével részletes útbaigazítást ad a járművezetőknek internetkapcsolat nélkül.
 - A [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) segítségével a fejlesztők linkeket hozhatnak létre, amelyek helyeket, kereséseket és útvonalakat nyitnak meg az Organic Mapsben.
 - A [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) a mi világos és sötét térképstílusaink színeit és útszélességeit vette alapul, és saját igényeihez igazította őket.

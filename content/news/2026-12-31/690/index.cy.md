@@ -12,7 +12,7 @@ extra:
 
 Nid oes gennym unrhyw syniad. [Nid ydym yn olrhain dy deithiau](@/privacy/index.cy.md). 😊
 
-Chwe blynedd yn ôl, [treuliodd rhai ohonom wyliau'r Nadolig](@/news/2024-12-20/411/index.md) yn gweithio ar yr hyn a fyddai'n dod yn Organic Maps. Yn 2023, fe wnaethom ddathlu [ein miliwn o ddefnyddwyr cyntaf](@/news/2023-12-23/281/index.md). Erbyn Nadolig 2024, roedd y nifer hwnnw wedi cynyddu i amcangyfrif o dair miliwn.
+Chwe blynedd yn ôl, [treuliodd rhai ohonom wyliau’r Nadolig](@/news/2024-12-20/411/index.md) yn gweithio ar yr hyn a fyddai’n dod yn Organic Maps. Yn 2023, fe wnaethom ddathlu [ein miliwn o ddefnyddwyr cyntaf](@/news/2023-12-23/281/index.md). Erbyn Nadolig 2024, roedd y nifer hwnnw wedi cynyddu i amcangyfrif o dair miliwn.
 
 Erbyn [diwedd 2025](@/news/2025-12-31/500/index.cy.md), roedd Organic Maps wedi cyrraedd tua chwe miliwn o lawrlwythiadau ar draws pob platfform. Mae data App Store a Google Play bellach yn dangos **dros 15 miliwn o osodiadau** a **mwy na 2 filiwn o ddefnyddwyr gweithredol misol**.
 
@@ -39,34 +39,34 @@ Mae OpenStreetMap yn grwpio golygiadau yn setiau newidiadau. Erbyn 20 Rhagfyr, r
 
 ## O rifau bysiau i daith ar draws Lisbon
 
-Yn [arolwg Telegram mis Tachwedd 2025](https://t.me/OrganicMapsApp/568), dewisodd **432 o 1,010 o bleidleiswyr** drafnidiaeth gyhoeddus. Dyma oedd dy brif gais, cyn cael gwybodaeth am draffig a damweiniau (388) a gwell chwilio a llwybro (360). Roedd modd dewis mwy nag un ateb.
+Yn [arolwg Telegram mis Tachwedd 2025](https://t.me/OrganicMapsApp/568), dewisodd **432 o 1,010 o bleidleiswyr** drafnidiaeth gyhoeddus. Dyma oedd dy brif gais, o flaen gwybodaeth am draffig a damweiniau (388) a gwell chwilio a llwybro (360). Roedd modd dewis mwy nag un ateb.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-Ym mis Medi 2025, fe allet ti dapio arhosfan i weld [pa fysiau oedd yn ei wasanaethu](@/news/2025-09-01/430/index.cy.md). Ym mis Mai 2026, fe wnaethom ychwanegu'r opsiwn i [weld y llinell gyfan ar y map](@/news/2026-05-08/580/index.cy.md). Ers mis Mehefin 2026, rwyt ti wedi gallu [cynllunio taith ar fws, tram, trên ysgafn neu trên tanddaearol](@/news/2026-06-29/610/index.cy.md).
+Ym mis Medi 2025, fe allet ti dapio arhosfan i weld [pa fysiau oedd yn ei wasanaethu](@/news/2025-09-01/430/index.cy.md). Ym mis Mai 2026, fe wnaethom ychwanegu’r opsiwn i [weld y llinell gyfan ar y map](@/news/2026-05-08/580/index.cy.md). Ers mis Mehefin 2026, rwyt ti wedi gallu [cynllunio taith ar fws, tram, trên ysgafn neu drên tanddaearol](@/news/2026-06-29/610/index.cy.md).
 
 Mae ein [diweddariad ym mis Tachwedd 2026](@/news/2026-11-11/650/index.cy.md) yn dangos taith ar draws Lisbon. Ar Android, mae Organic Maps yn dweud wrthyt ble i ddal tram 18E, sut i gyrraedd y Lein Werdd yn Cais do Sodré a ble i ddod oddi ar y trên i gerdded y 470 metr olaf i Graça.
 
 Rydyn ni nawr yn gweithio ar amserlenni byw gan ddefnyddio ffrydiau GTFS gan asiantaethau trafnidiaeth gyhoeddus.
 
-Mynd allan o'r dref? Nawr gelli di archwilio'r tir mewn 3D, [dilyn llwybr sydd wedi'i arbed i'r naill gyfeiriad neu'r llall](@/news/2026-12-02/670/index.cy.md) ac [osgoi ffyrdd heb eu palmantu ar droed](@/news/2026-12-22/680/index.cy.md).
+Mynd allan o’r dref? Nawr gelli di archwilio’r tir mewn 3D, [dilyn llwybr sydd wedi’i arbed i’r naill gyfeiriad neu’r llall](@/news/2026-12-02/670/index.cy.md) ac [osgoi ffyrdd heb eu palmantu ar droed](@/news/2026-12-22/680/index.cy.md).
 
-## Ble arall fyddi di'n dod o hyd i Organic Maps?
+## Ble arall fyddi di’n dod o hyd i Organic Maps?
 
-Roedd rhyddhau cod ffynhonnell MAPS.ME yn gwneud Organic Maps yn bosibl. Dyma rai enghreifftiau yn unig o sut mae eraill bellach yn defnyddio ein app a [ein cod][github].
+Roedd rhyddhau cod ffynhonnell MAPS.ME yn gwneud Organic Maps yn bosibl. Dyma rai enghreifftiau yn unig o sut mae eraill bellach yn defnyddio ein hap a’n [cod][github].
 
 - Mae [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) yn helpu cerddwyr i lwytho eu teithlenni i Organic Maps cyn iddynt fynd allan ar y llwybr.
 - Mae [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) yn rhagosod Organic Maps ar ei ffonau Matrix.
 - Mae [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) yn defnyddio ein [API][api] i agor geogelciau a’u cyfeirbwyntiau yn Organic Maps.
-- Addasodd [EdgeZ](https://github.com/edgez-ai/organicmaps) ein peiriant mapio ar gyfer ei app Android a Flutter SDK.
+- Addasodd [EdgeZ](https://github.com/edgez-ai/organicmaps) ein peiriant mapio ar gyfer ei ap Android a’i SDK ar gyfer Flutter.
 - Mae [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) yn defnyddio ein peiriant i roi cyfarwyddiadau tro wrth dro i yrwyr heb gysylltiad rhyngrwyd.
-- Mae [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) yn helpu datblygwyr i greu dolenni sy'n agor lleoedd, chwiliadau a llwybrau yn Organic Maps.
-- Addasodd [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) y lliwiau a lled y ffyrdd o'n harddulliau mapiau golau a thywyll.
+- Mae [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) yn helpu datblygwyr i greu dolenni sy’n agor lleoedd, chwiliadau a llwybrau yn Organic Maps.
+- Addasodd [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) y lliwiau a lled y ffyrdd o’n harddulliau mapiau golau a thywyll.
 - Addasodd [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) ein cod Android i reoli ei giw o lawrlwythiadau mapiau all-lein.
 
-Wyt ti'n defnyddio Organic Maps neu ein [Android SDK](https://github.com/organicmaps/sdk-android) yn dy brosiect? [Dywed wrthym amdano](mailto:hello@organicmaps.app)!
+Wyt ti’n defnyddio Organic Maps neu ein [Android SDK](https://github.com/organicmaps/sdk-android) yn dy brosiect? [Dywed wrthym amdano](mailto:hello@organicmaps.app)!
 
-Os yw dy fusnes yn dibynnu ar Organic Maps, ystyria [noddi datblygiad](@/donate/index.cy.md) neu gyfrannu at welliannau i'r prosiect. Gyda'n gilydd gallwn wneud y mapiau gorau!
+Os yw dy fusnes yn dibynnu ar Organic Maps, ystyria [noddi datblygiad](@/donate/index.cy.md) neu gyfrannu at welliannau i’r prosiect. Gyda’n gilydd gallwn wneud y mapiau gorau!
 
 ## Y bobl y tu ôl i 14 o ddiweddariadau
 
@@ -92,13 +92,13 @@ Ar draws 11 cyfrif, mae gennym **tua 60,700 o ddilynwyr a thanysgrifiadau** i gy
 | Sêr ar [GitHub][github] | 12,411 | 16,537 |
 | Ffyrc meddalwedd ar [GitHub][github] | 1,244 | 1,837 |
 
-## Helpa ni i gyflwyno'r diweddariad map nesaf
+## Helpa ni i gyflwyno’r diweddariad map nesaf
 
 Mae dy fap yn gweithio all-lein. Cyn i ti allu ei lawrlwytho, rydyn ni’n troi’r golygiadau diweddaraf ar OpenStreetMap yn ffeiliau map, yn eu profi ac yn sicrhau eu bod ar gael ledled y byd. Yn 2026, anfonodd ein gweinyddion dros **10 petabeit** o ddata mapiau. Wrth i fwy o bobl lawrlwytho mapiau, mae angen mwy o led band arnon ni.
 
 Diolch i bawb sydd eisoes yn rhoi, i [Mythic Beasts][mythic_beasts_donation] am gynnal lawrlwythiadau mapiau ac i [Proton](@/news/2026-11-27/660/index.cy.md) am gefnogi ein gwaith.
 
-Os gwnaeth Organic Maps dy helpu eleni, ystyria [gwneud rhodd un-amser neu gylchol](@/donate/index.cy.md). 🎁 Mae rhoddion rheolaidd yn ein helpu i gynllunio datblygiad, trwsio bygiau a thalu am weinyddion a lled band wrth gadw Organic Maps yn annibynnol ac am ddim i bawb.
+Os gwnaeth Organic Maps dy helpu eleni, ystyria [wneud rhodd un-amser neu gylchol](@/donate/index.cy.md). 🎁 Mae rhoddion rheolaidd yn ein helpu i gynllunio datblygiad, trwsio bygiau a thalu am weinyddion a lled band wrth gadw Organic Maps yn annibynnol ac am ddim i bawb.
 
 Gelli di hefyd [helpu mewn ffyrdd eraill](@/contribute/index.cy.md). Y tro nesaf y byddi di’n ail-lenwi dy botel ddŵr, gwiria a yw’r ffynnon ar y map. Bydd y teithiwr sychedig nesaf yn diolch!
 

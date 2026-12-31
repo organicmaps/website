@@ -4,10 +4,10 @@ description: "En 2026, Organic Maps chegou aos 15 millóns de instalacións e su
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Enquisa de Telegram a 1 010 votantes. O transporte público liderou con 432 votos, seguido da información de tráfico e accidentes (388) e unha mellor busca e rutas (360)."
+  poll_alt: "Enquisa de Telegram a 1 010 votantes. O transporte público liderou con 432 votos, seguido da información de tráfico e accidentes (388) e das melloras na busca e no cálculo de rutas (360)."
   media_alt:
     "01-openstreetmap-edits.webp": "As edicións anuais de OpenStreetMap feitas con Organic Maps pasaron de 32 921 en 2021 a 266 931 o 20 de decembro de 2026."
-    "02-community-growth.webp": "Preto de 60 700 seguidores e subscricións en 11 contas. Ao redor de 3 000 usuarios de Matrix, 8 000 visualizacións de Reddit nos últimos 30 días, 16 537 estrelas de GitHub e 1 837 forks cóntanse por separado."
+    "02-community-growth.webp": "Preto de 60 700 seguidores e subscricións en 11 contas. Ao redor de 3 000 usuarios de Matrix, 8 000 visualizacións de Reddit nos últimos 30 días, 16 537 estrelas de GitHub e 1 837 bifurcacións cóntanse por separado."
 ---
 
 Non temos nin idea. Nós [non rastrexamos as túas viaxes](@/privacy/index.gl.md). 😊
@@ -39,7 +39,7 @@ OpenStreetMap agrupa as edicións en conxuntos de cambios. Ata o 20 de decembro,
 
 ## Desde os números de autobús ata unha viaxe por Lisboa
 
-Na [enquisa de Telegram](https://t.me/OrganicMapsApp/568) de novembro de 2025, **432 de 1 010 votantes** elixiron o transporte público. Foi a túa principal solicitude, por diante da información de tráfico e accidentes (388) e unha mellor busca e rutas (360). Podías escoller máis dunha resposta.
+Na [enquisa de Telegram](https://t.me/OrganicMapsApp/568) de novembro de 2025, **432 de 1 010 votantes** elixiron o transporte público. Foi a túa principal solicitude, por diante da información de tráfico e accidentes (388) e das melloras na busca e no cálculo de rutas (360). Podías escoller máis dunha resposta.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -58,7 +58,7 @@ O lanzamento do código fonte de MAPS.ME fixo posible Organic Maps. Aquí tes s�
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) axuda aos sendeiristas a cargar os seus itinerarios en Organic Maps antes de saír á ruta.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstala Organic Maps nos seus teléfonos Matrix.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) usa a nosa [API][api] para abrir xeocachés e os seus puntos de referencia en Organic Maps.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptou o noso motor de mapas para a súa aplicación de Android e o SDK Flutter.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptou o noso motor de mapas para a súa aplicación de Android e o seu SDK de Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) usa o noso motor para ofrecerlles aos condutores indicacións paso a paso sen conexión a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) axuda aos desenvolvedores a crear ligazóns que abren lugares, buscas e rutas en Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptou as cores e o ancho das estradas dos nosos estilos de mapa claro e escuro.
@@ -88,7 +88,7 @@ En 11 contas, temos **uns 60 700 seguidores e subscricións** en total.
 | Seguidores en [GitHub](https://github.com/organicmaps) | — | 837 |
 | Subscritores en [YouTube][youtube] | — | 76 |
 | Usuarios de [Matrix][matrix] | ~2 800 | ~3 000 |
-| Visitas en [Reddit][reddit] (últimos 30 días) | — | 8 000 |
+| Visualizacións en [Reddit][reddit] (últimos 30 días) | — | 8 000 |
 | Estrelas en [GitHub][github] | 12 411 | 16 537 |
 | Bifurcacións en [GitHub][github] | 1 244 | 1 837 |
 

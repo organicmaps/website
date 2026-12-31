@@ -37,7 +37,7 @@ OpenStreetMap grupperar redigeringar i ändringsuppsättningar. Den 20 december 
 
 *Tabellen innehåller tomma ändringsuppsättningar och räknar varje konto en gång per år. Vi använde [21 december-arkivet](https://planet.openstreetmap.org/planet/2026/) och följde [OpenStreetMaps metod för att räkna redigeringar per app](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Siffrorna för 2026 omfattar 1 januari till 20 december.*
 
-## Från bussnummer till en resa över Lissabon
+## Från bussnummer till en resa genom Lissabon
 
 I vår [omröstning på Telegram i november 2025](https://t.me/OrganicMapsApp/568) valde **432 av 1 010 deltagare** kollektivtrafik. Det var den mest efterfrågade funktionen, följt av trafik- och olycksinformation (388) och bättre sökning och ruttplanering (360). Det gick att välja flera alternativ.
 

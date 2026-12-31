@@ -7,7 +7,7 @@ extra:
   poll_alt: "Al sondaggio su Telegram hanno partecipato 1 010 persone. Il trasporto pubblico ha ottenuto più voti (432), seguito dalle informazioni sul traffico e sugli incidenti (388) e dai miglioramenti alla ricerca e al calcolo dei percorsi (360)."
   media_alt:
     "01-openstreetmap-edits.webp": "Le modifiche annuali di OpenStreetMap apportate con Organic Maps sono passate da 32 921 nel 2021 a 266 931 al 20 dicembre 2026."
-    "02-community-growth.webp": "Circa 60 700 follower e abbonamenti su 11 account. Vengono conteggiati separatamente circa 3 000 utenti Matrix, 8 000 visualizzazioni Reddit negli ultimi 30 giorni, 16 537 stelle GitHub e 1 837 fork."
+    "02-community-growth.webp": "Circa 60 700 follower e iscrizioni su 11 account. Vengono conteggiati separatamente circa 3 000 utenti Matrix, 8 000 visualizzazioni Reddit negli ultimi 30 giorni, 16 537 stelle GitHub e 1 837 fork."
 ---
 
 Non ne abbiamo idea. Noi [non tracciamo i tuoi viaggi](@/privacy/index.it.md). 😊
@@ -53,12 +53,12 @@ Stai andando fuori città? Ora puoi esplorare il terreno in 3D, [seguire un perc
 
 ## Dove altro troverai Organic Maps?
 
-Il rilascio del codice sorgente MAPS.ME ha reso possibile Organic Maps. Ecco solo alcuni esempi di come altri ora utilizzano la nostra app e [il nostro codice][github].
+Il rilascio del codice sorgente di MAPS.ME ha reso possibile Organic Maps. Ecco solo alcuni esempi di come altri ora utilizzano la nostra app e [il nostro codice][github].
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) aiuta gli escursionisti a caricare i loro itinerari in Organic Maps prima di mettersi in viaggio.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstalla Organic Maps sui suoi telefoni Matrix.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utilizza la nostra [API][api] per aprire geocache e relativi waypoint in Organic Maps.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) ha adattato il nostro motore di mappa per la sua app Android e Flutter SDK.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) ha adattato il nostro motore cartografico per la sua app Android e il suo SDK per Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utilizza il nostro motore per fornire agli automobilisti indicazioni passo passo senza una connessione Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) aiuta gli sviluppatori a creare collegamenti che aprono luoghi, ricerche e percorsi in Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) ha ripreso e adattato i colori e le larghezze delle strade dei nostri due stili di mappa, chiaro e scuro.
@@ -72,7 +72,7 @@ Se la tua azienda si affida a Organic Maps, prendi in considerazione la possibil
 
 Nel 2026, i collaboratori hanno effettuato **2 232 commit** su [Organic Maps][github], rispetto ai 1 506 del 2025. Il numero di fork è cresciuto del 48% arrivando a **1 837**. Grazie a tutti coloro che hanno scritto o rivisto il codice, testato una versione beta, tradotto un menu, risposto a una domanda o consigliato l’app a un amico.
 
-Attraverso 11 account, abbiamo **circa 60 700 follower e abbonamenti** in totale.
+Sui nostri 11 account abbiamo **circa 60 700 follower e iscrizioni** in totale.
 
 | Comunità | Fine del 2025 | 31 dicembre 2026 |
 | --- | ---: | ---: |

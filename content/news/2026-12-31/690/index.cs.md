@@ -6,8 +6,8 @@ slug: "organic-maps-2026-year-in-review"
 extra:
   poll_alt: "V anketě na Telegramu hlasovalo 1 010 lidí. Nejvíc hlasů získala veřejná doprava (432), následovaly informace o provozu a nehodách (388) a lepší vyhledávání a plánování tras (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "Roční úpravy OpenStreetMap provedené pomocí Organic Maps vzrostly z 32 921 v roce 2021 na 266 931 do 20. prosince 2026."
-    "02-community-growth.webp": "Asi 60 700 sledujících a odběrů na 11 účtech. Samostatně se počítá kolem 3 000 uživatelů Matrixu, 8 000 zobrazení Redditu za posledních 30 dní, 16 537 hvězd GitHubu a 1 837 forků."
+    "01-openstreetmap-edits.webp": "Roční počet úprav v OpenStreetMap provedených pomocí Organic Maps vzrostl z 32 921 v roce 2021 na 266 931 do 20. prosince 2026."
+    "02-community-growth.webp": "Asi 60 700 sledování a odběrů na 11 účtech. Samostatně se počítá kolem 3 000 uživatelů Matrixu, 8 000 zobrazení Redditu za posledních 30 dní, 16 537 hvězd GitHubu a 1 837 forků."
 ---
 
 Nemáme tušení. [Vaše cesty nesledujeme](@/privacy/index.cs.md). 😊

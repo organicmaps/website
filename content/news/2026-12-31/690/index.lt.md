@@ -20,7 +20,7 @@ Ačiū visiems, kurie rekomendavo Organic Maps draugams!
 
 ## Jūsų sukurtas žemėlapis
 
-Ar kada nors radote geriamąjį fontaną, kai baigėsi vanduo? Kažkas įtraukė jį į žemėlapį.
+Ar kada nors radote geriamojo vandens fontanėlį, kai baigėsi vanduo? Kažkas įtraukė jį į žemėlapį.
 
 Nuo 2021 m. mūsų bendruomenė per Organic Maps atliko **948 170 pakeitimų** žemėlapyje [OpenStreetMap][openstreetmap]. Nuo 2026 m. sausio 1 d. iki gruodžio 20 d. atliktas **266 931 pakeitimas** – 26 % daugiau nei per visus 2025 metus. Kai pridedate parduotuvę ar pataisote jos darbo laiką, tai padeda visiems OpenStreetMap naudotojams.
 
@@ -33,7 +33,7 @@ Nuo 2021 m. mūsų bendruomenė per Organic Maps atliko **948 170 pakeitimų**
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic Maps pakeitimų rinkinius sukūrė **67 % daugiau paskyrų** nei per visus 2025 metus. Iš 214 521 rinkinio 167 047 buvo bent po vieną pakeitimą. Juos atliko 32 256 skirtingų paskyrų naudotojai.
+OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic Maps pakeitimų rinkinius sukūrė **67 % daugiau paskyrų** nei per visus 2025 metus. Iš viso atidarytas 214 521 pakeitimų rinkinys. Bent vienas pakeitimas užregistruotas 167 047 rinkiniuose. Juos atliko 32 256 skirtingų paskyrų naudotojai.
 
 *Į lentelę įtraukti ir tušti pakeitimų rinkiniai. Kiekviena paskyra skaičiuojama kartą per metus. Naudojome [gruodžio 21 d. archyvą](https://planet.openstreetmap.org/planet/2026/) ir laikėmės [OpenStreetMap metodo pakeitimams pagal programas skaičiuoti](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). 2026 m. duomenys apima laikotarpį nuo sausio 1 d. iki gruodžio 20 d.*
 
@@ -43,13 +43,13 @@ OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic 
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-2025 m. rugsėjį galėjote paliesti stotelę ir pamatyti [kurie autobusai ją aptarnavo](@/news/2025-09-01/430/index.lt.md). 2026 m. gegužę pridėjome parinktį [žiūrėti visą liniją žemėlapyje](@/news/2026-05-08/580/index.lt.md). Nuo 2026 m. birželio galite [suplanuoti kelionę autobusu, tramvajumi, lengvuoju geležinkeliu ar metro](@/news/2026-06-29/610/index.lt.md).
+2025 m. rugsėjį galėjote paliesti stotelę ir pamatyti, [kurie autobusai joje stoja](@/news/2025-09-01/430/index.lt.md). 2026 m. gegužę pridėjome parinktį [žiūrėti visą liniją žemėlapyje](@/news/2026-05-08/580/index.lt.md). Nuo 2026 m. birželio galite [suplanuoti kelionę autobusu, tramvajumi, lengvuoju geležinkeliu ar metro](@/news/2026-06-29/610/index.lt.md).
 
 [2026 m. lapkričio atnaujinime](@/news/2026-11-11/650/index.lt.md) parodėme kelionę per Lisaboną. Android skirta Organic Maps programėlė nurodo, kur įlipti į 18E tramvajų, kaip Cais do Sodré stotyje persėsti į žaliosios linijos metro traukinį ir kur išlipti, kad paskutinius 470 metrų iki Graça nueitumėte pėsčiomis.
 
 Šiuo metu kuriame viešojo transporto tvarkaraščių rodymo realiuoju laiku funkciją. Tam naudojame vežėjų teikiamus GTFS duomenis.
 
-Vykstate už miesto? Dabar galite tyrinėti 3D reljefą, [keliauti išsaugotu maršrutu bet kuria kryptimi](@/news/2026-12-02/670/index.lt.md) ir [eidami pėsčiomis išvengti neasfaltuotų kelių](@/news/2026-12-22/680/index.lt.md).
+Vykstate už miesto? Dabar galite tyrinėti 3D reljefą, [keliauti išsaugota trasa bet kuria kryptimi](@/news/2026-12-02/670/index.lt.md) ir [eidami pėsčiomis išvengti neasfaltuotų kelių](@/news/2026-12-22/680/index.lt.md).
 
 ## Kur dar rasite Organic Maps?
 
@@ -59,7 +59,7 @@ Išleidus MAPS.ME šaltinio kodą, Organic Maps tapo įmanoma. Štai tik keli pa
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) iš anksto įdiegia Organic Maps savo Matrix telefonuose.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) naudoja mūsų [API][api], kad atidarytų slėptuves ir jų kelio taškus Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) pritaikė mūsų žemėlapių variklį savo Android programai ir Flutter SDK.
-- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) naudoja mūsų variklį, kad pateiktų vairuotojams nuoseklias nuorodas be interneto ryšio.
+- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) naudoja mūsų variklį ir net be interneto ryšio vairuotojams pateikia nurodymus posūkis po posūkio.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) padeda kūrėjams kurti nuorodas, kurios programėlėje Organic Maps atveria vietas, paiešką ir maršrutus.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) pritaikė spalvas ir kelių plotį pagal mūsų šviesaus ir tamsaus žemėlapio stilių.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) pritaikė mūsų Android kodą, kad galėtų valdyti žemėlapių atsisiuntimų neprisijungus eilę.
@@ -92,7 +92,7 @@ Jei jūsų verslas remiasi Organic Maps, apsvarstykite galimybę [remti plėtrą
 | [GitHub][github] žvaigždutės | 12 411 | 16 537 |
 | [GitHub][github] projekto atšakos | 1 244 | 1 837 |
 
-## Padėkite mums pristatyti kitą žemėlapio naujinį
+## Padėkite mums pristatyti kitą žemėlapio atnaujinimą
 
 Jūsų žemėlapis veikia be interneto. Prieš jums jį atsisiunčiant, naujausius OpenStreetMap pakeitimus paverčiame žemėlapių failais, juos išbandome ir pateikiame visame pasaulyje. 2026 m. mūsų serveriai perdavė daugiau nei **10 petabaitų** žemėlapių duomenų. Kuo daugiau žmonių atsisiunčia žemėlapius, tuo didesnio tinklo pralaidumo mums reikia.
 

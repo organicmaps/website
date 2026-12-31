@@ -256,9 +256,13 @@ footer {
   }
 
   th {
-    font-size: clamp(0.875rem, 4vw, 1rem);
+    font-size: clamp(0.875rem, 3.5vw, 1rem);
     hyphens: auto;
     hyphenate-limit-chars: 10 4 4;
+  }
+
+  :is(th, td) + :is(th, td) {
+    padding-inline-start: clamp(0.25em, 6vw - 1rem, 0.75em);
   }
 }
 

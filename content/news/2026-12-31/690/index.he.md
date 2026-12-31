@@ -6,8 +6,8 @@ slug: "organic-maps-2026-year-in-review"
 extra:
   poll_alt: "סקר Telegram של 1,010 מצביעים. התחבורה הציבורית הובילה עם 432 קולות, ואחריה מידע על תנועה ותאונות (388) וחיפוש וניתוב טובים יותר (360)."
   media_alt:
-    "01-openstreetmap-edits.webp": "עריכות שנתיות של OpenStreetMap שנעשו עם Organic Maps עלו מ-32,921 בשנת 2021 ל-266,931 עד ה-20 בדצמבר 2026."
-    "02-community-growth.webp": "כ-60,700 עוקבים ומנויים ב-11 חשבונות. בסביבות 3,000 משתמשי Matrix, 8,000 צפיות Reddit ב-30 הימים האחרונים, 16,537 כוכבי GitHub ו-1,837 פיצולים נספרים בנפרד."
+    "01-openstreetmap-edits.webp": "עריכות שנתיות של OpenStreetMap שנעשו עם Organic Maps עלו מ־32,921 בשנת 2021 ל־266,931 עד ה־20 בדצמבר 2026."
+    "02-community-growth.webp": "כ־60,700 עוקבים ומנויים ב־11 חשבונות. בסביבות 3,000 משתמשי Matrix, 8,000 צפיות Reddit ב־30 הימים האחרונים, 16,537 כוכבי GitHub ו־1,837 פיצולים נספרים בנפרד."
 ---
 
 אין לנו מושג. אנחנו [לא עוקבים אחר הנסיעות שלך](@/privacy/index.he.md). 😊
@@ -45,7 +45,7 @@ extra:
 
 בספטמבר 2025 יכולת להקיש על תחנה כדי לראות [אילו אוטובוסים שירתו אותה](@/news/2025-09-01/430/index.he.md). במאי 2026 הוספנו את האפשרות [לראות את כל הקו במפה](@/news/2026-05-08/580/index.he.md). מאז יוני 2026 אפשר [לתכנן נסיעה באוטובוס, חשמלית, רכבת קלה או רכבת תחתית](@/news/2026-06-29/610/index.he.md).
 
-[עדכון נובמבר 2026](@/news/2026-11-11/650/index.he.md) שלנו מציג נסיעה ברחבי ליסבון. ב־Android, אפליקציית Organic Maps מראה לך היכן לעלות על חשמלית 18E, כיצד להגיע לקו הירוק ב-Cais do Sodré והיכן לרדת כדי ללכת את 470 המטרים האחרונים ל-Graça.
+[עדכון נובמבר 2026](@/news/2026-11-11/650/index.he.md) שלנו מציג נסיעה ברחבי ליסבון. ב־Android, אפליקציית Organic Maps מראה לך היכן לעלות על חשמלית 18E, כיצד להגיע לקו הירוק ב־Cais do Sodré והיכן לרדת כדי ללכת את 470 המטרים האחרונים ל־Graça.
 
 אנחנו עובדים עכשיו על הצגת לוחות זמנים בזמן אמת בעזרת נתוני GTFS ממפעילי התחבורה הציבורית.
 
@@ -55,24 +55,24 @@ extra:
 
 פרסום קוד המקור של MAPS.ME אפשר לנו לפתח את Organic Maps. הנה כמה דוגמאות לשימוש שאחרים עושים כיום באפליקציה שלנו וב[קוד שלנו][github].
 
-- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) עוזר למטיילים לטעון את מסלולי הטיול שלהם ב־Organic Maps לפני שהם יוצאים למסלול.
+- [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) עוזר למטיילים לטעון את מסלולי הטיול שלהם ל־Organic Maps לפני שהם יוצאים למסלול.
 - חברת [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) מתקינה מראש את Organic Maps בטלפונים שלה מסדרת Matrix.
 - האפליקציה [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) משתמשת ב־[API][api] שלנו כדי לפתוח ב־Organic Maps מטמונים של משחק הגאוקשינג ואת נקודות הציון שלהם.
-- [EdgeZ](https://github.com/edgez-ai/organicmaps) התאימה את מנוע המפה שלנו לאפליקציית ה־Android שלה ול-Flutter SDK.
+- [EdgeZ](https://github.com/edgez-ai/organicmaps) התאימה את מנוע המפות שלנו לאפליקציית ה־Android שלה ול־SDK שלה עבור Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) משתמש במנוע שלנו כדי לתת לנהגים הנחיות מפורטות ללא חיבור לאינטרנט.
-- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) עוזר למפתחים ליצור קישורים שפותחים מקומות, חיפושים ומסלולים ב-Organic Maps.
+- [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) עוזר למפתחים ליצור קישורים שפותחים מקומות, חיפושים ומסלולים ב־Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) התאים את הצבעים ורוחב הכבישים מסגנונות המפה הבהירים והכהים שלנו.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) התאים את קוד ה־Android שלנו לניהול התור של הורדות מפות לא מקוונות.
 
-האם אתה משתמש ב-Organic Maps או ב-[Android SDK](https://github.com/organicmaps/sdk-android) שלנו בפרויקט שלך? [ספר לנו על זה](mailto:hello@organicmaps.app)!
+האם אתה משתמש ב־Organic Maps או ב־[Android SDK](https://github.com/organicmaps/sdk-android) שלנו בפרויקט שלך? [ספר לנו על זה](mailto:hello@organicmaps.app)!
 
 אם העסק שלך מסתמך על Organic Maps, שקול [לתת חסות לפיתוח](@/donate/index.he.md) או לתרום שיפורים לפרויקט. ביחד נוכל ליצור את המפות הטובות ביותר!
 
 ## האנשים מאחורי 14 עדכונים
 
-בשנת 2026, תורמים ביצעו **2,232 שינויים בקוד** ל-[Organic Maps][github], עלייה מ-1,506 בשנת 2025. מספר הפיצולים גדל ב-48% ל-**1,837**. תודה לכל מי שכתב או בדק קוד, בדק גרסת בטא, תרגם תפריט, ענה על שאלה או המליץ לחבר על האפליקציה.
+בשנת 2026, תורמים ביצעו **2,232 שינויים בקוד** ל־[Organic Maps][github], עלייה מ־1,506 בשנת 2025. מספר הפיצולים גדל ב־48% ל־**1,837**. תודה לכל מי שכתב או בדק קוד, בדק גרסת בטא, תרגם תפריט, ענה על שאלה או המליץ לחבר על האפליקציה.
 
-על פני 11 חשבונות, יש לנו **כ-60,700 עוקבים ומינויים** בסך הכל.
+על פני 11 חשבונות, יש לנו **כ־60,700 עוקבים ומנויים** בסך הכל.
 
 | קהילה | סוף 2025 | 31 בדצמבר 2026 |
 | --- | ---: | ---: |
@@ -102,7 +102,7 @@ extra:
 
 אפשר גם [לעזור בדרכים אחרות](@/contribute/index.he.md). בפעם הבאה שתמלא את בקבוק המים שלך, בדוק אם הברזייה מסומנת במפה. המטייל הצמא הבא יודה לך!
 
-שנת 2027 אזרחית טובה! 🎄
+שתהיה לך שנה אזרחית טובה ב־2027! 🎄
 
 צוות Organic Maps
 

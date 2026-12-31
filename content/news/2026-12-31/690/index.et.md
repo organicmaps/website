@@ -14,7 +14,7 @@ Meil pole õrna aimugi. Me [ei jälgi sinu reise](@/privacy/index.et.md). 😊
 
 Kuus aastat tagasi [veetsid mõned meist jõulupühad](@/news/2024-12-20/411/index.md) töötades projekti kallal, millest hiljem sai Organic Maps. 2023. aastal tähistasime [esimese miljoni kasutajani jõudmist](@/news/2023-12-23/281/index.md). 2024. aasta jõuludeks oli kasutajaid hinnanguliselt kolm miljonit.
 
-[2025. aasta lõpuks](@/news/2025-12-31/500/index.et.md) oli Organic Mapsi allalaadimiste arv kõigil platvormidel jõudnud umbes kuue miljonini. App Store'i ja Google Play andmed näitavad nüüd **üle 15 miljoni installimise** ja **üle 2 miljoni igakuise aktiivse kasutaja**.
+[2025. aasta lõpuks](@/news/2025-12-31/500/index.et.md) oli Organic Mapsi allalaadimiste arv kõigil platvormidel jõudnud umbes kuue miljonini. App Store’i ja Google Play andmed näitavad nüüd **üle 15 miljoni paigalduse** ja **üle 2 miljoni igakuise aktiivse kasutaja**.
 
 Aitäh kõigile, kes tutvustasid oma sõbrale Organic Mapsi!
 
@@ -35,11 +35,11 @@ Alates 2021. aastast on meie kogukond teinud rakendusega Organic Maps [OpenStree
 
 OpenStreetMap rühmitab muudatused muudatuskogumideks. 20. detsembriks oli Organic Mapsis muudatuskogume avanud **67% rohkem kontosid** kui kogu 2025. aastal. Nendest 214 521 muudatuskogumist 167 047 sisaldas vähemalt ühte muudatust. Need muudatused pärinesid 32 256 erinevalt kontolt.
 
-*Tabel sisaldab tühje muudatuskogume ja loendab iga konto kord aastas. Kasutasime [21. detsembri arhiivi](https://planet.openstreetmap.org/planet/2026/) ja järgisime [OpenStreetMapi meetodit muudatuste loendamiseks rakenduse järgi](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). 2026. aasta andmed hõlmavad 1. jaanuarist 20. detsembrini.*
+*Tabel sisaldab tühje muudatuskogume ja loendab iga konto kord aastas. Kasutasime [21. detsembri arhiivi](https://planet.openstreetmap.org/planet/2026/) ja järgisime [OpenStreetMapi meetodit muudatuste loendamiseks rakenduse järgi](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). 2026. aasta andmed hõlmavad ajavahemikku 1. jaanuarist 20. detsembrini.*
 
 ## Alates bussinumbritest kuni reisini läbi Lissaboni
 
-[Meie 2025. aasta novembri Telegrami küsitluses](https://t.me/OrganicMapsApp/568) valis ühistranspordi **1 010 hääletajast 432**. Järgnesid liiklus- ja õnnetusteave (388) ning parem otsing ja marsruutimine (360). Valida sai mitu vastust.
+[Meie 2025. aasta novembri Telegrami küsitluses](https://t.me/OrganicMapsApp/568) valis ühistranspordi **1 010 hääletajast 432**. See oli kõige soovitum funktsioon. Järgnesid liiklus- ja õnnetusteave (388) ning parem otsing ja marsruutimine (360). Valida sai mitu vastust.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -68,7 +68,7 @@ Kas kasutad oma projektis Organic Mapsi või meie [Android SDK-d](https://github
 
 Kui sinu ettevõte tugineb Organic Mapsile, kaalu [arendustegevuse sponsoreerimist](@/donate/index.et.md) või projekti täiustamist. Koos saame teha parimaid kaarte!
 
-## 14 värskenduse taga olevad inimesed
+## Inimesed 14 uuenduse taga
 
 2026. aastal tegid kaasautorid [Organic Mapsile][github] **2 232 koodimuudatust**, võrreldes 1 506-ga 2025. aastal. Projekti harude arv kasvas 48%, **1 837-ni**. Aitäh kõigile, kes kirjutasid või vaatasid üle koodi, testisid beetaversiooni, tõlkisid menüüd, vastasid küsimusele või soovitasid rakendust sõbrale.
 

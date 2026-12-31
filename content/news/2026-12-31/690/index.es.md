@@ -7,7 +7,7 @@ extra:
   poll_alt: "Encuesta de Telegram con 1 010 participantes. La opción más votada fue el transporte público (432 votos), seguida de la información sobre tráfico y accidentes (388) y las mejoras en la búsqueda y el cálculo de rutas (360)."
   media_alt:
     "01-openstreetmap-edits.webp": "Las ediciones anuales en OpenStreetMap realizadas con Organic Maps pasaron de 32 921 en 2021 a 266 931 en 2026 (hasta el 20 de diciembre)."
-    "02-community-growth.webp": "Alrededor de 60 700 seguidores y suscripciones en 11 cuentas. Alrededor de 3 000 usuarios de Matrix, 8 000 vistas de Reddit en los últimos 30 días, 16 537 estrellas de GitHub y 1 837 bifurcaciones se cuentan por separado."
+    "02-community-growth.webp": "Alrededor de 60 700 seguidores y suscripciones en 11 cuentas. Alrededor de 3 000 usuarios de Matrix, 8 000 visualizaciones en Reddit en los últimos 30 días, 16 537 estrellas de GitHub y 1 837 bifurcaciones se cuentan por separado."
 ---
 
 Ni idea. [No rastreamos tus viajes](@/privacy/index.es.md). 😊
@@ -61,7 +61,7 @@ La publicación del código fuente de MAPS.ME hizo posible Organic Maps. Estos s
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptó nuestro motor de mapas para su aplicación de Android y su SDK de Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utiliza nuestro motor para brindar a los conductores indicaciones paso a paso sin conexión a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ayuda a los desarrolladores a crear enlaces que abren lugares, búsquedas y rutas en Organic Maps.
-- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptó los colores y el ancho de las carreteras de nuestros estilos de mapas claros y oscuros.
+- [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptó los colores y el ancho de las carreteras de nuestros estilos de mapa claro y oscuro.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) adaptó nuestro código de Android para administrar su cola de descargas de mapas sin conexión.
 
 ¿Estás utilizando Organic Maps o nuestro [SDK de Android](https://github.com/organicmaps/sdk-android) en tu proyecto? ¡[Cuéntanoslo](mailto:hello@organicmaps.app)!
@@ -88,7 +88,7 @@ En 11 cuentas, tenemos **alrededor de 60 700 seguidores y suscripciones** en t
 | Seguidores en [GitHub](https://github.com/organicmaps) | — | 837 |
 | Suscriptores en [YouTube][youtube] | — | 76 |
 | Usuarios de [Matrix][matrix] | ~2 800 | ~3 000 |
-| Visitas en [Reddit][reddit] (últimos 30 días) | — | 8 000 |
+| Visualizaciones en [Reddit][reddit] (últimos 30 días) | — | 8 000 |
 | Estrellas en [GitHub][github] | 12 411 | 16 537 |
 | Bifurcaciones en [GitHub][github] | 1 244 | 1 837 |
 

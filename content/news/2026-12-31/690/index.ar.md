@@ -58,7 +58,7 @@ extra:
 - يساعد [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) المتنزهين على تحميل مسارات رحلاتهم إلى Organic Maps قبل الانطلاق في الطريق.
 - تقوم شركة [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) بتثبيت تطبيق Organic Maps مسبقًا على هواتف Matrix الخاصة بها.
 - يستخدم [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) واجهة برمجة التطبيقات ([API][api]) الخاصة بنا لعرض مخابئ لعبة البحث عن الكنوز ونقاط مساراتها في Organic Maps.
-- قامت [EdgeZ](https://github.com/edgez-ai/organicmaps) بتكييف محرك الخرائط الخاص بنا مع تطبيق Android وFlutter SDK.
+- كيّفت [EdgeZ](https://github.com/edgez-ai/organicmaps) محرك الخرائط الخاص بنا ليتناسب مع تطبيقها على Android وFlutter SDK الخاص بها.
 - يستخدم [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) محركنا لتزويد السائقين بالاتجاهات خطوة بخطوة دون اتصال بالإنترنت.
 - يساعد [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) المطورين على إنشاء روابط تفتح الأماكن وعمليات البحث والمسارات في Organic Maps.
 - عدّل [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) الألوان وعروض الطرق المستخدمة في نمطي خرائطنا الفاتح والداكن لتناسب خرائطه.

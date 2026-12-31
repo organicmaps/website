@@ -37,7 +37,7 @@ OpenStreetMap rassemble les modifications en groupes. Au 20 décembre, **67 % de
 
 *Le tableau inclut les groupes de modifications vides et ne compte chaque compte qu’une fois par an. Nous avons utilisé les [archives du 21 décembre](https://planet.openstreetmap.org/planet/2026/) et suivi [la méthode d’OpenStreetMap pour compter les modifications par application](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Les chiffres de 2026 couvrent la période du 1er janvier au 20 décembre.*
 
-## Des numéros de bus à une balade à travers Lisbonne
+## Des numéros de bus à un trajet à travers Lisbonne
 
 Lors de notre [sondage de novembre 2025 sur Telegram](https://t.me/OrganicMapsApp/568), **432 votants sur 1 010** ont choisi les transports en commun. C’était ta principale demande, devant les infos sur le trafic et les accidents (388) et l’amélioration de la recherche et du calcul d’itinéraire (360). Tu pouvais choisir plusieurs réponses.
 
@@ -45,7 +45,7 @@ Lors de notre [sondage de novembre 2025 sur Telegram](https://t.me/OrganicMapsAp
 
 En septembre 2025, tu pouvais appuyer sur un arrêt pour voir [quels bus y passaient](@/news/2025-09-01/430/index.fr.md). En mai 2026, nous avons ajouté la possibilité de [visualiser l’intégralité de la ligne sur la carte](@/news/2026-05-08/580/index.fr.md). Depuis juin 2026, tu peux [planifier un trajet en bus, en tramway, en métro léger ou en métro](@/news/2026-06-29/610/index.fr.md).
 
-Notre [mise à jour de novembre 2026](@/news/2026-11-11/650/index.fr.md) te propose un circuit à travers Lisbonne. Sur Android, Organic Maps t’indique où monter dans le tramway 18E, comment rejoindre la ligne verte à Cais do Sodré et où descendre pour parcourir à pied les 470 derniers mètres jusqu’à Graça.
+Notre [mise à jour de novembre 2026](@/news/2026-11-11/650/index.fr.md) présente un trajet à travers Lisbonne. Sur Android, Organic Maps t’indique où monter dans le tramway 18E, comment rejoindre la ligne verte à Cais do Sodré et où descendre pour parcourir à pied les 470 derniers mètres jusqu’à Graça.
 
 Nous travaillons maintenant sur les horaires en temps réel à partir des flux GTFS fournis par les réseaux de transports en commun.
 

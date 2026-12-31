@@ -4,7 +4,7 @@ description: "Pada 2026, Organic Maps mencapai 15 juta pemasangan dan lebih dari
 date: 2026-12-31T12:00:00+00:00
 slug: "organic-maps-2026-year-in-review"
 extra:
-  poll_alt: "Jajak pendapat Telegram terhadap 1 010 pemilih. Transportasi umum memimpin dengan 432 suara, diikuti oleh informasi lalu lintas dan kecelakaan (388) serta pencarian dan rute yang lebih baik (360)."
+  poll_alt: "Jajak pendapat di Telegram dengan 1 010 peserta. Transportasi umum memimpin dengan 432 suara, diikuti oleh informasi lalu lintas dan kecelakaan (388) serta pencarian dan perencanaan rute yang lebih baik (360)."
   media_alt:
     "01-openstreetmap-edits.webp": "Jumlah suntingan tahunan di OpenStreetMap melalui Organic Maps meningkat dari 32 921 pada 2021 menjadi 266 931 hingga 20 Desember 2026."
     "02-community-growth.webp": "Sekitar 60 700 pengikut dan langganan di 11 akun. Sekitar 3 000 pengguna Matrix, 8 000 tampilan Reddit dalam 30 hari terakhir, 16 537 bintang GitHub, dan 1 837 fork dihitung secara terpisah."
@@ -39,7 +39,7 @@ OpenStreetMap mengelompokkan suntingan ke dalam kumpulan perubahan. Hingga 20 De
 
 ## Dari nomor bus hingga perjalanan melintasi Lisbon
 
-Pada [jajak pendapat kami di Telegram pada November 2025](https://t.me/OrganicMapsApp/568), **432 dari 1 010 pemilih** memilih transportasi umum. Itu adalah permintaan teratas kamu, sebelum informasi lalu lintas dan kecelakaan (388) serta penelusuran dan perutean yang lebih baik (360). Kamu dapat memilih lebih dari satu jawaban.
+Dalam [jajak pendapat kami di Telegram pada November 2025](https://t.me/OrganicMapsApp/568), **432 dari 1 010 peserta** memilih transportasi umum. Inilah fitur yang paling banyak diminta, disusul informasi lalu lintas dan kecelakaan (388) serta pencarian dan perencanaan rute yang lebih baik (360). Saat itu kamu bisa memilih lebih dari satu jawaban.
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
@@ -56,13 +56,13 @@ Mau ke luar kota? Kini kamu dapat menjelajahi medan dalam 3D, [mengikuti jalur y
 Perilisan kode sumber MAPS.ME memungkinkan lahirnya Organic Maps. Berikut beberapa contoh bagaimana pihak lain kini menggunakan aplikasi dan [kode kami][github].
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) membantu para pendaki memuat rencana perjalanan mereka ke Organic Maps sebelum memulai pendakian.
-- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) menginstal Organic Maps di ponsel Matrix-nya.
+- [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) memasang Organic Maps secara bawaan di ponsel Matrix buatannya.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) menggunakan [API][api] kami untuk membuka geocache dan titik arahnya di Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) mengadaptasi mesin peta kami untuk aplikasi Android dan Flutter SDK-nya.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) menggunakan mesin kami untuk memberikan petunjuk arah belokan demi belokan kepada pengemudi tanpa koneksi internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) membantu pengembang membuat tautan yang membuka tempat, pencarian, dan rute di Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) mengadaptasi warna dan lebar jalan dari gaya peta terang dan gelap kami.
-- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) mengadaptasi kode Android kami untuk mengelola antrean pengunduhan peta offline.
+- [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) mengadaptasi kode Android kami untuk mengelola antrean pengunduhan peta luring.
 
 Apakah kamu menggunakan Organic Maps atau [Android SDK](https://github.com/organicmaps/sdk-android) kami di proyek kamu? [Beri tahu kami tentang hal itu](mailto:hello@organicmaps.app)!
 
@@ -94,7 +94,7 @@ Di 11 akun, kami memiliki **sekitar 60 700 pengikut dan langganan** secara tot
 
 ## Bantu kami menyampaikan pembaruan peta berikutnya
 
-Peta kamu berfungsi offline. Sebelum kamu dapat mengunduhnya, kami mengubah suntingan OpenStreetMap terbaru menjadi file peta, mengujinya dan membuatnya tersedia di seluruh dunia. Pada tahun 2026, server kami mengirimkan lebih dari **10 petabyte** data peta. Semakin banyak orang mengunduh peta, semakin besar bandwidth yang kami perlukan.
+Petamu bisa digunakan secara luring. Sebelum kamu dapat mengunduhnya, kami mengubah suntingan OpenStreetMap terbaru menjadi file peta, mengujinya dan membuatnya tersedia di seluruh dunia. Pada tahun 2026, server kami mengirimkan lebih dari **10 petabyte** data peta. Semakin banyak orang mengunduh peta, semakin besar bandwidth yang kami perlukan.
 
 Terima kasih kepada semua yang sudah berdonasi, kepada [Mythic Beasts][mythic_beasts_donation] yang menyediakan server untuk mengunduh peta, dan kepada [Proton](@/news/2026-11-27/660/index.id.md) yang mendukung pekerjaan kami.
 

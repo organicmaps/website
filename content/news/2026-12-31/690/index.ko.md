@@ -22,7 +22,7 @@ extra:
 
 마침 물이 다 떨어졌을 때 식수대를 발견한 적이 있으신가요? 누군가 지도에 표시해 둔 덕분입니다.
 
-2021년부터 Organic Maps를 사용하여 [OpenStreetMap][openstreetmap]을 **948,170번 수정**했습니다. 2026년 1월 1일부터 12월 20일까지 **266,931번의 수정**을 하셨습니다. 이는 2025년 전체보다 26% 많은 수치입니다. 상점을 추가하거나 영업 시간을 수정하면 OpenStreetMap을 사용하는 모든 사람이 혜택을 받습니다.
+2021년부터 여러분은 Organic Maps로 [OpenStreetMap][openstreetmap]을 **948,170번 편집**하셨습니다. 2026년 1월 1일부터 12월 20일까지의 편집 횟수는 **266,931회**로, 2025년 한 해보다 26% 늘었습니다. 상점을 추가하거나 영업시간을 바로잡으면 OpenStreetMap을 사용하는 모든 사람이 혜택을 받습니다.
 
 | 연도 | 계정 | 변경 세트 | 편집 |
 | --- | ---: | ---: | ---: |
@@ -64,7 +64,7 @@ MAPS.ME 소스 코드가 공개된 덕분에 Organic Maps가 탄생할 수 있�
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE)는 저희 지도의 밝은 모드와 어두운 모드에 쓰인 색상과 도로 너비를 조정해 적용했습니다.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt)는 오프라인 지도 다운로드 대기열을 관리하기 위해 저희 Android 코드를 수정해 사용했습니다.
 
-프로젝트에서 Organic Maps 또는 [Android SDK](https://github.com/organicmaps/sdk-android)를 사용하고 계십니까? [말해 보세요](mailto:hello@organicmaps.app)!
+프로젝트에서 Organic Maps나 저희 [Android SDK](https://github.com/organicmaps/sdk-android)를 사용하고 계신가요? [저희에게 알려 주세요](mailto:hello@organicmaps.app)!
 
 사업에 Organic Maps를 활용하고 계신다면 [개발을 후원](@/donate/index.ko.md)하거나 프로젝트 개선에 참여하는 것을 고려해 주세요. 함께하면 최고의 지도를 만들 수 있습니다!
 
@@ -94,7 +94,7 @@ MAPS.ME 소스 코드가 공개된 덕분에 Organic Maps가 탄생할 수 있�
 
 ## 다음 지도 업데이트를 제공할 수 있도록 도와주세요
 
-지도는 오프라인에서 작동합니다. 다운로드하기 전에 최신 OpenStreetMap 편집 내용을 지도 파일로 변환하고 테스트한 후 전 세계적으로 사용할 수 있도록 합니다. 2026년에 저희 서버가 전송한 지도 데이터가 **10페타바이트**를 넘었습니다. 더 많은 사람들이 지도를 다운로드할수록 더 많은 대역폭이 필요합니다.
+지도는 오프라인에서 작동합니다. 여러분이 지도를 다운로드하기 전에 저희는 OpenStreetMap의 최신 편집 내용을 지도 파일로 변환하고 테스트한 뒤 전 세계에 배포합니다. 2026년에 저희 서버가 전송한 지도 데이터가 **10페타바이트**를 넘었습니다. 더 많은 사람들이 지도를 다운로드할수록 더 많은 대역폭이 필요합니다.
 
 이미 기부해 주신 모든 분들께 감사드립니다. 지도 다운로드를 호스팅해 주신 [Mythic Beasts][mythic_beasts_donation]와 저희 활동을 지원해 주신 [Proton](@/news/2026-11-27/660/index.ko.md)에게 감사드립니다.
 

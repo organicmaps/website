@@ -16,11 +16,11 @@ Sześć lat temu [kilkoro z nas spędziło święta Bożego Narodzenia](@/news/2
 
 Do [końca 2025 roku](@/news/2025-12-31/500/index.pl.md) aplikację Organic Maps pobrano na wszystkich platformach około sześciu milionów razy. Według danych z App Store i Google Play mamy już **ponad 15 milionów instalacji** i **ponad 2 miliony aktywnych użytkowników miesięcznie**.
 
-Dziękujemy wszystkim, którzy zapoznali znajomego z Organic Maps!
+Dziękujemy wszystkim, którzy polecili Organic Maps znajomym!
 
 ## Mapa, którą współtworzysz
 
-Czy zdarzyło Ci się kiedyś znaleźć źródło wody pitnej w chwili, gdy skończyła Ci się woda? Ktoś umieścił to na mapie.
+Czy zdarzyło Ci się znaleźć poidełko akurat wtedy, gdy skończyła Ci się woda? Ktoś zaznaczył je na mapie.
 
 Od 2021 roku nasza społeczność wprowadziła **948 170 zmian** w [OpenStreetMap][openstreetmap] za pomocą Organic Maps. Od 1 stycznia do 20 grudnia 2026 roku było ich **266 931**, o 26% więcej niż w całym 2025 roku. Gdy dodajesz sklep lub poprawiasz godziny jego otwarcia, pomagasz wszystkim użytkownikom OpenStreetMap.
 
@@ -96,9 +96,9 @@ Na 11 kontach mamy łącznie **około 60 700 obserwujących i subskrypcji**.
 
 Twoja mapa działa w trybie offline. Zanim będzie można ją pobrać, przekształcamy najnowsze zmiany OpenStreetMap w pliki map, testujemy je i udostępniamy na całym świecie. W 2026 roku nasze serwery dostarczyły ponad **10 petabajtów** danych map. Ponieważ coraz więcej osób pobiera mapy, potrzebujemy większej przepustowości.
 
-Dziękujemy wszystkim, którzy już przekazali datki, firmie [Mythic Beasts][mythic_beasts_donation] za udostępnienie pobierania map i firmie [Proton](@/news/2026-11-27/660/index.pl.md) za wsparcie naszej pracy.
+Dziękujemy wszystkim, którzy już nas wspierają finansowo, firmie [Mythic Beasts][mythic_beasts_donation] za serwery, z których pobieracie mapy, oraz firmie [Proton](@/news/2026-11-27/660/index.pl.md) za wsparcie naszej pracy.
 
-Jeśli Organic Maps pomogło Ci w tym roku, rozważ [przekazanie jednorazowej lub cyklicznej darowizny](@/donate/index.pl.md). 🎁 Regularne datki pomagają nam planować rozwój, naprawiać błędy oraz płacić za serwery i przepustowość, jednocześnie utrzymując niezależność Organic Maps i bezpłatną dla wszystkich.
+Jeśli Organic Maps przydało Ci się w tym roku, rozważ [jednorazową lub regularną darowiznę](@/donate/index.pl.md). 🎁 Regularne wpłaty pomagają nam planować rozwój, naprawiać błędy i pokrywać koszty serwerów oraz transferu danych. Dzięki temu Organic Maps pozostaje niezależnym projektem, a z aplikacji każdy może korzystać za darmo.
 
 Możesz także [pomóc w inny sposób](@/contribute/index.pl.md). Następnym razem, gdy uzupełnisz butelkę z wodą, sprawdź, czy fontanna znajduje się na mapie. Następny spragniony podróżnik będzie Ci wdzięczny!
 

@@ -16,7 +16,7 @@ Ses jaar gelede het [’n paar van ons die Kersvakansie](@/news/2024-12-20/411/i
 
 Teen die [einde van 2025](@/news/2025-12-31/500/index.af.md) het Organic Maps ongeveer ses miljoen aflaaie oor alle platforms bereik. App Store- en Google Play-data toon nou **meer as 15 miljoen installasies** en **meer as 2 miljoen maandelikse aktiewe gebruikers**.
 
-Dankie aan almal wat ’n vriend aan Organic Maps voorgestel het!
+Dankie aan almal wat Organic Maps by ’n vriend aanbeveel het!
 
 ## Die kaart wat jy gemaak het
 
@@ -33,7 +33,7 @@ Sedert 2021 het die gemeenskap **948 170 wysigings** met Organic Maps aan [OpenS
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap groepeer wysigings in veranderingsstelle. Teen 20 Desember het **67% meer rekeninge** veranderingsstelle in Organic Maps oopgemaak as in die hele 2025. Van daardie 214 521 veranderings het 167 047 ten minste een wysiging bevat. Dié wysigings het van 32 256 verskillende rekeninge gekom.
+OpenStreetMap groepeer wysigings in veranderingsstelle. Teen 20 Desember het **67% meer rekeninge** veranderingsstelle in Organic Maps oopgemaak as in die hele 2025. Van dié 214 521 veranderingsstelle het 167 047 minstens een wysiging bevat. Dié wysigings het van 32 256 verskillende rekeninge gekom.
 
 *Die tabel sluit leë veranderingsstelle in en tel elke rekening een keer per jaar. Ons het die [21 Desember-argief](https://planet.openstreetmap.org/planet/2026/) gebruik en [OpenStreetMap se metode om wysigings per app te tel](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) gevolg. Die 2026-syfers dek 1 Januarie tot 20 Desember.*
 

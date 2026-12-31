@@ -59,7 +59,7 @@ La sortida del còde font MAPS.ME faguèt possible Organic Maps. Vaquí sonque q
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstalla Organic Maps sus sos telefòns Matrix.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utiliza nòstra [API][api] per dobrir de geocaches e lors waypoints dins Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) adaptèt nòstre motor de mapas per son aplicacion Android e Flutter SDK.
-- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utiliza nòstre motor per donar als pilòts d'indicacions virada per virada sens connexion a internet.
+- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utiliza nòstre motor per guidar los conductors virada per virada sens connexion a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda los desvolopaires a crear de ligams que dobrisson de luòcs, de recèrcas e de rotas dins Organic Maps.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) adaptèt las colors e las largors de la rota de nòstres estils de mapa claras e escuras.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) adaptèt nòstre còde Android per gerir sa còla de telecargaments de mapas fòra linha.

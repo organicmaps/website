@@ -10,13 +10,13 @@ extra:
     "02-community-growth.webp": "Asi 60 700 sledujících a odběrů na 11 účtech. Samostatně se počítá kolem 3 000 uživatelů Matrixu, 8 000 zobrazení Redditu za posledních 30 dní, 16 537 hvězd GitHubu a 1 837 forků."
 ---
 
-Nemáme tušení. My [nesledujeme vaše cesty](@/privacy/index.cs.md). 😊
+Nemáme tušení. [Vaše cesty nesledujeme](@/privacy/index.cs.md). 😊
 
-Před šesti lety [několik z nás strávilo vánoční svátky](@/news/2024-12-20/411/index.md) prací na tom, co se stane Organic Maps. V roce 2023 jsme oslavili [náš první milion uživatelů](@/news/2023-12-23/281/index.md). Do Vánoc 2024 se toto číslo rozrostlo na odhadem tři miliony.
+Před šesti lety [několik z nás strávilo vánoční svátky](@/news/2024-12-20/411/index.md) prací na projektu, ze kterého později vznikly Organic Maps. V roce 2023 jsme oslavili [první milion uživatelů](@/news/2023-12-23/281/index.md). O Vánocích 2024 už jich podle našich odhadů byly tři miliony.
 
 Do [konce roku 2025](@/news/2025-12-31/500/index.cs.md) dosáhly Organic Maps asi šesti milionů stažení na všech platformách. Data App Store a Google Play nyní ukazují **přes 15 milionů instalací** a **více než 2 miliony aktivních uživatelů měsíčně**.
 
-Děkujeme všem, kteří seznámili přítele s Organic Maps!
+Děkujeme všem, kdo doporučili Organic Maps svým přátelům!
 
 ## Mapa, kterou jste vytvořili
 
@@ -45,7 +45,7 @@ V naší [anketě na Telegramu z listopadu 2025](https://t.me/OrganicMapsApp/568
 
 V září 2025 jste mohli klepnutím na zastávku zjistit, [které autobusy ji obsluhovaly](@/news/2025-09-01/430/index.cs.md). V květnu 2026 jsme přidali možnost [zobrazit celou čáru na mapě](@/news/2026-05-08/580/index.cs.md). Od června 2026 si můžete [naplánovat cestu autobusem, tramvají, tramvají nebo metrem](@/news/2026-06-29/610/index.cs.md).
 
-Naše [aktualizace z listopadu 2026](@/news/2026-11-11/650/index.cs.md) ukazuje cestu napříč Lisabonem. Na Androidu vám Organic Maps řeknou, kde nastoupit na tramvaj 18E, jak se dostat na zelenou linku v Cais do Sodré a kde vystoupit, abyste došli posledních 470 metrů do Graça.
+V [aktualizaci z listopadu 2026](@/news/2026-11-11/650/index.cs.md) jsme ukázali cestu napříč Lisabonem. Na Androidu vám aplikace Organic Maps poradí, kde nastoupit do tramvaje 18E, jak na stanici Cais do Sodré přestoupit na zelenou linku metra a kde vystoupit, abyste posledních 470 metrů do čtvrti Graça došli pěšky.
 
 Pracujeme na jízdních řádech v reálném čase s využitím dat GTFS od dopravců.
 
@@ -57,7 +57,7 @@ Vydání zdrojového kódu MAPS.ME umožnilo Organic Maps. Zde je jen několik p
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) pomáhá turistům načíst jejich itineráře do Organic Maps předtím, než se vydají na stezku.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) předinstaluje Organic Maps na svých telefonech Matrix.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) používá naše [API][api] k otevírání pokladních schránek a jejich navigačních bodů v Organic Maps.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) pomocí našeho [API][api] otevírá kešky a jejich trasové body v Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) upravil náš mapový engine pro svou aplikaci pro Android a Flutter SDK.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) využívá náš engine k poskytování podrobných pokynů řidičům bez připojení k internetu.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) pomáhá vývojářům vytvářet odkazy, které otevírají místa, vyhledávání a trasy v Organic Maps.
@@ -96,9 +96,9 @@ Na 11 účtech máme celkem **asi 60 700 sledování a odběrů**.
 
 Vaše mapa funguje offline. Než si ji budete moci stáhnout, převedeme nejnovější úpravy OpenStreetMap do mapových souborů, otestujeme je a zpřístupníme po celém světě. V roce 2026 naše servery dodaly více než **10 petabajtů** mapových dat. Čím více lidí si stahuje mapy, potřebujeme větší šířku pásma.
 
-Děkujeme všem, kteří již přispěli, [Mythic Beasts][mythic_beasts_donation] za hostování stahování map a [Proton](@/news/2026-11-27/660/index.cs.md) za podporu naší práce.
+Děkujeme všem, kdo už přispívají, společnosti [Mythic Beasts][mythic_beasts_donation] za poskytnutí serverů pro stahování map a společnosti [Proton](@/news/2026-11-27/660/index.cs.md) za podporu naší práce.
 
-Pokud vám Organic Maps letos pomohly, zvažte prosím [jednorázový nebo opakovaný dar](@/donate/index.cs.md). 🎁 Pravidelné dary nám pomáhají plánovat vývoj, opravovat chyby a platit za servery a šířku pásma a zároveň udržovat Organic Maps nezávislé a bezplatné pro všechny.
+Pokud vám Organic Maps letos pomohly, zvažte prosím [jednorázový nebo pravidelný příspěvek](@/donate/index.cs.md). 🎁 Díky pravidelným příspěvkům můžeme plánovat vývoj, opravovat chyby a platit za servery a přenos dat. Organic Maps tak zůstávají nezávislé a pro všechny zdarma.
 
 Můžete také [pomoci jinými způsoby](@/contribute/index.cs.md). Až si budete příště doplňovat vodu do lahve, podívejte se, jestli je pítko na mapě. Další žíznivý cestovatel vám poděkuje!
 

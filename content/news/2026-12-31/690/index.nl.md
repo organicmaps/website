@@ -16,7 +16,7 @@ Zes jaar geleden [hebben een paar van ons de kerstvakantie doorgebracht](@/news/
 
 [Eind 2025](@/news/2025-12-31/500/index.nl.md) was Organic Maps op alle platforms samen zo’n zes miljoen keer gedownload. Uit gegevens van de App Store en Google Play blijkt nu dat **er meer dan 15 miljoen installaties zijn** en dat er **meer dan 2 miljoen maandelijkse actieve gebruikers zijn**.
 
-Bedankt aan iedereen die een vriend(in) heeft laten kennismaken met Organic Maps!
+Dank aan iedereen die Organic Maps aan een vriend heeft aangeraden!
 
 ## De kaart die je hebt gemaakt
 
@@ -24,7 +24,7 @@ Heb je ooit een drinkfontein gevonden net toen je water op was? Iemand heeft die
 
 Sinds 2021 heeft de gemeenschap met Organic Maps **948.170 bewerkingen** gedaan op [OpenStreetMap][openstreetmap]. Van 1 januari tot en met 20 december 2026 waren dat **266.931 bewerkingen**, 26% meer dan in heel 2025. Als je een winkel toevoegt of de openingstijden verbetert, help je iedereen die OpenStreetMap gebruikt.
 
-| Jaar | Accounts | Wijzigingensets | Bewerkingen |
+| Jaar | Accounts | Wijzigingssets | Bewerkingen |
 | --- | ---: | ---: | ---: |
 | 2021 | 3 018 | 17 857 | 32 921 |
 | 2022 | 6 258 | 66 181 | 115 220 |

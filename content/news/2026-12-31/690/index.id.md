@@ -16,7 +16,7 @@ Enam tahun yang lalu, [beberapa dari kami menghabiskan liburan Natal](@/news/202
 
 Pada [akhir tahun 2025](@/news/2025-12-31/500/index.id.md), Organic Maps telah mencapai sekitar enam juta unduhan di semua platform. Data App Store dan Google Play kini menunjukkan **lebih dari 15 juta pemasangan** dan **lebih dari 2 juta pengguna aktif bulanan**.
 
-Terima kasih kepada semua orang yang memperkenalkan teman ke Organic Maps!
+Terima kasih kepada semua yang telah merekomendasikan Organic Maps kepada teman!
 
 ## Peta yang kamu buat
 
@@ -96,7 +96,7 @@ Di 11 akun, kami memiliki **sekitar 60.700 pengikut dan langganan** secara total
 
 Peta kamu berfungsi offline. Sebelum kamu dapat mendownloadnya, kami mengubah hasil edit OpenStreetMap terbaru menjadi file peta, mengujinya dan membuatnya tersedia di seluruh dunia. Pada tahun 2026, server kami mengirimkan lebih dari **10 petabyte** data peta. Semakin banyak orang mengunduh peta, kita memerlukan lebih banyak bandwidth.
 
-Terima kasih kepada semua orang yang telah berdonasi, kepada [Mythic Beasts][mythic_beasts_donation] yang menjadi tuan rumah pengunduhan peta dan kepada [Proton](@/news/2026-11-27/660/index.id.md) yang mendukung pekerjaan kami.
+Terima kasih kepada semua yang sudah berdonasi, kepada [Mythic Beasts][mythic_beasts_donation] yang menyediakan server untuk mengunduh peta, dan kepada [Proton](@/news/2026-11-27/660/index.id.md) yang mendukung pekerjaan kami.
 
 Jika Organic Maps membantu kamu tahun ini, mohon pertimbangkan [memberikan donasi satu kali atau berulang](@/donate/index.id.md). 🎁 Donasi rutin membantu kami merencanakan pengembangan, memperbaiki bug, dan membayar server dan bandwidth sekaligus menjaga Organic Maps tetap independen dan gratis untuk semua orang.
 

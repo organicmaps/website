@@ -12,15 +12,15 @@ extra:
 
 Fogalmunk sincs. Mi [nem követjük nyomon az utazásaidat](@/privacy/index.hu.md). 😊
 
-Hat évvel ezelőtt [néhányan közülünk a karácsonyi ünnepeket töltöttük](@/news/2024-12-20/411/index.md) azon dolgoztunk, ami lesz az Organic Maps. 2023-ban ünnepeltük [az első millió felhasználónkat](@/news/2023-12-23/281/index.md). 2024 karácsonyára ez a szám a becslések szerint hárommillióra nőtt.
+Hat évvel ezelőtt [néhányan a karácsonyi szünetben](@/news/2024-12-20/411/index.md) azon a projekten dolgoztunk, amelyből később az Organic Maps lett. 2023-ban ünnepeltük, hogy [elértük az egymillió felhasználót](@/news/2023-12-23/281/index.md). 2024 karácsonyára a felhasználók száma becsléseink szerint hárommillióra nőtt.
 
 [2025 végére](@/news/2025-12-31/500/index.hu.md) az Organic Maps körülbelül hatmillió letöltést ért el az összes platformon. Az App Store és a Google Play adatai **több mint 15 millió telepítést** és **több mint 2 millió havi aktív felhasználót** mutatnak.
 
-Köszönjük mindenkinek, aki bemutatta egy barátjának az Organic Mapset!
+Köszönjük mindenkinek, aki ajánlotta az Organic Maps alkalmazást egy barátjának!
 
 ## Az általad készített térkép
 
-Találtál már olyan ivókutat, amikor kifogyott a víz? Valaki feltette a térképre.
+Találtál már ivókutat épp akkor, amikor elfogyott a vized? Valaki bejelölte a térképen.
 
 Közösségünk 2021 óta **948 170 szerkesztést** végzett az [OpenStreetMap][openstreetmap] térképén az Organic Maps segítségével. 2026. január 1. és december 20. között **266 931 szerkesztés** történt, 26%-kal több, mint 2025 egészében. Ha hozzáadsz egy boltot vagy kijavítod a nyitvatartását, az OpenStreetMap minden felhasználójának segítesz.
 
@@ -33,9 +33,9 @@ Közösségünk 2021 óta **948 170 szerkesztést** végzett az [OpenStreetMap][
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-Az OpenStreetMap a szerkesztéseket módosításcsomagokba csoportosítja. December 20-ig **67%-kal több fiók** nyitott módosításcsomaget az Organic Mapsben, mint 2025-ben. Ebből a 214 521 módosításkészletből 167 047 tartalmazott legalább egy szerkesztést. Ezek a módosítások 32 256 különböző fiókból származtak.
+Az OpenStreetMap módosításcsomagokba rendezi a szerkesztéseket. December 20-ig **67%-kal több fiókból** nyitottak módosításcsomagot az Organic Maps alkalmazásban, mint 2025 egészében. A 214 521 módosításcsomagból 167 047 tartalmazott legalább egy szerkesztést. A szerkesztések 32 256 különböző fiókból származtak.
 
-*A táblázat üres módosításcsomageket tartalmaz, és minden fiókot évente egyszer számol. A [december 21-i archívumot](https://planet.openstreetmap.org/planet/2026/) használtuk, és követtük az [OpenStreetMap módszerét a szerkesztések alkalmazásonkénti számlálására](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). A 2026-os adatok január 1-től december 20-ig terjednek.*
+*A táblázat az üres módosításcsomagokat is tartalmazza. Minden fiókot évente csak egyszer számoltunk. A [december 21-i archívum](https://planet.openstreetmap.org/planet/2026/) adatai alapján [az OpenStreetMap módszerével számoltuk meg alkalmazásonként a szerkesztéseket](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). A 2026-os adatok a január 1. és december 20. közötti időszakra vonatkoznak.*
 
 ## A buszok számától a lisszaboni utazásig
 
@@ -43,7 +43,7 @@ A [2025. novemberi Telegram-szavazásunkon](https://t.me/OrganicMapsApp/568) **1
 
 {{ <screenshot src="/news/2026-12-31/telegram-poll.webp" alt={page.extra.poll_alt} /> }}
 
-2025 szeptemberében megérinthettél egy megállót, hogy megnézd, [mely buszok szolgálták ki](@/news/2025-09-01/430/index.hu.md). 2026 májusában hozzáadtuk [a teljes vonal megtekintése a térképen](@/news/2026-05-08/580/index.hu.md) lehetőséget. 2026 júniusa óta tudsz [utat tervezni busszal, villamossal, kisvasúttal vagy metróval](@/news/2026-06-29/610/index.hu.md).
+2025 szeptemberében egy megállót megérintve már láthattad, [melyik buszok állnak meg ott](@/news/2025-09-01/430/index.hu.md). 2026 májusától [a teljes vonalat megnézheted a térképen](@/news/2026-05-08/580/index.hu.md). 2026 júniusa óta pedig [busszal, villamossal, könnyűvasúttal vagy metróval is tervezhetsz útvonalat](@/news/2026-06-29/610/index.hu.md).
 
 [2026. novemberi frissítésünk](@/news/2026-11-11/650/index.hu.md) egy lisszaboni utazást mutat be. Androidon az Organic Maps megmondja, hol szállj fel a 18E villamosra, hogyan érheted el a zöld vonalat Cais do Sodrénál, és hol szállj le, hogy az utolsó 470 métert gyalog tedd meg Graça városrészig.
 
@@ -61,7 +61,7 @@ A MAPS.ME forráskód kiadása lehetővé tette az Organic Maps alkalmazást. Í
 - Az [EdgeZ](https://github.com/edgez-ai/organicmaps) az Android-alkalmazásához és a Flutter SDK-hoz igazította térképmotorunkat.
 - Az [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) a motorunk segítségével részletes útbaigazítást ad a járművezetőknek internetkapcsolat nélkül.
 - A [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) segítségével a fejlesztők linkeket hozhatnak létre, amelyek helyeket, kereséseket és útvonalakat nyitnak meg az Organic Mapsben.
-- A [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) világos és sötét térképstílusainkhoz igazította a színeket és az útszélességeket.
+- A [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) a mi világos és sötét térképstílusaink színeit és útvonalvastagságait vette alapul, és saját igényeihez igazította őket.
 - A [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) úgy alakította át Android-kódunkat, hogy kezelje az offline térképletöltések sorát.
 
 Használod az Organic Maps-et vagy az [Android SDK-t](https://github.com/organicmaps/sdk-android) a projektedben? [Mondd el nekünk](mailto:hello@organicmaps.app)!
@@ -96,9 +96,9 @@ Ha vállalkozásod az Organic Maps-re támaszkodik, kérjük, fontold meg a [fej
 
 A térkép offline módban működik. Mielőtt letöltenéd, az OpenStreetMap legújabb szerkesztéseit térképfájlokká alakítjuk, teszteljük, és világszerte elérhetővé tesszük. 2026-ban szervereink több mint **10 petabájt** térképadatot szállítottak. Ahogy egyre többen töltenek le térképeket, egyre nagyobb sávszélességre van szükségünk.
 
-Köszönjük mindenkinek, aki már adományoz, a [Mythic Beasts][mythic_beasts_donation]-nek a térképletöltések szervezéséért és a [Proton](@/news/2026-11-27/660/index.hu.md), hogy támogatja munkánkat.
+Köszönjük mindenkinek, aki már most is adományoz! Köszönjük a [Mythic Beasts][mythic_beasts_donation] csapatának, hogy a szervereikről töltheted le a térképeket, a [Proton](@/news/2026-11-27/660/index.hu.md) csapatának pedig azt, hogy támogatja a munkánkat.
 
-Ha az Organic Maps segített ebben az évben, fontold meg [egyszeri vagy ismétlődő adományozást](@/donate/index.hu.md). 🎁 A rendszeres adományok segítenek nekünk a fejlesztés tervezésében, a hibák kijavításában és a szerverek és a sávszélesség kifizetésében, miközben az Organic Maps független és ingyenes mindenki számára.
+Ha idén hasznodra vált az Organic Maps, fontold meg, hogy [egyszeri vagy rendszeres adománnyal támogatsz minket](@/donate/index.hu.md). 🎁 A rendszeres adományokból meg tudjuk tervezni a fejlesztést, javítani tudjuk a hibákat, és fedezni tudjuk a szerverek és az adatforgalom költségeit. Így az Organic Maps független és mindenki számára ingyenes maradhat.
 
 [Más módon is segíthetsz](@/contribute/index.hu.md). Amikor legközelebb megtöltöd a kulacsodat, nézd meg, szerepel-e az ivókút a térképen. A következő szomjas utazó hálás lesz érte!
 

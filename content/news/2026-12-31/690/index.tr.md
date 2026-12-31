@@ -16,7 +16,7 @@ Altı yıl önce [birkaçımız Noel tatilini](@/news/2024-12-20/411/index.md) s
 
 [2025'in sonu](@/news/2025-12-31/500/index.tr.md) itibarıyla Organic Maps tüm platformlarda yaklaşık altı milyon indirmeye ulaştı. App Store ve Google Play verileri artık **15 milyondan fazla yükleme** ve **2 milyondan fazla aylık aktif kullanıcı** gösteriyor.
 
-Bir arkadaşını Organic Maps'le tanıştıran herkese teşekkür ederiz!
+Organic Maps’i bir arkadaşına öneren herkese teşekkürler!
 
 ## Yapımına katkıda bulunduğun harita
 
@@ -102,7 +102,7 @@ Organic Maps bu yıl sana yardımcı olduysa [bir kerelik veya düzenli bağış
 
 [Başka yollarla da yardım edebilirsin](@/contribute/index.tr.md). Bir dahaki sefere şişeni doldururken çeşmenin haritada olup olmadığına bak. Senden sonra oraya gelen susamış bir gezgin sana teşekkür edecek!
 
-2027 kutlu olsun! 🎄
+Mutlu yıllar! 2027 sana güzellikler getirsin! 🎄
 
 Organic Maps ekibin
 

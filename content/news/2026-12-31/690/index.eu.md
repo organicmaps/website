@@ -12,11 +12,11 @@ extra:
 
 Ez dugu ideiarik. Guk [ez dugu zure bidaien jarraipena egiten](@/privacy/index.eu.md). 😊
 
-Duela sei urte, [gutako batzuk Gabonetako oporrak pasa genituen](@/news/2024-12-20/411/index.md) Organic Maps izango zena lantzen. 2023an, [gure lehen milioi erabiltzaile](@/news/2023-12-23/281/index.md) ospatu genuen. 2024ko Eguberrietarako, kopuru hori hiru milioira iritsi zen.
+Duela sei urte, [gutako batzuek Gabonetako oporrak eman genituen](@/news/2024-12-20/411/index.md) gero Organic Maps izango zena lantzen. 2023an, [milioi bat erabiltzailera iritsi ginela](@/news/2023-12-23/281/index.md) ospatu genuen. 2024ko Gabonetarako, hiru milioi erabiltzaile inguru genituen.
 
 [2025aren amaieran](@/news/2025-12-31/500/index.eu.md), Organic Maps-ek sei milioi deskarga inguru lortu zituen plataforma guztietan. App Store eta Google Play datuek orain **15 milioi instalazio baino gehiago** eta **hilero 2 milioi erabiltzaile aktibo baino gehiago** erakusten dituzte.
 
-Eskerrik asko Organic Maps-en lagun bat aurkeztu duzuen guztioi!
+Eskerrik asko Organic Maps lagunei gomendatu diezuen guztioi!
 
 ## Egin duzun mapa
 
@@ -24,7 +24,7 @@ Aurkitu al duzu inoiz edateko iturririk urik gabe geratu zarenean? Norbaitek map
 
 2021az geroztik, gure komunitateak **948.170 aldaketa** egin ditu [OpenStreetMap][openstreetmap]-en Organic Maps erabiliz. 2026ko urtarrilaren 1etik abenduaren 20ra **266.931 aldaketa** egin ziren, 2025 osoan baino % 26 gehiago. Denda bat gehitzen duzunean edo haren ordutegia zuzentzen duzunean, OpenStreetMap erabiltzen duten guztiei laguntzen diezu.
 
-| Urtea | Kontuak | Aldaketa multzoak | Aldaketak |
+| Urtea | Kontuak | Aldaketa-multzoak | Aldaketak |
 | --- | ---: | ---: | ---: |
 | 2021 | 3 018 | 17 857 | 32 921 |
 | 2022 | 6 258 | 66 181 | 115 220 |
@@ -33,9 +33,9 @@ Aurkitu al duzu inoiz edateko iturririk urik gabe geratu zarenean? Norbaitek map
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap-ek aldaketa-multzoetan taldekatzen ditu. Abenduaren 20rako, **% 67 kontu gehiago** 2025ean baino aldaketa multzoak ireki zituzten Organic Maps-en. 214.521 aldaketa-multzo horietatik, 167.047k aldaketa bat zuten gutxienez. Aldaketa horiek 32.256 kontu ezberdinetatik etorri dira.
+OpenStreetMap-ek multzotan biltzen ditu aldaketak. Abenduaren 20ra arte, 2025 osoan baino **% 67 kontu gehiagok** ireki zituzten aldaketa-multzoak Organic Maps-en. 214.521 aldaketa-multzo horietatik 167.047k gutxienez aldaketa bat zuten. Aldaketak 32.256 kontutatik egin ziren.
 
-*Taulak aldaketa-multzo hutsak biltzen ditu eta kontu bakoitza urtean behin zenbatzen du. [Abenduaren 21eko artxiboa](https://planet.openstreetmap.org/planet/2026/) erabili genuen eta [OpenStreetMap-en aplikazioaren aldaketak zenbatzeko metodoa](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) jarraitu genuen. 2026ko zifrek urtarrilaren 1etik abenduaren 20ra hartzen dute.*
+*Taulak aldaketa-multzo hutsak ere jasotzen ditu, eta kontu bakoitza urtean behin zenbatzen du. [Abenduaren 21eko artxiboa](https://planet.openstreetmap.org/planet/2026/) erabili genuen, eta [OpenStreetMap-ek aldaketak aplikazioka zenbatzeko erabiltzen duen metodoari](https://wiki.openstreetmap.org/wiki/Editor_usage_stats) jarraitu genion. 2026ko datuak urtarrilaren 1etik abenduaren 20ra bitartekoak dira.*
 
 ## Autobus zenbakietatik Lisboan zehar egindako bidaiara
 
@@ -45,7 +45,7 @@ OpenStreetMap-ek aldaketa-multzoetan taldekatzen ditu. Abenduaren 20rako, **% 67
 
 2025eko irailean, geltoki bat sakatu zenezakeen [zein autobusek zerbitzatzen zuten ikusteko](@/news/2025-09-01/430/index.eu.md). 2026ko maiatzean, [lerro osoa mapan ikusi](@/news/2026-05-08/580/index.eu.md) aukera gehitu genuen. 2026ko ekainetik aurrera [autobusez, tranbiaz, tren arinean edo metroan bidaia bat antolatzeko](@/news/2026-06-29/610/index.eu.md) aukera duzu.
 
-Gure [2026ko azaroko eguneraketak](@/news/2026-11-11/650/index.eu.md) Lisboan zehar bidaia bat erakusten du. Android-en, Organic Maps-ek 18E tranbian nora igo, Cais do Sodré-ko Linea Berdera nola iritsi eta Graçarainoko azken 470 metroak oinez egiteko nondik jaitsi esaten dizu.
+[2026ko azaroko eguneratzean](@/news/2026-11-11/650/index.eu.md) Lisboan zeharreko bidaia bat erakutsi genuen. Androiden, Organic Maps-ek esaten dizu non hartu 18E tranbia, nola iritsi Cais do Sodré-ko linea berdera eta non jaitsi Graçarainoko azken 470 metroak oinez egiteko.
 
 Orain, denbora errealeko ordutegiak lantzen ari gara, garraio publikoko erakundeen GTFS datuak erabiliz.
 
@@ -59,7 +59,7 @@ MAPS.ME iturburu kodea kaleratzeak Organic Maps posible egin zuen. Hona hemen be
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/)-ek Organic Maps aurreinstalatzen du bere Matrix telefonoetan.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java)-k gure [API][api] erabiltzen du geocacheak eta haien bide-puntuak Organic Maps-en irekitzeko.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps)-ek gure mapa-motorra egokitu du bere Android aplikaziorako eta Flutter SDKrako.
-- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation)-ek gure motorra erabiltzen du gidariei pausoz buelta jarraibideak emateko, Interneteko konexiorik gabe.
+- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation)-ek gure motorra erabiltzen du gidariei bidea urratsez urrats adierazteko, Interneteko konexiorik gabe.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md)-ek garatzaileei lekuak, bilaketak eta ibilbideak irekitzen dituzten estekak sortzen laguntzen die Organic Maps-en.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE)-ek koloreak eta errepideen zabalerak egokitu ditu gure mapa argi eta iluneko estiloetatik.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt)-ek gure Android kodea egokitu zuen lineaz kanpoko mapen deskarga-ilara kudeatzeko.
@@ -72,7 +72,7 @@ Zure negozioa Organic Maps-en oinarritzen bada, kontuan hartu [garapena babestea
 
 2026an, [Organic Maps][github] proiektuko laguntzaileek **2.232 commit** egin zituzten, eta 2025ean, berriz, 1.506. Fork kopurua % 48 hazi zen **1.837**-ra. Eskerrik asko kodea idatzi edo berrikusi, beta bertsio bat probatu, menu bat itzuli, galdera bati erantzun edo aplikazioa lagun bati gomendatu diozuen guztioi.
 
-11 kontutan, **60.700 jarraipen eta harpidetza inguru** ditugu guztira.
+Gure 11 kontuetan **60.700 jarraipen eta harpidetza inguru** ditugu guztira.
 
 | Komunitatea | 2025 amaiera | 2026ko abenduaren 31 |
 | --- | ---: | ---: |
@@ -92,13 +92,13 @@ Zure negozioa Organic Maps-en oinarritzen bada, kontuan hartu [garapena babestea
 | [GitHub][github] – izarrak | 12 411 | 16 537 |
 | [GitHub][github] – forkak | 1 244 | 1 837 |
 
-## Lagundu iezaguzu hurrengo mapa eguneratzea ematen
+## Lagundu iezaguzu mapen hurrengo eguneratzea argitaratzen
 
-Zure mapak konexiorik gabe funtzionatzen du. Deskargatu aurretik, OpenStreetMap-en azken aldaketak mapa fitxategi bihurtzen ditugu, probatu eta mundu osoan eskuragarri jartzen ditugu. 2026an, gure zerbitzariek **10 petabyte** baino gehiago mapa-datu eman zituzten. Jende gehiagok mapak deskargatu ahala, banda zabalera gehiago behar dugu.
+Zure mapak Interneteko konexiorik gabe funtzionatzen du. Deskargatu ahal izan dezazun, OpenStreetMap-eko azken aldaketekin mapa-fitxategiak sortzen ditugu, probatu eta mundu osoan eskuragarri jartzen ditugu. 2026an, gure zerbitzariek **10 petabyte** baino gehiago bidali zituzten mapa-datutan. Zenbat eta jende gehiagok deskargatu mapak, orduan eta banda-zabalera handiagoa behar dugu.
 
-Eskerrik asko dagoeneko dohaintza ematen duten guztiei, [Mythic Beasts][mythic_beasts_donation]-ri mapa deskargatzeagatik eta [Proton](@/news/2026-11-27/660/index.eu.md)-i gure lana laguntzeagatik.
+Eskerrik asko dagoeneko dohaintzak egiten dituzuen guztioi, [Mythic Beasts][mythic_beasts_donation]-i mapak deskargatzeko zerbitzariak eskaintzeagatik eta [Proton](@/news/2026-11-27/660/index.eu.md)-i gure lana babesteagatik.
 
-Organic Maps-ek aurten lagundu bazaitu, mesedez kontuan hartu [dohaintza bat edo behin eta berriro egitea](@/donate/index.eu.md). 🎁 Ohiko dohaintzek garapena planifikatzen, akatsak konpontzen eta zerbitzariak eta banda zabalera ordaintzen laguntzen digute, Organic Maps independentea eta doan mantenduz guztiontzat.
+Aurten Organic Maps lagungarri izan bazaizu, pentsatu [behin edo aldizka dohaintza egitea](@/donate/index.eu.md). 🎁 Aldizkako dohaintzek garapena planifikatzen, akatsak konpontzen eta zerbitzariak eta banda-zabalera ordaintzen laguntzen digute. Horrela, Organic Maps independentea eta guztientzat doakoa izaten jarrai dezake.
 
 [Beste modu batzuetan ere lagundu](@/contribute/index.eu.md) dezakezu. Ur botila berriro betetzen duzun hurrengoan, egiaztatu iturria mapan dagoen ala ez. Egarri duen hurrengo bidaiariak eskertuko dizu!
 

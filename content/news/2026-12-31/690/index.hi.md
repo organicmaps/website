@@ -12,7 +12,7 @@ extra:
 
 हमें कोई अंदाज़ा नहीं है। हम [आपकी यात्राओं को ट्रैक नहीं करते](@/privacy/index.hi.md)। 😊
 
-छह साल पहले, [हममें से कुछ लोगों ने क्रिसमस की छुट्टियाँ बिताईं](@/news/2024-12-20/411/index.md) इस बात पर काम कर रहे थे कि Organic Maps क्या बनेगा। 2023 में, हमने [हमारे पहले मिलियन उपयोगकर्ताओं](@/news/2023-12-23/281/index.md) का जश्न मनाया। क्रिसमस 2024 तक, यह संख्या अनुमानित तीन मिलियन तक बढ़ गई थी।
+छह साल पहले [हममें से कुछ लोगों ने क्रिसमस की छुट्टियाँ](@/news/2024-12-20/411/index.md) उस प्रोजेक्ट पर काम करते हुए बिताईं जो बाद में Organic Maps बना। 2023 में हमने [दस लाख उपयोगकर्ताओं तक पहुँचने](@/news/2023-12-23/281/index.md) का जश्न मनाया। 2024 में क्रिसमस तक यह संख्या बढ़कर लगभग तीस लाख हो गई थी।
 
 [2025 के अंत तक](@/news/2025-12-31/500/index.hi.md), Organic Maps सभी प्लेटफार्मों पर लगभग छह मिलियन डाउनलोड तक पहुंच गया था। App Store और Google Play डेटा अब **15 मिलियन से अधिक इंस्टॉल** और **2 मिलियन से अधिक मासिक सक्रिय उपयोगकर्ता** दिखाते हैं।
 
@@ -59,7 +59,7 @@ MAPS.ME स्रोत कोड के जारी होने से Organi
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) अपने Matrix फोन पर Organic Maps को प्रीइंस्टॉल करता है।
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) हमारे [API][api] की मदद से Organic Maps में जियोकैश और उनके वेपॉइंट खोलता है।
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) ने अपने Android ऐप और Flutter SDK के लिए हमारे मैप इंजन को अनुकूलित किया।
-- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) बिना इंटरनेट कनेक्शन के ड्राइवरों को बारी-बारी दिशा-निर्देश देने के लिए हमारे इंजन का उपयोग करता है।
+- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) हमारे इंजन की मदद से ड्राइवरों को बिना इंटरनेट कनेक्शन के हर मोड़ पर रास्ता बताता है।
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) डेवलपर्स को ऐसे लिंक बनाने में मदद करता है जो Organic Maps में स्थानों, खोजों और मार्गों को खोलते हैं।
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) ने हमारे प्रकाश और गहरे मानचित्र शैलियों से रंगों और सड़क की चौड़ाई को अनुकूलित किया।
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) ने ऑफ़लाइन मानचित्र डाउनलोड की अपनी कतार को प्रबंधित करने के लिए हमारे Android कोड को अनुकूलित किया।
@@ -98,7 +98,7 @@ MAPS.ME स्रोत कोड के जारी होने से Organi
 
 पहले से दान दे रहे सभी लोगों का धन्यवाद। मैप डाउनलोड की होस्टिंग के लिए [Mythic Beasts][mythic_beasts_donation] और हमारे काम का समर्थन करने के लिए [Proton](@/news/2026-11-27/660/index.hi.md) का भी धन्यवाद।
 
-यदि इस वर्ष Organic Maps ने आपकी मदद की है, तो कृपया [एकमुश्त या आवर्ती दान करने](@/donate/index.hi.md) पर विचार करें। 🎁 नियमित दान से हमें विकास की योजना बनाने, बग ठीक करने और सर्वर और बैंडविड्थ के लिए भुगतान करने में मदद मिलती है, साथ ही Organic Maps को सभी के लिए स्वतंत्र और मुफ़्त रखा जाता है।
+अगर इस साल Organic Maps आपके काम आया है, तो कृपया [एक बार या नियमित रूप से दान देने](@/donate/index.hi.md) पर विचार करें। 🎁 नियमित दान से हमें विकास की योजना बनाने, गड़बड़ियाँ ठीक करने और सर्वर व बैंडविड्थ का खर्च उठाने में मदद मिलती है। इस तरह Organic Maps स्वतंत्र और सभी के लिए मुफ़्त बना रहता है।
 
 आप [दूसरे तरीकों से भी मदद](@/contribute/index.hi.md) कर सकते हैं। अगली बार जब आप बोतल में पानी भरें, तो देखें कि पीने के पानी का नल नक्शे पर दर्ज है या नहीं। वहाँ से गुज़रने वाला अगला प्यासा यात्री आपका आभारी होगा!
 

@@ -20,7 +20,7 @@ Gràcies a tothom qui ha recomanat Organic Maps a un amic!
 
 ## El mapa que has fet
 
-Alguna vegada has trobat una font d’aigua quan et quedaves sense aigua? Algú la va posar al mapa.
+T’ha passat mai que has trobat una font d’aigua potable just quan se t’acabava l’aigua? Algú la va marcar al mapa.
 
 Des del 2021, la comunitat ha fet **948.170 edicions** a [OpenStreetMap][openstreetmap] amb Organic Maps. De l’1 de gener al 20 de desembre del 2026 se n’han fet **266.931**, un 26% més que en tot el 2025. Quan hi afegeixes una botiga o en corregeixes l’horari, en surt beneficiat tothom que fa servir OpenStreetMap.
 
@@ -57,7 +57,7 @@ El llançament del codi font de MAPS.ME va fer possible Organic Maps. Aquests s�
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) ajuda els excursionistes a carregar els seus itineraris a Organic Maps abans de sortir al camí.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) preinstal·la Organic Maps als seus telèfons Matrix.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utilitza la nostra [API][api] per obrir geocachés i els seus punts d’interès a Organic Maps.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) utilitza la nostra [API][api] per obrir els amagatalls de geocerca i els seus punts de pas a Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) va adaptar el nostre motor de mapes per a la seva aplicació per a Android i l’SDK Flutter.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) utilitza el nostre motor per oferir als conductors indicacions pas a pas sense connexió a Internet.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) ajuda els desenvolupadors a crear enllaços que obrin llocs, cerques i rutes a Organic Maps.

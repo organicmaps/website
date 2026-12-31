@@ -10,13 +10,13 @@ extra:
     "02-community-growth.webp": "Apie 60 700 sekėjų ir prenumeratų 11 paskyrų. Maždaug 3 000 Matrix naudotojų, 8 000 Reddit peržiūrų per pastarąsias 30 dienų, 16 537 GitHub žvaigždės ir 1 837 projekto atšakos yra skaičiuojami atskirai."
 ---
 
-Mes neturime supratimo. Mes [nesekame jūsų kelionių](@/privacy/index.lt.md). 😊
+Nė nenutuokiame. [Jūsų kelionių nesekame](@/privacy/index.lt.md). 😊
 
-Prieš šešerius metus [keli iš mūsų praleido Kalėdų atostogas](@/news/2024-12-20/411/index.md) dirbome kurdami tai, kas taps Organic Maps. 2023 m. šventėme [pirmąjį milijoną vartotojų](@/news/2023-12-23/281/index.md). Iki 2024 metų Kalėdų šis skaičius išaugo iki trijų milijonų.
+Prieš šešerius metus [keli iš mūsų per Kalėdų atostogas](@/news/2024-12-20/411/index.md) dirbome prie projekto, iš kurio vėliau išaugo Organic Maps. 2023 m. šventėme [pirmąjį milijoną naudotojų](@/news/2023-12-23/281/index.md). Mūsų skaičiavimais, iki 2024 m. Kalėdų jų jau buvo apie tris milijonus.
 
-Iki [2025 m. pabaigos](@/news/2025-12-31/500/index.lt.md) Organic Maps buvo atsiųsta apie šešis milijonus visose platformose. App Store ir Google Play duomenys dabar rodo **daugiau nei 15 mln. įdiegimų** ir **daugiau nei 2 mln. aktyvių naudotojų per mėnesį**.
+Iki [2025 m. pabaigos](@/news/2025-12-31/500/index.lt.md) visose platformose Organic Maps buvo atsisiųsta maždaug šešis milijonus kartų. App Store ir Google Play duomenimis, programėlė jau **įdiegta daugiau nei 15 mln. kartų**, o per mėnesį ja aktyviai naudojasi **daugiau nei 2 mln. žmonių**.
 
-Dėkojame visiems, kurie supažindino draugą su Organic Maps!
+Ačiū visiems, kurie rekomendavo Organic Maps draugams!
 
 ## Jūsų sukurtas žemėlapis
 
@@ -45,7 +45,7 @@ OpenStreetMap pakeitimus sujungia į rinkinius. Iki gruodžio 20 d. per Organic 
 
 2025 m. rugsėjį galėjote paliesti stotelę ir pamatyti [kurie autobusai ją aptarnavo](@/news/2025-09-01/430/index.lt.md). 2026 m. gegužę pridėjome parinktį [žiūrėti visą liniją žemėlapyje](@/news/2026-05-08/580/index.lt.md). Nuo 2026 m. birželio galite [suplanuoti kelionę autobusu, tramvajumi, lengvuoju geležinkeliu ar metro](@/news/2026-06-29/610/index.lt.md).
 
-Mūsų [2026 m. lapkričio atnaujinimas](@/news/2026-11-11/650/index.lt.md) rodo kelionę per Lisaboną. Android sistemoje Organic Maps nurodo, kur įlipti į 18E tramvajų, kaip pasiekti žaliąją liniją Cais do Sodré ir kur išlipti, kad nueitų paskutinius 470 metrų iki Graça.
+[2026 m. lapkričio atnaujinime](@/news/2026-11-11/650/index.lt.md) parodėme kelionę per Lisaboną. Android skirta Organic Maps programėlė nurodo, kur įlipti į 18E tramvajų, kaip Cais do Sodré stotyje persėsti į žaliosios linijos metro traukinį ir kur išlipti, kad paskutinius 470 metrų iki Graça nueitumėte pėsčiomis.
 
 Šiuo metu kuriame viešojo transporto tvarkaraščių rodymo realiuoju laiku funkciją. Tam naudojame vežėjų teikiamus GTFS duomenis.
 

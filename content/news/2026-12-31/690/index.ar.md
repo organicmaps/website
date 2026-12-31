@@ -16,7 +16,7 @@ extra:
 
 بحلول [نهاية عام 2025](@/news/2025-12-31/500/index.ar.md)، وصلت Organic Maps إلى حوالي ستة ملايين عملية تنزيل عبر جميع الأنظمة الأساسية. تُظهر بيانات App Store وGoogle Play الآن **أكثر من 15 مليون عملية تثبيت** و**أكثر من 2 مليون مستخدم نشط شهريًا**.
 
-شكرًا لكل من قدم صديقًا إلى Organic Maps!
+شكرًا لكل من عرّف أصدقاءه على Organic Maps!
 
 ## الخريطة التي صنعتها
 
@@ -45,7 +45,7 @@ extra:
 
 في سبتمبر 2025، كان بإمكانك النقر على محطة لمعرفة [أي الحافلات تخدمها](@/news/2025-09-01/430/index.ar.md). في مايو 2026، أضفنا خيار [عرض الخط بالكامل على الخريطة](@/news/2026-05-08/580/index.ar.md). منذ يونيو 2026، تمكنت من [التخطيط لرحلة بالحافلة أو الترام أو السكك الحديدية الخفيفة أو مترو الأنفاق](@/news/2026-06-29/610/index.ar.md).
 
-يُظهر [تحديث نوفمبر 2026](@/news/2026-11-11/650/index.ar.md) لدينا رحلة عبر لشبونة. على نظام التشغيل Android، يخبرك موقع Organic Maps بمكان ركوب الترام 18E، وكيفية الوصول إلى الخط الأخضر في Cais do Sodré، ومكان النزول سيرًا على الأقدام لمسافة 470 مترًا الأخيرة إلى Graça.
+عرضنا في [تحديث نوفمبر 2026](@/news/2026-11-11/650/index.ar.md) رحلة عبر لشبونة. على Android، يُرشدك تطبيق Organic Maps إلى مكان ركوب الترام 18E وكيفية الانتقال إلى الخط الأخضر في محطة Cais do Sodré، ويخبرك أين تنزل لتقطع آخر 470 مترًا سيرًا على الأقدام حتى Graça.
 
 نعمل حاليًا على عرض مواعيد الرحلات في الوقت الفعلي باستخدام بيانات GTFS التي توفرها هيئات النقل العام.
 
@@ -57,11 +57,11 @@ extra:
 
 - يساعد [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) المتنزهين على تحميل مسارات رحلاتهم إلى Organic Maps قبل الانطلاق في الطريق.
 - تقوم شركة [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) بتثبيت تطبيق Organic Maps مسبقًا على هواتف Matrix الخاصة بها.
-- يستخدم [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) واجهة برمجة التطبيقات ([API][api]) الخاصة بنا لفتح Geocaches ونقاط الطريق الخاصة بها في Organic Maps.
+- يستخدم [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) واجهة برمجة التطبيقات ([API][api]) الخاصة بنا لعرض مخابئ لعبة البحث عن الكنوز ونقاط مساراتها في Organic Maps.
 - قامت [EdgeZ](https://github.com/edgez-ai/organicmaps) بتكييف محرك الخرائط الخاص بنا مع تطبيق Android وFlutter SDK.
 - يستخدم [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) محركنا لتزويد السائقين بالاتجاهات خطوة بخطوة دون اتصال بالإنترنت.
 - يساعد [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) المطورين على إنشاء روابط تفتح الأماكن وعمليات البحث والمسارات في Organic Maps.
-- قام [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) بتكييف الألوان وعرض الطريق من أنماط الخرائط الفاتحة والداكنة.
+- عدّل [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) الألوان وعروض الطرق المستخدمة في نمطي خرائطنا الفاتح والداكن لتناسب خرائطه.
 - قام [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) بتعديل كود Android الخاص بنا لإدارة قائمة انتظار تنزيلات الخرائط غير المتصلة بالإنترنت.
 
 هل تستخدم Organic Maps أو [Android SDK](https://github.com/organicmaps/sdk-android) الخاص بنا في مشروعك؟ [حدثنا عنه](mailto:hello@organicmaps.app)!
@@ -94,11 +94,11 @@ extra:
 
 ## ساعدنا في تقديم التحديث التالي للخريطة
 
-تعمل خريطتك دون اتصال بالإنترنت. قبل أن تتمكن من تنزيله، نقوم بتحويل أحدث تعديلات OpenStreetMap إلى ملفات خرائط واختبارها وإتاحتها في جميع أنحاء العالم. في عام 2026، قدمت خوادمنا أكثر من **10 بيتابايت** من بيانات الخرائط. مع قيام المزيد من الأشخاص بتنزيل الخرائط، نحتاج إلى المزيد من النطاق الترددي.
+تعمل خريطتك دون اتصال بالإنترنت. وقبل أن تتمكن من تنزيلها، نحوّل أحدث تعديلات OpenStreetMap إلى ملفات خرائط ونختبرها ثم نتيحها للتنزيل في أنحاء العالم. في عام 2026، نقلت خوادمنا أكثر من **10 بيتابايت** من بيانات الخرائط. وكلما زاد عدد من ينزّلون الخرائط، احتجنا إلى مزيد من سعة الاتصال.
 
 شكرًا لكل من تبرع بالفعل، لـ [Mythic Beasts][mythic_beasts_donation] لاستضافة تنزيلات الخرائط ولـ [Proton](@/news/2026-11-27/660/index.ar.md) لدعم عملنا.
 
-إذا ساعدتك Organic Maps هذا العام، فيرجى التفكير في [تقديم تبرع لمرة واحدة أو بشكل متكرر](@/donate/index.ar.md). 🎁 تساعدنا التبرعات المنتظمة في التخطيط للتطوير وإصلاح الأخطاء والدفع مقابل الخوادم وعرض النطاق الترددي مع الحفاظ على Organic Maps مستقلة ومجانية للجميع.
+إذا أفادك تطبيق Organic Maps هذا العام، فنرجو أن تفكّر في [التبرّع لمرة واحدة أو بانتظام](@/donate/index.ar.md). 🎁 تساعدنا التبرّعات المنتظمة على التخطيط لتطوير التطبيق وإصلاح الأخطاء وتغطية تكاليف الخوادم ونقل البيانات. وبفضلها يظلّ Organic Maps مستقلًا ومجانيًا للجميع.
 
 يمكنك أيضًا [المساعدة بطرق أخرى](@/contribute/index.ar.md). في المرة القادمة التي تملأ فيها زجاجة الماء، تحقّق من وجود نافورة مياه الشرب على الخريطة. سيشكرك المسافر العطشان الذي يمرّ من هناك بعدك!
 

@@ -16,7 +16,7 @@ Chwe blynedd yn ôl, [treuliodd rhai ohonom wyliau'r Nadolig](@/news/2024-12-20/
 
 Erbyn [diwedd 2025](@/news/2025-12-31/500/index.cy.md), roedd Organic Maps wedi cyrraedd tua chwe miliwn o lawrlwythiadau ar draws pob platfform. Mae data App Store a Google Play bellach yn dangos **dros 15 miliwn o osodiadau** a **mwy na 2 filiwn o ddefnyddwyr gweithredol misol**.
 
-Diolch i bawb a gyflwynodd ffrind i Organic Maps!
+Diolch i bawb a argymhellodd Organic Maps i ffrind!
 
 ## Y map a wnest ti
 
@@ -33,9 +33,9 @@ Ers 2021, mae’r gymuned wedi gwneud **948,170 o olygiadau** i [OpenStreetMap][
 | 2025 | 19,307 | 166,179 | 211,513 |
 | 2026 | 32,315 | 214,521 | 266,931 |
 
-Mae OpenStreetMap yn grwpio golygiadau i setiau newidiadau. Erbyn Rhagfyr 20, roedd **67% yn fwy o gyfrifon** wedi agor setiau o newidiadau yn Organic Maps nag ym mhob un o 2025. O'r 214,521 o setiau newidiadau, roedd 167,047 yn cynnwys o leiaf un golygiad. Daeth y golygiadau hynny o 32,256 o gyfrifon gwahanol.
+Mae OpenStreetMap yn grwpio golygiadau yn setiau newidiadau. Erbyn 20 Rhagfyr, roedd **67% yn fwy o gyfrifon** wedi agor setiau newidiadau yn Organic Maps nag yn ystod 2025 gyfan. O’r 214,521 o setiau newidiadau, roedd 167,047 yn cynnwys o leiaf un golygiad. Daeth y golygiadau hynny o 32,256 o gyfrifon gwahanol.
 
-*Mae'r tabl yn cynnwys setiau newidiadau gwag ac yn cyfrif pob cyfrif unwaith y flwyddyn. Fe wnaethom ddefnyddio [archif Rhagfyr 21](https://planet.openstreetmap.org/planet/2026/) a dilyn [dull OpenStreetMap ar gyfer cyfrif golygiadau fesul ap](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Mae ffigurau 2026 yn cwmpasu Ionawr 1 i Rhagfyr 20.*
+*Mae’r tabl yn cynnwys setiau newidiadau gwag ac yn cyfrif pob cyfrif unwaith y flwyddyn. Defnyddion ni [archif 21 Rhagfyr](https://planet.openstreetmap.org/planet/2026/) a dilyn [dull OpenStreetMap o gyfrif golygiadau fesul ap](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Mae ffigurau 2026 yn cwmpasu’r cyfnod rhwng 1 Ionawr ac 20 Rhagfyr.*
 
 ## O rifau bysiau i daith ar draws Lisbon
 
@@ -45,7 +45,7 @@ Yn [arolwg Telegram mis Tachwedd 2025](https://t.me/OrganicMapsApp/568), dewisod
 
 Ym mis Medi 2025, fe allet ti dapio arhosfan i weld [pa fysiau oedd yn ei wasanaethu](@/news/2025-09-01/430/index.cy.md). Ym mis Mai 2026, fe wnaethom ychwanegu'r opsiwn i [weld y llinell gyfan ar y map](@/news/2026-05-08/580/index.cy.md). Ers mis Mehefin 2026, rwyt ti wedi gallu [cynllunio taith ar fws, tram, trên ysgafn neu isffordd](@/news/2026-06-29/610/index.cy.md).
 
-Mae ein [diweddariad mis Tachwedd 2026](@/news/2026-11-11/650/index.cy.md) yn dangos taith ar draws Lisbon. Ar Android, mae Organic Maps yn dweud wrthyt ble i fynd ar dram 18E, sut i gyrraedd y Lein Werdd yn Cais do Sodré a ble i fynd i gerdded y 470 metr olaf i Graça.
+Mae ein [diweddariad ym mis Tachwedd 2026](@/news/2026-11-11/650/index.cy.md) yn dangos taith ar draws Lisbon. Ar Android, mae Organic Maps yn dweud wrthyt ble i ddal tram 18E, sut i gyrraedd y Lein Werdd yn Cais do Sodré a ble i ddod oddi ar y trên i gerdded y 470 metr olaf i Graça.
 
 Rydyn ni nawr yn gweithio ar amserlenni byw gan ddefnyddio ffrydiau GTFS gan asiantaethau trafnidiaeth gyhoeddus.
 
@@ -94,7 +94,7 @@ Ar draws 11 cyfrif, mae gennym **tua 60,700 o ddilynwyr a thanysgrifiadau** i gy
 
 ## Helpa ni i gyflwyno'r diweddariad map nesaf
 
-Mae dy fap yn gweithio all-lein. Cyn y gelli di ei lawrlwytho, rydym yn troi'r golygiadau OpenStreetMap diweddaraf yn ffeiliau map, yn eu profi ac yn sicrhau eu bod ar gael ledled y byd. Yn 2026, cyflwynodd ein gweinyddion fwy na **10 petabytes** o ddata map. Wrth i fwy o bobl lawrlwytho mapiau, mae angen mwy o led band.
+Mae dy fap yn gweithio all-lein. Cyn i ti allu ei lawrlwytho, rydyn ni’n troi’r golygiadau diweddaraf ar OpenStreetMap yn ffeiliau map, yn eu profi ac yn sicrhau eu bod ar gael ledled y byd. Yn 2026, anfonodd ein gweinyddion dros **10 petabeit** o ddata mapiau. Wrth i fwy o bobl lawrlwytho mapiau, mae angen mwy o led band arnon ni.
 
 Diolch i bawb sydd eisoes yn rhoi, i [Mythic Beasts][mythic_beasts_donation] am gynnal lawrlwythiadau mapiau ac i [Proton](@/news/2026-11-27/660/index.cy.md) am gefnogi ein gwaith.
 

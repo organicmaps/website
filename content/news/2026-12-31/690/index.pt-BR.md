@@ -33,7 +33,7 @@ Desde 2021, a comunidade fez **948.170 edições** no [OpenStreetMap][openstreet
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-O OpenStreetMap agrupa edições em conjuntos de alterações. Em 20 de dezembro, **67% mais contas** abriram conjuntos de alterações no Organic Maps do que em todo o ano de 2025. Desses 214.521 conjuntos de alterações, 167.047 continham pelo menos uma edição. Essas edições vieram de 32.256 contas distintas.
+O OpenStreetMap agrupa as edições em conjuntos de alterações. Até 20 de dezembro, o número de contas que abriram conjuntos de alterações no Organic Maps foi **67% maior** do que em todo o ano de 2025. Dos 214.521 conjuntos de alterações, 167.047 continham pelo menos uma edição. Essas edições vieram de 32.256 contas distintas.
 
 *A tabela inclui conjuntos de alterações vazios e conta cada conta uma vez por ano. Usamos o [arquivo de 21 de dezembro](https://planet.openstreetmap.org/planet/2026/) e seguimos o [método do OpenStreetMap para contar edições por aplicativo](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Os números de 2026 cobrem de 1º de janeiro a 20 de dezembro.*
 

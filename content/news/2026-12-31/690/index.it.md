@@ -16,7 +16,7 @@ Sei anni fa, [alcuni di noi hanno trascorso le vacanze di Natale](@/news/2024-12
 
 Entro la [fine del 2025](@/news/2025-12-31/500/index.it.md), Organic Maps aveva raggiunto circa sei milioni di download su tutte le piattaforme. I dati di App Store e Google Play mostrano ora **oltre 15 milioni di installazioni** e **più di 2 milioni di utenti attivi mensili**.
 
-Grazie a tutti coloro che hanno presentato Organic Maps ad un amico!
+Grazie a chi ha consigliato Organic Maps a un amico!
 
 ## La mappa che hai realizzato
 
@@ -33,7 +33,7 @@ Dal 2021 la comunità ha apportato **948.170 modifiche** a [OpenStreetMap][opens
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap raggruppa le modifiche in changeset. Entro il 20 dicembre, **67% di account in più** avevano aperto changeset in Organic Maps rispetto all’intero 2025. Di questi 214.521 changeset, 167.047 contenevano almeno una modifica. Tali modifiche provenivano da 32.256 account distinti.
+OpenStreetMap raggruppa le modifiche in changeset. Al 20 dicembre, il numero di account che avevano aperto un changeset in Organic Maps era **superiore del 67%** rispetto a tutto il 2025. Dei 214.521 changeset, 167.047 contenevano almeno una modifica. Le modifiche provenivano da 32.256 account distinti.
 
 *La tabella include insiemi di modifiche vuoti e conta ciascun account una volta all’anno. Abbiamo utilizzato l’[archivio del 21 dicembre](https://planet.openstreetmap.org/planet/2026/) e seguito il [metodo di OpenStreetMap per il conteggio delle modifiche per app](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). I dati del 2026 coprono il periodo dal 1° gennaio al 20 dicembre.*
 
@@ -96,7 +96,7 @@ Attraverso 11 account, abbiamo **circa 60.700 follower e abbonamenti** in totale
 
 La tua mappa funziona offline. Prima che tu possa scaricarla, trasformiamo le ultime modifiche di OpenStreetMap in file di mappa, li testiamo e li rendiamo disponibili in tutto il mondo. Nel 2026, i nostri server hanno fornito più di **10 petabyte** di dati cartografici. Poiché sempre più persone scaricano mappe, abbiamo bisogno di più larghezza di banda.
 
-Grazie a tutti coloro che hanno già donato, a [Mythic Beasts][mythic_beasts_donation] per aver ospitato i download delle mappe e a [Proton](@/news/2026-11-27/660/index.it.md) per aver supportato il nostro lavoro.
+Grazie a chi già fa donazioni, a [Mythic Beasts][mythic_beasts_donation] che ospita sui suoi server le mappe da scaricare e a [Proton](@/news/2026-11-27/660/index.it.md) che sostiene il nostro lavoro.
 
 Se Organic Maps ti ha aiutato quest’anno, prendi in considerazione l’idea di [fare una donazione una tantum o ricorrente](@/donate/index.it.md). 🎁 Donazioni regolari ci aiutano a pianificare lo sviluppo, correggere bug e pagare server e larghezza di banda mantenendo Organic Maps indipendente e gratuita per tutti.
 

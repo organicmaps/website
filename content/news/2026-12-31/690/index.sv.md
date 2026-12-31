@@ -16,7 +16,7 @@ För sex år sedan [ägnade några av oss julledigheten](@/news/2024-12-20/411/i
 
 I [slutet av 2025](@/news/2025-12-31/500/index.sv.md) hade Organic Maps laddats ned omkring sex miljoner gånger på alla plattformar sammanlagt. Enligt uppgifter från App Store och Google Play har appen nu **över 15 miljoner installationer** och **mer än 2 miljoner aktiva användare per månad**.
 
-Tack till alla som introducerade en vän till Organic Maps!
+Tack till alla som tipsade en vän om Organic Maps!
 
 ## Kartan du gjorde
 
@@ -57,7 +57,7 @@ Utgivningen av MAPS.ME-källkoden gjorde Organic Maps möjlig. Här är bara nå
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) hjälper vandrare att ladda sina resplaner i Organic Maps innan de ger sig ut på leden.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) förinstallerar Organic Maps på sina Matrix-telefoner.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) använder vår [API][api] för att öppna geocacher och deras waypoints i Organic Maps.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) använder vårt [API][api] för att öppna geocacher och deras vägpunkter i Organic Maps.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) anpassade vår kartmotor för sin Android-app och Flutter SDK.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) använder vår motor för att ge förare vägbeskrivningar sväng för sväng utan internetanslutning.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) hjälper utvecklare att skapa länkar som öppnar platser, sökningar och rutter i Organic Maps.
@@ -96,9 +96,9 @@ På 11 konton har vi totalt **cirka 60 700 följare och prenumerationer**.
 
 Din karta fungerar offline. Innan du kan ladda ner den omvandlar vi de senaste OpenStreetMap-redigeringarna till kartfiler, testar dem och gör dem tillgängliga över hela världen. År 2026 levererade våra servrar mer än **10 petabyte** kartdata. När fler människor laddar ner kartor behöver vi mer bandbredd.
 
-Tack till alla som redan donerar, till [Mythic Beasts][mythic_beasts_donation] för att vara värd för kartnedladdningar och till [Proton](@/news/2026-11-27/660/index.sv.md) för att du stödjer vårt arbete.
+Tack till alla som redan skänker pengar, till [Mythic Beasts][mythic_beasts_donation] som tillhandahåller servrar för kartnedladdningar och till [Proton](@/news/2026-11-27/660/index.sv.md) som stöder vårt arbete.
 
-Om Organic Maps hjälpte dig i år, överväg att [göra en engångsdonation eller återkommande donation](@/donate/index.sv.md). 🎁 Regelbundna donationer hjälper oss att planera utveckling, fixa buggar och betala för servrar och bandbredd samtidigt som vi håller Organic Maps oberoende och gratis för alla.
+Om du har haft nytta av Organic Maps i år får du gärna [ge ett engångsbidrag eller bidra regelbundet](@/donate/index.sv.md). 🎁 Regelbundna bidrag hjälper oss att planera utvecklingen, rätta till fel och betala för servrar och bandbredd. På så sätt kan Organic Maps förbli oberoende och gratis för alla.
 
 Du kan också [hjälpa till på andra sätt](@/contribute/index.sv.md). Nästa gång du fyller din vattenflaska kan du kolla om dricksfontänen finns på kartan. Nästa törstiga resenär kommer att tacka dig!
 

@@ -16,7 +16,7 @@ Hace seis años, [algunos de nosotros pasamos las vacaciones de Navidad](@/news/
 
 Para [finales de 2025](@/news/2025-12-31/500/index.es.md), Organic Maps había alcanzado alrededor de seis millones de descargas en todas las plataformas. Los datos de App Store y Google Play ahora muestran **más de 15 millones de instalaciones** y **más de 2 millones de usuarios activos mensuales**.
 
-¡Gracias a todos los que presentaron Organic Maps a un amigo!
+¡Gracias a quienes recomendaron Organic Maps a un amigo!
 
 ## El mapa que hiciste
 
@@ -33,9 +33,9 @@ Desde 2021, la comunidad ha hecho **948 170 ediciones** en [OpenStreetMap][opens
 | 2025 | 19 307 | 166 179 | 211 513 |
 | 2026 | 32 315 | 214 521 | 266 931 |
 
-OpenStreetMap agrupa las ediciones en conjuntos de cambios. Para el 20 de diciembre, **67% más cuentas** habían abierto conjuntos de cambios en Organic Maps que en todo 2025. De esos 214,521 conjuntos de cambios, 167,047 contenían al menos una edición. Esas ediciones provinieron de 32.256 cuentas distintas.
+OpenStreetMap agrupa las ediciones en conjuntos de cambios. Hasta el 20 de diciembre, el número de cuentas que habían abierto conjuntos de cambios en Organic Maps era **un 67 % superior** al de todo 2025. De esos 214 521 conjuntos, 167 047 contenían al menos una edición. Las ediciones se hicieron desde 32 256 cuentas distintas.
 
-*La tabla incluye conjuntos de cambios vacíos y cuenta cada cuenta una vez al año. Usamos el [archivo del 21 de diciembre](https://planet.openstreetmap.org/planet/2026/) y seguimos [el método de OpenStreetMap para contar las ediciones por aplicación](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Las cifras de 2026 cubren del 1 de enero al 20 de diciembre.*
+*La tabla incluye los conjuntos de cambios vacíos. Cada cuenta se contabiliza una sola vez al año. Usamos el [archivo del 21 de diciembre](https://planet.openstreetmap.org/planet/2026/) y seguimos [el método de OpenStreetMap para contar las ediciones por aplicación](https://wiki.openstreetmap.org/wiki/Editor_usage_stats). Las cifras de 2026 abarcan del 1 de enero al 20 de diciembre.*
 
 ## De los números de autobús a un viaje por Lisboa
 

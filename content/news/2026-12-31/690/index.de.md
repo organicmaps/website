@@ -59,7 +59,7 @@ Die Veröffentlichung des MAPS.ME-Quellcodes hat Organic Maps erst möglich gema
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) installiert Organic Maps bereits werkseitig auf seinen Matrix-Handys.
 - [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) nutzt unsere [API][api], um Geocaches und deren Wegpunkte in Organic Maps zu öffnen.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) hat unsere Karten-Engine für seine Android-App und das Flutter-SDK angepasst.
-- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) nutzt unsere Engine, um Fahrern auch ohne Internetverbindung detaillierte Wegbeschreibungen zu liefern.
+- [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) nutzt unsere Navigationssoftware, um Autofahrern auch ohne Internetverbindung vor jeder Abbiegung den Weg zu weisen.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) hilft Entwicklern, Links zu erstellen, die Orte, Suchergebnisse und Routen in Organic Maps öffnen.
 - [Roamlog](https://github.com/Quick-Flash/Roamlog/blob/master/NOTICE) hat die Farben und Straßenbreiten aus unseren hellen und dunklen Kartenstilen übernommen und angepasst.
 - [Hunting Dog](https://github.com/GhostMan612/HuntingDog/blob/main/app/src/main/java/com/huntingdog/core/map/PackDownloadQueue.kt) hat unseren Android-Code angepasst, um die Warteschlange für Offline-Karten-Downloads zu verwalten.
@@ -98,7 +98,7 @@ Deine Karte funktioniert offline. Bevor du sie herunterladen kannst, wandeln wir
 
 Vielen Dank an alle, die bereits spenden, an [Mythic Beasts][mythic_beasts_donation] für das Hosten der Karten-Downloads und an [Proton](@/news/2026-11-27/660/index.de.md) für die Unterstützung unserer Arbeit.
 
-Wenn dir Organic Maps dieses Jahr geholfen hat, denk doch bitte darüber nach, [eine einmalige oder regelmäßige Spende zu tätigen](@/donate/index.de.md). 🎁 Regelmäßige Spenden helfen uns dabei, die Weiterentwicklung zu planen, Fehler zu beheben und die Kosten für Server und Bandbreite zu decken – und sorgen dafür, dass Organic Maps unabhängig und für alle kostenlos bleibt.
+Wenn dir Organic Maps dieses Jahr geholfen hat, möchtest du vielleicht [einmalig oder regelmäßig spenden](@/donate/index.de.md). 🎁 Regelmäßige Spenden helfen uns, die Weiterentwicklung zu planen, Fehler zu beheben und die Kosten für Server und Bandbreite zu decken. So bleibt Organic Maps unabhängig und für alle kostenlos.
 
 Du kannst auch [auf andere Weise helfen](@/contribute/index.de.md). Wenn du das nächste Mal deine Wasserflasche auffüllst, schau doch mal nach, ob der Trinkbrunnen auf der Karte verzeichnet ist. Der nächste durstige Reisende wird es dir danken!
 

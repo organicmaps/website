@@ -16,7 +16,7 @@ Hai seis anos, [algúns de nós pasamos as vacacións de Nadal](@/news/2024-12-2
 
 A [finais de 2025](@/news/2025-12-31/500/index.gl.md), Organic Maps alcanzara uns seis millóns de descargas en todas as plataformas. Os datos de App Store e Google Play agora mostran **máis de 15 millóns de instalacións** e **máis de 2 millóns de usuarios activos mensuais**.
 
-Grazas a todos os que presentaron a un amigo Organic Maps!
+Grazas a todas as persoas que lles recomendaron Organic Maps aos seus amigos!
 
 ## O mapa que fixeches
 
@@ -98,7 +98,7 @@ O teu mapa funciona sen conexión. Antes de que poidas descargalo, convertemos a
 
 Grazas a todos os que xa doan, a [Mythic Beasts][mythic_beasts_donation] por aloxar descargas de mapas e a [Proton](@/news/2026-11-27/660/index.gl.md) por apoiar o noso traballo.
 
-Se Organic Maps che axudou este ano, considera [facer unha doazón única ou periódica](@/donate/index.gl.md). 🎁 As doazóns regulares axúdannos a planificar o desenvolvemento, corrixir erros e pagar os servidores e o ancho de banda, mantendo a Organic Maps independente e gratuíto para todos.
+Se Organic Maps che axudou este ano, considera [facer unha doazón puntual ou periódica](@/donate/index.gl.md). 🎁 As doazóns periódicas axúdannos a planificar o desenvolvemento, corrixir erros e pagar os servidores e o ancho de banda. Así, Organic Maps segue a ser un proxecto independente e gratuíto para todos.
 
 Tamén podes [axudar doutras formas](@/contribute/index.gl.md). A próxima vez que enchas a botella de auga, comproba se a fonte está no mapa. A seguinte persoa que pase por alí con sede agradeceracho!
 

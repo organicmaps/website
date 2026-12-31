@@ -12,7 +12,7 @@ extra:
 
 Meil pole õrna aimugi. Me [ei jälgi sinu reise](@/privacy/index.et.md). 😊
 
-Kuus aastat tagasi töötasid [mõned meist jõulupühad](@/news/2024-12-20/411/index.md) selle kallal, millest saaks Organic Maps. 2023. aastal tähistasime [meie esimest miljonit kasutajat](@/news/2023-12-23/281/index.md). 2024. aasta jõuludeks oli see arv kasvanud hinnanguliselt kolme miljonini.
+Kuus aastat tagasi [veetsid mõned meist jõulupühad](@/news/2024-12-20/411/index.md) töötades projekti kallal, millest hiljem sai Organic Maps. 2023. aastal tähistasime [esimese miljoni kasutajani jõudmist](@/news/2023-12-23/281/index.md). 2024. aasta jõuludeks oli kasutajaid hinnanguliselt kolm miljonit.
 
 [2025. aasta lõpuks](@/news/2025-12-31/500/index.et.md) oli Organic Mapsi allalaadimiste arv kõigil platvormidel jõudnud umbes kuue miljonini. App Store'i ja Google Play andmed näitavad nüüd **üle 15 miljoni installimise** ja **üle 2 miljoni igakuise aktiivse kasutaja**.
 
@@ -57,7 +57,7 @@ MAPS.ME lähtekoodi avaldamine tegi Organic Mapsi loomise võimalikuks. Siin on 
 
 - [The Hiking Club](https://www.thehiking.club/how-to-use-your-offline-mobile-map) aitab matkajatel laadida oma marsruudid Organic Mapsi, enne kui nad rajale lähevad.
 - [Teuton Systems](https://teuton-systems.com/en/news/organic-maps-the-map-app-that-doesnt-map-you/) eelinstallib Organic Mapsi oma Matrixi telefonidesse.
-- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) kasutab meie [API-d][api] geopeituste ja nende teekonnapunktide avamiseks Organic Mapsis.
+- [c:geo](https://github.com/cgeo/cgeo/blob/master/main/src/main/java/cgeo/geocaching/apps/navi/OrganicMapsApp.java) kasutab meie [API-t][api], et avada Organic Mapsis geopeituse aardeid ja nende teekonnapunkte.
 - [EdgeZ](https://github.com/edgez-ai/organicmaps) kohandas meie kaardimootorit oma Androidi rakenduse ja Flutter SDK jaoks.
 - [Offline Navigation for Flutter](https://pub.dev/packages/offline_navigation) kasutab meie mootorit, et anda juhtidele üksikasjalikke juhiseid ilma Interneti-ühenduseta.
 - [Protocol Launcher](https://github.com/zhensherlock/protocol-launcher/blob/main/apps/docs/en/apps/organic-maps.md) aitab arendajatel luua linke, mis avavad Organic Mapsis kohti, otsinguid ja marsruute.
@@ -96,9 +96,9 @@ Kui sinu ettevõte tugineb Organic Mapsile, kaalu [arendustegevuse sponsoreerimi
 
 Sinu kaart töötab võrguühenduseta. Enne kui saad selle alla laadida, muudame OpenStreetMapi uusimad muudatused kaardifailideks, testime neid ja teeme need kogu maailmas kättesaadavaks. 2026. aastal edastasid meie serverid enam kui **10 petabaiti** kaardiandmeid. Kuna rohkem inimesi laadib kaarte alla, vajame rohkem ribalaiust.
 
-Täname kõiki, kes juba annetavad, [Mythic Beasts][mythic_beasts_donation]-le kaartide allalaadimise korraldamise eest ja [Proton](@/news/2026-11-27/660/index.et.md) meie töö toetamise eest.
+Aitäh kõigile, kes juba annetavad! Täname ka ettevõtet [Mythic Beasts][mythic_beasts_donation], kelle serveritest saab kaarte alla laadida, ja ettevõtet [Proton](@/news/2026-11-27/660/index.et.md) meie töö toetamise eest.
 
-Kui Organic Maps sind sel aastal aitas, kaalu [ühekordse või korduva annetuse tegemist](@/donate/index.et.md). 🎁 Regulaarsed annetused aitavad meil arendada, parandada vigu ning maksta serverite ja ribalaiuse eest, hoides Organic Mapsi sõltumatuna ja kõigile tasuta.
+Kui Organic Maps sind sel aastal aitas, kaalu [ühekordset või regulaarset annetust](@/donate/index.et.md). 🎁 Püsiannetused aitavad meil arendustööd kavandada, vigu parandada ning serverite ja andmeside eest tasuda. Nii jääb Organic Maps sõltumatuks ja kõigile tasuta.
 
 Saad ka [muul viisil aidata](@/contribute/index.et.md). Kui järgmine kord veepudelit täidad, vaata, kas joogiveekraan on kaardil. Järgmine janune rändur tänab sind!
 

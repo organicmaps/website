@@ -24,7 +24,7 @@ Gracias a tus [donaciones](@/donate/index.es.md) y a tus [comentarios](@/contrib
 - Datos de OpenStreetMap actualizados a 14 de julio
 - Las notas enviadas a [OpenStreetMap](https://www.openstreetmap.org) ahora se colocan exactamente en el lugar que haya seleccionado, en lugar de en el centro de toda la calle o zona _(Alexander Borsuk)_
 - Se ha mejorado la selección de lugares al pulsar en el mapa en regiones que cruzan el antimeridiano de 180° _(Viktor Govako)_
-- Los perfiles de altitud de los tracks ya no muestran gráficos obsoletos o vacíos tras eliminar un track _(Kiryl Kaveryn)_
+- Los perfiles de altitud de los trayectos ya no muestran gráficos obsoletos o vacíos tras eliminar un trayecto _(Kiryl Kaveryn)_
 
 ### Transporte público
 
@@ -44,7 +44,7 @@ Gracias a tus [donaciones](@/donate/index.es.md) y a tus [comentarios](@/contrib
 - Nuevo botón «Editar» para eliminar marcadores más fácilmente _(Kiryl Kaveryn)_
 - Ahora los marcadores se guardan automáticamente al salir de la pantalla _(Kiryl Kaveryn)_
 - La paleta de colores ofrece ahora colores predefinidos y te permite elegir cualquier color personalizado _(Kiryl Kaveryn)_
-- Se ha mejorado el estado vacío del gráfico de altitud de un track grabado _(Kiryl Kaveryn)_
+- Se ha mejorado el estado vacío del gráfico de altitud de un trayecto grabado _(Kiryl Kaveryn)_
 - Se ha mejorado la visualización del progreso de la ruta que aparece en el botón «Inicio» _(Kiryl Kaveryn)_
 - Al reordenar las paradas de una ruta, la lista ya no da saltos _(Kiryl Kaveryn)_
 - Otras mejoras menores en la interfaz _(Kiryl Kaveryn)_
@@ -53,7 +53,7 @@ Gracias a tus [donaciones](@/donate/index.es.md) y a tus [comentarios](@/contrib
 
 - Los horarios de apertura ahora muestran turnos partidos (como la pausa para comer), empiezan por el día actual y muestran la semana completa sin un área de desplazamiento aparte _(Owm Dubey, Alexander Borsuk, Mikhail Listratsenka)_
 - Una barra de búsqueda más limpia, con un botón combinado de borrado y voz, un icono de borrado que ya no se mueve, y correcciones de diseño para el modo horizontal y la rotación del teléfono _(Mikhail Listratsenka)_
-- Editor de marcadores y tracks rediseñado _(Mikhail Listratsenka)_
+- Editor de marcadores y trayectos rediseñado _(Mikhail Listratsenka)_
 - Correcciones y mejoras en la planificación de rutas _(Mikhail Listratsenka)_
 - El selector de colores ahora se cierra automáticamente y se ha solucionado un error que provocaba un bloqueo en Android 5 _(Mikhail Listratsenka)_
 - Se han corregido varios cierres inesperados _(Alexander Borsuk, Mikhail Listratsenka)_

@@ -36,12 +36,12 @@ Si quieres ver los **horarios de transporte público en tiempo real** de tu ciud
 * Horarios de apertura expandibles (Rover track)
 * Corregida la visualización de horarios de apertura (DaN0mic)
 * Corregido problema de foco en el texto de entrada de diálogos (Alexander Borsuk)
-* Mostrar y usar altitud MSL para pistas grabadas en Android 14+ (Alexander Borsuk, Viktor Govako)
+* Mostrar y usar altitud MSL para trayectos grabados en Android 14+ (Alexander Borsuk, Viktor Govako)
 * Corregida la importación de KML, KMZ, GPX, GeoJSON desde WhatsApp (Sergiy Kozyr)
 * Corregido bloqueo (Alexander Borsuk)
 * Mensajes de error de inicio de sesión OSM más detallados (Owm Dubey)
 * Mejorado el rendimiento de la página del lugar (Owm Dubey)
-* Corregido el icono de visibilidad de la lista de marcadores/pistas en dispositivos Android antiguos (Owm Dubey)
+* Corregido el icono de visibilidad de la lista de marcadores/trayectos en dispositivos Android antiguos (Owm Dubey)
 
 ### Traducciones
 

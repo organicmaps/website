@@ -245,6 +245,11 @@ footer {
   overflow-wrap: anywhere;
 }
 
+.news_content th {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
 .tts-table {
   th + th,
   td + td {

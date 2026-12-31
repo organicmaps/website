@@ -8,6 +8,7 @@
 {%- set faq_topics = [
   {
     "term": t,
+    "articles": t.pages | sort(attribute="extra.order"),
     "id": "faq-" ~ (config.extra.faq_topic_ids | get(key=t.slug, default=t.slug)),
     "title": config.extra.faq_category_titles | get(key=t.name, default=(t.name | replace(from="-", to=" ") | capitalize))
   }

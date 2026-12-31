@@ -28,7 +28,7 @@
   {%- for topic in faq_topics -%}
   <h2{% if faq_section.extra.start_here %} id="{{ topic.id }}"{% endif %}><a href="{{ topic.term.path | safe }}">{{ topic.title }}</a></h2>
   <ul>
-    {%- for faq_page in topic.term.pages | sort(attribute="extra.order") -%}
+    {%- for faq_page in topic.articles -%}
       <li><a href="{{ faq_page.path | safe }}">{{ faq_page.title }}</a>
         {% include 'faq/_questions.html' %}
       </li>

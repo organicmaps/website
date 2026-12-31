@@ -1,0 +1,30 @@
+{# Keep the last article across topic boundaries, in the same order as the Help index. #}
+{%- for topic in faq_topics -%}
+  {%- for article in topic.articles -%}
+    {%- if article.path == page.path -%}
+      {%- set_global previous = last_article -%}
+    {%- elif last_article and last_article.path == page.path -%}
+      {%- set_global next = article -%}
+    {%- endif -%}
+    {%- set_global last_article = article -%}
+  {%- endfor -%}
+{%- endfor -%}
+
+{% if previous or next %}
+{%- set previous_label = trans(key="faq-previous", lang=lang) if previous else "" %}
+{%- set next_label = trans(key="faq-next", lang=lang) if next else "" %}
+<nav id="faq-navigation" aria-label="{{ previous_label }}{% if previous and next %} / {% endif %}{{ next_label }}">
+  {% if previous %}
+  <a rel="prev" href="{{ previous.path | safe }}">
+    <strong><span aria-hidden="true">←</span> {{ previous_label }}</strong>
+    {{ previous.title }}
+  </a>
+  {% endif %}
+  {% if next %}
+  <a rel="next" href="{{ next.path | safe }}">
+    <strong>{{ next_label }} <span aria-hidden="true">→</span></strong>
+    {{ next.title }}
+  </a>
+  {% endif %}
+</nav>
+{% endif %}

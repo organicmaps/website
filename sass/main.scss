@@ -214,6 +214,48 @@ footer {
   left: 0;
 }
 
+#faq-navigation {
+  display: grid;
+  gap: 0.75rem;
+  margin: 2rem 0 1rem;
+
+  a {
+    padding: 0.75rem 1rem;
+    border: 1px solid #8888;
+    border-radius: 0.5rem;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      border-color: currentcolor;
+      background: #8881;
+    }
+  }
+
+  strong {
+    display: block;
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+  }
+
+  [dir="rtl"] & span {
+    display: inline-block;
+    transform: scaleX(-1);
+  }
+
+  [rel="next"] {
+    text-align: end;
+  }
+
+  @media (width > 640px) {
+    grid-template-columns: repeat(2, 1fr);
+
+    [rel="next"] {
+      grid-column: 2;
+    }
+  }
+}
+
 #bottom-menu {
   margin-bottom: 1em;
 

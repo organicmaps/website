@@ -202,7 +202,7 @@ extra:
 
 Zola will add your question to specific F.A.Q. sub-page.
 
-Use a distinct `extra.order` within each category and language; `npm test` checks these values across the FAQ corpus.
+Use a distinct `extra.order` within each category and language. The previous and next links follow the localized index across category boundaries and stop at either end. `npm test` checks that each order value is unique within its category.
 
 Answers can group related questions under H2 headings. Set `extra.start_here: true` on a complete FAQ index to enable topic shortcuts and subquestion links. Edit the shared Start here list in the default FAQ index’s `extra.start_here_pages`. Each index resolves those paths and titles in its own language. Translate the discovery labels with `faq-start-here`, `faq-browse-topics` and `faq-topics` in `config.toml`. Keep published heading fragments stable when editing answers; an alias anchor can preserve a fragment alongside a descriptive heading.
 
@@ -220,6 +220,8 @@ taxonomies = [
 ]
 [languages.XX.translations]
 faq-menu-title = "{Translation of 'F.A.Q.' to a new language}"
+faq-next = "{Translation of 'Next question'}"
+faq-previous = "{Translation of 'Previous question'}"
 faq-term-description = "{Description containing a {} placeholder for the category}"
 ```
 

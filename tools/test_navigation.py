@@ -45,6 +45,8 @@ class RenderedPage(HTMLParser):
         self.link_language = None
         self.label = []
         self.links = []
+        self.related_links = []
+        self.menu_label = None
         self.form_language = None
         self.document_language = None
         self.heading_language = None
@@ -58,8 +60,12 @@ class RenderedPage(HTMLParser):
             self.document_language = language
         if tag == "nav":
             self.in_menu = attrs.get("id") == self.menu_id
+            if self.in_menu:
+                self.menu_label = attrs.get("aria-label")
         if tag == "a" and self.in_menu:
             self.href = attrs["href"]
+            if "rel" in attrs:
+                self.related_links.append((attrs["rel"], self.href))
             self.link_language = language
             self.label = []
         if attrs.get("id") == "donate-form":
@@ -526,11 +532,14 @@ class NavigationTests(unittest.TestCase):
               'faq_topic_ids = {karte = "map", reisen = "app"}\n'
               '[translations]\nfaq-menu-title = "Help"\nfaq-start-here = "Start here"\nfaq-term-description = "FAQ about {}"\n'
               'faq-browse-topics = "Browse topics:"\nfaq-topics = "FAQ topics"\n'
+              'faq-previous = "Previous question"\nfaq-next = "Next question"\n'
               '[languages.de]\ntaxonomies = [{name = "faq"}]\n'
               '[languages.de.translations]\nfaq-menu-title = "Hilfe"\nfaq-start-here = "Erste Schritte"\nfaq-term-description = "Fragen zu {}"\n'
-              'faq-browse-topics = "Themen:"\nfaq-topics = "FAQ-Themen"\n')
+              'faq-browse-topics = "Themen:"\nfaq-topics = "FAQ-Themen"\n'
+              'faq-previous = "Vorherige Frage"\nfaq-next = "Nächste Frage"\n')
         for template in ("base.html", "page.html", "language_redirect.html", "_jsonld_faq.html", "_news_preview.html",
-                         "faq/list.html", "faq/single.html", "faq/_questions.html", "faq/faq-breadcrumbs.html"):
+                         "faq/list.html", "faq/single.html", "faq/_questions.html", "faq/faq-breadcrumbs.html",
+                         "faq/article-navigation.html"):
             write(root, f"templates/{template}", (ROOT / "templates" / template).read_text())
         # Unrelated menus have their own fixtures; keep this one on FAQ rendering.
         for template in ("top_menu.html", "bottom_menu.html", "faq/github_edit_link.html"):
@@ -550,6 +559,35 @@ class NavigationTests(unittest.TestCase):
             write(root, f"content/faq/map/place/index{suffix}.md",
                   f'---\ntitle: {title}\ntaxonomies:\n  faq: ["{category}"]\n'
                   'extra:\n  order: 10\n---\n')
+
+    def test_faq_navigation_follows_localized_article_order(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.faq_site(root)
+            # This answer sorts after route and has no German translation.
+            write(root, "content/faq/app/download/index.md",
+                  '---\ntitle: Download maps\ntaxonomies:\n  faq: ["app"]\nextra:\n  order: 20\n---\n')
+            self.build(root)
+            for path, neighbors in (
+                ("faq/app/route", [("next", "/faq/app/download/")]),
+                ("faq/app/download", [("prev", "/faq/app/route/"), ("next", "/faq/map/place/")]),
+                ("faq/map/place", [("prev", "/faq/app/download/")]),
+                # Karte precedes Reisen, reversing the English topic order.
+                ("de/faq/map/place", [("next", "/de/faq/app/strecke/")]),
+                ("de/faq/app/strecke", [("prev", "/de/faq/map/place/")]),
+                ("faq", []),
+                ("faq/app", []),
+            ):
+                with self.subTest(path=path):
+                    navigation = RenderedPage(menu_id="faq-navigation")
+                    navigation.feed((root / "public" / path / "index.html").read_text())
+                    self.assertEqual(navigation.related_links, neighbors)
+                    if path == "faq/app/download":
+                        self.assertEqual(navigation.menu_label, "Previous question / Next question")
+                    if path == "de/faq/map/place":
+                        self.assertEqual(navigation.menu_label, "Nächste Frage")
+                        self.assertIn("Nächste Frage", navigation.links[0][1])
+                        self.assertIn("Route planen", navigation.links[0][1])
 
     def test_faq_listings_link_related_questions(self):
         with tempfile.TemporaryDirectory() as tmp:

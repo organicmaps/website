@@ -1,26 +1,20 @@
 ---
-title: Sommige plekke ontbreek op die kaart of het verkeerde name
-slug: sommige-plekke-ontbreek-op-die-kaart-of-het-verkeerde-name
-description: Wenke vir die regstelling van foute in kaarte, die maak van veranderinge
-  en opdaterings aan voorwerpe direk in Organic Maps of deur OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Hoe meld ek ’n ontbrekende plek of ’n fout op die kaart aan?"
+description: "Meld ontbrekende plekke of verkeerde kaartbesonderhede met ’n OpenStreetMap-nota aan of kies ’n redigeerder om self die fout reg te stel."
+updated: "2026-12-31"
+slug: "sommige-plekke-ontbreek-op-die-kaart-of-het-verkeerde-name"
 aliases:
-  - /af/faq/editing/map-errors/
+  - "/af/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-Ons kaartdatabron is [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Dit is 'n karteringprojek soortgelyk aan Wikipedia, maar vir kaarte, waar enigiemand die kaart van die wêreld kan skep en redigeer.
+Voeg ’n OpenStreetMap-nota op die presiese plek by. Beskryf wat verkeerd is en hoe jy dit weet. Gebruik [OpenStreetMap.org](https://www.openstreetmap.org/) of kies die plek in Organic Maps en gebruik die aanmeldopsie indien beskikbaar. Gee besonderhede wat ’n ander karteerder kan nagaan, soos die korrekte naam van ’n onderneming of waar twee voetpaaie bymekaar moet kom. Lees [hoe om ’n nota by te voeg](@/faq/editing/advanced-map-editing/index.af.md#osm-note).
 
-As jy verkeerde inligting sien, of as jy vind dat sommige voorwerpe op die kaart ontbreek, kan jy ['n nota los](https://www.openstreetmap.org/note/new) vir OSM-vrywilligers of [registreer](https://www.openstreetmap.org/user/new) en die kaart wysig.
+Notas is openbaar en dit kan tyd neem vir ’n vrywilliger om die probleem op te los. Om ’n nota uit Organic Maps op te laai, meld by OpenStreetMap aan en koppel aan die internet. Op die OpenStreetMap-webwerf kan jy ’n nota sonder ’n rekening los. Meld aan as jy die antwoorde wil volg. Moenie private kontakbesonderhede insluit nie. Gebruik ’n boekmerk om ’n plek vir jouself te stoor.
 
-Hoe meer mense bydra, hoe meer gedetailleerde kaarte kry almal. Ons glo dat die mees gedetailleerde kaart van die hele wêreld, geskep deur die oop gemeenskap, net 'n kwessie van tyd is.
+As jy weet wat moet verander, kan jy [’n plek in Organic Maps wysig of byvoeg](@/faq/editing/organic-maps-map-editing/index.af.md). Gebruik ’n [OpenStreetMap-redigeerder](@/faq/editing/advanced-map-editing/index.af.md) om ’n pad, voetpad of gebou se buitelyn te wysig of ’n bestaande plek te skuif.
 
-**Notas:**
-
-* Jy kan ook nuwe plekke byvoeg, bestaande PVB en gebou-inligting (adresse, openingstye, name) direk in Organic Maps wysig. Sodra jy met OSM-rekening ingeteken het, sal jou wysigings outomaties na OSM opgelaai word. Wees asseblief versigtig wanneer jy redigeer, aangesien jou wysigings vir alle ander gebruikers sigbaar sal wees.
-
-* Die OpenStreetMap-databasis word elke minuut opgedateer. Ons beoog om kaarte in die toepassing 1-4 keer per maand op te dateer. As jy iets in OSM verander het, sal jou wysigings in toekomstige kaartopdaterings verskyn.
+Werk jou afgelaaide kaart by voordat jy ’n fout aanmeld. Organic Maps gebruik ’n kopie van OpenStreetMap soos dit op ’n bepaalde datum was. Iemand het dalk reeds die fout aanlyn reggestel en jy het moontlik ’n [nuwer kaart](@/faq/map/update-offline-maps/index.af.md#map-data-date) nodig om die verandering te sien.

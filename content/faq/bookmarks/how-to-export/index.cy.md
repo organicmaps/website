@@ -1,17 +1,18 @@
 ---
-title: Sut i rannu (allforio) nodau tudalen a thraciau?
-slug: sut-i-rannu-allforio-nodau-tudalen-a-thraciau
-description: Canllaw cam wrth gam ar gyfer allforio nodau tudalen a thraciau o Organic Maps i gymwysiadau eraill a'u rhannu â chysylltiadau
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 10
+title: "Sut mae allforio neu rannu nodau tudalen a thraciau, neu wneud copi wrth gefn ohonyn nhw?"
+description: "Rhanna le, allforia restr neu gwna gopi wrth gefn o holl nodau tudalen a thraciau Organic Maps mewn un archif KMZ cyn newid ffôn."
+updated: "2026-12-31"
+slug: "sut-i-rannu-allforio-nodau-tudalen-a-thraciau"
 aliases:
-  - /cy/faq/bookmarks/how-to-export/
+  - "/cy/faq/bookmarks/how-to-export/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 20
 ---
 
-Tapia nod tudalen ar y map neu yn y rhestr, ac yna tapia'r botwm ‘Rhannu’ ar y dudalen lle.
+Agora **Nodau tudalen a thraciau** a thapia **Allforio'r holl nodau tudalen a thraciau** i gadw dy holl restrau mewn un archif KMZ. Cadw’r archif y tu allan i Organic Maps, er enghraifft ar yriant yn y cwmwl. Os wyt ti’n newid ffôn, agora’r archif yn Organic Maps ar y ffôn newydd. Sicrha fod dy holl restrau yno cyn tynnu’r ap oddi ar dy hen ffôn.
 
-I rannu'r holl nodau tudalen a thraciau mewn rhestr o'r dudalen Nodau Tudalen a Thraciau, tapia'r eicon gyda thri dot i'r dde o enw'r rhestr a dewisa ‘Allforio KMZ’ neu ‘Allforio GPX’, ‘Allforio GeoJSON’.
+I rannu dolen i le, dewisa’r lle a thapia **Rhannu**. I allforio rhestr gyfan, agora ei dewislen yn **Nodau tudalen a thraciau**. Dewisa **Allforio KMZ** i gadw mannau aros, dull teithio a dewisiadau llywio llwybr wedi’i gadw. Mae allforion GPX a GeoJSON yn cynnwys y mannau aros fel pwyntiau ar wahân. Os yw dy restr yn cynnwys ardaloedd polygon, defnyddia KMZ neu GeoJSON. Does dim modd allforio’r rhestrau hyn fel GPX.
+
+I adfer dy ddata neu ei symud i ddyfais arall, [mewnforia’r ffeil wedi’i chadw](@/faq/bookmarks/how-to-import/index.cy.md). Gweler [copïau wrth gefn a chydamseru](@/faq/bookmarks/backup-and-sync/index.cy.md) am gymorth i gydamseru ag iCloud ac adfer rhestrau wedi’u dileu.

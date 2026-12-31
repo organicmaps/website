@@ -1,34 +1,34 @@
 ---
-title: Come posso utilizzare la versione flatpak dell'app?
-slug: come-posso-utilizzare-la-versione-flatpak-dellapp
-description: Domande frequenti per l'applicazione Organic Maps
+title: "Come posso installare e utilizzare Organic Maps su Linux con Flatpak?"
+description: "Installa Organic Maps con Flatpak su Linux, scarica mappe offline, pianifica percorsi e gestisci i segnalibri utilizzando i controlli del desktop."
+updated: "2026-12-31"
+slug: "come-posso-utilizzare-la-versione-flatpak-dellapp"
+aliases:
+  - "/it/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /it/faq/linux/how-to-use-flatpak/
 ---
 
-Per installare OM su Linux con flatpak, apri il terminale e inserisci `flatpak install flathub app.organicmaps.desktop`
+Dopo aver configurato Flatpak e Flathub, esegui `flatpak install flathub app.organicmaps.desktop`. Avvia Organic Maps dal menu delle applicazioni.
 
-Una volta installata l'app puoi utilizzare la rotella di scorrimento del mouse o i controlli sulla barra dei menu di destra per ingrandire l'area che desideri navigare per scaricare le mappe per quell'area. Puoi anche fare clic sull'icona "download" in basso a destra. Una volta scaricate le mappe delle regioni che ti interessano, l'app dovrebbe funzionare anche senza connessione Internet.
+Ingrandisci con la rotella o la barra degli strumenti e scarica la mappa per ogni regione di cui hai bisogno. Puoi anche fare clic su **Scarica mappe** sulla barra degli strumenti. Una volta scaricate, le mappe funzionano offline.
 
-Puoi posizionare il mouse sulle varie icone per visualizzare alcuni testi di aiuto.
+Passa il mouse sopra un pulsante per vedere cosa fa. Le build Linux recenti utilizzano GeoClue per trovare la tua posizione. Se il tuo desktop supporta questa funzione e desideri vedere la tua posizione sulla mappa, consenti l'accesso alla posizione quando richiesto.
 
-Per eseguire il calcolo del percorso e la navigazione svolta per svolta, hai un paio di opzioni. se conosci le coordinate GPS dei punti di partenza e di arrivo, puoi fare clic sull'icona delle impostazioni (sopra il segno di spunta verde) e inserire le coordinate del punto di partenza e di destinazione. Per impostare il punto di partenza sulla mappa, clicca sull'icona di navigazione e seleziona "punto di partenza", quindi tieni premuto il tasto Maiusc e clicca con il tasto sinistro sulla mappa. Per impostare la destinazione, passare a "punto finale" e fare clic su una posizione sulla mappa.
+Per visualizzare l'anteprima di un percorso, scegli **Partenza** dal menu dei punti del percorso, quindi tieni premuto Maiusc e fai clic con il pulsante sinistro del mouse sul punto di partenza sulla mappa. Scegli **Destinazione** (indicata come «Finish point» nello screenshot) e fai clic tenendo premuto il tasto Maiusc sul punto finale. Per navigare dalla tua posizione attuale, inizia con un percorso vuoto e imposta solo la destinazione. Una volta che l'app conosce la tua posizione e il percorso è pronto, fai clic su **Segui percorso**.
 
-![Impostazione del punto iniziale e del punto finale](nav_points.png)
+![Menu dei punti del percorso che mostra il punto di partenza, il punto intermedio e il punto di arrivo](nav_points.png)
 
-Puoi fare clic sull'icona blu direttamente sopra l'icona delle impostazioni per cancellare la navigazione.
+Fai clic su **Cancella percorso** per rimuovere il percorso e i relativi punti.
 
-![cancella navigazione](clear_route.png)
+![Pulsante Cancella percorso sulla barra degli strumenti](clear_route.png)
 
-Per cercare indirizzi e destinazioni, fare clic sulla lente di ingrandimento e inserire l'indirizzo o il termine di ricerca.
+Per cercare un luogo, fai clic sulla lente di ingrandimento e inserisci un nome o un indirizzo.
 
-Per aggiungere una posizione ai segnalibri, tieni premuto il tasto Alt e fai clic con il pulsante destro del mouse sul luogo che desideri aggiungere ai segnalibri. Il segnalibro potrebbe non essere immediatamente visibile, per visualizzare e gestire i segnalibri è necessario cliccare sull'icona della stella rossa.
+Per salvare un segnalibro, tieni premuto Alt e fai clic con il pulsante destro del mouse su un luogo. Fai clic sulla stella sulla barra degli strumenti per visualizzare i segnalibri e le tracce.
 
-![visualizzazione dei segnalibri](view_bookmarks.png)
+![Pulsante Stella per mostrare segnalibri e tracce](view_bookmarks.png)
 
-L'app desktop Linux viene utilizzata principalmente per scopi di sviluppo (test automatizzati e controllo della logica senza dover compilare per dispositivi mobili). Qualsiasi volontario impegnato a migliorare l'usabilità della versione Linux è il benvenuto!
+L'app desktop è in versione beta. I controlli e le funzionalità differiscono da quelli delle app mobili. Accogliamo con favore il tuo aiuto per migliorare l'interfaccia Linux.

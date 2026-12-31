@@ -1,20 +1,20 @@
 ---
-title: Paieška negali rasti vietos žemėlapyje
-slug: paieška-negali-rasti-vietos-žemėlapyje
-description: Paieškos rezultatų tobulinimo ir objektų paieškos žemėlapyje problemų
-  sprendimo vadovas
-updated: '2024-06-20'
+title: "Kodėl paieškoje nerandu vietos ar adreso?"
+description: "Raskite trūkstamas vietas ir adresus programoje Organic Maps. Patikrinkite atsisiųstus žemėlapius, paieškos vietą, rašybą ir OpenStreetMap duomenis."
+updated: "2026-12-31"
+slug: "paieška-negali-rasti-vietos-žemėlapyje"
+aliases:
+  - "/lt/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["paieška"]
 extra:
   order: 20
-aliases:
-  - /lt/faq/map/search-cannot-find-a-place/
 ---
 
-Atminkite, kad norėdami ieškoti vietos konkrečioje vietovėje, turėsite atsisiųsti atitinkamą žemėlapį ir priartinti žemėlapį iki tos srities arba jūsų vieta turi būti netoli tos srities prieš pradėdami paiešką. Pavyzdžiui, jei norite rasti vietą Vietname, o jūsų vieta yra kažkur kitur, pirmiausia turėtumėte atsisiųsti ir atidaryti Vietnamo žemėlapį arba paieškos laukelyje aiškiai nurodyti šalį (Vietnamą) arba norimo miesto / miestelio / kaimo pavadinimą.
+Atsisiųskite arba atnaujinkite regiono žemėlapį, tada perkelkite žemėlapį į tą sritį ir įveskite vietos pavadinimą kartu su miestu ar šalimi. Išbandykite trumpesnę paiešką, kitą rašybą arba kategoriją. Gali būti, kad OpenStreetMap duomenyse adreso ar įmonės nėra arba šie duomenys pridėti jau po žemėlapio sudarymo.
 
-Be to, vieta gali būti dar neįtraukta į žemėlapį adresu [OpenStreetMap.org](https://www.openstreetmap.org/). Jei norite padėti ir patobulinti žemėlapį, peržiūrėkite [šį vadovą](https://wiki.openstreetmap.org/wiki/Contribute_map_data) ir patys pridėkite trūkstamą žemėlapio informaciją.
+Jei vieta rodoma žemėlapyje, bet nerodoma paieškoje, praneškite jos koordinates ir ką tiksliai įvedėte. Jei pirminiuose duomenyse šios vietos nėra, sužinokite, [kaip pataisyti žemėlapį](@/faq/editing/organic-maps-map-editing/index.lt.md).
 
-Jei vieta Organic Maps žemėlapyje rodoma, bet mūsų paieška jos neranda, [praneškite mums](mailto:support@organicmaps.app) vietos koordinates ir paieškos užklausos pavyzdį.
+2026 m. gruodžio mėn. atnaujinimas pagreitino paiešką visame pasaulyje. JAV ir Kanados žemėlapiuose taip pat yra daugiau adresų iš OpenAddresses. Atnaujinkite programą ir žemėlapius regionams, kuriuose norite ieškoti.
+
+Žr. [paieškos patarimus ir pavyzdžius](@/faq/search/places-and-coordinates/index.lt.md) dėl kategorijų, koordinačių ir pašto kodų arba [praneškite apie paieškos problemą](@/faq/app/report-a-bug/index.lt.md).

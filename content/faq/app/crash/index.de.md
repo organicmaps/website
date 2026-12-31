@@ -1,30 +1,16 @@
 ---
-title: Was kann ich tun, wenn die App sich aufhängt/abstürzt?
-slug: was-kann-ich-tun-wenn-die-app-sich-aufhängtabstürzt
-description: Was ist zu tun, wenn die Anwendung abstürzt? Wie man kritische Fehler an Entwickler meldet.
-updated: "2026-01-04"
+title: "Was soll ich tun, wenn Organic Maps abstürzt oder langsam läuft?"
+description: "Behebe Abstürze und Leistungseinbußen in Organic Maps, überprüfe den verfügbaren Speicherplatz und sichere deine Lesezeichen, bevor du die App neu installierst."
+updated: "2026-12-31"
+slug: "was-kann-ich-tun-wenn-die-app-sich-aufhängtabstürzt"
+aliases:
+  - "/de/faq/app/crash/"
 taxonomies:
   faq: ["app"]
 extra:
-  order: 30
-aliases:
-  - /de/faq/app/crash/
+  order: 70
 ---
 
-Wenn du auf Android deine Karten auf einer SD-Karte speicherst, ist die wahrscheinlichste Ursache eine fehlerhafte SD-Karte. Du kannst:
-1. Alle heruntergeladenen Karten löschen und erneut auf die SD-Karte herunterladen (funktioniert möglicherweise nicht).
-2. Alle heruntergeladenen Karten löschen, den internen Gerätespeicher auswählen und die Karten erneut herunterladen.
-3. Die SD-Karte formatieren und die Karten erneut herunterladen.
-4. Eine neue SD-Karte kaufen (empfohlen)
+Aktualisiere die App, starte sie neu und überprüfe, wie viel Speicherplatz verfügbar ist. Tritt das Problem nach einer bestimmten Aktion, in einer bestimmten Region oder beim Öffnen einer importierten Datei auf? Prüfe unter Android, ob das Problem mit dem Speicherort deiner Karten zusammenhängt. Wenn sie sich auf einer SD-Karte befinden, versuche, sie in den internen Speicher zu verschieben, und schau, ob das Problem weiterhin besteht.
 
-Wenn die App weiterhin abstürzt, schau bitte auf [unserem GitHub](https://github.com/organicmaps/organicmaps/issues/) nach ähnlichen Problemen, [kontaktiere uns](mailto:support@organicmaps.app) und gib uns Folgendes an:
-
-* Eine detaillierte Beschreibung des Problems und die Schritte, um es zu reproduzieren
-* Die Organic Maps Version
-* Dein Gerätemodell und die Betriebssystemversion (Android oder iOS)
-
-Oder alternativ:
-1. Aktiviere die Protokollierung in den App-Einstellungen.
-2. Erzwinge einen Neustart der App.
-3. Reproduziere den Absturz.
-4. Sende uns die Protokolldatei über „Fehler melden“ im Über-Bildschirm und füge eine kurze Beschreibung des Absturzes hinzu.
+Wenn das Problem auf Android auf einem Bildschirm auftritt, auf dem Webinhalte angezeigt werden, überprüfe, ob „Android System WebView“ aktiviert und auf dem neuesten Stand ist. WebView und SD-Karten sind nur zwei mögliche Ursachen. [Exportiere deine Lesezeichen und Tracks](@/faq/bookmarks/how-to-export/index.de.md), bevor du die App neu installierst oder ihre Daten löschst. Sollte das Problem weiterhin bestehen, [sende uns einen Bericht](@/faq/app/report-a-bug/index.de.md) mit den Schritten, mit denen sich das Problem reproduzieren lässt.

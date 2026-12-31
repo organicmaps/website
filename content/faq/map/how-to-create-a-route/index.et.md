@@ -1,28 +1,38 @@
 ---
-title: Kuidas koostada marsruuti ja alustada navigeerimist
-slug: kuidas-koostada-marsruuti-ja-alustada-navigeerimist
-description: Juhend marsruudi koostamiseks ja kaardi abil navigeerimiseks
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Kuidas planeerida marsruuti ja alustada navigeerimist?"
+description: "Planeeri marsruut Organic Mapsis, alusta navigeerimist, lisa või korralda peatusi ümber ning väldi tasulisi teid, kiirteid, praame või sillutamata teid."
+updated: "2026-12-31"
+slug: "kuidas-koostada-marsruuti-ja-alustada-navigeerimist"
 aliases:
-  - /et/faq/map/how-to-create-a-route/
+  - "/et/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["marsruudid-ja-navigeerimine"]
+extra:
+  order: 10
 ---
 
-Kui sinu asukoht on kaardil kindlaks määratud, vali sihtkoht.
-Võid kasutada ühte järgmistest viisidest.
+Otsi oma sihtkohta, vali järjehoidja või puuduta kohta kaardil. Puuduta valikut **Teekond sihtkohta**, et kuvada vahemaa ja hinnanguline reisiaeg. Praegusest asukohast navigeerimiseks puuduta sõidu-, kõndimis- või rattasõidurežiimis nuppu **Alusta**. Ühistranspordi režiim võimaldab sul vaadata teekonna eelvaadet. Navigeerimise lõpetamiseks ava marsruudi menüü ja puuduta **Lõpeta**.
 
-* puuduta otsingunuppu
-* puuduta järjehoidjate nuppu
-* puuduta mis tahes kohta kaardil
+Kui soovid vaadata marsruuti mõnest muust asukohast, vali alguspunkt ja puuduta valikut **Teekond lähtekohast**. Saad reisi planeerida enne kohalejõudmist. Navigeerimine algab sinu praegusest asukohast, seega peab sinu telefon [määrama sinu asukoha](@/faq/map/can-not-find-position/index.et.md). Enne lahkumist [laadi alla iga marsruudi piirkonna kaardid](@/faq/app/offline-maps/index.et.md#download-maps).
 
-Kui oled sihtpunkti valinud, vajuta allosas nuppu „Marsruut“. Marsruut luuakse ja näed vahemaad ja hinnangulist reisiaega. Saad muuta marsruudi tüüpi, vajutades ekraani ülaosas ikooni auto, jalakäija, metroo, jalgratas või joonlaud. Ühistranspordi režiimis näed marsruudi eelvaadet. Navigeerimise alustamiseks autoga, jalgsi või jalgrattaga puuduta nuppu „Alusta“. Vajuta noolemärki ekraani paremas alanurgas ja puuduta marsruudi lõpetamiseks Stopp.
+Vaata, [kuidas peatusi lisada või ümber järjestada](@/faq/map/how-to-create-a-route/index.et.md#route-stops) ja [kuidas teatud tüüpi teid vältida](@/faq/map/how-to-create-a-route/index.et.md#avoid-roads).
 
-Marsruudi eelvaate kuvamiseks saad valida erineva alguspunkti (nupp „Marsruut asukohast“, kuid navigeerimine on saadaval ainult sinu praegusest asukohast).
+## Kuidas lisada peatusi, muuta või optimeerida nende järjekorda või pöörata marsruuti ümber? {#route-stops}
 
-Saad marsruudile lisada kuni 100 vahepunkti. Vahepunkti lisamiseks loo marsruut alguse ja sihtkoha vahel, seejärel puuduta punkti kaardil (või vali see järjehoidjatest/otsingu abil) ja puuduta “Lisa peatus”.
+Pärast marsruudi kavandamist vali teine koht ja puuduta valikut **Lisa peatus**. Saad lisada kuni 100 vahepeatust, kasutades kaardipunkte, otsingutulemusi või järjehoidjaid.
 
-Saad muuta auto marsruudi seadeid ja valida teetüübid, mida soovid vältida (maksutasud, katmata teed, kiirteed, praamid). Ava rakenduse seaded → Marsruutimise valikud → Lülita vajalikud suvandid sisse. Vältimisvalikud kuvatakse ka marsruudi koostamisel, kui suvandite muutmine võib marsruuti muuta.
+Androidis ja iOSis saad oma marsruudi punkte ümber järjestada või eemaldada mis tahes punkti, sealhulgas alguse või sihtkoha. Puuduta valikut **Pööra marsruut ümber**, et muuta kogu marsruudi suunda koos kõigi peatustega.
+
+Kui **Marsruudi optimeerimine** on sisse lülitatud, valib Organic Maps iga uue peatuse sisestamise koha ja võib muuta vahepeatuste järjekorda. Kui pead külastama peatusi kindlas järjekorras, lülita optimeerimine enne nende lisamist välja. Optimeerimine ei võta reaalajas liiklust arvesse.
+
+## Kuidas vältida teatud teid, treppe või raskeid radu? {#avoid-roads}
+
+Ava **Seadistused → Tee juhatamise valikud** ja vali liikumisviis. Androidis on igal režiimil oma vahekaart. Parvlaevu saad vältida kõigis kolmes režiimis.
+
+- **Autoga** – väldi tasulisi teid, kiirteid ja katteta teid.
+- **Jalgrattaga** – väldi treppe ja sillutamata teid.
+- **Jalgsi** – väldi treppe, keerulisi radu ja sillutamata teid.
+
+Enne teele asumist kontrolli marsruuti. Need seaded põhinevad OpenStreetMapi märgenditel ja tegelik teekate võib erineda kaardil näidatust. Välditavat kohandatud piirkonda ei saa märkida. Konkreetse ümbersõidu tegemiseks lisa peatused teedele, mida soovid kasutada.
+
+Vaata ka [marsruudiprobleeme ja alternatiivseid marsruute](@/faq/navigation/routing-problems/index.et.md), [ühistranspordi leviala](@/faq/navigation/public-transport/index.et.md) ja [kuidas salvestada marsruut hilisemaks kasutamiseks](@/faq/navigation/navigate-gpx-track/index.et.md#save-route).

@@ -1,31 +1,16 @@
 ---
-title: Ką daryti, jei programa sustojo / sustojo?
-slug: ką-daryti-jei-programa-sustojo-sustojo
-description: Kokių veiksmų imtis, jei programa užstringa. Kaip pranešti kūrėjams apie kritines klaidas
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Ką daryti, jei Organic Maps užstringa arba veikia lėtai?"
+description: "Sužinokite, ką daryti, jei Organic Maps stringa ar veikia lėtai. Patikrinkite laisvą vietą ir apsaugokite žymas prieš iš naujo įdiegdami programą."
+updated: "2026-12-31"
+slug: "ką-daryti-jei-programa-sustojo-sustojo"
 aliases:
-  - /lt/faq/app/crash/
+  - "/lt/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Jei naudojate „Android“, žemėlapius saugote SD kortelėje, greičiausiai priežastis yra sugedusi SD kortelė. Galite:
-1. Ištrinkite visus atsisiųstus žemėlapius ir dar kartą atsisiųskite juos į SD kortelę (gali nebeveikti).
-2. Ištrinkite visus atsisiųstus žemėlapius, pasirinkite Vidinė įrenginio saugykla ir iš naujo atsisiųskite žemėlapius.
-3. Suformatuokite SD kortelę ir iš naujo atsisiųskite žemėlapius.
-4. Įsigykite naują SD kortelę (rekomenduojama)
+Atnaujinkite programą, paleiskite ją iš naujo ir patikrinkite, kiek laisvos vietos saugykloje. Ar problema iškyla atlikus tam tikrą veiksmą, konkrečiame regione arba atidarius importuotą failą? Android sistemoje patikrinkite, ar tai priklauso nuo to, kur saugote žemėlapius. Jei jie yra SD kortelėje, pabandykite perkelti juos į vidinę atmintį ir pažiūrėkite, ar problema išlieka.
 
-Jei programa vis tiek stringa, patikrinkite [mūsų GitHub](https://github.com/organicmaps/organicmaps/issues/), ar nėra panašių problemų, ir [susisiekite su mumis](mailto:support@organicmaps.app) ir pateikite:
-
-* Išsamus problemos aprašymas ir veiksmai, kaip ją atkurti
-* Organic Maps versija
-* Įrenginio modelis ir OS versija („Android“ arba „iOS“)
-
-Arba alternatyviai:
-1. Programėlės nustatymuose įjunkite žurnalų įrašymą.
-2. Priverstinai iš naujo paleiskite programėlę.
-3. Atkurkite strigtį.
-4. Atsiųskite mums žurnalo failą per „Pranešti apie klaidą“ ekrane Apie ir pridėkite trumpą strigties aprašymą.
+Jei Android įrenginyje problema iškyla ekrane, kuriame rodomas žiniatinklio turinys, patikrinkite, ar Android System WebView įjungtas ir atnaujintas. WebView ir SD kortelės yra tik dvi galimos priežastys. [Eksportuokite žymas ir trasas](@/faq/bookmarks/how-to-export/index.lt.md) prieš iš naujo įdiegdami programą arba išvalydami jos duomenis. Jei problema išlieka, [išsiųskite ataskaitą](@/faq/app/report-a-bug/index.lt.md) ir nurodykite, kaip atkartoti problemą.

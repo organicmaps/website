@@ -1,25 +1,20 @@
 ---
-title: Qualques endreches mancan sus la mapa o an de noms erronats.
-slug: qualques-endreches-mancan-sus-la-mapa-o-an-de-noms-erronats
-description: Conselhs per corregir d'errors sus las mapas, far de modificacions e de mises a jorn d'objèctes directament dins Organic Maps o a travèrs OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - edicion-de-la-mapa
-extra:
-  order: 30
+title: "Cossí senhalar un luòc que manca o una error sus la mapa ?"
+description: "Senhala un luòc que manca o un detalh erronèu de la mapa amb una nòta d’OpenStreetMap, o causís un editor per far la correccion tu meteis."
+updated: "2026-12-31"
+slug: "qualques-endreches-mancan-sus-la-mapa-o-an-de-noms-erronats"
 aliases:
-  - /oc/faq/editing/map-errors/
+  - "/oc/faq/editing/map-errors/"
+taxonomies:
+  faq: ["edicion-de-la-mapa"]
+extra:
+  order: 10
 ---
 
-Nòstra font de donadas cartograficas es [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Es un projècte cartografic similar a Wikipedia, mas per las cartas, ont cadun pòt crear e editar la carta del mond.
+Apond una nòta d’OpenStreetMap a l’endrech precís. Descriu çò que va pas e cossí o sabes. Utiliza [OpenStreetMap.org](https://www.openstreetmap.org/) o selecciona lo luòc dins Organic Maps e utiliza l’opcion de senhalament s’es disponibla. Balha de detalhs qu’un autre cartograf pòt verificar, coma lo nom corrècte d’un comèrci o l’endrech ont dos camins se deurián jónher. Agacha [cossí apondre una nòta](@/faq/editing/advanced-map-editing/index.oc.md#osm-note).
 
-Se veses d'informacions incorrèctas, o se tròbas que d'unes objèctes mancan sus la mapa, pòdes [daissar una nòta](https://www.openstreetmap.org/note/new) pels benevòls d'OSM o [t'inscriure](https://www.openstreetmap.org/user/new) e editar la mapa.
+Las nòtas son publicas e pòt caler de temps per qu’un benevòl resòlva lo problèma. Per mandar una nòta dempuèi Organic Maps, identifica-te sus OpenStreetMap e connècta-te a Internet. Sul site web d’OpenStreetMap, pòdes daissar una nòta sens compte. Connècta-te se vòls seguir las responsas. I metes pas de coordenadas de contacte privadas. Per gardar un luòc per tu, utiliza un marcapagina.
 
-Quant mai de mond contribuisson, mai detalhadas son las cartas per totes. Cresèm que la carta mai detalhada del mond entièr, creada per la comunautat dubèrta, es sonque una question de temps.
+Se sabes çò que cal cambiar, pòdes [modificar o apondre un luòc dins Organic Maps](@/faq/editing/organic-maps-map-editing/index.oc.md). Per modificar una rota, un camin o lo contorn d’un bastiment, o per desplaçar un luòc existent, utiliza un [editor d’OpenStreetMap](@/faq/editing/advanced-map-editing/index.oc.md).
 
-**Nòtas:**
-
-* Pòdes tanben apondre de luòcs nòus, modificar d'informacions sus de POI e de bastiments existents (adreças, oraris d'obertura, noms) dirèctament dins Organic Maps. Un còp que te connèctas amb ton compte OSM, tas modificacions seràn telecargadas automaticament sus OSM. Siás prudent quand modifiques, pr'amor que tas modificacions seràn visiblas a totes los autres utilizaires.
-
-* La basa de donadas OpenStreetMap es mesa a jorn cada minuta. Avèm per objectiu de metre a jorn las cartas dins l'aplicacion de 1 a 4 còps per mes. Se modifiques quicòm dins OSM, tas modificacions apareisseràn dins las mesas a jorn futuras de las cartas.
+Met a jorn la mapa telecargada abans de senhalar una error. Organic Maps utiliza una còpia d’OpenStreetMap a una data determinada. Benlèu que qualqu’un a ja corregit l’error en linha e que te cal una [mapa mai recenta](@/faq/map/update-offline-maps/index.oc.md#map-data-date) per veire lo cambiament.

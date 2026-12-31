@@ -1,36 +1,38 @@
 ---
-title: Com puc editar el mapa a Organic Maps?
-slug: com-puc-editar-el-mapa-a-organic-maps
-description: Tutorial per editar OpenStreetMap des de l'aplicació Organic Maps més
-updated: '2025-01-05'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 35
+title: "Què és OpenStreetMap? Com puc afegir o corregir un lloc?"
+description: "Afegeix o corregeix llocs a Organic Maps, puja edicions sense connexió a OpenStreetMap i soluciona problemes d'edició i càrrega."
+updated: "2026-12-31"
+slug: "com-puc-editar-el-mapa-a-organic-maps"
 aliases:
-  - /ca/faq/editing/organic-maps-map-editing/
+  - "/ca/faq/editing/organic-maps-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 20
 ---
 
-Amb Organic Maps, pots afegir fàcilment els llocs que falten al mapa, afegir detalls addicionals com ara l'horari d'obertura o corregir entrades incorrectes. En fer això, millores les dades del mapa per a tots els usuaris.
+[OpenStreetMap](https://www.openstreetmap.org/) és una base de dades de mapes mundial mantinguda pels col·laboradors. Organic Maps utilitza les seves dades per mostrar llocs, carreteres i camins i per planificar rutes. Les teves contribucions a OpenStreetMap ajuden a millorar Organic Maps i altres aplicacions que utilitzen les mateixes dades.
 
-Com que [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) és la font principal de dades de mapes a Organic Maps, les modificacions que fas s'envien a OSM. OSM és un projecte comunitari per construir un mapa lliure i obert. Funciona de manera similar a la Viquipèdia, de manera que tot el que edites està disponible per a milions d'usuaris de tot el món. Uneix-te a la comunitat i ajuda a fer un mapa millor per a tothom!
+Segueix aquests passos per afegir un lloc o corregir-ne els detalls.
 
-**Per editar OpenStreetMap des de la teva aplicació Organic Maps:**
-1. Crea un compte a [OpenStreetMap.org](https://www.openstreetmap.org/user/new)
-2. Inicia sessió al teu compte a Organic Maps (icona d'hamburguesa -> *configuració* -> *OpenStreetMap-Perfil*)
-3. Ara pots editar llocs existents o afegir-ne de nous
-	- Edita el lloc existent
-		- selecciona el lloc tocant la icona del mapa
-		- toca *editar lloc*
-		- Afegeix informació addicional
-		- Desa els teus canvis i surt amb la fletxa de verificació
-	- Afegir un lloc al mapa
-		- icona d'hamburguesa -> *Afegeix un lloc a l'OpenStreetMap*
-		- Selecciona la ubicació amb la màxima precisió possible i prem la fletxa de verificació
-		- Selecciona una categoria
-			> No trobes una categoria que encaixi? A continuació, crea una [Nota OSM](@/faq/editing/advanced-map-editing/index.ca.md#osm-note).
-		- Afegeix informació addicional com el nom, l'horari d'obertura i el lloc web
-		- Desa els teus canvis i surt amb la fletxa de verificació
+1. Actualitza el mapa descarregat de la regió.
+2. Crea un [compte d’OpenStreetMap](https://www.openstreetmap.org/user/new) si encara no en tens cap. A continuació, inicia la sessió mitjançant la configuració d’OpenStreetMap a Organic Maps.
+3. Selecciona un lloc existent i toca **Edita el lloc**, o tria **Afegeix un lloc a OpenStreetMap** al menú principal i col·loca el lloc nou amb precisió.
+4. Per a un lloc nou, tria una categoria. Introdueix o corregeix el nom, l'horari d'obertura, el lloc web i altres detalls disponibles. Al camp **Pis**, utilitza 0 per a la planta baixa i −1 per al primer nivell del soterrani.
+5. Desa els teus canvis. Connecta’t a Internet perquè l'aplicació els pugui carregar.
 
-Tingues en compte que l'editor està dissenyat com un simple editor de PDI i, per tant, limitat a PDI. Per exemple, no pots afegir carreteres, llacs, contorns d'edificis, etc. A més, no és possible moure llocs a una nova ubicació. Si no pots editar alguna cosa amb Organic Maps, fes una ullada a la pàgina [Edició de mapes més avançada](@/faq/editing/advanced-map-editing/index.ca.md).
+Desar un marcador privat no afegeix un lloc públic a OpenStreetMap. L'editor integrat et permet editar els punts d'interès compatibles. Utilitza un [editor d’OpenStreetMap](@/faq/editing/advanced-map-editing/index.ca.md) per moure un lloc o afegir carreteres, llacs o contorns d'edificis. Si falta la categoria o el camp que necessites, [deixa una nota que descrigui la correcció](@/faq/editing/advanced-map-editing/index.ca.md#osm-note).
+
+## Per què **Edita el lloc** no està disponible? {#editing-disabled}
+
+Actualitza l'aplicació i, després, baixa o actualitza el mapa de la regió. Un mapa obsolet pot impedir que hi facis canvis. Fins i tot amb el mapa més recent, alguns elements i camps no es poden editar a Organic Maps.
+
+Si falta el botó **Edita el lloc**, és possible que el teu compte d’OpenStreetMap encara funcioni amb normalitat. Per als canvis que l'aplicació no admet, utilitza un [editor d’OpenStreetMap](@/faq/editing/advanced-map-editing/index.ca.md) o [afegeix una nota](@/faq/editing/advanced-map-editing/index.ca.md#osm-note).
+
+## Quan es pugen les modificacions fetes sense connexió? Què passa si la càrrega falla? {#upload-edits}
+
+Quan estàs sense connexió, Organic Maps desa les edicions admeses al teu dispositiu. Per pujar-les, connecta’t a Internet, inicia la sessió a OpenStreetMap i deixa l'aplicació oberta el temps suficient perquè acabi la càrrega. Els teus canvis es fan públics quan la pujada es realitza correctament.
+
+Per comprovar les edicions i els errors pendents, introdueix `?edits` al camp de cerca. Si una càrrega falla, comprova la teva connexió a Internet i que hagis iniciat la sessió a OpenStreetMap i, a continuació, [informa del missatge d'error](@/faq/app/report-a-bug/index.ca.md). No desinstal·lis l’aplicació ni n’esborris les dades mentre tinguis modificacions pendents d’enviar.
+
+Altres usuaris veuran els teus canvis a Organic Maps quan baixin una [actualització de mapes que inclogui les teves edicions](@/faq/map/update-offline-maps/index.ca.md#map-data-date).

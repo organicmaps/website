@@ -1,35 +1,38 @@
 ---
-title: Como posso editar o mapa no Organic Maps?
-slug: como-posso-editar-o-mapa-no-organic-maps
-description: Tutorial para editar o OpenStreetMap no aplicativo Organic Maps mais
-updated: '2025-01-05'
+title: "O que é o OpenStreetMap? Como adiciono ou corrijo um local?"
+description: "Adiciona ou corrige locais no Organic Maps, carrega as alterações feitas offline no OpenStreetMap e resolve problemas relacionados com a edição e o carregamento."
+updated: "2026-12-31"
+slug: "como-posso-editar-o-mapa-no-organic-maps"
+aliases:
+  - "/pt/faq/editing/organic-maps-map-editing/"
 taxonomies:
   faq: ["edição-de-mapas"]
 extra:
-  order: 35
-aliases:
-  - /pt/faq/editing/organic-maps-map-editing/
+  order: 20
 ---
 
-Com o Organic Maps, podes facilmente adicionar lugares ausentes ao mapa, adicionar detalhes adicionais, como horário de funcionamento, ou corrigir entradas erradas. Ao fazer isso, melhoras os dados do mapa para todos os usuários.
+[O OpenStreetMap](https://www.openstreetmap.org/) é uma base de dados de mapas mundial mantida por colaboradores. O Organic Maps usa esses dados para mostrar locais, estradas e caminhos e para planear rotas. As tuas contribuições para o OpenStreetMap ajudam a melhorar o Organic Maps e outras aplicações que usam os mesmos dados.
 
-Como [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) é a principal fonte de dados de mapas no Organic Maps, as edições que fazes são enviadas ao OSM. OSM é um projeto comunitário para construir um mapa gratuito e aberto. Funciona de forma semelhante à Wikipedia, então tudo que editas fica disponível para milhões de usuários em todo o mundo. Junta-te à comunidade e ajuda a fazer um mapa melhor para todos!
+Segue estes passos para adicionar um local ou corrigir os seus dados.
 
-**Para editar o OpenStreetMap a partir do teu aplicativo Organic Maps:**
-1. Cria uma conta em [OpenStreetMap.org](https://www.openstreetmap.org/user/new)
-2. Faz login na tua conta no Organic Maps (ícone de hambúrguer -> *configurações* -> *OpenStreetMap-Profile*)
-3. Agora podes editar locais existentes ou adicionar novos
-	- Editar local existente
-		- seleciona o local tocando no ícone do mapa
-		- toca em *editar local*
-		- Adiciona informações adicionais
-		- Salva as tuas alterações e sai usando a seta de verificação
-	- Adiciona um lugar ao mapa
-		- ícone de hambúrguer -> *Adicionar um lugar ao OpenStreetMap*
-		- Seleciona o local com a maior precisão possível e pressiona a seta de verificação
-		- Seleciona uma categoria
-			> Não consegues encontrar uma categoria adequada? Em seguida, cria uma [Nota OSM](@/faq/editing/advanced-map-editing/index.pt.md#osm-note).
-		- Adiciona informações adicionais como nome, horário de funcionamento e site
-		- Salva as tuas alterações e sai usando a seta de verificação
+1. Atualiza o mapa que descarregaste para a região.
+2. Cria uma [conta no OpenStreetMap](https://www.openstreetmap.org/user/new), se ainda não tiveres uma. Depois, inicia sessão através das definições do OpenStreetMap no Organic Maps.
+3. Seleciona um local já existente e toca em **Editar o local**, ou escolhe **Adicionar local ao OpenStreetMap** no menu principal e posiciona o novo local com precisão.
+4. Para um novo local, escolhe uma categoria. Introduz ou corrige o nome, o horário de funcionamento, o site e outros detalhes disponíveis. No campo **Piso**, usa 0 para o rés-do-chão e −1 para o primeiro piso subterrâneo.
+5. Guarda as tuas alterações. Liga-te à Internet para que a aplicação as possa enviar.
 
-Nota que o editor foi concebido como um simples editor de POI e, portanto, limitado a POIs. Não podes, por exemplo, adicionar estradas, lagos, contornos de edifícios, etc. Além disso, não é possível mover locais para um novo local. Se não consegues editar algo com o Organic Maps, dá uma olhada na página [Edição mais avançada de mapas](@/faq/editing/advanced-map-editing/index.pt.md).
+Guardar um favorito não adiciona um local público ao OpenStreetMap. O editor integrado permite-te editar pontos de interesse compatíveis. Usa um [editor do OpenStreetMap](@/faq/editing/advanced-map-editing/index.pt.md) para deslocar um local ou adicionar estradas, lagos ou contornos de edifícios. Se a categoria ou o campo de que precisas não existir, [deixa uma nota a descrever a correção](@/faq/editing/advanced-map-editing/index.pt.md#osm-note).
+
+## Por que é que a opção **Editar o local** não está disponível? {#editing-disabled}
+
+Atualiza a aplicação e, depois, descarrega ou atualiza o mapa da região. Um mapa desatualizado pode impedir-te de editar. Mesmo com o mapa mais recente, algumas funcionalidades e campos não podem ser editados em Organic Maps.
+
+Se o botão **Editar o local** não aparecer, a tua conta do OpenStreetMap pode continuar a funcionar normalmente. Para alterações que a aplicação não suporta, usa um [editor do OpenStreetMap](@/faq/editing/advanced-map-editing/index.pt.md) ou [adiciona uma nota](@/faq/editing/advanced-map-editing/index.pt.md#osm-note).
+
+## Quando é que as alterações aos mapas offline são enviadas? E se o envio falhar? {#upload-edits}
+
+Quando estiveres offline, Organic Maps guarda as edições compatíveis no teu dispositivo. Para as enviar, liga-te à Internet, inicia sessão no OpenStreetMap e mantém a aplicação aberta o tempo suficiente para que o envio termine. As tuas alterações tornam-se públicas quando o envio for bem-sucedido.
+
+Para verificares as edições pendentes e os erros, digita `?edits` no campo de pesquisa. Se um envio falhar, verifica a tua ligação à Internet e os teus dados de início de sessão no OpenStreetMap e, em seguida, [comunica a mensagem de erro](@/faq/app/report-a-bug/index.pt.md). Não desinstales a aplicação nem apagues os seus dados enquanto tiveres edições por enviar.
+
+Os outros utilizadores vão ver as tuas alterações no Organic Maps quando descarregarem uma [atualização do mapa que inclua as tuas edições](@/faq/map/update-offline-maps/index.pt.md#map-data-date).

@@ -1,68 +1,43 @@
 ---
-title: Jak mogę przeprowadzić bardziej zaawansowaną edycję mapy?
-slug: jak-mogę-przeprowadzić-bardziej-zaawansowaną-edycję-mapy
-description: Samouczek edycji OpenStreetMap za pomocą bardziej zaawansowanych narzędzi,
-  takich jak iD, Go Map i Vespucci
-updated: '2024-06-20'
+title: "Jak dodać drogi, budynki lub ścieżki? Czy mogę przesunąć miejsce?"
+description: "Edytuj drogi, ścieżki i budynki w OpenStreetMap. Dowiedz się, jak inni współtwórcy sprawdzają zmiany i co zrobić w razie konfliktu zmian."
+updated: "2026-12-31"
+slug: "jak-mogę-przeprowadzić-bardziej-zaawansowaną-edycję-mapy"
+aliases:
+  - "/pl/faq/editing/advanced-map-editing/"
 taxonomies:
   faq: ["edycja-mapy"]
 extra:
-  order: 40
-aliases:
-  - /pl/faq/editing/advanced-map-editing/
+  order: 30
 ---
 
-Organic Maps zawiera prosty i łatwy w obsłudze edytor, za pomocą którego możesz edytować mapę. Edytor jest jednak ograniczony i pozwala jedynie na dodawanie prostych obiektów punktowych, co oznacza brak obrysów budynków, dróg, jezior, miast itp. Jeśli chcesz zmienić coś, czego nie można edytować za pomocą wbudowanego edytora, to jest to właściwa strona FAQ do przeczytania.
+<span id="openstreetmap-editors"></span><span id="redaktorzy-openstreetmap"></span><span id="id-editor"></span>Aby przesunąć istniejące miejsce, dodać lub zmienić drogę, ścieżkę czy obrys budynku, użyj edytora OpenStreetMap. Organic Maps nie obsługuje takich zmian. Na komputerze otwórz [iD Editor](https://www.openstreetmap.org/edit) w przeglądarce.
 
-Ponieważ wszystkie dane map używane w Organic Maps pochodzą z [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), możesz tam bezpośrednio aktualizować mapę. Twoje modyfikacje zostaną następnie uwzględnione w Organic Maps przy następnej aktualizacji map.
+1. Utwórz konto lub zaloguj się na [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Przejdź do miejsca, które chcesz zmienić, i kliknij **Edytuj**.
+3. Jeśli dopiero zaczynasz edytować mapę, skorzystaj z samouczka iD Editor.
+4. Wprowadź zmiany i zapisz je z jasnym opisem.
 
-## Redaktorzy OpenStreetMap
+Na telefonie możesz użyć aplikacji [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) w systemie iOS lub [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) w systemie Android. W serwisie LearnOSM znajdziesz poradniki do [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) i [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). Do prostszych zmian wypróbuj [Every Door](https://every-door.app/) lub [StreetComplete](https://streetcomplete.app/).
 
-Istnieje kilka opcji edycji OSM. Jeśli masz pod ręką laptopa lub komputer stacjonarny, lepiej skorzystać z [iD Editor](https://www.openstreetmap.org/edit), który działa w Twojej przeglądarce. iD Editor jest łatwy dla początkujących, a większy ekran, mysz i klawiatura ułatwiają edycję map.
+## Jak działają tagi OpenStreetMap? {#tags-how-the-osm-data-model-works}
 
-Do zaawansowanej edycji map na urządzeniu mobilnym użyj [Go Map](https://apps.apple.com/us/app/go-map/id592990211) na iOS lub [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) na Androida. Go Map jest łatwy dla początkujących, podczas gdy Vespucci jest przeznaczony dla bardziej zaawansowanych użytkowników. LearnOSM udostępnia samouczki dotyczące [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) i [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="tagi-jak-dziala-model-danych-osm"></span>W OpenStreetMap tagi opisują typ obiektu, zasady dostępu, nawierzchnię, godziny otwarcia i inne szczegóły. Każdy tag łączy klucz z wartością. Na przykład restauracja może mieć tag `amenity=restaurant`, a tagi `cuisine=*` i `opening_hours=*` podają więcej szczegółów. Edytor zawiera formularze dla popularnych tagów. W iD Editor rozwiń sekcję **Tagi** na pasku bocznym obiektu, aby je sprawdzić.
 
-Jeśli chcesz łatwiej edytować i zapewnić więcej zabawy, możesz też wypróbować [aplikację Every Door](https://every-door.app/) na iOS i Androida oraz [aplikację StreetComplete](https://streetcomplete.app/) na Androida.
+<span id="community-and-wiki"></span><span id="spolecznosc-i-wiki"></span>Jeśli nie wiesz, jak nanieść coś na mapę, zajrzyj do [wiki OpenStreetMap](https://wiki.openstreetmap.org/) lub zapytaj na [forum społeczności OpenStreetMap](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Kto sprawdza moje zmiany? Co, jeśli ktoś inny zmieni to samo miejsce? {#osm-review}
 
-Aby edytować OpenStreetMap za pomocą iD, wykonaj następujące kroki:
+<span id="what-happens-with-my-edits"></span><span id="co-sie-stanie-z-moimi-zmianami"></span>Zmiany w OpenStreetMap są publiczne. Inni współtwórcy mogą je sprawdzać i poprawiać, ale nie każda zmiana jest sprawdzana przed publikacją. Podczas przesyłania zmian Organic Maps próbuje połączyć obsługiwane poprawki z bieżącą wersją obiektu w OpenStreetMap. Jeśli ktoś inny zmienił lub usunął obiekt, przesyłanie może się nie udać. Jeśli Twoja zmiana się nie pojawiła, sprawdź jej stan.
 
-1. Utwórz nowe konto lub zaloguj się na [OpenStreetMap.org](https://www.openstreetmap.org)
-2. Przejdź do lokalizacji, którą chcesz edytować na OpenStreetMap.org i kliknij *Edytuj* u góry
-3. *Rozpocznij Przewodnik* i postępuj zgodnie z krótkim samouczkiem objaśniającym iD Editor
-4. Edytuj mapę
-5. Prześlij swoje zmiany
+Sprawdź, czy w wiadomościach w OpenStreetMap nie ma pytań od innych współtwórców. Twoja nazwa użytkownika i wprowadzone zmiany są publiczne. Po przesłaniu zmian inni użytkownicy zobaczą je w Organic Maps, gdy pobiorą aktualizację mapy, która je zawiera. Dowiedz się, [jak działają aktualizacje map i gdzie znaleźć datę danych mapy](@/faq/map/update-offline-maps/index.pl.md#map-data-date).
 
-To wszystko, jesteś teraz częścią społeczności OSM.
+## Jak dodać notatkę w OpenStreetMap? {#osm-note}
 
-## Co się stanie z moimi zmianami?
+Jeśli nie możesz samodzielnie edytować mapy, zostaw notatkę, aby inny współtwórca mógł zbadać sprawę.
 
-Po naciśnięciu przycisku *Prześlij* zmiany zostaną natychmiast dodane do publicznej bazy danych OSM. Zachowaj więc ostrożność podczas edycji. W Organic Maps Twoje zmiany będą widoczne po kolejnej comiesięcznej aktualizacji map.
+1. Otwórz [OpenStreetMap.org](https://www.openstreetmap.org/) i powiększ mapę w miejscu, którego dotyczy notatka. Zaloguj się, jeśli chcesz śledzić odpowiedzi.
+2. Wybierz **Dodaj notatkę do mapy** i precyzyjnie ustaw znacznik.
+3. Opisz, co jest nie tak, co powinno się tam znajdować i skąd to wiesz. W przypadku firmy podaj jej nazwę i oferowane usługi. Wybierz **Dodaj notatkę**.
 
-Twój e-mail nie zostanie opublikowany, ale inne osoby będą mogły zobaczyć Twoją nazwę użytkownika OSM. Ponieważ OSM oferuje możliwość omówienia zmian, możesz otrzymać pytania dotyczące swoich zmian od innych autorów OSM. Zostaniesz o tym poinformowany na adres e-mail, który podałeś podczas rejestracji konta OSM. Ponieważ OSM jest projektem społecznościowym, który opiera się na współpracy, zawsze powinieneś odpowiadać na takie pytania.
-
-## Społeczność i Wiki
-
-OpenStreetMap jest społecznością. Jeśli potrzebujesz pomocy lub masz jakieś pytania, możesz je zadać na [Forum OSM](https://community.openstreetmap.org/c/help-and-support) lub zajrzeć do dokumentacji [OSM Wiki](https://wiki.openstreetmap.org/).
-
-## Tagi — jak działa model danych OSM
-
-Baza danych OpenStreetMap zawiera obiekty takie jak węzły, drogi, obszary i relacje, które abstrakcyjnie odnoszą się do obiektów ze świata rzeczywistego. Obiekty te posiadają atrybuty, tzw. znaczniki umożliwiające ich dalszy opis. Tag to kombinacja klucz-wartość.
-
-Ponieważ brzmi to bardziej skomplikowanie, niż jest w rzeczywistości, podamy przykład:
-Restauracja to m.in. mapowany jako Notatka lub Obszar ze znacznikiem `amenity=restaurant`. Dalsze znaczniki, takie jak `cuisine=*` lub `opening_hours=*` mogą być następnie użyte w celu uzyskania dalszych szczegółów.
-
-> Pamiętaj, że iD editor ukrywa przed użytkownikami wewnętrzną strukturę danych, aby był bardziej przyjazny dla początkujących. Jednak do przeczytania dokumentacji Wiki pomocny jest krótki przegląd struktury danych.
-W iD Editor możesz zobaczyć Tagi, które iD ukrywa przed Tobą, rozwijając sekcję *Tagi* w panelu bocznym *Funkcja edycji*.
-
-## Notatki OSM {#osm-note}
-
-Jeśli nie masz czasu lub problem jest zbyt skomplikowany, aby samodzielnie edytować dane OSM, najlepszym rozwiązaniem będą OSM Notes ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)). Możesz umieścić taką notatkę w miejscu wystąpienia błędu mapy i szczegółowo opisać problem. Inni wolontariusze OSM mogą następnie pomóc i rozwiązać problem. Będziesz otrzymywać powiadomienia e-mailem za pośrednictwem swojego konta OSM w przypadku dalszych pytań lub rozwiązania notatki OSM.
-
-1. Utwórz nowe konto lub zaloguj się na [OpenStreetMap.org](https://www.openstreetmap.org)
-   > Możesz także otwierać anonimowe Notatki, ale nie jest to zalecane, ponieważ nie otrzymasz powiadomienia, gdy problem zostanie rozwiązany lub pojawią się dalsze pytania.
-2. Powiększ lokalizację na mapie na [OpenStreetMap.org](https://www.openstreetmap.org) i naciśnij *Dodaj notatkę do mapy* (druga ikona od dołu w prawym menu). Następnie przeciągnij niebieski znacznik mapy do dokładnej lokalizacji.
-   > Staraj się być tak precyzyjny, jak tylko potrafisz.
-3. Podaj szczegółowy opis problemu z mapą i naciśnij *Dodaj notatkę*
-   > Dla sklepów m.in. podaj nazwę i wspomnij, co jest tam sprzedawane lub jakie usługi są oferowane.
+Notatki są publiczne, więc nie podawaj prywatnych danych kontaktowych. Sprawdzenie zgłoszenia przez wolontariusza może potrwać. Dodanie notatki nie zmienia od razu mapy ani nie zapisuje prywatnej zakładki. Możesz też [zgłosić błąd na mapie w Organic Maps](@/faq/editing/map-errors/index.pl.md).

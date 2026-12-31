@@ -1,26 +1,22 @@
 ---
-title: Je n'arrive pas à entendre les instructions vocales
-slug: je-narrive-pas-à-entendre-les-instructions-vocales
-description: "Guide de dépannage pour les instructions vocales de la navigation"
-updated: "2026-11-27"
-
+title: "Pourquoi j'entends pas les instructions de navigation ?"
+description: "Si tu n'entends pas les instructions vocales dans Organic Maps, vérifie le volume, la connexion Bluetooth, les voix hors ligne et les autorisations d'accès en arrière-plan."
+updated: "2026-12-31"
+slug: "je-narrive-pas-à-entendre-les-instructions-vocales"
+aliases:
+  - "/fr/faq/voice/cant-hear-instructions/"
 taxonomies:
   faq: ["instructions-vocales"]
-
 extra:
-  order: 20
-aliases:
-  - /fr/faq/voice/cant-hear-instructions/
+  order: 10
 ---
 
-Le guidage vocal est disponible en voiture, à pied et à vélo. Il peut continuer même si l’écran est éteint, à condition que ton téléphone autorise la localisation et la lecture audio en arrière-plan.
+Les instructions vocales sont disponibles que tu sois en voiture, à vélo ou à pied. Elles peuvent continuer même quand l'écran est éteint, si ton appareil autorise l'appli à utiliser ta position et à diffuser du son en arrière-plan. Le mode « Transports en commun » ne propose pas d'instructions vocales détaillées.
 
-Si tu ne peux pas entendre les instructions vocales :
+Lance la navigation et active les instructions vocales dans Organic Maps. Vérifie le volume des médias ou de la navigation, ainsi que la source de sortie audio. Le son peut être diffusé via un casque Bluetooth ou les haut-parleurs de ta voiture. Pour tester la voix sans conduire, utilise l'option « Test » ou « Aperçu » dans les paramètres de l'appli.
 
-* Assure-toi que le volume de ton appareil n'est pas coupé. Tu peux changer le niveau de volume avec les boutons de volume de ton appareil. Pour ce faire, tu devras peut-être désactiver l'option « Utiliser avec les boutons » (si elle est activée) dans les paramètres du périphérique → Sons.
+Sur Android, installe et sélectionne un moteur de synthèse vocale, puis télécharge une voix pour ta langue. Teste-la dans les paramètres Android. Si tu as changé de moteur, redémarre Organic Maps. Sur iOS, tu peux choisir et écouter un extrait d'une voix de navigation déjà installée.
 
-* Signale tout problème lié au Bluetooth, avec les détails nécessaires, sur notre [GitHub](https://github.com/organicmaps/organicmaps/issues)
+Si les indications s'arrêtent quand tu verrouilles l'écran, vérifie les autorisations de localisation en arrière-plan et les restrictions liées à la batterie. Le paramètre d'accessibilité Android **Sélectionner pour lire → Lire en arrière-plan** contrôle une fonctionnalité distincte. Il n'active pas les indications vocales dans Organic Maps.
 
-* Si tu utilises Android et que l'option est désactivée (ou que certaines des langues prises en charge sont indisponibles), vérifie les [paramètres TTS](@/faq/voice/text-to-speech-android-tts/index.fr.md).
-
-Consulte les voix disponibles dans les réglages du guidage vocal de l’application. Si ta langue manque, installe une voix pour cette langue dans les réglages de synthèse vocale de ton téléphone.
+Sur Android, découvre comment [configurer la synthèse vocale et télécharger une voix hors ligne](@/faq/voice/text-to-speech-android-tts/index.fr.md). Pour obtenir de l'aide concernant l'écran de ta voiture, consulte les rubriques [Android Auto](@/faq/app/how-to-use-android-auto/index.fr.md) ou [Apple CarPlay](@/faq/app/carplay/index.fr.md).

@@ -1,67 +1,62 @@
 ---
-title: Szövegfelolvasó Androidon
-slug: szövegfelolvasó-androidon
-description: Útmutató a TTS működéséhez Androidon
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Hogyan állíthatom be az offline szövegfelolvasást Androidon?"
+description: "Válassz szövegfelolvasó motort Androidon, tölts le egy hangot, és próbáld ki offline az Organic Maps alkalmazásban."
+updated: "2026-12-31"
+slug: "szövegfelolvasó-androidon"
 aliases:
-  - /hu/faq/voice/text-to-speech-android-tts/
+  - "/hu/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Összegzés
+<span id="summary"></span><span id="osszegzes"></span><span id="instructions"></span><span id="utmutato"></span>Nyisd meg az Android beállításait, és keress rá a **Szövegfelolvasás** kifejezésre. Válassz egy telepített beszédmotort, tölts le egy hangot a nyelvedhez, és játssz le egy mintát. Az Organic Maps alkalmazásban válaszd ki ugyanazt a nyelvet a hangutasításokhoz, és teszteld a hangot. Ha a rendszer beszédmotorjának módosítása után az új hang nem működik, indítsd újra az Organic Maps alkalmazást.
 
-Az Organic Maps a rendszer text-to-speech (TTS) motorját használja hangutasításokhoz. Az alapértelmezett motorok eszközönként változnak. A lehetőségek között szerepelhet a Google Text-to Speech, az eszközgyártó motorja vagy egy harmadik fél motorja.
+<details id="screenshots">
+<summary><span id="kepernyokepek"></span>Példák az Android beállítási képernyőire</summary>
 
-Az Organic Maps hivatalos ajánlása az [RHVoice](https://rhvoice.org/), amely egy ingyenes és nyílt forráskódú beszédmotor, amely letölthető a [Google Playről](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) és [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Ezek a képernyőképek a **Kisegítő lehetőségek → Szövegfelolvasó kimenet** menüpontot mutatják egy Android-készüléken. A menük neve és helye az Android verziójától és a gyártótól függ. A beállítást általában úgy találhatod meg a legegyszerűbben, ha rákeresel a **Szövegfelolvasás** kifejezésre.
 
-## Útmutató
+| Az Android beállításai | Kisegítő lehetőségek |
+| --- | --- |
+| ![Az Android beállításai kiemelt Kisegítő lehetőségek menüponttal](tts_config_1.png) | ![Kisegítő lehetőségek kiemelt Szövegfelolvasó kimenet menüponttal](tts_config_2.png) |
 
-- Nyisd meg a Beállítások alkalmazást az Android-eszközödön
-- Válaszd a További beállítások, majd a Kisegítő lehetőségek lehetőséget
-- Válaszd ki a kívánt motort, beszédsebességet és hangmagasságot
-- **Indítsd újra az Organic Maps alkalmazást**
-- Nyisd meg a Beállítások => Hangutasításokat az Organic Maps-ben, és állítsd be
-- Indítsd újra az Organic Maps alkalmazást (vagy indítsd újra az eszközt), ha a hang nem működik
+</details>
 
-Ha nem találod a megfelelő beállítást, nyisd meg a beállítások alkalmazást, és keresd meg a Szövegfelolvasó lehetőséget.
+## Mely beszédmotorok támogatják a nyelvemet? {#engines}
 
-Ui.: Vedd figyelembe, hogy ezek a lépések a használt telefon márkájától függően változnak.
+Az elérhető beszédmotorok és offline nyelvi csomagok készülékenként eltérnek. Kipróbálhatod a Google Speech Services szolgáltatást, a készülék gyártójának motorját vagy egy nyílt forráskódú motort, például az [RHVoice](https://rhvoice.org/) alkalmazást. Az RHVoice a [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) és az [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) áruházból tölthető le. [Nyisd meg az RHVoice alkalmazást, és tölts le egy hangot](https://rhvoice.org/installation/), mielőtt a rendszer beszédmotorjának választod.
 
-Előfordulhat, hogy az említett opciók nem jelennek meg, ha még nincs TTS telepítve az eszközödre. Kérjük, tekintsd meg az alábbi táblázatot, hogy telepítsd bármelyiket, amely támogatja az anyanyelvedet.
+Az alábbi táblázatban kereshetsz motorokat a nyelvedhez. Telepítés előtt nézd meg a hangok aktuális listáját, és ellenőrizd, hogy offline is működnek-e. A támogatás készülékenként és verziónként eltérő. Egyes bejegyzések későbbi kiadásra tervezett funkciókat írnak le.
 
-## Képernyőképek
-
-|             |             |
-| ----------- | ----------- |
-![Beállítások](tts_config_1.png "Beállítások") | ![Accessibility](tts_config_2.png "Hozzáférhetőség")
-
-## Motorok {#engines}
-
-Az alábbiakban egy átfogó lista több motort és az általuk támogatott nyelveket mutatja be (a letöltési hivatkozások a táblázat után találhatók):
+<details>
+<summary>Beszédmotorok összehasonlítása nyelv szerint</summary>
 
 {{ <tts_table lang /> }}
 
-## Megoldások
+</details>
 
-Ha problémáid vannak az RHVoice TTS motor inicializálásával LineageOS-en vagy más egyéni ROM-okon, próbálkozz ezzel a megoldással. Előfordulhat, hogy az RHVoice nem inicializálódik megfelelően, és az alkalmazás összeomolhat, különösen, ha korábban nem használtál TTS-motort a telefonon (pl. új telepítés, gyári beállítások visszaállítása stb.). Ha egyéni ROM-ot, például LineageOS-t használsz <ins>a Google Play-szolgáltatások és a Google beszédszolgáltatásai nélkül</ins>, és az RHVoice-ot szeretnéd előnyben részesített TTS-motorként használni, megoldásként kövesd az alábbi utasításokat:
+## Hogyan tesztelhetem a hangot offline? {#testing}
 
-1. Telepítsd az F-Droidon elérhető [eSpeak TTS motort](https://f-droid.org/en/packages/com.reecedunn.espeak)
-2. Állítsd be preferált rendszermotorként
-    - Nyisd meg a LineageOS fő **Beállítások** részét.
-    - Görgess le a **Kisegítő lehetőségek** részhez.
-    - Válaszd a **szövegfelolvasó kimenet** és a **Preferált motor** (bal oldalon), és győződj meg arról, hogy az **eSpeak** van kiválasztva.
-3. Menj vissza, és nyomd meg a **lejátszás** gombot, hogy ellenőrizd, működik-e
-4. Telepítsd az F-droidon elérhető [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) alkalmazást.
-    - Nyisd meg, válaszd ki a használni kívánt nyelvet, koppints a felhő ikonra (bal szélen) a hangok letöltéséhez.
-    - Nyomd meg a lejátszás gombot, hogy ellenőrizd, működik-e
-5. Állítsd be az **RHVoice**-t preferált motorként (lásd a 2. lépést)
-6. Most már minden probléma nélkül használhatod az RHVoice-ot
+<span id="teszteles"></span>Utazás előtt bontsd az internetkapcsolatot. Az Organic Maps alkalmazásban nyisd meg a **Beállítások → Hangutasítások** menüt, és kapcsold be a hangutasításokat. Válassz egy letöltött nyelvet, ellenőrizd a hangerőszabályzó csúszkát, és koppints a **Hangutasítások tesztelése (TTS)** lehetőségre. Ha nincs teszt, vagy nem hallasz semmit, próbálj meg lejátszani egy mintát az Android beállításaiban. Ellenőrizd a letöltött hangot, a média hangerejét és a Bluetooth-kapcsolatot. Ha továbbra sem hallod az utasításokat, vagy a képernyő kikapcsolásakor elhallgatnak, [kövesd a hangutasítások hibaelhárítási lépéseit](@/faq/voice/cant-hear-instructions/index.hu.md).
 
-## Tesztelés
+<details>
+<summary>Példa az Organic Maps hangtesztjének képernyőjére</summary>
 
-A hangutasítások teszteléséhez érintsd meg a „Hangutasítások tesztelése (TTS, Text-To-Speech)“ elemet az OM „Beállítások → Hangutasítások“ menüben, vagy elindíthatsz egy navigációt bármilyen hangkimenet fogadásához. Az Organic Maps nem ad hangutasításokat, amíg egy helyben állsz.
+A képernyőképen a hangutasítások tesztelésére szolgáló gomb látható. A te alkalmazásverziódban másképp nézhet ki.
 
-![TTS-teszt](tts_test.png "TTS-teszt")
+![Az Organic Maps beállításai a hangutasítások tesztelésére szolgáló gombot kiemelve](tts_test.png)
+
+</details>
+
+## Mi a teendő, ha a Beállítások összeomlik a szövegfelolvasás megnyitásakor LineageOS-en? {#workarounds}
+
+<span id="megoldasok"></span>Egy LineageOS 18.1-et használó felhasználó, akinek csak egy szövegfelolvasó motor volt telepítve a készülékére, [jelezte, hogy a Szövegfelolvasó kimenet megnyitásakor összeomlott a Beállítások alkalmazás](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Ha az RHVoice használatakor ezt tapasztalod, próbáld ki a következőket.
+
+1. Telepíts egy második motort, például az [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/) motort az RHVoice mellé.
+2. Nyisd meg újra a **Szövegfelolvasó kimenet** menüpontot, válaszd az eSpeak motort elsődlegesnek, és játssz le egy mintát.
+3. Nyisd meg az RHVoice alkalmazást, tölts le és tesztelj egy hangot a nyelvedhez, majd válaszd az RHVoice motort a rendszer elsődleges beszédmotorjának.
+4. Próbáld ki újra a beszédet az Android beállításaiban és az Organic Maps alkalmazásban.
+
+Ez a kerülő megoldás néhány felhasználónak segített, de nem old meg minden szövegfelolvasási problémát. Ha a Beállítások alkalmazás továbbra is összeomlik, a LineageOS csapatának küldött hibajelentésben add meg a készülék típusát és a rendszer verzióját. Ha az Android beállításaiban szól a minta, de az Organic Maps néma marad, [ellenőrizd a hangutasítások beállításait](@/faq/voice/cant-hear-instructions/index.hu.md).

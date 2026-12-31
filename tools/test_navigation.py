@@ -529,7 +529,6 @@ class NavigationTests(unittest.TestCase):
               '[extra]\nrtl_languages = []\nlanguage_neutral_taxonomy_terms = ["android-auto", "apple-carplay", "linux"]\n'
               'faq_category_titles = {android-auto = "Android Auto", apple-carplay = "Apple CarPlay"}\n'
               'faq_last_categories = ["linux"]\n'
-              'faq_topic_ids = {karte = "map", reisen = "app"}\n'
               '[translations]\nfaq-menu-title = "Help"\nfaq-start-here = "Start here"\nfaq-term-description = "FAQ about {}"\n'
               'faq-browse-topics = "Browse topics:"\nfaq-topics = "FAQ topics"\n'
               'faq-previous = "Previous question"\nfaq-next = "Next question"\n'
@@ -623,7 +622,7 @@ class NavigationTests(unittest.TestCase):
             article = root / "content/faq/app/route/index.md"
             article.write_text(article.read_text().replace("Plan a route", "Plan your journey"))
             write(root, "content/faq/_index.de.md", '---\nrender: false\ntitle: Hilfe\n'
-                  'extra:\n  start_here: true\n---\n')
+                  'extra:\n  start_here: true\n  topic_titles:\n    reisen: Reiseplanung\n---\n')
             self.build(root)
             landing = (root / "public/faq/index.html").read_text()
             start_here = re.search(r"<h2>Start here</h2>(.*?)</ul>", landing, re.S).group(1)
@@ -637,18 +636,44 @@ class NavigationTests(unittest.TestCase):
                 self.assertCountEqual(re.findall(r'<h2 id="(faq-[^"]+)">', index), ["faq-app", "faq-map"])
             self.assertIn('aria-label="FAQ-Themen"', german)
             self.assertIn('href="/de/faq/app/strecke/#stops"', german)
+            self.assertIn('<h2 id="faq-app"><a href="/de/faq/reisen/">Reiseplanung</a>', german)
+            category = (root / "public/de/faq/reisen/index.html").read_text()
+            self.assertIn("<title>Reiseplanung – Hilfe – Organic Maps</title>", category)
             breadcrumbs = RenderedPage(menu_id=None)
             breadcrumbs.feed((root / "public/de/faq/app/strecke/index.html").read_text())
             self.assertEqual(breadcrumbs.links, [("/de/faq/", "Hilfe", "de"),
-                                                ("/de/faq/reisen/", "Reisen", "de")])
+                                                ("/de/faq/reisen/", "Reiseplanung", "de")])
 
-            config = root / "config.toml"
-            original = config.read_text()
-            for lang, mapping in (("de", ''), ("de", 'karte = "app", '),
-                                  ("en", 'karte = "map", app = "map", ')):
-                with self.subTest(mapping=mapping):
-                    config.write_text(original.replace('karte = "map", ', mapping))
-                    self.build(root, expected_error=f"Check extra.faq_topic_ids for {lang}")
+    def test_faq_index_rejects_invalid_shared_topics(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.faq_site(root)
+            write(root, "content/faq/_index.de.md",
+                  '---\nrender: false\ntitle: Hilfe\nextra:\n  start_here: true\n---\n')
+            # The site's safe taxonomy mode preserves spaces in category URLs.
+            with (root / "config.toml").open("a") as config:
+                config.write('\n[slugify]\ntaxonomies = "safe"\n')
+
+            def answer(suffix, category, order=20):
+                write(root, f"content/faq/app/other/index{suffix}.md",
+                      f'---\ntitle: Other\ntaxonomies:\n  faq: ["{category}"]\nextra:\n  order: {order}\n---\n')
+
+            answer(".de", "weitere")
+            self.build(root, expected_error="No en source for faq/app/other/index.de.md")
+            answer("", "Search Tips")
+            self.build(root, expected_error="FAQ category 'Search Tips' must be a lowercase slug")
+
+            # Splitting one source topic across two translations duplicates its fragment.
+            answer("", "app")
+            self.build(root, expected_error="Check FAQ topics for de")
+
+            # Either answer may be misplaced. Identify both regardless of sort order.
+            place = "faq/map/place/index.de.md (map)"
+            other = "faq/app/other/index.de.md (app)"
+            for order, first, second in ((1, other, place), (20, place, other)):
+                with self.subTest(order=order):
+                    answer(".de", "karte", order)
+                    self.build(root, expected_error=f"Mixed FAQ topics for de/karte: {first} and {second}")
 
     def test_faq_answer_titles_use_configured_brand(self):
         cases = (("Trail Atlas", "Plan a route", "Plan a route – Trail Atlas"),

@@ -204,9 +204,13 @@ Zola will add your question to specific F.A.Q. sub-page.
 
 Use a distinct `extra.order` within each category and language. The previous and next links follow the localized index across category boundaries and stop at either end. `npm test` checks that each order value is unique within its category.
 
-Answers can group related questions under H2 headings. Set `extra.start_here: true` on a complete FAQ index to enable topic shortcuts and subquestion links. Edit the shared Start here list in the default FAQ index’s `extra.start_here_pages`. Each index resolves those paths and titles in its own language. Translate the discovery labels with `faq-start-here`, `faq-browse-topics` and `faq-topics` in `config.toml`. Keep published heading fragments stable when editing answers; an alias anchor can preserve a fragment alongside a descriptive heading.
+Answers can group related questions under H2 headings. Set `extra.start_here: true` on a complete FAQ index to enable topic shortcuts and subquestion links. For each new answer, `npm test` checks that every language with this setting has a translation with matching heading IDs. Keep published heading fragments stable when editing answers. An alias anchor can preserve an old fragment alongside a descriptive heading.
 
-Language-selector links follow fragment changes, including browser Back and Forward. Complete FAQ inventories use shared heading fragments and topic IDs so readers can stay on the same section when switching languages. Map localized topic slugs to their shared IDs in `extra.faq_topic_ids`. The build checks that every index with topic shortcuts has the same IDs as the default language. Partial indexes retain the fragment so switching back returns to the selected topic.
+Edit the shared Start here list in the default FAQ index’s `extra.start_here_pages`. Each index resolves those paths and titles in its own language. Translate the discovery labels with `faq-start-here`, `faq-browse-topics` and `faq-topics` in `config.toml`.
+
+Language-selector links keep the current fragment. The FAQ index derives each shared topic ID from the English category of its answers. Use lowercase slugs such as `bookmarks-and-tracks` for English categories. Keep all answers from one English topic together in a single translated topic. Zola rejects mixed, missing or duplicate topics on complete indexes.
+
+All current FAQ indexes are complete. A new language can publish a partial FAQ by omitting `extra.start_here` until all answers are translated. Its pages show the full topic list in the breadcrumbs and use `faq-menu-title` on category pages. Switching back to a complete index restores the selected topic.
 
 News is a taxonomy landing page. Inside Markdown, resolve it with `get_url(path="news", lang=lang, trailing_slash=true)`, stripping `config.base_url` for browser navigation. Keep the label outside the expression so translation tools can translate it; the navigation suite checks the rendered destinations.
 
@@ -225,7 +229,7 @@ faq-previous = "{Translation of 'Previous question'}"
 faq-term-description = "{Description containing a {} placeholder for the category}"
 ```
 
-Each translated FAQ page uses a localized taxonomy value, or a language-neutral name such as `linux`. The corresponding `content/faq/_index.XX.md` has `render: false`, allowing the translated FAQ taxonomy to own `/XX/faq/` without colliding with the section page.
+Each translated FAQ page uses a localized taxonomy value or a language-neutral name such as `linux`. Keep published category URLs stable by putting display labels in `extra.topic_titles` in `content/faq/_index.XX.md`, keyed by the existing taxonomy value. Keep `render: false` so the translated FAQ taxonomy owns `/XX/faq/`.
 
 F.A.Q. categories keep Zola's alphabetical order, with the localized category IDs in `extra.faq_last_categories` placed last in listings, menus and translation status. Add any new localized Linux category ID to that list. `extra.faq_category_titles` preserves product-name capitalization for the separate `android-auto` and `apple-carplay` topics; their answer paths remain independent of their categories.
 

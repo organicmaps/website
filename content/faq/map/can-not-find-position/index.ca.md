@@ -1,41 +1,36 @@
 ---
-title: "L'aplicació no pot trobar la meva posició al mapa o mostra una ubicació incorrecta"
-slug: laplicació-no-pot-trobar-la-meva-posició-al-mapa
-description: "Guia de resolució de problemes per solucionar problemes amb la ubicació i la posició GPS actual al mapa per a dispositius iOS i Android"
-updated: "2026-01-04"
+title: "Per què falta la meva ubicació o és inexacta a Organic Maps?"
+description: "Obtén informació sobre què has de comprovar si Organic Maps no pot trobar la teva posició GPS o la mostra de manera incorrecta, i què signifiquen el cercle i la fletxa del mapa."
+updated: "2026-12-31"
+slug: "laplicació-no-pot-trobar-la-meva-posició-al-mapa"
+aliases:
+  - "/ca/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["ubicació-i-brúixola"]
 extra:
   order: 10
-aliases:
-  - /ca/faq/map/can-not-find-position/
 ---
 
-Assegura't que el teu dispositiu tingui GPS, que els serveis d'ubicació estiguin activats i que s'atorguin permisos d'ubicació a Organic Maps.
+Activa els serveis d'ubicació al teu dispositiu i permet que Organic Maps utilitzi la teva ubicació precisa. Surt a l'exterior en un lloc on puguis veure bé el cel i espera que el teu dispositiu capti un senyal de satèl·lit. Els edificis i el terreny poden bloquejar el senyal. Una connexió a Internet pot ajudar el teu dispositiu a trobar la seva posició més ràpidament, però el GPS funciona sense dades mòbils.
 
-**Android**
+Comprova si una altra aplicació de mapes del teu dispositiu té el mateix problema. Algunes tauletes no tenen un receptor de satèl·lit, així que comprova les especificacions del teu model. Esbrina [què signifiquen el cercle i la fletxa al voltant de la teva posició](@/faq/map/can-not-find-position/index.ca.md#accuracy-circle).
 
-Al dispositiu, obre Configuració → Ubicació. És millor activar el mode d'alta precisió, ja que permet una ubicació GPS precisa.
+## Configuració d’ubicació a Android {#android-location-settings}
 
-Si el teu dispositiu Android no pot determinar la teva ubicació, activa (o desactiva, si està activat) l'opció «Google Play Services» a la configuració de l'aplicació.
+Als permisos de l'aplicació del dispositiu, permet que Organic Maps utilitzi la teva ubicació i activa **Ubicació precisa** si està disponible. A Android 12 o posterior, normalment trobaràs la configuració de precisió del dispositiu a **Configuració → Ubicació → Serveis d'ubicació → Precisió de la ubicació**. A Android 9–11, mira a **Ubicació → Avançat → Precisió de la ubicació**. A les versions anteriors, cerca **Alta precisió** a **Mode d'ubicació**. Els noms dels menús varien segons el fabricant.
 
-Nota: només el pots veure si tens els serveis de Google Play instal·lats (activats) al teu dispositiu Android. Els serveis de Google Play s'utilitzen per determinar la ubicació amb més precisió; si tens problemes amb la precisió de la ubicació després d'haver desactivat l'opció, activa-la.
+Si la teva posició deixa d'actualitzar-se, primer actualitza Organic Maps. La versió de desembre de 2026 va millorar la recuperació de GPS quan el servei d'ubicació de Google deixa de respondre. Si el problema continua, obre **Paràmetres → Privadesa** a l'aplicació. Si l’opció **Serveis d’ubicació de Google Play** està activada, prova de desactivar-la. Torna-la a activar si la precisió empitjora. A la compilació F-Droid, aquesta opció està desactivada de manera predeterminada i pot aparèixer encara que el teu dispositiu no tingui cap servei compatible.
 
-**iOS**
+Si el problema només es produeix quan la pantalla està apagada, comprova les [restriccions de la gravació en segon pla i la ubicació](@/faq/bookmarks/android-track-recording/index.ca.md). Si també passa amb l'aplicació oberta, [informa del problema](@/faq/app/report-a-bug/index.ca.md) i inclou el model del dispositiu, la configuració i el que has observat.
 
-Si ets un usuari d'iPhone o iPad, comprova la configuració d'iOS → Privadesa → Serveis d'ubicació. L'ús compartit de dades de geolocalització s'hauria d'habilitar per a Organic Maps.
+## Configuració d’ubicació a l’iPhone i l’iPad {#iphone-and-ipad-location-settings}
 
-**Es mostra una ubicació incorrecta al mapa**
+Obre **Configuració → Privadesa i seguretat → Serveis d'ubicació → Organic Maps**. Activa l'accés a la ubicació i la **Ubicació precisa**. Només els models d’iPad Wi-Fi + Cellular tenen GPS incorporat.
 
-1. Si hi ha un gran cercle semitransparent al voltant de la fletxa de la teva ubicació al mapa, significa que la teva posició es determina amb poca precisió, utilitzant WiFi o connexió mòbil. Assegura't que has activat la precisió de la ubicació «Precisa» per a Organic Maps a la configuració del sistema i prova de sortir a l'exterior, lluny d'edificis alts i arbres, per millorar la recepció del senyal GPS per satèl·lit.
+## Què significa el cercle al voltant de la meva posició? Per què veig un punt en lloc d'una fletxa? {#accuracy-circle}
 
-2. Si la teva posició es determina incorrectament (per exemple, ets a una ciutat, però l'aplicació mostra una altra ciutat), és molt probable que et trobis en una zona afectada per un senyal GPS fals (suplantació de GPS) a causa de mesures de guerra electrònica (EW). En aquests casos, l'única solució és moure's a una altra ubicació.
+El cercle mostra amb quina precisió pot estimar la teva posició el teu dispositiu. Un cercle més gran significa menys precisió. La teva posició real encara pot quedar fora del cercle.
 
-**Notes:**
+Un punt sense fletxa pot significar que el teu dispositiu coneix la seva posició, però no pot dir cap a on està orientat. El punt per si sol no vol dir que la posició sigui inexacta. Alguns dispositius, incloses algunes tauletes, no tenen brúixola.
 
-* Per evitar dades no desitjades durant la itinerància, pots desactivar totes les dades mòbils, activar un mode de vol o desactivar les dades mòbils per a Organic Maps a la configuració del dispositiu. Els dispositius Android i iOS poden utilitzar el GPS en mode vol.
-
-* Alguns dispositius mòbils no tenen receptors GPS integrats, com ara l'iPod Touch, l'iPad només amb WiFi, Amazon Kindle Fire/Kindle Fire HD 7 i algunes tauletes Android. En aquests dispositius, totes les aplicacions mostraran la teva ubicació aproximada detectada mitjançant una xarxa Wi-Fi, sempre que estiguis connectat a Internet.
-
-* La detecció d'ubicació amb satèl·lits GPS (quan el WiFi i les xarxes mòbils estan desactivades) pot trigar una mica. Com més temps no s'ha utilitzat el GPS, més temps trigarà. La velocitat de detecció de la ubicació depèn del dispositiu, no de l'aplicació. El funcionament del GPS també està influenciat pel temps: funciona millor a l'aire lliure quan el cel està clar. Els problemes poden sorgir quan intentes localitzar-te a l'interior, en un carrer estret o quan condueixes un cotxe, amb molt de metall al voltant o amb un metall/imant a la carcassa del dispositiu.
+Si la teva posició és correcta però la fletxa apunta cap a la direcció equivocada, consulta [Resolució de problemes de la brúixola](@/faq/location/compass-and-orientation/index.ca.md).

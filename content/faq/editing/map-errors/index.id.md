@@ -1,26 +1,20 @@
 ---
-title: Beberapa tempat tidak ada di peta atau ada nama yang salah
-slug: beberapa-tempat-tidak-ada-di-peta-atau-ada-nama-yang-salah
-description: Tips memperbaiki kesalahan pada peta, melakukan perubahan dan pembaruan
-  objek langsung di Organic Maps atau melalui OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Bagaimana cara melaporkan tempat yang belum ada atau kesalahan pada peta?"
+description: "Laporkan tempat yang belum ada atau detail peta yang keliru melalui catatan OpenStreetMap, atau pilih penyunting untuk memperbaikinya sendiri."
+updated: "2026-12-31"
+slug: "beberapa-tempat-tidak-ada-di-peta-atau-ada-nama-yang-salah"
 aliases:
-  - /id/faq/editing/map-errors/
+  - "/id/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-Sumber data peta kami adalah [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Ini adalah proyek pemetaan yang mirip dengan Wikipedia, tetapi untuk peta, di mana siapa pun dapat membuat dan mengedit peta Dunia.
+Tambahkan catatan OpenStreetMap di lokasi yang tepat. Jelaskan apa yang salah dan bagaimana kamu mengetahuinya. Gunakan [OpenStreetMap.org](https://www.openstreetmap.org/) atau pilih tempat di Organic Maps lalu gunakan opsi pelaporan jika tersedia. Sertakan detail yang dapat diverifikasi pemeta lain, misalnya nama usaha yang benar atau letak pertemuan dua jalan setapak. Lihat [cara menambahkan catatan](@/faq/editing/advanced-map-editing/index.id.md#osm-note).
 
-Jika kamu melihat informasi yang salah, atau jika kamu menemukan beberapa objek hilang di peta, kamu dapat [meninggalkan catatan](https://www.openstreetmap.org/note/new) untuk sukarelawan OSM atau [mendaftar](https://www.openstreetmap.org/user/new) dan mengedit peta.
+Catatan bersifat publik dan mungkin perlu waktu hingga relawan menanganinya. Untuk mengunggah catatan dari Organic Maps, masuk ke OpenStreetMap dan hubungkan perangkat ke internet. Di situs OpenStreetMap kamu bisa meninggalkan catatan tanpa akun. Masuk jika ingin mengikuti balasan. Jangan sertakan informasi kontak pribadi. Untuk menyimpan tempat bagi dirimu sendiri, gunakan penanda.
 
-Semakin banyak orang berkontribusi, semakin detail peta yang didapat setiap orang. Kami percaya bahwa peta dunia yang paling detail, yang dibuat oleh komunitas terbuka, hanyalah masalah waktu saja.
+Jika tahu apa yang perlu diubah, kamu bisa [menyunting atau menambahkan tempat di Organic Maps](@/faq/editing/organic-maps-map-editing/index.id.md). Untuk menyunting jalan, jalur setapak, atau garis luar bangunan atau memindahkan tempat yang ada, gunakan [penyunting OpenStreetMap](@/faq/editing/advanced-map-editing/index.id.md).
 
-**Catatan:**
-
-* Kamu juga dapat menambahkan tempat baru, mengedit POI yang ada dan info bangunan (alamat, jam buka, nama) langsung di Organic Maps. Setelah kamu masuk dengan akun OSM, hasil edit kamu akan secara otomatis diunggah ke OSM. Harap berhati-hati saat mengedit, karena hasil edit kamu akan terlihat oleh semua pengguna lain.
-
-* Basis data OpenStreetMap diperbarui setiap menit. Kami bertujuan untuk memperbarui peta di aplikasi 1-4 kali per bulan. Jika kamu memodifikasi sesuatu di OSM, hasil edit kamu akan muncul di pembaruan peta di masa mendatang.
+Perbarui peta yang sudah diunduh sebelum melaporkan kesalahan. Organic Maps menggunakan salinan data OpenStreetMap pada tanggal tertentu. Seseorang mungkin sudah memperbaikinya secara daring dan kamu mungkin memerlukan [peta yang lebih baru](@/faq/map/update-offline-maps/index.id.md#map-data-date) untuk melihat perubahan.

@@ -1,26 +1,20 @@
 ---
-title: Faltan algúns lugares no mapa ou teñen nomes incorrectos
-slug: faltan-algúns-lugares-no-mapa-ou-teñen-nomes-incorrectos
-description: Consellos para corrixir erros nos mapas, facer cambios e actualizacións
-  de obxectos directamente en Organic Maps ou a través de OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Como aviso de que falta un lugar ou hai un erro no mapa?"
+description: "Informa de lugares que faltan ou de detalles incorrectos cunha nota en OpenStreetMap ou escolle un editor para facer a corrección."
+updated: "2026-12-31"
+slug: "faltan-algúns-lugares-no-mapa-ou-teñen-nomes-incorrectos"
 aliases:
-  - /gl/faq/editing/map-errors/
+  - "/gl/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-A nosa fonte de datos de mapas é [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Este é un proxecto de cartografía similar á Wikipedia, pero para mapas, onde calquera pode crear e editar o mapa do mundo.
+Engade unha nota en OpenStreetMap no lugar exacto. Describe o que está mal e como o sabes. Usa [OpenStreetMap.org](https://www.openstreetmap.org/) ou selecciona o lugar en Organic Maps e usa a opción de informar dun erro se está dispoñible. Inclúe detalles que outra persoa poida comprobar, como o nome correcto do negocio ou onde deberían confluír dous camiños. Consulta [como engadir unha nota](@/faq/editing/advanced-map-editing/index.gl.md#osm-note).
 
-Se ves información incorrecta, ou se atopas que faltan algúns obxectos no mapa, podes [deixar unha nota](https://www.openstreetmap.org/note/new) para os voluntarios de OSM ou [rexistrar](https://www.openstreetmap.org/user/new) e editar o mapa.
+As notas son públicas e pode levar tempo que unha persoa voluntaria as resolva. Para enviar unha nota desde Organic Maps, inicia sesión en OpenStreetMap e conéctate a internet. No sitio web de OpenStreetMap podes deixar unha nota sen ter conta. Inicia sesión se queres seguir as respostas. Non inclúas datos de contacto privados. Para gardar un lugar para ti, usa un marcador.
 
-Cantas máis persoas contribúan, máis mapas detallados terán todos. Cremos que o mapa máis detallado de todo o mundo, creado pola comunidade aberta, é só cuestión de tempo.
+Se sabes o que cómpre cambiar, podes [editar ou engadir un lugar en Organic Maps](@/faq/editing/organic-maps-map-editing/index.gl.md). Para editar o trazado dunha estrada ou dun camiño, modificar o contorno dun edificio ou mover un lugar existente, usa un [editor de OpenStreetMap](@/faq/editing/advanced-map-editing/index.gl.md).
 
-**Notas:**
-
-* Tamén podes engadir novos lugares, editar POI existentes e información do edificio (enderezos, horarios de apertura, nomes) directamente en Organic Maps. Unha vez que inicies sesión coa conta OSM, as túas edicións cargaranse automaticamente en OSM. Ten coidado ao editar, xa que as túas edicións serán visibles para todos os demais usuarios.
-
-* A base de datos OpenStreetMap actualízase cada minuto. Pretendemos actualizar os mapas na aplicación 1-4 veces ao mes. Se modificaches algo en OSM, as túas edicións aparecerán nas futuras actualizacións de mapas.
+Actualiza o mapa descargado antes de informar dun erro. Organic Maps usa unha copia dos datos de OpenStreetMap dunha data concreta. Pode que alguén xa corrixise o erro en liña e precises un [mapa máis recente](@/faq/map/update-offline-maps/index.gl.md#map-data-date) para ver o cambio.

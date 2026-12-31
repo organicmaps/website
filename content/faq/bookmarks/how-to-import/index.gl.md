@@ -1,27 +1,29 @@
 ---
-title: Como importar marcadores e pistas en formato KML, KMZ, KMB ou GPX, GeoJSON (JSON)?
-slug: como-importar-marcadores-e-pistas-en-formato-kml-kmz-kmb-geojson-json-ou-gpx
-description: Instrucións paso a paso para importar marcadores e pistas compartidas contigo en formatos KML, KMZ, KMB ou GPX, GeoJSON (JSON)
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Como importo marcadores e tracks GPX en Organic Maps?"
+description: "Importa ficheiros KML, KMZ, GPX, GeoJSON e ficheiros compatibles de Google Takeout en Android e iOS. Aprende a transferir unha lista gardada nun ficheiro KMB de Android ao iPhone."
+updated: "2026-12-31"
+slug: "como-importar-marcadores-e-pistas-en-formato-kml-kmz-kmb-geojson-json-ou-gpx"
 aliases:
-  - /gl/faq/bookmarks/how-to-import/
-  - /gl/faq/bookmarks/como-importar-marcadores-e-pistas-en-formato-kml-kmz-kmb-ou-gpx/
+  - "/gl/faq/bookmarks/how-to-import/"
+  - "/gl/faq/bookmarks/como-importar-marcadores-e-pistas-en-formato-kml-kmz-kmb-ou-gpx/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Podes importar marcadores enviados desde Organic Maps ou aplicacións de terceiros se exportan marcadores en formatos KML, KMZ, KMB e GPX, GeoJSON (JSON).
+Organic Maps pode importar ficheiros KML, KMZ, GPX e GeoJSON, incluído o ficheiro **Saved Places.json** de Google Takeout en formato GeoJSON. Outros ficheiros JSON poden precisar conversión. Consulta máis abaixo [como importar áreas poligonais](@/faq/bookmarks/how-to-import/index.gl.md#kml-polygons).
 
-Para importar un único ficheiro:
+Descarga o ficheiro no dispositivo, usa **Abrir con** ou **Compartir** e escolle Organic Maps. Tamén podes abrir **Marcadores e traxectos** e tocar **Importar marcadores e traxectos**. En Android podes seleccionar un cartafol para importar os ficheiros compatibles dese cartafol e dos seus subcartafoles. Android restrinxe o acceso a algúns cartafoles. En iOS, selecciona un ficheiro de cada vez. Unha copia de seguridade en KMZ pode conter varias listas.
 
-1. Localiza os ficheiros KML, KMZ, KMB e GPX, GeoJSON (JSON) compartidos cos marcadores enviados por correo electrónico, mensaxería instantánea ou almacenamento na nube, por exemplo, iCloud ou Google Drive.
-2. Toca unha vez ou mantén premido o ficheiro KML, KMZ, KMB, GPX, GeoJSON (JSON) cos marcadores e escolle Abrir con Organic Maps (Android) ou «Importar con Organic Maps» (iOS) na xanela emerxente.
-3. Abrirase con Organic Maps e verás «¡Marcadores cargados correctamente!». Podes atopalos no mapa ou na pantalla do menú de marcadores.
+Android tamén admite ficheiros KMB. O selector de ficheiros de iOS non os amosa. Para transferir a lista a un iPhone, importa o ficheiro KMB en Android, exporta a lista como ficheiro KMZ e abre o KMZ no iPhone.
 
-Tamén é posible importar marcadores e pistas por lotes:
+Busca a lista importada en **Marcadores e traxectos**. Se non se abre o ficheiro, comproba que estea no dispositivo, actualiza a aplicación e tenta importalo desde a propia aplicación. Se non funciona, [informa do problema](@/faq/app/report-a-bug/index.gl.md). Inclúe o formato do ficheiro, a mensaxe de erro e un ficheiro de mostra sen datos persoais. Revisa a lista antes de volver importala para evitar duplicados.
 
-1. Abre Organic Maps e toca o botón estrela para abrir a lista de marcadores e pistas. Preme o botón «Importar marcadores e pistas».
-2. Selecciona un cartafol con ficheiros KML, KMZ, KMB e GPX, GeoJSON (JSON). Organic Maps escaneará, incluíndo subcartafoles e importará todos os ficheiros compatibles con marcadores e pistas. Podes escoller o cartafol raíz para buscar en todo o almacenamento.
+Descubre [como transferir lugares gardados desde Google Maps ou MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.gl.md) ou [como seguir un track GPX importado](@/faq/navigation/navigate-gpx-track/index.gl.md).
+
+## Podo importar, ver e exportar áreas poligonais? {#kml-polygons}
+
+Si. Podes importar polígonos, como os límites de parques ou as áreas de levantamentos topográficos, desde ficheiros KML, KMZ ou GeoJSON. Aparecen xunto cos lugares e tracks gardados e poden ter contornos de cores, recheos e ocos.
+
+Exporta a lista como KMZ ou GeoJSON para conservar as áreas. O formato GPX non pode gardar polígonos, polo que a opción **Exportar GPX** non está dispoñible para as listas que conteñan unha área.

@@ -1,29 +1,38 @@
 ---
-title: Útvonal létrehozása és a navigáció elindítása
-slug: útvonal-létrehozása-és-a-navigáció-elindítása
-description: Útmutató az útvonal elkészítéséhez és a térkép használatával történő
-  navigációhoz
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Hogyan tervezhetek útvonalat és indíthatom el a navigációt?"
+description: "Tervezz útvonalat az Organic Maps alkalmazásban, indítsd el a navigációt, adj hozzá vagy rendezz át megállókat, és kerüld el a fizetős utakat, autópályákat, kompokat vagy burkolatlan utakat."
+updated: "2026-12-31"
+slug: "útvonal-létrehozása-és-a-navigáció-elindítása"
 aliases:
-  - /hu/faq/map/how-to-create-a-route/
+  - "/hu/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["útvonalak-és-navigáció"]
+extra:
+  order: 10
 ---
 
-Miután meghatároztad a helyedet a térképen, válaszd ki az úti célt.
-Az alábbi módok egyikét használhatod:
+Keresd meg az úti célodat, válassz egy könyvjelzőt, vagy koppints egy helyre a térképen. A távolság és a becsült menetidő megtekintéséhez koppints az **Úti cél** lehetőségre. Autós, gyalogos vagy kerékpáros módban koppints az **Indítás** gombra, hogy a jelenlegi helyzetedből navigálj. Tömegközlekedési módban megnézheted az útiterv előnézetét. A navigáció befejezéséhez nyisd meg az útvonal menüjét, és koppints a **Megállítás** gombra.
 
-* érintsd meg a keresés gombot
-* érintsd meg a könyvjelzők gombot
-* érintsd meg bármelyik helyet a térképen
+Ha máshonnan induló útvonal előnézetét szeretnéd látni, válassz kiindulópontot, és koppints az **Kiindulási pont** lehetőségre. Már azelőtt megtervezheted az utat, hogy odaérnél. A navigáció az aktuális helyzetedből indul, ezért a telefonodnak [meg kell határoznia a tartózkodási helyedet](@/faq/map/can-not-find-position/index.hu.md). Indulás előtt [töltsd le az útvonal minden régiójának térképét](@/faq/app/offline-maps/index.hu.md#download-maps).
 
-Miután kiválasztottad a célpontot, nyomd meg az „Útvonal” gombot alul. A rendszer létrehozza az útvonalat, és látni fogod a távolságot és a becsült utazási időt. Az útvonal típusát a képernyő tetején található Autó, Gyalogos, Metró, Kerékpár vagy Vonalzó ikon megnyomásával módosíthatod. A tömegközlekedési mód útvonal-előnézetet ad. Autós, gyalogos vagy kerékpáros navigáció indításához érintsd meg a „Indítás” gombot. Nyomd meg a nyíl jelet a képernyő jobb alsó sarkában, és érintsd meg a Stop gombot az útvonal befejezéséhez.
+Tudd meg, [hogyan adhatsz hozzá vagy rendezhetsz át megállókat](@/faq/map/how-to-create-a-route/index.hu.md#route-stops), és [hogyan kerülhetsz el bizonyos úttípusokat](@/faq/map/how-to-create-a-route/index.hu.md#avoid-roads).
 
-Az útvonal előnézetéhez választhatsz egy másik kiindulási pontot („Útvonal innen“ gomb), de a navigáció csak az aktuális helyedről érhető el.
+## Hogyan adhatok hozzá megállókat, módosíthatom vagy optimalizálhatom a sorrendjüket, illetve fordíthatom meg az útvonalat? {#route-stops}
 
-Egy útvonalhoz legfeljebb 100 köztes pontot adhatsz hozzá. Köztes pont hozzáadásához hozz létre egy útvonalat a kiindulópont és az úti cél között, majd érints meg egy pontot a térképen (vagy válaszd ki a könyvjelzők közül/a keresés segítségével), és érintsd meg a „Stop hozzáadása” gombot.
+Az útvonal megtervezése után válassz egy másik helyet, és koppints a **Új megálló** lehetőségre. Legfeljebb 100 köztes megállót adhatsz hozzá a térkép pontjai, a keresési eredmények vagy a könyvjelzők közül.
 
-Módosíthatod az autós útvonal beállításait, és kiválaszthatod azokat az úttípusokat, amelyeket el szeretnél kerülni (fizetős, burkolatlan utak, autópályák, kompok). Nyisd meg az alkalmazás beállításait → Útválasztási beállítások → Kapcsold be a szükséges beállításokat. Az elkerülési opciók akkor is megjelennek, amikor az útvonal épül, ha bármelyik opció megváltoztatása megváltoztathatja az útvonalat.
+Androidon és iOS-en átrendezheted az útvonal pontjait, és bármelyik pontot eltávolíthatod, a kiindulópontot és az úti célt is. Az **Útvonal megfordítása** gombbal a teljes útvonalat megfordíthatod az összes megállóval együtt.
+
+Ha az **Útvonal-optimalizálás** be van kapcsolva, az Organic Maps választja ki, hová kerüljön minden új megálló, és módosíthatja a köztes megállók sorrendjét. Ha meghatározott sorrendben kell érintened a megállókat, a hozzáadásuk előtt kapcsold ki az optimalizálást. Az optimalizálás nem veszi figyelembe az aktuális forgalmat.
+
+## Hogyan kerülhetek el bizonyos utakat, lépcsőket vagy nehéz ösvényeket? {#avoid-roads}
+
+Nyisd meg a **Beállítások → Útvonaltervezési beállítások** menüt, és válassz közlekedési módot. Androidon minden módnak saját lapja van. Mindhárom módban elkerülheted a kompokat.
+
+- **Autóval** – elkerülheted a fizetős utakat, az autópályákat és a burkolatlan utakat.
+- **Kerékpárral** – elkerülheted a lépcsőket és a burkolatlan utakat.
+- **Gyalog** – elkerülheted a lépcsőket, a nehezen járható ösvényeket és a burkolatlan utakat.
+
+Indulás előtt ellenőrizd az útvonalat. Ezek a beállítások az OpenStreetMap címkéire épülnek, és a tényleges útburkolat eltérhet a térképen jelölttől. Nem jelölhetsz ki egyéni elkerülendő területet. Ha egy adott kerülővel szeretnél menni, adj hozzá megállókat a használni kívánt utak mentén.
+
+Nézd meg az [útvonaltervezési problémákról és az alternatív útvonalakról](@/faq/navigation/routing-problems/index.hu.md), a [tömegközlekedési lefedettségről](@/faq/navigation/public-transport/index.hu.md) és [az útvonal későbbi használatra mentéséről](@/faq/navigation/navigate-gpx-track/index.hu.md#save-route) szóló részt is.

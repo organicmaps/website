@@ -1,20 +1,20 @@
 ---
-title: A pesquisa não encontrou um lugar no mapa
-slug: a-pesquisa-não-encontrou-um-lugar-no-mapa
-description: "Guia para melhorar os resultados da pesquisa e resolver problemas na localização de objetos no mapa"
-updated: "2024-06-12"
-
+title: "Porque é que não consigo encontrar um local ou uma morada na pesquisa?"
+description: "Descobre locais e moradas que faltam no Organic Maps, verificando os mapas descarregados, a localização da pesquisa, a ortografia e os dados do OpenStreetMap."
+updated: "2026-12-31"
+slug: "a-pesquisa-não-encontrou-um-lugar-no-mapa"
+aliases:
+  - "/pt/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq: ["mapa"]
-
+  faq: ["pesquisa"]
 extra:
   order: 20
-aliases:
-  - /pt/faq/map/search-cannot-find-a-place/
 ---
 
-Nota que para pesquisar um lugar numa área específica, irás precisar de descarregar um mapa desse local e ampliar o mapa nessa área, ou a tua localização deve estar perto dessa área antes de iniciares a pesquisa. Por exemplo, se queres encontrar um lugar no Vietname e a tua localização atual é noutro país, tens de descarregar o mapa do Vietname e abrir o mapa desse país.
+Descarrega ou atualiza o mapa da região, depois desloca o mapa para essa área e introduz o nome do local, juntamente com a cidade ou o país. Tenta fazer uma pesquisa mais curta, com uma grafia diferente ou numa categoria diferente. O endereço ou o estabelecimento pode não constar no OpenStreetMap ou pode ter sido adicionado desde que o teu mapa foi criado.
 
-Além disso, o local pode ainda não ter sido adicionado ao mapa em [OpenStreetMap.org](https://www.openstreetmap.org/), a nossa fonte de dados de mapas. Se quiseres ajudar a melhorar o mapa, consulta [este guia](https://wiki.openstreetmap.org/wiki/Pt:Contribuir_com_dados_do_mapa).
+Se um local aparecer no mapa mas não aparecer na pesquisa, indica as coordenadas e o que escreveste exatamente. Se não constar nos dados de origem, descobre [como corrigir o mapa](@/faq/editing/organic-maps-map-editing/index.pt.md).
 
-Se o local aparece no mapa no Organic Maps, mas a pesquisa não o encontra, [informa-nos](mailto:support@organicmaps.app) as coordenadas do local e as palavras que usaste na pesquisa.
+A atualização de dezembro de 2026 tornou a pesquisa mais rápida em todo o mundo. Os mapas dos EUA e do Canadá também incluem mais moradas do OpenAddresses. Atualiza a aplicação e os mapas das regiões que queres pesquisar.
+
+Vê [as dicas e exemplos de pesquisa](@/faq/search/places-and-coordinates/index.pt.md) para categorias, coordenadas e códigos postais, ou [comunica um problema de pesquisa](@/faq/app/report-a-bug/index.pt.md).

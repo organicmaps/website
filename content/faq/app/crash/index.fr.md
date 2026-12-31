@@ -1,30 +1,16 @@
 ---
-title: Pourquoi l'application s'arrête ou crash?
-slug: pourquoi-lapplication-sarrête-ou-crash
-description: Que faire si l'application plante. Comment signaler les bogues critiques aux développeurs.
-updated: "2026-01-04"
+title: "Que faire si Organic Maps plante ou ralentit ?"
+description: "Résous les problèmes de plantage et de ralentissement dans Organic Maps, vérifie l'espace de stockage disponible et sauvegarde tes signets avant de réinstaller l'appli."
+updated: "2026-12-31"
+slug: "pourquoi-lapplication-sarrête-ou-crash"
+aliases:
+  - "/fr/faq/app/crash/"
 taxonomies:
   faq: ["application"]
 extra:
-  order: 30
-aliases:
-  - /fr/faq/app/crash/
+  order: 70
 ---
 
-Sur Android, si tu stockes tes cartes sur une carte SD, la cause la plus probable est une carte SD défectueuse. Tu peux :
-1. Supprimer toutes les cartes téléchargées et les télécharger à nouveau sur la carte SD (cela peut ne pas fonctionner à nouveau).
-2. Supprimer toutes les cartes téléchargées, sélectionner le stockage interne de l'appareil et télécharger à nouveau les cartes.
-3. Formater la carte SD et télécharger à nouveau les cartes.
-4. Acheter une nouvelle carte SD (recommandé)
+Mets l'appli à jour, redémarre-la, puis vérifie l'espace de stockage disponible. Est-ce que le problème survient après une action particulière, dans une région spécifique ou quand tu ouvres un fichier importé ? Sur Android, vérifie si ça dépend de l'endroit où tu stockes tes cartes. Si elles sont sur une carte SD, essaie de les déplacer vers la mémoire interne et vois si le problème persiste.
 
-Si l'application continue de planter, merci de consulter [notre GitHub](https://github.com/organicmaps/organicmaps/issues/) pour voir si des problèmes similaires ont été signalés, puis [nous contacter](mailto:support@organicmaps.app) en fournissant les informations suivantes :
-
-* Une description détaillée du problème et les étapes permettant de le reproduire
-* La version d'Organic Maps
-* Le modèle de l'appareil et la version du système d'exploitation (Android ou iOS)
-
-Ou alternativement :
-1. Active l'enregistrement des journaux dans les paramètres de l'application.
-2. Force le redémarrage de l'application.
-3. Reproduis le plantage.
-4. Envoie-nous le fichier journal via «Signaler un bug» dans l'écran À propos et ajoute une brève description du plantage.
+Sur Android, si le problème survient sur un écran affichant du contenu Web, vérifie que la fonctionnalité « Android System WebView » est activée et à jour. WebView et les cartes SD ne sont que deux causes possibles. [Exporte tes signets et tes traces](@/faq/bookmarks/how-to-export/index.fr.md) avant de réinstaller l'appli ou d'effacer ses données. Si le problème persiste, [envoie un rapport](@/faq/app/report-a-bug/index.fr.md) en précisant les étapes permettant de le reproduire.

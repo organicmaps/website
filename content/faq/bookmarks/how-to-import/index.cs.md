@@ -1,27 +1,29 @@
 ---
-title: Jak importovat záložky a stopy ve formátu KML, KMZ, KMB nebo GPX, GeoJSON (JSON)?
-slug: jak-importovat-záložky-a-stopy-ve-formátu-kml-kmz-kmb-geojson-json-nebo-gpx
-description: Podrobné pokyny pro import záložek a tras sdílených s vámi ve formátech KML, KMZ, KMB nebo GPX, GeoJSON (JSON)
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Jak importuji záložky a stopy GPX do Organic Maps?"
+description: "Importujte soubory KML, KMZ, GPX, GeoJSON a podporované soubory Google Takeout v systémech Android a iOS. Zjistěte, jak přenést seznam uložený jako soubor KMB ze zařízení s Androidem do iPhonu."
+updated: "2026-12-31"
+slug: "jak-importovat-záložky-a-stopy-ve-formátu-kml-kmz-kmb-geojson-json-nebo-gpx"
 aliases:
-  - /cs/faq/bookmarks/how-to-import/
-  - /cs/faq/bookmarks/jak-importovat-záložky-a-stopy-ve-formátu-kml-kmz-kmb-nebo-gpx/
+  - "/cs/faq/bookmarks/how-to-import/"
+  - "/cs/faq/bookmarks/jak-importovat-záložky-a-stopy-ve-formátu-kml-kmz-kmb-nebo-gpx/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Můžete importovat záložky odeslané z Organic Maps nebo aplikací třetích stran, pokud exportují záložky ve formátech KML, KMZ, KMB, GPX, GeoJSON (JSON).
+Organic Maps umí importovat soubory KML, KMZ, GPX a GeoJSON, včetně **Saved Places.json** ze služby Google Takeout ve formátu GeoJSON. Ostatní soubory JSON mohou vyžadovat konverzi. Níže se dozvíte, [jak importovat polygonální oblasti](@/faq/bookmarks/how-to-import/index.cs.md#kml-polygons).
 
-Chcete-li importovat jeden soubor:
+Stáhněte si soubor do zařízení, poté použijte **Otevřít v** nebo **Sdílet** a vyberte Organic Maps. Můžete také otevřít **Záložky a stopy** a klepnout na **Import záložek a stop**. V systému Android můžete vybrat složku a importovat podporované soubory z ní i z jejích podsložek. Android omezuje přístup k některým složkám. V iOS vybírejte soubory po jednom. Jedna záloha KMZ může obsahovat více seznamů.
 
-1. Najděte sdílený soubor KML, KMZ, KMB, GPX, GeoJSON (JSON) se záložkami odeslanými e-mailem, instant messenger nebo cloudovým úložištěm, například iCloud nebo Google Drive.
-2. Klepněte jednou nebo klepněte a podržte soubor KML, KMZ, KMB, GPX, GeoJSON (JSON) se záložkami a ve vyskakovacím okně zvolte Otevřít pomocí Organic Maps (Android) nebo „Importovat pomocí Organic Maps“ (iOS).
-3. Otevře se pomocí Organic Maps a zobrazí se „Záložky úspěšně načteny!“. Najdete je na mapě nebo na obrazovce nabídky záložek.
+Android také podporuje soubory KMB. Výběr souborů v iOS je nezobrazuje. Chcete-li přenést seznam do iPhonu, importujte soubor KMB v systému Android, exportujte seznam jako soubor KMZ a otevřete soubor KMZ na vašem iPhonu.
 
-Import záložek a skladeb v dávce je také možný:
+V části **Záložky a stopy** vyhledejte importovaný seznam. Pokud se soubor nedá otevřít, ujistěte se, že je na vašem zařízení, aktualizujte aplikaci a zkuste ho importovat přímo z aplikace. Pokud to selže, [nahlaste problém](@/faq/app/report-a-bug/index.cs.md). Uveďte formát souboru, chybovou zprávu a ukázkový soubor bez osobních údajů. Před opětovným importem zkontrolujte seznam, abyste předešli duplicitám.
 
-1. Otevřete Organic Maps a klepnutím na tlačítko hvězdička otevřete seznam záložek a tras. Stiskněte tlačítko „Importovat záložky a stopy“.
-2. Vyberte složku se soubory KML, KMZ, KMB, GPX, GeoJSON (JSON). Organic Maps jej naskenuje včetně podsložek a importuje všechny podporované soubory se záložkami a trasami. Můžete si vybrat kořenovou složku pro prohledávání celého úložiště.
+Zjistěte, [jak přenést uložená místa z Google Maps nebo MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.cs.md) nebo [jak sledovat importovanou GPX stopu](@/faq/navigation/navigate-gpx-track/index.cs.md).
+
+## Mohu importovat, zobrazit a exportovat polygonální oblasti? {#kml-polygons}
+
+Ano. Můžete importovat polygony, jako jsou hranice parků nebo oblasti průzkumu, ze souborů KML, KMZ nebo GeoJSON. Zobrazí se vedle vašich uložených míst a stop a mohou mít barevné obrysy, výplně a díry.
+
+Exportujte seznam jako KMZ nebo GeoJSON, abyste si oblasti zachovali. GPX nemůže polygony ukládat, takže **Export GPX** není k dispozici pro žádný seznam obsahující oblast.

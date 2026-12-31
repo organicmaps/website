@@ -1,21 +1,16 @@
 ---
-title: कौन से iOS और Android संस्करण समर्थित हैं?
-slug: कन-स-ios-और-android-ससकरण-समरथत-ह
-description: एंड्रॉइड और आईओएस उपकरणों पर Organic Maps चलाने के लिए न्यूनतम आवश्यकताएं
-updated: "2026-11-27"
-taxonomies:
-  faq:
-    - app
-extra:
-  order: 10
+title: "iOS, iPadOS और Android के कौन-से संस्करण समर्थित हैं?"
+description: "Organic Maps के लिए ऑपरेटिंग सिस्टम और ग्राफ़िक्स की ज़रूरतें जाँचें और जानें कि Google Play सेवाएँ आवश्यक हैं या नहीं।"
+updated: "2026-12-31"
+slug: "कन-स-ios-और-android-ससकरण-समरथत-ह"
 aliases:
-  - /hi/faq/app/which-ios-and-android-versions-are-supported/
+  - "/hi/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-ऐप चलाने के लिए आपके पास कम से कम iOS 15 या Android 5 होना चाहिए। बाद के संस्करणों वाले उपकरण Organic Maps चला सकते हैं।
+कम से कम iOS 15, iPadOS 15 या Android 5.0 चाहिए। Google Play से Organic Maps इंस्टॉल करने के लिए आपके डिवाइस में OpenGL ES 3.0 या नए संस्करण का समर्थन होना चाहिए। ऐप संगत डिवाइस पर Vulkan भी इस्तेमाल कर सकता है। अपने डिवाइस के लिए स्टोर में ऐप की जानकारी देखें।
 
-एंड्रॉइड में, Organic Maps उन उपकरणों पर काम कर सकता है जिनमें Google सेवाएँ स्थापित हैं और बिना Google समर्थन के।
-
-Android डिवाइसों को काम करने के लिए OpenGL ES 3.0 या उससे उच्च, या Vulkan API का समर्थन करना चाहिए।
-
-Android Auto के साथ Organic Maps का उपयोग करने के लिए [ज़रूरी शर्तें देखें](@/faq/app/how-to-use-android-auto/index.hi.md)।
+Android पर Google Play सेवाओं के बिना भी Organic Maps चल सकता है। Android Auto के साथ Organic Maps इस्तेमाल करने के लिए [फ़ोन और गाड़ी के लिए अतिरिक्त शर्तें](@/faq/app/how-to-use-android-auto/index.hi.md) जाँचें।

@@ -1,69 +1,43 @@
 ---
-title: Kaip galiu atlikti sudėtingesnį žemėlapio redagavimą?
-slug: kaip-galiu-atlikti-sudėtingesnį-žemėlapio-redagavimą
-description: OpenStreetMap redagavimo naudojant pažangesnius įrankius, pvz., iD,
-  „Go Map“ ir „Vespucci“ mokymo programa
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Kaip pridėti kelių, pastatų ar takų? Ar galiu perkelti vietą?"
+description: "Redaguokite kelius, takus ir pastatus OpenStreetMap. Sužinokite, kaip kiti bendradarbiai peržiūri pakeitimus ir ką daryti, jei pakeitimai nesutampa."
+updated: "2026-12-31"
+slug: "kaip-galiu-atlikti-sudėtingesnį-žemėlapio-redagavimą"
 aliases:
-  - /lt/faq/editing/advanced-map-editing/
+  - "/lt/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Organic Maps programėlėje yra paprastas ir lengvai naudojamas redaktorius, kurį galite naudoti norėdami redaguoti žemėlapį. Tačiau redaktorius yra ribotas ir leidžia pridėti tik paprastų taškų ypatybių, t.
+<span id="openstreetmap-editors"></span><span id="openstreetmap-redaktoriai"></span><span id="id-editor"></span>Naudokite OpenStreetMap redaktorių, kad perkeltumėte esamą vietą arba pridėtumėte ar pakeistumėte kelius, takus ir pastatų kontūrus. Organic Maps nepalaiko šių pakeitimų. Kompiuteryje naršyklėje atidarykite [iD Editor](https://www.openstreetmap.org/edit).
 
-Kadangi visi Organic Maps programėlėje naudojami žemėlapio duomenys gaunami iš [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), čia galite tiesiogiai atnaujinti žemėlapį. Tada jūsų pakeitimai bus įtraukti į Organic Maps su kitu žemėlapio atnaujinimu.
+1. Sukurkite paskyrą arba prisijunkite adresu [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Eikite į vietą, kurią norite pakeisti, ir spustelėkite **Redaguoti**.
+3. Vykdykite iD Editor instrukcijas, jei dar niekada neredagavote žemėlapio.
+4. Atlikite pakeitimus ir išsaugokite juos su aiškiu aprašymu.
 
-## OpenStreetMap redaktoriai
+Telefone galite naudoti [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) iOS arba [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) Android. Svetainėje LearnOSM rasite mokomosios medžiagos apie [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) ir [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). Jei norite paprastesnio redagavimo, pabandykite [Every Door](https://every-door.app/) arba [StreetComplete](https://streetcomplete.app/).
 
-OSM redagavimui yra keletas parinkčių. Jei po ranka turite nešiojamąjį ar stalinį kompiuterį, geriau naudokite [iD Editor](https://www.openstreetmap.org/edit), kuris veikia jūsų naršyklėje. iD Editor yra paprastas pradedantiesiems, o didesnis ekranas, pelė ir klaviatūra palengvina žemėlapio redagavimą.
+## Kaip veikia OpenStreetMap žymos? {#tags-how-the-osm-data-model-works}
 
-Jei norite išplėsti žemėlapio redagavimą mobiliajame įrenginyje, naudokite [Go Map](https://apps.apple.com/us/app/go-map/id592990211), skirtą „iOS“, arba [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android), skirtą „Android“. „Go Map“ yra lengvas pradedantiesiems, o „Vespucci“ skirtas labiau pažengusiems vartotojams. LearnOSM teikia mokymo programas, skirtas [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) ir [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="zymos-kaip-veikia-osm-duomenu-modelis"></span>OpenStreetMap naudoja žymas, kad apibūdintų objekto tipą, prieigos taisykles, paviršių, darbo valandas ir kitą informaciją. Kiekvieną žymą sudaro raktas ir reikšmė. Pavyzdžiui, restoranui galima priskirti žymą `amenity=restaurant`, o `cuisine=*` ir `opening_hours=*` pateikia daugiau informacijos. Redaktorius siūlo įprastų žymų formas. Norėdami jas patikrinti, iD Editor šoninėje objekto juostoje išskleiskite skiltį **Žymos**.
 
-Jei norite paprastesnio ir smagiau redagavimo, taip pat galite išbandyti [Every Door programą](https://every-door.app/), skirtą „iOS“ ir „Android“, ir [programėlę „StreetComplete“](https://streetcomplete.app/), skirtą „Android“.
+<span id="community-and-wiki"></span><span id="bendruomene-ir-wiki"></span>Jei nesate tikri, kaip ką nors pažymėti, patikrinkite [OpenStreetMap Wiki](https://wiki.openstreetmap.org/) arba paklauskite [OpenStreetMap bendruomenės forume](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Kas peržiūri mano pakeitimus? O jei kas nors kitas pakeis tą pačią vietą? {#osm-review}
 
-Norėdami redaguoti OpenStreetMap su iD, atlikite šiuos veiksmus:
+<span id="what-happens-with-my-edits"></span><span id="kas-atsitiks-su-mano-pakeitimais"></span>OpenStreetMap pakeitimai yra vieši. Kiti bendradarbiai gali juos peržiūrėti ir pataisyti, tačiau redagavimai ne visada peržiūrimi prieš paskelbiant. Kai įkeliate pakeitimus, Organic Maps bando sujungti palaikomus pakeitimus su dabartine OpenStreetMap objekto versija. Jei kas nors kitas pakeitė arba ištrynė objektą, įkėlimas gali nepavykti. Jei pakeitimas nerodomas, patikrinkite jo būseną.
 
-1. Sukurkite naują paskyrą arba prisijunkite adresu [OpenStreetMap.org](https://www.openstreetmap.org)
-2. OpenStreetMap.org suraskite vietą, kurią norite redaguoti, ir viršuje spustelėkite *Redaguoti*
-3. *Pradėkite apžvalgą* ir vadovaukitės trumpa pamoka, kurioje paaiškinamas iD Editor
-4. Redaguokite žemėlapį
-5. Įkelkite pakeitimus
+Patikrinkite savo OpenStreetMap pranešimus, ar nėra klausimų iš kitų bendradarbių. Jūsų naudotojo vardas ir pakeitimai yra vieši. Sėkmingai įkėlus, kiti naudotojai matys jūsų pakeitimus Organic Maps, kai atsisiųs juos apimantį žemėlapio naujinį. Sužinokite, [kaip veikia žemėlapio naujinimai ir kur rasti žemėlapio duomenų datą](@/faq/map/update-offline-maps/index.lt.md#map-data-date).
 
-Viskas, dabar esate OSM bendruomenės dalis.
+## Kaip pridėti OpenStreetMap pastabą? {#osm-note}
 
-## Kas atsitiks su mano pakeitimais?
+Jei negalite patys redaguoti žemėlapio, galite palikti pastabą kitam bendraautoriui, kad jis galėtų išsiaiškinti situaciją.
 
-Kai paspausite *Įkelti*, jūsų pakeitimai akimirksniu įtraukiami į viešąją OSM duomenų bazę. Taigi redaguodami būkite atidūs. Organic Maps programėlėje jūsų pakeitimai bus matomi po kito mėnesio žemėlapio atnaujinimo.
+1. Atidarykite [OpenStreetMap.org](https://www.openstreetmap.org/) ir priartinkite iki tikslios vietos. Prisijunkite, jei norite sekti atsakymus.
+2. Pasirinkite **Pridėti pastabą į žemėlapį** ir tiksliai nustatykite žymeklį.
+3. Apibūdinkite, kas negerai, kas ten turėtų būti ir kaip žinote. Jei tai įmonė, nurodykite jos pavadinimą ir teikiamas paslaugas. Pasirinkite **Pridėti pastabą**.
 
-Jūsų el. paštas neskelbiamas, bet kiti žmonės galės matyti jūsų OSM vartotojo vardą. Kadangi OSM suteikia galimybę aptarti pakeitimus, galite sulaukti klausimų apie savo pakeitimus iš kitų OSM bendradarbių. Apie tai jums bus pranešta el. pašto adresu, kurį naudojote registruodami savo OSM paskyrą. Kadangi OSM yra bendruomenės projektas, pagrįstas bendradarbiavimu, visada turėtumėte atsakyti į tokius klausimus.
-
-## Bendruomenė ir Wiki
-
-OpenStreetMap yra bendruomenė. Jei jums reikia pagalbos arba turite klausimų, galite užduoti [OSM forume](https://community.openstreetmap.org/c/help-and-support) arba peržiūrėti [OSM Wiki](https://wiki.openstreetmap.org/) dokumentaciją.
-
-## Žymos – kaip veikia OSM duomenų modelis
-
-OpenStreetMap duomenų bazėje yra tokių objektų kaip mazgai, keliai, sritys ir ryšiai, kurie atsiriboja nuo realaus pasaulio funkcijų. Šie objektai turi atributų, vadinamųjų žymų, skirtų toliau juos apibūdinti. Žyma yra rakto ir vertės derinys.
-
-Kadangi tai skamba sudėtingiau nei yra, pateiksime pavyzdį:
-Restoranas yra pvz. susietas kaip pastaba arba sritis su žyma `amenity=restaurant`. Tada galima naudoti kitas žymas, pvz., `cuisine=*` arba `opening_hours=*`, kad gautumėte daugiau informacijos.
-
-> Atminkite, kad iD Editor slepia vidinę duomenų struktūrą nuo vartotojų, kad būtų patogesnis pradedantiesiems. Tačiau norint skaityti Wiki dokumentaciją, naudinga trumpa duomenų struktūros apžvalga.
-iD Editor redagavimo priemonėje galite matyti žymas, kurias iD nuo jūsų slepia, išplėsdami skyrių *Žymos* šoniniame *Redagavimo funkcijos* skydelyje.
-
-## OSM pastabos {#osm-note}
-
-Jei neturite laiko arba problema per daug sudėtinga, kad galėtumėte patys redaguoti OSM duomenis, reikia naudoti OSM pastabas ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)). Galite įdėti tokį užrašą žemėlapio klaidos vietoje ir išsamiai aprašyti problemą. Tada kiti OSM savanoriai gali padėti ir išspręsti problemą. Jei kils daugiau klausimų arba OSM pastaba bus išspręsta, per savo OSM paskyrą gausite pranešimus el. paštu.
-
-1. Sukurkite naują paskyrą arba prisijunkite adresu [OpenStreetMap.org](https://www.openstreetmap.org)
-   > Taip pat galite atidaryti anoniminius užrašus, bet tai nerekomenduojama, nes negausite pranešimo, kai problema bus išspręsta arba kils daugiau klausimų.
-2. Padidinkite žemėlapio vietą [OpenStreetMap.org](https://www.openstreetmap.org) ir paspauskite *Pridėti pastabą į žemėlapį* (antra piktograma iš apačios dešiniajame meniu). Tada vilkite mėlyną žemėlapio žymeklį į tikslią vietą.
-   > Stenkitės būti kuo tikslesni.
-3. Pateikite išsamų žemėlapio problemos aprašymą ir paspauskite *Pridėti pastabą*
-   > Parduotuvėms pvz. nurodykite pavadinimą ir paminėkite, kas ten parduodama ar kokios paslaugos siūlomos.
+Pastabos yra viešos, todėl nenurodykite asmeninių kontaktinių duomenų. Savanoriui gali prireikti laiko problemai išnagrinėti. Pridėjus pastabą, žemėlapis nepakeičiamas iš karto ir neišsaugoma asmeninė žyma. Taip pat galite [pranešti apie žemėlapio klaidą Organic Maps](@/faq/editing/map-errors/index.lt.md).

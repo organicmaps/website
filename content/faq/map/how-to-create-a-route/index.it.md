@@ -1,28 +1,38 @@
 ---
-title: Come creare un percorso e avviare la navigazione
-slug: come-creare-un-percorso-e-avviare-la-navigazione
-description: Guida per costruire un percorso e navigare utilizzando la mappa
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 40
+title: "Come posso pianificare un percorso e avviare la navigazione?"
+description: "Pianifica un percorso in Organic Maps, avvia la navigazione, aggiungi o riordina le tappe ed evita pedaggi, autostrade, traghetti o strade non asfaltate."
+updated: "2026-12-31"
+slug: "come-creare-un-percorso-e-avviare-la-navigazione"
 aliases:
-  - /it/faq/map/how-to-create-a-route/
+  - "/it/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["percorsi-e-navigazione"]
+extra:
+  order: 10
 ---
 
-Una volta determinata la tua posizione sulla mappa, scegli la tua destinazione.
-Puoi utilizzare uno dei seguenti modi:
+Cerca la tua destinazione, seleziona un segnalibro o tocca un luogo sulla mappa. Tocca **Vai a** per visualizzare in anteprima la distanza e il tempo di viaggio stimato. In modalità guida, camminata o bicicletta, tocca **Inizia** per navigare dalla tua posizione attuale. La modalità trasporto pubblico ti consente di visualizzare in anteprima l'itinerario. Per terminare la navigazione, apri il menu del percorso e tocca **Ferma**.
 
-* tocca il pulsante di ricerca
-* tocca il pulsante dei segnalibri
-* tocca qualsiasi luogo sulla mappa
+Per visualizzare l'anteprima di un percorso da qualche altra parte, seleziona un punto di partenza e tocca **Parti da**. Puoi pianificare il viaggio prima di arrivare. La navigazione inizia dalla tua posizione corrente, quindi il tuo telefono deve [determinare la tua posizione](@/faq/map/can-not-find-position/index.it.md). Prima di partire, [scarica le mappe per ogni regione lungo il percorso](@/faq/app/offline-maps/index.it.md#download-maps).
 
-Una volta scelto il punto di destinazione, premere il pulsante "Percorso verso" in basso. Verrà creato il percorso e verranno visualizzati la distanza e il tempo di percorrenza stimato. Puoi modificare il tipo di percorso premendo l'icona Auto, Pedonale, Metropolitana, Bicicletta o Righello nella parte superiore dello schermo. La modalità trasporto pubblico mostra un’anteprima dell’itinerario. Per avviare la navigazione in auto, a piedi o in bicicletta, tocca il pulsante «Inizia». Premi la freccia nell'angolo in basso a destra dello schermo e tocca Interrompi per terminare il percorso.
+Scopri [come aggiungere o riordinare le tappe](@/faq/map/how-to-create-a-route/index.it.md#route-stops) e [come evitare determinati tipi di strade](@/faq/map/how-to-create-a-route/index.it.md#avoid-roads).
 
-Puoi scegliere un punto di partenza diverso (pulsante "Percorso da") per visualizzare in anteprima un percorso, ma la navigazione è disponibile solo dalla tua posizione corrente.
+## Come posso aggiungere tappe, modificare o ottimizzare il loro ordine o invertire un percorso? {#route-stops}
 
-Puoi aggiungere fino a 100 punti intermedi a un percorso. Per aggiungere un punto intermedio, crea un percorso tra la partenza e la destinazione, quindi tocca un punto sulla mappa (o selezionalo dai segnalibri/utilizzando la ricerca) e tocca “Aggiungi fermata”.
+Dopo aver pianificato un percorso, seleziona un altro luogo e tocca **Aggiungi sosta**. Puoi aggiungere fino a 100 tappe intermedie utilizzando punti sulla mappa, risultati di ricerca o segnalibri.
 
-Puoi modificare le impostazioni del percorso in auto e selezionare i tipi di strada che desideri evitare (pedaggi, strade non asfaltate, autostrade, traghetti). Apri le impostazioni dell'app → Opzioni di percorso → Attiva le opzioni necessarie. Le opzioni da evitare vengono visualizzate anche quando viene creato il percorso se la modifica di una qualsiasi delle opzioni può modificare il percorso.
+Su Android e iOS puoi riordinare i punti sul tuo percorso o rimuovere qualsiasi punto, inclusa la partenza o la destinazione. Tocca **Inverti il percorso** per invertire l'intero percorso, comprese tutte le tappe.
+
+Con l'**Ottimizzazione del percorso** attiva, Organic Maps sceglie dove inserire ogni nuova tappa e può modificare l'ordine delle tappe intermedie. Se devi visitare le tappe in un ordine specifico, disattiva l'ottimizzazione prima di aggiungerle. L'ottimizzazione non tiene conto del traffico in tempo reale.
+
+## Come posso evitare determinate strade, scale o sentieri difficili? {#avoid-roads}
+
+Apri **Impostazioni → Impostazioni del percorso** e seleziona una modalità di viaggio. Su Android, ogni modalità ha la propria scheda. Puoi evitare i traghetti in tutte e tre le modalità.
+
+- **In auto**: evita pedaggi, autostrade e strade non asfaltate.
+- **In bici**: evita scale e strade non asfaltate.
+- **A piedi**: evita scale, sentieri difficili e strade non asfaltate.
+
+Controlla il percorso prima di partire. Queste impostazioni si basano sui tag OpenStreetMap e la superficie stradale effettiva potrebbe differire da quella mostrata sulla mappa. Non puoi contrassegnare un'area personalizzata da evitare. Per fare una deviazione specifica, aggiungi tappe lungo le strade che desideri utilizzare.
+
+Vedi anche [problemi di percorso e percorsi alternativi](@/faq/navigation/routing-problems/index.it.md), [copertura dei trasporti pubblici](@/faq/navigation/public-transport/index.it.md) e [come salvare un percorso per dopo](@/faq/navigation/navigate-gpx-track/index.it.md#save-route).

@@ -1,69 +1,43 @@
 ---
-title: Sut alla i wneud gwaith golygu mapiau mwy datblygedig?
-slug: sut-alla-i-wneud-gwaith-golygu-mapiau-mwy-datblygedig
-description: Tiwtorial ar gyfer golygu OpenStreetMap gydag offer mwy datblygedig fel
-  iD, Go Map a Vespucci
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Sut mae ychwanegu ffyrdd, adeiladau neu lwybrau troed? Alla i symud lle?"
+description: "Golyga ffyrdd, llwybrau troed ac adeiladau yn OpenStreetMap. Dysga sut mae cyfranwyr eraill yn adolygu golygiadau a beth i’w wneud os yw newidiadau’n gwrthdaro."
+updated: "2026-12-31"
+slug: "sut-alla-i-wneud-gwaith-golygu-mapiau-mwy-datblygedig"
 aliases:
-  - /cy/faq/editing/advanced-map-editing/
+  - "/cy/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Mae Organic Maps yn cynnwys golygydd syml a hawdd ei ddefnyddio y gelli ei ddefnyddio i olygu'r map. Mae'r golygydd, fodd bynnag, yn gyfyngedig a dim ond yn caniatáu ychwanegu nodweddion pwynt syml, sy'n golygu dim amlinelliadau adeilad, ffyrdd, llynnoedd, trefi, ac ati. Os wyt ti am newid rhywbeth na ellir ei olygu gyda'r golygydd adeiladu, dyma'r dudalen Cwestiynau Cyffredin iawn i'w darllen.
+<span id="openstreetmap-editors"></span><span id="golygyddion-openstreetmap"></span><span id="id-editor"></span>Defnyddia olygydd OpenStreetMap i symud lle sydd eisoes ar y map neu i ychwanegu neu newid ffyrdd, llwybrau troed ac amlinellau adeiladau. Nid yw Organic Maps yn cefnogi’r golygiadau hyn. Ar gyfrifiadur, agora [iD Editor](https://www.openstreetmap.org/edit) yn dy borwr.
 
-Gan fod yr holl ddata map a ddefnyddir yn Organic Maps yn dod o [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), gelli di ddiweddaru'r map yn uniongyrchol yno. Bydd dy addasiadau wedyn yn cael eu cynnwys yn Organic Maps gyda'r diweddariad map nesaf.
+1. Crëa gyfrif neu fewngofnoda ar [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Dos i’r lleoliad rwyt ti am ei newid a chlicia **Golygu**.
+3. Os wyt ti’n newydd i olygu mapiau, dilyna’r canllaw cam wrth gam yn iD Editor.
+4. Gwna dy newidiadau a’u cadw gyda disgrifiad clir.
 
-## Golygyddion OpenStreetMap
+Ar ffôn, gelli di ddefnyddio [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) ar iOS neu [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) ar Android. Mae gan LearnOSM diwtorialau ar gyfer [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). I wneud golygiadau symlach, rho gynnig ar [Every Door](https://every-door.app/) neu [StreetComplete](https://streetcomplete.app/).
 
-Ar gyfer golygu OSM, mae yna sawl opsiwn. Os oes gennyt liniadur neu gyfrifiadur pen desg wrth law, mae'n well defnyddio'r [iD Editor](https://www.openstreetmap.org/edit) sy'n rhedeg yn dy borwr. Mae'r iD Editor yn hawdd i ddechreuwyr, ac mae sgrin fwy, llygoden a bysellfwrdd yn ei gwneud hi'n haws golygu mapiau.
+## Sut mae tagiau OpenStreetMap yn gweithio? {#tags-how-the-osm-data-model-works}
 
-Ar gyfer golygu mapiau datblygedig o ddyfais symudol, defnyddia [Go Map](https://apps.apple.com/us/app/go-map/id592990211) ar gyfer iOS neu [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) ar gyfer Android. Mae Go Map yn hawdd i ddechreuwyr, tra bod Vespucci yn targedu defnyddwyr mwy datblygedig. Mae LearnOSM yn darparu tiwtorialau ar gyfer [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="tags-sut-mae-model-data-osm-yn-gweithio"></span>Mae OpenStreetMap yn defnyddio tagiau i ddisgrifio math nodwedd, rheolau mynediad, yr arwyneb, oriau agor a manylion eraill. Mae pob tag yn paru allwedd â gwerth. Er enghraifft, gall bwyty gael y tag `amenity=restaurant`, gyda `cuisine=*` ac `opening_hours=*` yn rhoi rhagor o fanylion. Mae’r golygydd yn cynnig ffurflenni ar gyfer tagiau cyffredin. Yn iD Editor, ehanga **Tagiau** ym mar ochr y nodwedd i’w harchwilio.
 
-Ar gyfer golygiadau symlach gyda mwy o hwyl, gelli hefyd roi cynnig ar [Every Door app](https://every-door.app/) ar gyfer iOS ac Android ac [ap StreetComplete](https://streetcomplete.app/) ar gyfer Android.
+<span id="community-and-wiki"></span><span id="cymuned-a-wici"></span>Os nad wyt ti’n siŵr sut i fapio rhywbeth, edrycha ar [wici OpenStreetMap](https://wiki.openstreetmap.org/) neu gofynna ar [fforwm cymunedol OpenStreetMap](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Pwy sy’n adolygu fy ngolygiadau? Beth os bydd rhywun arall yn newid yr un lle? {#osm-review}
 
-I olygu OpenStreetMap ag iD dilyna'r camau hyn:
+<span id="what-happens-with-my-edits"></span><span id="beth-sy-n-digwydd-gyda-fy-ngolygiadau"></span>Mae cyfraniadau OpenStreetMap yn gyhoeddus. Gall cyfranwyr eraill eu hadolygu a’u cywiro, ond nid yw golygiadau bob amser yn cael eu hadolygu cyn eu cyhoeddi. Pan fyddi di’n uwchlwytho newidiadau, mae Organic Maps yn ceisio cyfuno’r golygiadau a gefnogir â fersiwn gyfredol y gwrthrych yn OpenStreetMap. Os bydd rhywun arall wedi newid neu ddileu’r gwrthrych, gall yr uwchlwytho fethu. Gwiria statws dy olygiad os nad yw wedi ymddangos.
 
-1. Creu cyfrif newydd neu fewngofnodi yn [OpenStreetMap.org](https://www.openstreetmap.org)
-2. Pora i'r lleoliad rwyt am ei olygu ar OpenStreetMap.org a chlicia ar *Golygu* ar y brig
-3. *Dechreua'r Teithiau Cerdded* a dilyna'r tiwtorial byr sy'n esbonio'r iD Editor
-4. Golygu'r map
-5. Llwytha dy newidiadau i fyny
+Gwiria dy negeseuon OpenStreetMap am gwestiynau gan gyfranwyr eraill. Mae dy enw defnyddiwr a dy gyfraniadau’n gyhoeddus. Ar ôl uwchlwytho’n llwyddiannus, bydd defnyddwyr eraill yn gweld dy newidiadau yn Organic Maps ar ôl lawrlwytho diweddariad map sy’n eu cynnwys. Dysga [sut mae diweddariadau mapiau’n gweithio a ble i ddod o hyd i ddyddiad data dy fap](@/faq/map/update-offline-maps/index.cy.md#map-data-date).
 
-Dyna ni, rwyt ti bellach yn rhan o'r gymuned OSM.
+## Sut mae ychwanegu nodyn at OpenStreetMap? {#osm-note}
 
-## Beth sy'n digwydd gyda fy ngolygiadau?
+Os na elli di olygu’r map dy hun, gelli di adael nodyn er mwyn i gyfrannwr arall ymchwilio.
 
-Unwaith y byddi'n pwyso *Llwytho i fyny* dy newidiadau yn syth yn cael eu hychwanegu at y gronfa ddata OSM cyhoeddus. Felly bydd yn ystyriol wrth olygu. Yn Organic Maps, bydd dy newidiadau i'w gweld ar ôl y diweddariad map misol nesaf.
+1. Agora [OpenStreetMap.org](https://www.openstreetmap.org/) a chwydda i mewn i’r union leoliad. Mewngofnoda os wyt ti am ddilyn yr ymatebion.
+2. Dewisa **Ychwanegu nodyn at y map** a gosoda’r marciwr yn fanwl gywir.
+3. Disgrifia beth sy’n anghywir, beth ddylai fod yno a sut rwyt ti’n gwybod. Ar gyfer busnes, cynhwysa ei enw a’r gwasanaethau mae’n eu cynnig. Dewisa **Ychwanegu nodyn**.
 
-Nid yw dy e-bost yn cael ei gyhoeddi, ond bydd pobl eraill yn gallu gweld dy enw defnyddiwr OSM. Gan fod OSM yn cynnig y posibilrwydd i drafod newidiadau, efallai y cei gwestiynau am dy olygiadau gan gyfranwyr OSM eraill. Byddi'n cael gwybod am hyn drwy'r cyfeiriad e-bost a ddefnyddiwyd gennyt i gofrestru dy gyfrif OSM. Gan fod OSM yn brosiect cymunedol sy'n adeiladu ar gydweithio, dylet bob amser ateb cwestiynau o'r fath.
-
-## Cymuned a Wici
-
-Mae OpenStreetMap yn gymuned. Os oes angen help arnat neu os oes gennyt unrhyw gwestiynau gelli eu gofyn yn y [Fforwm OSM](https://community.openstreetmap.org/c/help-and-support) neu edrycha ar y [OSM Wiki](https://wiki.openstreetmap.org/).
-
-## Tags - Sut mae model data OSM yn gweithio
-
-Mae cronfa ddata OpenStreetMap yn cynnwys Gwrthrychau fel Nodau, Ffyrdd, Ardaloedd, a Chysylltiadau sy'n tynnu o nodweddion y byd go iawn. Mae gan y Gwrthrychau hyn Briodoleddau, fel y'u gelwir Tagiau i'w disgrifio ymhellach. Cyfuniad Gwerth Allweddol yw Tag.
-
-Gan fod hyn yn swnio'n fwy cymhleth nag ydyw, byddwn yn rhoi enghraifft:
-Mae Bwyty e.e. mapio fel Nodyn neu Ardal gyda'r Tag `amenity=restaurant`. Yna gellir defnyddio tagiau pellach fel `cuisine=*` neu `opening_hours=*` am ragor o fanylion.
-
-> Sylwa fod yr iD editor yn cuddio'r strwythur data mewnol rhag y defnyddwyr i fod yn fwy cyfeillgar i ddechreuwyr. Ond ar gyfer darllen dogfennaeth Wiki mae cael trosolwg byr o'r strwythur data yn ddefnyddiol.
-Yn yr iD Editor, gelli weld y Tagiau y mae iD yn eu cuddio oddi wrthyt trwy ehangu'r adran *Tagiau * yn y panel ochr * Golygu nodwedd*.
-
-## Nodiadau OSM {#osm-note}
-
-Os nad oes gennyt amser neu os yw'r broblem yn rhy gymhleth ar gyfer golygu'r data OSM dy hun OSM Notes ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) yw'r ffordd i fynd. Gelli osod nodyn o'r fath yn lleoliad y gwall map a disgrifio'r broblem yn fanwl. Yna gall gwirfoddolwyr OSM eraill helpu a datrys y mater. Byddi'n cael hysbysiadau e-bost trwy dy gyfrif OSM rhag ofn bod ganddynt gwestiynau pellach neu fod y Nodyn OSM wedi'i ddatrys.
-
-1. Creu cyfrif newydd neu fewngofnodi yn [OpenStreetMap.org](https://www.openstreetmap.org)
-   > Gelli hefyd agor Nodiadau dienw, ond nid yw hyn yn cael ei argymell gan na fyddi'n cael gwybod pan fydd y mater wedi'i ddatrys neu pan fydd cwestiynau pellach.
-2. Chwyddo i leoliad y map ar [OpenStreetMap.org](https://www.openstreetmap.org) a gwasga *Ychwanegu nodyn at y map* (ail eicon o'r gwaelod ar y ddewislen ar y dde). Yna llusga'r marciwr map glas i'r union leoliad.
-   > Ceisia fod mor fanwl ag y gelli.
-3. Rho ddisgrifiad manwl o broblem y map a gwasga *Ychwanegu Nodyn*
-   > Ar gyfer siopau e.e. rho'r enw a noda'r hyn a werthir yno neu ba wasanaethau a gynigir.
+Mae nodiadau’n gyhoeddus, felly paid â chynnwys manylion cyswllt preifat. Efallai y bydd angen amser ar wirfoddolwr i ymchwilio. Nid yw ychwanegu nodyn yn newid y map ar unwaith nac yn cadw nod tudalen preifat. Gelli di hefyd [adrodd am wall ar y map yn Organic Maps](@/faq/editing/map-errors/index.cy.md).

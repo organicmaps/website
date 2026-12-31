@@ -1,27 +1,20 @@
 ---
-title: Néhány hely hiányzik a térképről, vagy rossz a neve
-slug: néhány-hely-hiányzik-a-térképről-vagy-rossz-a-neve
-description: Tippek a térképek hibáinak kijavításához, az objektumok módosításához
-  és frissítéséhez közvetlenül az Organic Maps-ben vagy az OpenStreetMap.org
-  webhelyen keresztül
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Hogyan jelenthetek hiányzó helyet vagy hibát a térképen?"
+description: "Jelentsd a hiányzó helyeket vagy a hibás térképadatokat egy OpenStreetMap-megjegyzésben, vagy válassz egy szerkesztőt, és végezd el a javítást magad."
+updated: "2026-12-31"
+slug: "néhány-hely-hiányzik-a-térképről-vagy-rossz-a-neve"
 aliases:
-  - /hu/faq/editing/map-errors/
+  - "/hu/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-Térképi adatforrásunk az [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Ez egy térképezési projekt, hasonló a Wikipédiához, de térképekhez, ahol bárki létrehozhatja és szerkesztheti a világ térképét.
+Adj hozzá egy OpenStreetMap-megjegyzést a pontos helyhez. Írd le, mi a hiba, és honnan tudod. Használd az [OpenStreetMap.org](https://www.openstreetmap.org/) oldalt, vagy válaszd ki a helyet az Organic Maps alkalmazásban, és használd a bejelentési lehetőséget, ha elérhető. Adj meg más térképezők által is ellenőrizhető részleteket, például a vállalkozás helyes nevét, vagy hogy hol kellene találkoznia két ösvénynek. Nézd meg, [hogyan adhatsz hozzá megjegyzést](@/faq/editing/advanced-map-editing/index.hu.md#osm-note).
 
-Ha helytelen információkat látsz, vagy úgy találod, hogy néhány objektum hiányzik a térképről, [jegyzetet hagyhatsz](https://www.openstreetmap.org/note/new) az OSM önkéntesei számára, vagy [regisztrálhatsz](https://www.openstreetmap.org/user/new), és szerkesztheted a térképet.
+A megjegyzések nyilvánosak, és időbe telhet, amíg egy önkéntes megoldja a problémát. Ha az Organic Maps alkalmazásból töltenél fel megjegyzést, jelentkezz be az OpenStreetMapre, és csatlakozz az internethez. Az OpenStreetMap webhelyén fiók nélkül is hagyhatsz megjegyzést. Jelentkezz be, ha követni szeretnéd a válaszokat. Ne adj meg személyes elérhetőségeket. Ha magadnak szeretnél menteni egy helyet, használj könyvjelzőt.
 
-Minél többen járulnak hozzá, annál részletesebb térképeket kap mindenki. Hiszünk abban, hogy az egész világ legrészletesebb térképe, amelyet a nyílt közösség készített, csak idő kérdése.
+Ha tudod, mit kell módosítani, [szerkeszthetsz vagy hozzáadhatsz egy helyet az Organic Maps alkalmazásban](@/faq/editing/organic-maps-map-editing/index.hu.md). Út, ösvény vagy épületkörvonal szerkesztéséhez, illetve meglévő hely áthelyezéséhez használj [OpenStreetMap-szerkesztőt](@/faq/editing/advanced-map-editing/index.hu.md).
 
-**Megjegyzések:**
-
-* Közvetlenül az Organic Maps-ben új helyeket is hozzáadhatsz, szerkesztheted a meglévő POI-kat és épületadatokat (címek, nyitvatartási idők, nevek). Miután bejelentkeztél az OSM-fiókkal, a szerkesztéseid automatikusan feltöltődnek az OSM-be. Kérjük, legyél körültekintő a szerkesztés során, mert a szerkesztéseidet minden más felhasználó láthatja.
-
-* Az OpenStreetMap adatbázis percenként frissül. Célunk, hogy havonta 1-4 alkalommal frissítsük a térképeket az alkalmazásban. Ha módosítottál valamit az OSM-ben, a módosításaid megjelennek a jövőbeni térképfrissítésekben.
+Hibajelentés előtt frissítsd a letöltött térképet. Az Organic Maps az OpenStreetMap egy adott időpontban készült másolatát használja. Lehet, hogy valaki már kijavította a hibát az interneten, és [újabb térképre](@/faq/map/update-offline-maps/index.hu.md#map-data-date) van szükséged a változás megtekintéséhez.

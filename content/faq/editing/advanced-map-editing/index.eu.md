@@ -1,69 +1,43 @@
 ---
-title: Nola egin dezaket maparen edizio aurreratuagoa?
-slug: nola-egin-dezaket-maparen-edizio-aurreratuagoa
-description: OpenStreetMap editatzeko tutoriala iD, Go Map eta Vespucci bezalako tresna
-  aurreratuagoekin
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Nola gehitu errepideak, eraikinak edo bidezidorrak? Leku bat lekuz alda dezaket?"
+description: "Editatu errepideak, bidezidorrak eta eraikinak OpenStreetMap-en. Ikasi beste laguntzaileek aldaketak nola berrikusten dituzten eta zer egin aldaketak gatazkan badaude."
+updated: "2026-12-31"
+slug: "nola-egin-dezaket-maparen-edizio-aurreratuagoa"
 aliases:
-  - /eu/faq/editing/advanced-map-editing/
+  - "/eu/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Organic Maps-ek mapa editatzeko erabil dezakezun editore sinple eta erabilerraza dakar. Editorea, ordea, mugatua da eta puntu-funtzio sinpleak gehitzeko aukera ematen du, horrek esan nahi du ez dela eraikinen eskemarik, errepiderik, aintzirarik, herririk, etab. Eraikitutako editorearekin editatu ezin den zerbait aldatu nahi baduzu, hau da irakurtzeko FAQ orri egokia.
+<span id="openstreetmap-editors"></span><span id="openstreetmap-editoreak"></span><span id="id-editor"></span>Erabili OpenStreetMap editore bat lehendik dagoen leku bat mugitzeko edo errepideak, bidezidorrak eta eraikinen perimetroak gehitzeko edo aldatzeko. Organic Maps aplikazioak ez ditu aldaketa horiek onartzen. Ordenagailuan, ireki [iD Editor](https://www.openstreetmap.org/edit) nabigatzailean.
 
-Organic Maps-en erabiltzen diren mapa-datu guztiak [OpenStreetMap.org (OSM)](https://www.openstreetmap.org)-tik datozenez), zuzenean egunera dezakezu mapa bertan. Ondoren, zure aldaketak Organic Maps-en sartuko dira hurrengo mapa eguneratzean.
+1. Sortu kontu bat edo hasi saioa [OpenStreetMap.org](https://www.openstreetmap.org/) webgunean.
+2. Joan aldatu nahi duzun lekura eta egin klik **Editatu** botoian.
+3. Editatzen hasi berria bazara, jarraitu iD Editor aplikazioaren urratsez urratseko gidari.
+4. Egin aldaketak eta gorde deskribapen argi batekin.
 
-## OpenStreetMap editoreak
+Telefonoan, [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) erabil dezakezu iOS-en eta [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) Android-en. LearnOSM webgunean [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) eta [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) aplikazioen tutorialak dituzu. Aldaketa errazagoetarako, probatu [Every Door](https://every-door.app/) edo [StreetComplete](https://streetcomplete.app/).
 
-OSM editatzeko, hainbat aukera daude. Eskuartean ordenagailu eramangarri bat edo mahaigaineko ordenagailu bat baduzu, hobe da zure arakatzailean exekutatzen den [iD Editor](https://www.openstreetmap.org/edit) erabiltzea. iD Editor erraza da hasiberrientzat, eta pantaila, sagua eta teklatu handiagoak mapak editatzea errazten du.
+## Nola funtzionatzen dute OpenStreetMap-eko etiketek? {#tags-how-the-osm-data-model-works}
 
-Gailu mugikor batetik mapak editatzeko, erabili [Go Map](https://apps.apple.com/us/app/go-map/id592990211) iOSerako edo [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) Androiderako. Go Map erraza da hasiberrientzat, Vespucci erabiltzaile aurreratuagoentzat zuzenduta dagoen bitartean. LearnOSM-k [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) eta [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/) tutorialak eskaintzen ditu.
+<span id="etiketak-osm-datu-ereduak-nola-funtzionatzen-duen"></span>OpenStreetMap-ek etiketak erabiltzen ditu elementu mota, sarbide-arauak, zoru mota, ordutegia eta beste xehetasun batzuk deskribatzeko. Etiketa bakoitzak gako bat eta balio bat lotzen ditu. Adibidez, jatetxe batek `amenity=restaurant` etiketa izan dezake, eta `cuisine=*` eta `opening_hours=*` etiketek xehetasun gehiago ematen dituzte. Editoreak ohiko etiketetarako inprimakiak eskaintzen ditu. iD Editor-en, zabaldu elementuaren alboko barrako **Etiketak** atala ikuskatzeko.
 
-Dibertigarriagoa eta errazagoa den edizioetarako, [Every Door aplikazioa](https://every-door.app/) iOS eta Androiderako eta [StreetComplete aplikazioa](https://streetcomplete.app/) Androiderako ere proba dezakezu.
+<span id="community-and-wiki"></span><span id="komunitatea-eta-wikia"></span>Zerbait nola kartografiatu ziur ez badakizu, kontsultatu [OpenStreetMap-eko wikia](https://wiki.openstreetmap.org/) edo galdetu [OpenStreetMap komunitatearen foroan](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Nork berrikusten ditu nire aldaketak? Zer gertatzen da beste norbaitek leku bera aldatzen badu? {#osm-review}
 
-OpenStreetMap iDarekin editatzeko, jarraitu urrats hauek:
+<span id="what-happens-with-my-edits"></span><span id="zer-gertatzen-da-nire-aldaketekin"></span>OpenStreetMap-erako ekarpenak publikoak dira. Beste laguntzaileek berrikusi eta zuzendu ditzakete, baina aldaketak ez dira beti berrikusten argitaratu aurretik. Aldaketak igotzean, Organic Maps aplikazioa saiatzen da onartutako aldaketak objektuak OpenStreetMap-en duen uneko bertsioarekin bateratzen. Beste norbaitek objektua aldatu edo ezabatu badu, baliteke igoerak huts egitea. Zure aldaketa agertu ez bada, egiaztatu haren egoera.
 
-1. Sortu kontu berri bat edo hasi saioa [OpenStreetMap.org](https://www.openstreetmap.org) helbidean
-2. Arakatu editatu nahi duzun kokapenera OpenStreetMap.org-en eta egin klik goian *Editatu*.
-3. *Hasi Ibilbidea* eta jarraitu iD Editor azaltzen duen tutorial laburra
-4. Editatu mapa
-5. Kargatu zure aldaketak
+Begiratu OpenStreetMap-eko mezuak, beste laguntzaileek galderarik egin dizuten jakiteko. Zure erabiltzaile-izena eta ekarpenak publikoak dira. Igoera ondo amaitutakoan, beste erabiltzaileek zure aldaketak Organic Maps aplikazioan ikusiko dituzte aldaketok dituen maparen eguneratzea deskargatzean. Ikasi [mapen eguneratzeek nola funtzionatzen duten eta maparen datuen data non aurkitu](@/faq/map/update-offline-maps/index.eu.md#map-data-date).
 
-Hori da, orain OSM komunitatearen parte zara.
+## Nola gehitu ohar bat OpenStreetMap-en? {#osm-note}
 
-## Zer gertatzen da nire aldaketekin?
+Mapa zuk zeuk editatu ezin baduzu, ohar bat utz dezakezu beste laguntzaile batek arazoa azter dezan.
 
-*Kargatu* sakatzen duzunean zure aldaketak berehala gehitzen dira OSM datu-base publikora. Beraz, kontuan izan editatzerakoan. Organic Maps-en, zure aldaketak hurrengo hileroko mapa eguneratu ondoren ikusgai egongo dira.
+1. Ireki [OpenStreetMap.org](https://www.openstreetmap.org/) eta handitu mapa kokapen zehatzean. Hasi saioa erantzunen jarraipena egin nahi baduzu.
+2. Hautatu **Gehitu ohar bat mapan** eta kokatu markatzailea zehaztasunez.
+3. Deskribatu zer dagoen gaizki, zer egon beharko litzatekeen bertan eta nondik dakizun. Negozio bat bada, adierazi izena eta eskaintzen dituen zerbitzuak. Hautatu **Gehitu oharra**.
 
-Zure e-posta ez da argitaratzen, baina beste pertsona batzuek zure OSM erabiltzaile-izena ikusi ahal izango dute. OSM-k aldaketei buruz eztabaidatzeko aukera eskaintzen duenez, baliteke zure aldaketei buruzko galderak jasotzea OSMko beste laguntzaileengandik. Zure OSM kontua erregistratzeko erabili duzun helbide elektronikoaren bidez jakinaraziko zaizu horren berri. OSM lankidetzan oinarritzen den komunitate-proiektua denez, beti erantzun beharko zenuke horrelako galderei.
-
-## Komunitatea eta Wikia
-
-OpenStreetMap komunitate bat da. Laguntza behar baduzu edo galderarik baduzu [OSM Forum](https://community.openstreetmap.org/c/help-and-support) edo [OSM Wiki](https://wiki.openstreetmap.org/) dokumentazioari begiratu dezakezu.
-
-## Etiketak - OSM datu-ereduak nola funtzionatzen duen
-
-OpenStreetMap datu-baseak nodoak, bideak, eremuak eta harremanak bezalako objektuak ditu, mundu errealeko ezaugarrietatik abstraitzen direnak. Objektu hauek Atributuak dituzte, Etiketak deitzen direnak gehiago deskribatzeko. Etiketa gako-balioen konbinazioa da.
-
-Honek baino konplikatuagoa dirudienez adibide bat jarriko dugu:
-Jatetxe bat adibidez. `amenity=restaurant` etiketa duen Ohar edo Eremu gisa mapatua. Ondoren, `cuisine=*` edo `opening_hours=*` bezalako etiketa gehiago erabil daitezke xehetasun gehiago lortzeko.
-
-> Kontuan izan iD editor-ek barneko datuen egitura ezkutatzen diela erabiltzaileei, hasiberrientzako atseginagoa izan dadin. Baina Wikiaren dokumentazioa irakurtzeko lagungarria da datuen egituraren ikuspegi laburra ematea.
-iD Editor-ean, iD ezkutatzen dizun etiketak ikus ditzakezu *Etiketak* atala zabalduz *Editatu eginbidea* alboko panelean.
-
-## OSM oharrak {#osm-note}
-
-Denborarik ez baduzu edo arazoa konplikatuegia bada OSM datuak zuk zeuk editatzeko OSM Oharrak ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) dira bidea. Ohar hori mapa-errorearen kokalekuan jar dezakezu eta arazoa xehetasunez deskriba dezakezu. OSMko beste boluntario batzuek arazoa konpontzen lagun dezakete. Posta elektronikoko jakinarazpenak jasoko dituzu zure OSM kontuaren bidez, galdera gehiago izanez gero edo OSM Oharra konpontzen bada.
-
-1. Sortu kontu berri bat edo hasi saioa [OpenStreetMap.org](https://www.openstreetmap.org) helbidean
-   > Oharrak anonimoak ere ireki ditzakezu, baina hau ez da gomendatzen, ez baituzu jakinaraziko arazoa konpontzen denean edo galdera gehiago daudenean.
-2. Zoomatu maparen kokapena [OpenStreetMap.org](https://www.openstreetmap.org) eta sakatu *Gehitu ohar bat mapara* (eskuineko menuko beheko bigarren ikonoa). Ondoren, arrastatu mapa-markatzaile urdina kokapen zehatzera.
-   > Saiatu ahal bezain zehatza izaten.
-3. Eman maparen arazoaren deskribapen zehatza eta sakatu *Gehitu oharra*
-   > Dendetarako adibidez. eman izena eta aipatu bertan zer saltzen den edo zer zerbitzu eskaintzen diren.
+Oharrak publikoak dira. Ez sartu harremanetarako datu pribaturik. Baliteke boluntario batek denbora behar izatea arazoa aztertzeko. Ohar bat gehitzeak ez du mapa berehala aldatzen eta ez du laster-marka pribaturik gordetzen. [Organic Maps aplikazioan ere eman dezakezu mapako errore baten berri](@/faq/editing/map-errors/index.eu.md).

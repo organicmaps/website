@@ -1,27 +1,28 @@
 ---
-title: Hoe om boekmerke en snitte in KML-, KMZ-, KMB- of GPX-formaat in te voer?
-slug: hoe-om-boekmerke-en-snitte-in-kml-kmz-kmb-of-gpx-formaat-in-te-voer
-description: Stap-vir-stap instruksies vir die invoer van boekmerke en snitte wat
-  met jou gedeel word in formate KML, KMZ, KMB of GPX, GeoJSON (JSON)
-updated: "2024-06-20"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Hoe voer ek boekmerke en GPX-spore in Organic Maps in?"
+description: "Voer KML-, KMZ-, GPX-, GeoJSON- en ondersteunde Google Takeout-lêers op Android en iOS in. Leer hoe om ’n lys wat as ’n KMB-lêer gestoor is, van Android na iPhone oor te dra."
+updated: "2026-12-31"
+slug: "hoe-om-boekmerke-en-snitte-in-kml-kmz-kmb-of-gpx-formaat-in-te-voer"
 aliases:
-  - /af/faq/bookmarks/how-to-import/
+  - "/af/faq/bookmarks/how-to-import/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Jy kan boekmerke invoer wat van Organic Maps of derdeparty-toepassings gestuur is as hulle boekmerke in KML-, KMZ-, KMB-, GPX-formate uitvoer.
+Organic Maps kan KML-, KMZ-, GPX- en GeoJSON-lêers invoer, insluitend Google Takeout se **Saved Places.json** in GeoJSON-formaat. Jy sal dalk ander JSON-lêers moet omskakel. Lees hieronder [hoe om veelhoekige gebiede in te voer](@/faq/bookmarks/how-to-import/index.af.md#kml-polygons).
 
-Om 'n enkele lêer in te voer:
+Laai die lêer na jou toestel af, gebruik dan **Maak oop met** of **Deel** en kies Organic Maps. Jy kan ook **Boekmerke en paaie** oopmaak en op **Voer leidrade en snitte in** tik. Op Android kan jy ’n vouer kies om ondersteunde lêers uit die vouer en sy subvouers in te voer. Android beperk toegang tot sommige vouers. Kies op iOS een lêer op ’n slag. Een KMZ-rugsteunkopie kan verskeie lyste bevat.
 
-1. Vind gedeelde KML-, KMZ-, KMB-, GPX-lêer met boekmerke wat per e-pos, kitsboodskapper of wolkberging gestuur word, byvoorbeeld iCloud of Google Drive.
-2. Tik een keer of tik en hou die KML-, KMZ-, KMB-, GPX-lêer met boekmerke en kies Maak oop met Organic Maps (Android) of “Voer in met Organic Maps” (iOS) in die opspringvenster.
-3. Dit sal oop wees met Organic Maps en jy sal 'Boekmerke suksesvol gelaai!' sien. Jy kan hulle op die kaart of in die Boekmerkkieslys-skerm vind.
+Android ondersteun ook KMB-lêers. Die lêerkieser op iOS wys dit nie. Om die lys na ’n iPhone oor te dra, voer die KMB-lêer op Android in, voer die lys as ’n KMZ-lêer uit en maak die KMZ-lêer op jou iPhone oop.
 
-Die invoer van boekmerke en snitte in bondel is ook moontlik:
+Soek die ingevoerde lys onder **Boekmerke en paaie**. As die lêer nie wil oopmaak nie, maak seker dat dit op jou toestel is, werk die toepassing by en probeer die lêer vanuit die toepassing invoer. As dit misluk, [meld die probleem aan](@/faq/app/report-a-bug/index.af.md). Sluit die lêerformaat, die foutboodskap en ’n voorbeeldlêer sonder persoonlike data in. Gaan die lys na voordat jy die lêer weer invoer om duplikate te vermy.
 
-1. Maak Organic Maps oop en tik op sterknoppie om lys van boekmerke en snitte oop te maak. Druk “Voer boekmerke en snitte in” knoppie.
-2. Kies 'n vouer met KML-, KMZ-, KMB-, GPX-lêers. Organic Maps sal dit skandeer insluitend subgidse en alle ondersteunde lêers met boekmerke en snitte invoer. Jy kan die wortelgids kies om oor alle berging te soek.
+Lees [hoe om gestoorde plekke van Google Maps of MAPS.ME oor te dra](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.af.md) of [hoe om ’n ingevoerde GPX-spoor te volg](@/faq/navigation/navigate-gpx-track/index.af.md).
+
+## Kan ek veelhoekige gebiede invoer, vertoon en uitvoer? {#kml-polygons}
+
+Ja. Jy kan veelhoeke soos parkgrense of opmetingsgebiede uit KML-, KMZ- of GeoJSON-lêers invoer. Hulle verskyn langs jou gestoorde plekke en spore en kan gekleurde buitelyne, vulkleure en gate hê.
+
+Voer die lys as KMZ of GeoJSON uit om die gebiede te behou. GPX kan nie veelhoeke stoor nie, daarom is **Voer GPX uit** nie beskikbaar vir enige lys wat ’n gebied bevat nie.

@@ -1,69 +1,43 @@
 ---
-title: Bagaimana saya bisa melakukan pengeditan peta lebih lanjut?
-slug: bagaimana-saya-bisa-melakukan-pengeditan-peta-lebih-lanjut
-description: Tutorial mengedit OpenStreetMap dengan alat yang lebih canggih seperti
-  iD, Go Map dan Vespucci
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Bagaimana cara menambahkan jalan, bangunan, atau jalur setapak? Bisakah saya memindahkan tempat?"
+description: "Sunting jalan, jalur setapak, dan bangunan di OpenStreetMap. Pelajari cara kontributor lain meninjau suntingan dan apa yang harus dilakukan jika perubahan bertentangan."
+updated: "2026-12-31"
+slug: "bagaimana-saya-bisa-melakukan-pengeditan-peta-lebih-lanjut"
 aliases:
-  - /id/faq/editing/advanced-map-editing/
+  - "/id/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Organic Maps menyertakan editor sederhana dan mudah digunakan yang dapat kamu gunakan untuk mengedit peta. Namun editornya terbatas dan hanya mengizinkan penambahan fitur titik sederhana, yang berarti tidak boleh ada garis besar bangunan, jalan, danau, kota, dll. Jika kamu ingin mengubah sesuatu yang tidak dapat diedit dengan editor bawaan, ini adalah halaman FAQ yang tepat untuk dibaca.
+<span id="openstreetmap-editors"></span><span id="editor-openstreetmap"></span><span id="id-editor"></span>Gunakan penyunting OpenStreetMap untuk memindahkan tempat yang ada atau menambah atau mengubah jalan, jalur setapak, dan garis luar bangunan. Organic Maps tidak mendukung suntingan ini. Di komputer, buka [iD Editor](https://www.openstreetmap.org/edit) di peramban.
 
-Karena semua data peta yang digunakan di Organic Maps berasal dari [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), kamu dapat langsung memperbarui peta di sana. Modifikasi kamu kemudian akan dimasukkan ke dalam Organic Maps pada pembaruan peta berikutnya.
+1. Buat akun atau masuk di [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Buka lokasi yang ingin kamu ubah lalu klik **Sunting**.
+3. Ikuti tutorial iD Editor jika baru pertama kali menyunting.
+4. Buat perubahan dan simpan dengan deskripsi yang jelas.
 
-## Editor OpenStreetMap
+Di ponsel, kamu bisa menggunakan [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) di iOS atau [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) di Android. LearnOSM memiliki tutorial untuk [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) dan [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). Untuk suntingan sederhana, coba [Every Door](https://every-door.app/) atau [StreetComplete](https://streetcomplete.app/).
 
-Untuk mengedit OSM, ada beberapa pilihan. Jika kamu memiliki laptop atau komputer desktop, lebih baik gunakan [iD Editor](https://www.openstreetmap.org/edit) yang berjalan di browser kamu. iD Editor mudah untuk pemula, dan layar, mouse, dan keyboard yang lebih besar membuat pengeditan peta menjadi lebih mudah.
+## Bagaimana cara kerja tag OpenStreetMap? {#tags-how-the-osm-data-model-works}
 
-Untuk pengeditan peta tingkat lanjut dari perangkat seluler, gunakan [Go Map](https://apps.apple.com/us/app/go-map/id592990211) untuk iOS atau [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) untuk Android. Go Map mudah untuk pemula, sedangkan Vespucci menargetkan pengguna yang lebih mahir. LearnOSM menyediakan tutorial untuk [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) dan [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="tag-cara-kerja-model-data-osm"></span>OpenStreetMap menggunakan tag untuk mendeskripsikan jenis objek, aturan akses, permukaan jalan, jam buka, dan detail lain. Setiap tag memasangkan kunci dengan nilai. Misalnya, restoran bisa memiliki tag `amenity=restaurant`, dengan `cuisine=*` dan `opening_hours=*` untuk detail tambahan. Penyunting menyediakan formulir untuk tag umum. Di iD Editor, perluas bagian **Tag** pada bilah samping objek untuk memeriksanya.
 
-Untuk pengeditan yang lebih sederhana dan lebih seru, kamu juga dapat mencoba [aplikasi Every Door](https://every-door.app/) untuk iOS dan Android serta [aplikasi StreetComplete](https://streetcomplete.app/) untuk Android.
+<span id="community-and-wiki"></span><span id="komunitas-dan-wiki"></span>Jika kamu tidak yakin cara memetakan sesuatu, periksa [Wiki OpenStreetMap](https://wiki.openstreetmap.org/) atau tanyakan di [forum komunitas OpenStreetMap](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Siapa yang meninjau suntingan saya? Bagaimana jika orang lain mengubah tempat yang sama? {#osm-review}
 
-Untuk mengedit OpenStreetMap dengan iD ikuti langkah-langkah berikut:
+<span id="what-happens-with-my-edits"></span><span id="apa-yang-terjadi-dengan-hasil-edit-saya"></span>Kontribusi OpenStreetMap bersifat publik. Kontributor lain bisa meninjau dan memperbaikinya, tetapi suntingan tidak selalu ditinjau sebelum diterbitkan. Saat kamu mengunggah perubahan, Organic Maps mencoba menggabungkan suntingan yang didukung dengan versi objek saat ini di OpenStreetMap. Jika orang lain mengubah atau menghapus objek tersebut, unggahan mungkin gagal. Periksa status suntingan jika belum muncul.
 
-1. Buat akun baru atau masuk ke [OpenStreetMap.org](https://www.openstreetmap.org)
-2. Telusuri lokasi yang ingin kamu edit di OpenStreetMap.org dan klik *Edit* di bagian atas
-3. *Mulai Panduan* dan ikuti tutorial singkat yang menjelaskan iD Editor
-4. Edit peta
-5. Unggah perubahan kamu
+Periksa pesan OpenStreetMap untuk melihat apakah ada pertanyaan dari kontributor lain. Nama pengguna dan kontribusimu bersifat publik. Setelah unggahan berhasil, pengguna lain akan melihat perubahanmu di Organic Maps saat mereka mengunduh pembaruan peta yang memuatnya. Pelajari [cara kerja pembaruan peta dan tempat melihat tanggal data peta](@/faq/map/update-offline-maps/index.id.md#map-data-date).
 
-Itu saja, kamu sekarang menjadi bagian dari komunitas OSM.
+## Bagaimana cara menambahkan catatan OpenStreetMap? {#osm-note}
 
-## Apa yang terjadi dengan hasil edit saya?
+Jika tidak bisa menyunting peta sendiri, kamu bisa meninggalkan catatan agar kontributor lain menyelidikinya.
 
-Setelah kamu menekan *Unggah* perubahan kamu akan langsung ditambahkan ke database OSM publik. Jadi berhati-hatilah saat mengedit. Di Organic Maps, perubahan kamu akan terlihat setelah pembaruan peta bulanan berikutnya.
+1. Buka [OpenStreetMap.org](https://www.openstreetmap.org/) dan perbesar peta hingga ke lokasi yang tepat. Masuk jika ingin mengikuti balasan.
+2. Pilih **Tambahkan catatan ke peta** dan tempatkan penunjuk dengan tepat.
+3. Jelaskan apa yang salah, apa yang semestinya ada di sana, dan bagaimana kamu mengetahuinya. Untuk tempat usaha, sertakan nama dan layanan yang ditawarkan. Pilih **Tambahkan Catatan**.
 
-Email kamu tidak dipublikasikan, namun orang lain akan dapat melihat nama pengguna OSM kamu. Karena OSM menawarkan kemungkinan untuk mendiskusikan perubahan, kamu mungkin mendapat pertanyaan tentang hasil edit kamu dari kontributor OSM lainnya. Kamu akan diberitahu tentang hal ini melalui alamat email yang kamu gunakan untuk mendaftarkan akun OSM kamu. Karena OSM adalah proyek komunitas yang dibangun berdasarkan kolaborasi, kamu harus selalu menjawab pertanyaan-pertanyaan tersebut.
-
-## Komunitas dan Wiki
-
-OpenStreetMap adalah sebuah komunitas. Jika kamu memerlukan bantuan atau memiliki pertanyaan, kamu dapat bertanya di [Forum OSM](https://community.openstreetmap.org/c/help-and-support) atau lihat dokumentasi [OSM Wiki](https://wiki.openstreetmap.org/).
-
-## Tag - Cara kerja model data OSM
-
-Basis data OpenStreetMap berisi Objek seperti Node, Jalan, Area, dan Relasi yang abstrak dari fitur dunia nyata. Objek-objek ini mempunyai Atribut, yang disebut Tag untuk mendeskripsikannya lebih lanjut. Tag adalah kombinasi Nilai-Kunci.
-
-Karena ini terdengar lebih rumit, kami akan memberikan contoh:
-Sebuah Restoran misalnya. dipetakan sebagai Catatan atau Area dengan Tag `amenity=restaurant`. Tag lebih lanjut seperti `cuisine=*` atau `opening_hours=*` kemudian dapat digunakan untuk detail lebih lanjut.
-
-> Perhatikan bahwa iD editor menyembunyikan struktur data internal dari pengguna agar lebih ramah bagi pemula. Namun untuk membaca dokumentasi Wiki, memberikan gambaran singkat tentang struktur data sangat membantu.
-Di iD Editor, kamu dapat melihat Tag yang iD sembunyikan dari kamu dengan memperluas bagian *Tag* di panel samping *Fitur Edit*.
-
-## Catatan OSM {#osm-note}
-
-Jika kamu tidak punya waktu atau masalahnya terlalu rumit untuk mengedit sendiri data OSM Catatan OSM ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) adalah cara yang tepat. Kamu dapat menempatkan catatan seperti itu di lokasi kesalahan peta dan menjelaskan masalahnya secara rinci. Relawan OSM lainnya kemudian dapat membantu dan memecahkan masalah tersebut. Kamu akan mendapatkan notifikasi email melalui akun OSM kamu jika ada pertanyaan lebih lanjut atau Catatan OSM terselesaikan.
-
-1. Buat akun baru atau masuk ke [OpenStreetMap.org](https://www.openstreetmap.org)
-   > kamu juga dapat membuka Catatan anonim, namun hal ini tidak disarankan karena kamu tidak akan diberi tahu ketika masalah telah teratasi atau ada pertanyaan lebih lanjut.
-2. Perbesar lokasi peta di [OpenStreetMap.org](https://www.openstreetmap.org) dan tekan *Tambahkan catatan ke peta* (ikon kedua dari bawah di menu kanan). Kemudian seret penanda peta biru ke lokasi yang tepat.
-   > Cobalah untuk menjadi setepat mungkin.
-3. Berikan penjelasan rinci tentang masalah peta dan tekan *Tambahkan Catatan*
-   > Untuk toko mis. sebutkan nama dan sebutkan apa yang dijual disana atau jasa apa saja yang ditawarkan.
+Catatan bersifat publik, jadi jangan sertakan informasi kontak pribadi. Relawan mungkin memerlukan waktu untuk menyelidikinya. Menambahkan catatan tidak langsung mengubah peta atau menyimpan penanda pribadi. Kamu juga bisa [melaporkan kesalahan peta di Organic Maps](@/faq/editing/map-errors/index.id.md).

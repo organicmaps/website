@@ -1,27 +1,28 @@
 ---
-title: Hur importerar man bokmärken och spår i KML-, KMZ-, KMB- eller GPX-format?
-slug: hur-importerar-man-bokmärken-och-spår-i-kml-kmz-kmb-eller-gpx-format
-description: Steg-för-steg-instruktioner för att importera bokmärken och spår som
-  delas med dig i formaten KML, KMZ, KMB eller GPX, GeoJSON (JSON)
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Hur importerar jag bokmärken och GPX-spår till Organic Maps?"
+description: "Importera KML-, KMZ-, GPX- och GeoJSON-filer samt de Google Takeout-filer som stöds på Android och iOS. Lär dig hur du överför en lista sparad som en KMB-fil från Android till iPhone."
+updated: "2026-12-31"
+slug: "hur-importerar-man-bokmärken-och-spår-i-kml-kmz-kmb-eller-gpx-format"
 aliases:
-  - /sv/faq/bookmarks/how-to-import/
+  - "/sv/faq/bookmarks/how-to-import/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Du kan importera bokmärken som skickats från Organic Maps eller appar från tredje part om de exporterar bokmärken i formaten KML, KMZ, KMB, GPX, GeoJSON (JSON).
+Organic Maps kan importera KML-, KMZ-, GPX- och GeoJSON-filer, inklusive Google Takeouts **Saved Places.json** i GeoJSON-format. Andra JSON-filer kan behöva konverteras. Se [hur man importerar polygonområden](@/faq/bookmarks/how-to-import/index.sv.md#kml-polygons) nedan.
 
-Så här importerar du en enskild fil:
+Ladda ner filen till din enhet, använd sedan **Öppna med** eller **Dela** och välj Organic Maps. Du kan också öppna **Bokmärken och spår** och trycka på **Importera bokmärken och spår**. På Android kan du välja en mapp för att importera filer som stöds från den mappen och dess undermappar. Android begränsar åtkomst till vissa mappar. På iOS, välj en fil i taget. En säkerhetskopia i KMZ-format kan innehålla flera listor.
 
-1. Leta reda på delad KML-, KMZ-, KMB-, GPX-fil med bokmärken som skickas via e-post, snabbmeddelanden eller molnlagring, till exempel iCloud eller Google Drive.
-2. Tryck en gång eller tryck och håll kvar KML-, KMZ-, KMB-, GPX-filen med bokmärken och välj Öppna med Organic Maps (Android) eller “Importera med Organic Maps” (iOS) i popup-fönstret.
-3. Den kommer att vara öppen med Organic Maps och du kommer att se “Bokmärken har laddats framgångsrikt!”. Du kan hitta dem på kartan eller i bokmärkesmenyn.
+Android stöder även KMB-filer. Filväljaren i iOS visar dem inte. För att flytta listan till en iPhone, importera KMB-filen på Android, exportera listan som en KMZ-fil och öppna KMZ-filen på din iPhone.
 
-Importera bokmärken och spår i batch är också möjligt:
+Leta efter den importerade listan under **Bokmärken och spår**. Om filen inte öppnas, se till att den finns på din enhet, uppdatera appen och försök importera den från appen. Om det misslyckas, [rapportera problemet](@/faq/app/report-a-bug/index.sv.md). Inkludera filformatet, felmeddelandet och en exempelfil utan personlig information. Kontrollera listan innan du importerar igen för att undvika dubbletter.
 
-1. Öppna Organic Maps och tryck på stjärnknappen för att öppna listan med bokmärken och spår. Tryck på knappen “Importera bokmärken och spår”.
-2. Välj en mapp med KML-, KMZ-, KMB-, GPX-filer. Organic Maps skannar den inklusive undermappar och importerar alla filer som stöds med bokmärken och spår. Du kan välja rotmapp för att söka över all lagring.
+Lär dig [hur du överför sparade platser från Google Maps eller MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.sv.md) eller [hur du följer ett importerat GPX-spår](@/faq/navigation/navigate-gpx-track/index.sv.md).
+
+## Kan jag importera, visa och exportera polygonområden? {#kml-polygons}
+
+Ja. Du kan importera polygoner som parkgränser eller undersökningsområden från filerna KML, KMZ eller GeoJSON. De visas bredvid dina sparade platser och spår och kan ha färgade konturer, fyllningar och hål.
+
+Exportera listan som KMZ eller GeoJSON för att behålla områdena. GPX kan inte lagra polygoner, så **Exportera GPX** är inte tillgängligt för någon lista som innehåller ett område.

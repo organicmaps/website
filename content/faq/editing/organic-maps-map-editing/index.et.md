@@ -1,36 +1,38 @@
 ---
-title: Kuidas saan Organic Mapsis kaarti muuta?
-slug: kuidas-saan-orgaanilistes-kaartides-kaarti-muuta
-description: Õpetus OpenStreetMapi muutmiseks rakenduses Organic Maps rohkem
-updated: '2025-01-05'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 35
+title: "Mis on OpenStreetMap? Kuidas kohta lisada või parandada?"
+description: "Lisa või paranda kohti Organic Mapsis, laadi võrguühenduseta tehtud muudatused OpenStreetMapi üles ning lahenda redigeerimis- ja üleslaadimisprobleeme."
+updated: "2026-12-31"
+slug: "kuidas-saan-orgaanilistes-kaartides-kaarti-muuta"
 aliases:
-  - /et/faq/editing/organic-maps-map-editing/
+  - "/et/faq/editing/organic-maps-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 20
 ---
 
-Organic Mapsi abil saad hõlpsasti lisada kaardile puuduvad kohad, lisada täiendavaid üksikasju (nt lahtiolekuajad) või parandada valesid kirjeid. Seda tehes parandad kõigi kasutajate kaardiandmeid.
+[OpenStreetMap](https://www.openstreetmap.org/) on ülemaailmne kaartide andmebaas, mida haldavad kaasautorid. Organic Maps kasutab neid andmeid kohtade, teede ja radade kuvamiseks ning marsruutide planeerimiseks. Sinu kaastööd rakenduses OpenStreetMap aitavad täiustada rakendust Organic Maps ja muid samu andmeid kasutavaid rakendusi.
 
-Kuna [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) on Organic Mapsi peamine kaardiandmete allikas, saadetakse sinu tehtud muudatused OSM-i. OSM on kogukonna projekt tasuta ja avatud kaardi loomiseks. See töötab sarnaselt Wikipediaga, nii et kõik, mida muudad, muutub kättesaadavaks miljonitele kasutajatele üle kogu maailma. Liitu kogukonnaga ja aita teha kõigi jaoks parem kaart!
+Koha lisamiseks või selle üksikasjade parandamiseks järgi neid juhiseid.
 
-**OpenStreetMapi muutmiseks rakenduses Organic Maps toimi järgmiselt.**
-1. Loo konto aadressil [OpenStreetMap.org](https://www.openstreetmap.org/user/new)
-2. Logi sisse oma kontole rakenduses Organic Maps (burgeriikoon -> *seaded* -> *OpenStreetMap-profiil*)
-3. Nüüd saad muuta olemasolevaid kohti või lisada uusi
-	- Muuda olemasolevat kohta
-		- vali koht, puudutades kaardiikooni
-		- puuduta *muuta kohta*
-		- Lisa lisateavet
-		- Salvesta muudatused ja välju kontrollnoole abil
-	- Lisa koht kaardile
-		- burgeriikoon -> *Lisa koht OpenStreetMapi*
-		- Vali asukoht nii täpselt kui võimalik ja vajuta kontrollnoolt
-		- Vali kategooria
-			> Kas sa ei leia sobivat kategooriat? Seejärel loo [OSM-i märkus](@/faq/editing/advanced-map-editing/index.et.md#osm-note).
-		- Lisa lisateavet, nagu nimi, lahtiolekuajad ja veebisait
-		- Salvesta muudatused ja välju kontrollnoole abil
+1. Värskenda piirkonna allalaaditud kaarti.
+2. Loo [OpenStreetMapi konto](https://www.openstreetmap.org/user/new), kui sul seda veel pole. Seejärel logi sisse Organic Mapsis OpenStreetMapi seadete kaudu.
+3. Vali olemasolev koht ja puuduta käsku **Muuda kohta** või vali peamenüüst **Lisa koht OpenStreetMappi** ja aseta uus koht täpselt.
+4. Uue koha jaoks vali kategooria. Sisesta või paranda nimi, lahtiolekuajad, veebisait ja muud saadaolevad andmed. Kasuta väljal **Korrus** maapinna taseme jaoks 0 ja esimese keldritaseme jaoks −1.
+5. Salvesta oma muudatused. Loo interneti-ühendus, et rakendus saaks need üles laadida.
 
-Pane tähele, et redaktor on loodud lihtsa POI-redaktorina ja seetõttu piirdub HP-dega. Näiteks ei saa lisada teid, järvi, hoonete piirjooni jne. Lisaks ei ole võimalik uude asukohta kolida. Kui sa ei saa Organic Mapsiga midagi muuta, vaata lehte [Kaardi täpsem redigeerimine](@/faq/editing/advanced-map-editing/index.et.md).
+Privaatse järjehoidja salvestamine ei lisa OpenStreetMapi avalikku kohta. Sisseehitatud redaktor võimaldab redigeerida toetatud huvipunkte. Kasuta koha teisaldamiseks või teede, järvede või hoonete piirjoonte lisamiseks [OpenStreetMapi redaktorit](@/faq/editing/advanced-map-editing/index.et.md). Kui vajalik kategooria või väli puudub, [jäta parandust kirjeldav märge](@/faq/editing/advanced-map-editing/index.et.md#osm-note).
+
+## Miks pole **Muuda kohta** saadaval? {#editing-disabled}
+
+Värskenda rakendust, seejärel laadi alla või värskenda piirkonna kaarti. Vananenud kaart võib takistada redigeerimist. Isegi uusima kaardiga ei saa Organic Mapsis mõnda objekti ja välja muuta.
+
+Kui nupp **Muuda kohta** puudub, võib sinu OpenStreetMapi konto siiski normaalselt töötada. Muudatuste jaoks, mida rakendus ei toeta, kasuta [OpenStreetMapi redaktorit](@/faq/editing/advanced-map-editing/index.et.md) või [lisa märge](@/faq/editing/advanced-map-editing/index.et.md#osm-note).
+
+## Millal võrguühenduseta kaardimuudatused üles laaditakse? Mis siis, kui üleslaadimine ebaõnnestub? {#upload-edits}
+
+Kui oled võrguühenduseta, salvestab Organic Maps toetatud muudatused sinu seadmesse. Nende üleslaadimiseks loo interneti-ühendus, logi OpenStreetMapi sisse ja jäta rakendus piisavalt kaua avatuks, et üleslaadimine lõppeks. Sinu muudatused muutuvad avalikuks, kui üleslaadimine õnnestub.
+
+Ootel muudatuste ja vigade kontrollimiseks sisesta otsinguväljale `?edits`. Kui üleslaadimine ebaõnnestub, kontrolli oma interneti-ühendust ja OpenStreetMapi sisselogimist, seejärel [saada meile veateade](@/faq/app/report-a-bug/index.et.md). Ära desinstalli rakendust ega tühjenda selle andmeid, kui sul on saatmata muudatusi.
+
+Teised kasutajad näevad sinu muudatusi Organic Mapsis, kui nad laadivad alla [kaardivärskenduse, mis sisaldab sinu muudatusi](@/faq/map/update-offline-maps/index.et.md#map-data-date).

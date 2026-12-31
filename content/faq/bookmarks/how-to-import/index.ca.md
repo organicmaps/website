@@ -1,27 +1,29 @@
 ---
-title: Com importar adreces d'interès i pistes en format KML, KMZ, KMB o GPX, GeoJSON (JSON)?
-slug: com-importar-adreces-dinterès-i-pistes-en-format-kml-kmz-kmb-geojson-json-o-gpx
-description: Instruccions pas a pas per importar adreces d'interès i pistes compartides amb tu en formats KML, KMZ, KMB o GPX, GeoJSON (JSON)
-updated: "2026-01-03"
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 20
+title: "Com importo els marcadors i les traces GPX a Organic Maps?"
+description: "Importa fitxers KML, KMZ, GPX, GeoJSON i Google Takeout admesos a Android i iOS. Aprèn a transferir una llista desada com a fitxer KMB d’Android a iPhone."
+updated: "2026-12-31"
+slug: "com-importar-adreces-dinterès-i-pistes-en-format-kml-kmz-kmb-geojson-json-o-gpx"
 aliases:
-  - /ca/faq/bookmarks/how-to-import/
-  - /ca/faq/bookmarks/com-importar-adreces-dinterès-i-pistes-en-format-kml-kmz-kmb-o-gpx/
+  - "/ca/faq/bookmarks/how-to-import/"
+  - "/ca/faq/bookmarks/com-importar-adreces-dinterès-i-pistes-en-format-kml-kmz-kmb-o-gpx/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 30
 ---
 
-Pots importar les adreces d'interès enviades des d'Organic Maps o d'aplicacions de tercers si les exporten en formats KML, KMZ, KMB i GPX, GeoJSON (JSON).
+Organic Maps pot importar fitxers KML, KMZ, GPX i GeoJSON, inclòs el fitxer **Saved Places.json** de Google Takeout en format GeoJSON. Altres fitxers JSON poden necessitar conversió. Consulta [com importar àrees poligonals](@/faq/bookmarks/how-to-import/index.ca.md#kml-polygons) a continuació.
 
-Per importar un sol fitxer:
+Baixa el fitxer al teu dispositiu, fes servir **Obre amb** o **Comparteix** i tria Organic Maps. També pots obrir **Marcadors i recorreguts** i tocar **Importa marcadors i recorreguts**. A Android, pots seleccionar una carpeta per importar fitxers compatibles des d'aquesta carpeta i les seves subcarpetes. Android restringeix l'accés a algunes carpetes. A iOS, selecciona un fitxer a la vegada. Una còpia de seguretat KMZ pot contenir diverses llistes.
 
-1. Localitza fitxers KML, KMZ, KMB i GPX, GeoJSON (JSON) compartits amb les adreces d'interès enviades per correu electrònic, missatgeria instantània o emmagatzematge al núvol, per exemple, iCloud o Google Drive.
-2. Toca una vegada o mantén premut el fitxer KML, KMZ, KMB, GPX, GeoJSON (JSON) amb les adreces d'interès i selecciona Obre amb Organic Maps (Android) o «Importa amb Organic Maps» (iOS) a la finestra emergent.
-3. S'obrirà amb Organic Maps i veuràs «Les adreces d'interès s'han carregat correctament!». Els pots trobar al mapa o a la pantalla del menú d'adreces d'interès.
+Android també admet fitxers KMB. El selector de fitxers d’iOS no els mostra. Per moure la llista a un iPhone, importa el fitxer KMB a Android, exporta la llista com a fitxer KMZ i obre el fitxer KMZ al teu iPhone.
 
-També és possible importar adreces d'interès i pistes per lots:
+Busca la llista importada a **Marcadors i recorreguts**. Si el fitxer no s'obre, assegura’t que estigui al teu dispositiu, actualitza l'aplicació i prova d'importar-lo des de l'aplicació. Si això falla, [informa del problema](@/faq/app/report-a-bug/index.ca.md). Inclou el format del fitxer, el missatge d'error i un fitxer de mostra sense dades personals. Comprova la llista abans d'importar de nou per evitar duplicats.
 
-1. Obre Organic Maps i toca el botó estrella per obrir la llista d'adreces d'interès i pistes. Prem el botó «Importa adreces d'interès i pistes».
-2. Selecciona una carpeta amb fitxers KML, KMZ, KMB i GPX, GeoJSON (JSON). Organic Maps l'escanejarà incloses les subcarpetes i importarà tots els fitxers compatibles amb adreces d'interès i pistes. Pots triar la carpeta arrel per cercar a tot l'emmagatzematge.
+Descobreix [com transferir llocs desats des de Google Maps o MAPS.ME](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.ca.md) o [com seguir una traça GPX importada](@/faq/navigation/navigate-gpx-track/index.ca.md).
+
+## Puc importar, mostrar i exportar àrees poligonals? {#kml-polygons}
+
+Sí. Pots importar polígons com ara límits de parcs o àrees d’estudi des de fitxers KML, KMZ o GeoJSON. Apareixen al costat dels llocs i traces desats i poden tenir contorns, farcits i forats de colors.
+
+Exporta la llista com a KMZ o GeoJSON per mantenir les àrees. GPX no pot emmagatzemar polígons, de manera que **Exporta GPX** no està disponible per a cap llista que contingui una àrea.

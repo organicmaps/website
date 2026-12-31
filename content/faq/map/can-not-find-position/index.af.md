@@ -1,41 +1,36 @@
 ---
-title: "Die app kan nie my posisie op die kaart vind nie of wys 'n verkeerde ligging"
-slug: die-toepassing-kan-nie-my-posisie-op-die-kaart-vind-nie
-description: "Probleemoplossingsgids vir probleme met ligging en huidige GPS-posisie op die kaart vir iOS- en Android-toestelle"
-updated: "2026-01-04"
+title: "Hoekom ontbreek my ligging in Organic Maps of is dit onakkuraat?"
+description: "Lees wat om na te gaan as Organic Maps nie jou GPS-posisie kan bepaal nie of dit verkeerd wys, en wat die sirkel en pyltjie op die kaart beteken."
+updated: "2026-12-31"
+slug: "die-toepassing-kan-nie-my-posisie-op-die-kaart-vind-nie"
+aliases:
+  - "/af/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["ligging-en-kompas"]
 extra:
   order: 10
-aliases:
-  - /af/faq/map/can-not-find-position/
 ---
 
-Maak asseblief seker dat jou toestel GPS het, liggingdienste is geaktiveer en liggingtoestemmings word aan Organic Maps gegee.
+Skakel liggingdienste op jou toestel aan en gee Organic Maps toestemming om jou presiese ligging te gebruik. Gaan buitentoe waar jy ’n oop uitsig op die hemelruim het en wag dat jou toestel ’n satellietsein opvang. Geboue en die terrein kan die sein blokkeer. ’n Internetverbinding kan jou toestel help om sy posisie vinniger te bepaal, maar GPS werk sonder mobiele data.
 
-**Android**
+Kyk of ’n ander kaarttoepassing op jou toestel dieselfde probleem het. Sommige tablette het nie ’n satellietontvanger nie, so gaan die spesifikasies van jou model na. Lees [wat die sirkel en die pyltjie om jou posisie beteken](@/faq/map/can-not-find-position/index.af.md#accuracy-circle).
 
-Op jou toestel maak Instellings → Ligging oop. Dit is beter om Hoë akkuraatheidsmodus aan te skakel, aangesien dit presiese GPS-ligging moontlik maak.
+## Ligginginstellings op Android {#android-location-settings}
 
-As jou Android-toestel nie jou ligging kan bepaal nie, aktiveer (of deaktiveer, indien geaktiveer) “Google Play Services”-opsie in die programinstellings.
+Gee Organic Maps in jou toestel se toepassingtoestemmings toegang tot jou ligging en skakel **Presiese ligging** aan indien beskikbaar. Op Android 12 of nuwer kry jy die toestel se akkuraatheidsinstellings gewoonlik onder **Instellings → Ligging → Liggingdienste → Liggingakkuraatheid**. Kyk op Android 9–11 onder **Ligging → Gevorderd → Liggingakkuraatheid**. Soek op ouer weergawes na **Hoë akkuraatheid** onder **Liggingmodus**. Die kieslysname verskil per vervaardiger.
 
-Let wel: jy kan dit net sien as jy Google Play-dienste op jou Android-toestel geïnstalleer (geaktiveer) het. Google Play-dienste word gebruik om ligging meer presies te bepaal. As jy probleme ondervind met liggingakkuraatheid nadat jy die opsie gedeaktiveer het, skakel dit aan.
+As jou posisie nie meer bygewerk word nie, werk eers Organic Maps by. Die weergawe van Desember 2026 het die herstel van GPS-liggingbepaling verbeter wanneer Google se liggingdiens ophou reageer. As die probleem voortduur, maak **Instellings → Privaatheid** in die toepassing oop. As **Google Play Liggingdienste** aan is, probeer dit afskakel. Skakel dit weer aan as die akkuraatheid verswak. In die F-Droid-weergawe is die opsie by verstek af en kan dit verskyn al is daar geen versoenbare diens op jou toestel nie.
 
-**iOS**
+As die probleem net voorkom wanneer die skerm af is, gaan die [agtergrondopname en liggingbeperkings](@/faq/bookmarks/android-track-recording/index.af.md) na. As dit ook gebeur wanneer die toepassing oop is, [meld die probleem aan](@/faq/app/report-a-bug/index.af.md) en sluit jou toestelmodel, instellings en waarnemings in.
 
-As jy 'n iPhone- of iPad-gebruiker is, gaan asseblief iOS-instellings → Privaatheid → Liggingdienste na. Geografiese liggingdatadeling moet vir Organic Maps geaktiveer word.
+## Ligginginstellings op iPhone en iPad {#iphone-and-ipad-location-settings}
 
-**Verkeerde ligging word op die kaart gewys**
+Maak **Instellings → Privaatheid en sekuriteit → Liggingdienste → Organic Maps** oop. Aktiveer liggingtoegang en **Presiese ligging**. Net die Wi-Fi + Cellular-modelle van die iPad het ingeboude GPS.
 
-1. As daar 'n groot half-deursigtige sirkel om jou liggingspyltjie op die kaart is, beteken dit dat jou posisie met lae akkuraatheid bepaal word, deur WiFi of sellulêre verbinding te gebruik. Maak seker dat jy “Presiese” liggingsakkuraatheid vir Organic Maps in stelselinstellings geaktiveer het, en probeer buite gaan, weg van hoë geboue en bome, om satelliet-GPS-seinontvangs te verbeter.
+## Wat beteken die sirkel om my posisie? Hoekom sien ek ’n kolletjie in plaas van ’n pyltjie? {#accuracy-circle}
 
-2. As jou posisie verkeerd bepaal word (byvoorbeeld, jy is in een stad, maar die app wys 'n ander stad), dan is jy heel waarskynlik in 'n gebied wat deur 'n valse GPS-sein (GPS-spoofing) geraak word as gevolg van elektroniese oorlogvoering (EW) maatreëls. In sulke gevalle is die enigste oplossing om na 'n ander ligging te beweeg.
+Die sirkel wys hoe akkuraat jou toestel jou posisie kan skat. ’n Groter sirkel beteken minder akkuraatheid. Jou werklike posisie kan steeds buite die sirkel wees.
 
-**Notas:**
+’n Kolletjie sonder ’n pyltjie kan beteken jou toestel ken sy posisie maar kan nie bepaal in watter rigting dit wys nie. Die kolletjie op sigself beteken nie die posisie is onakkuraat nie. Sommige toestelle, waaronder sekere tablette, het nie ’n kompas nie.
 
-* Om ongewenste data te vermy terwyl jy rondswerf, kan jy alle mobiele data afskakel, 'n vlugmodus aktiveer of mobiele data vir Organic Maps deaktiveer in jou toestelinstellings. Android- en iOS-toestelle kan GPS in die vlugmodus gebruik.
-
-* Sommige mobiele toestelle het nie ingeboude GPS-ontvangers nie, soos die iPod Touch, slegs WiFi-iPad, Amazon Kindle Fire/Kindle Fire HD 7 en sommige Android-tablette. Op hierdie toestelle sal alle programme jou benaderde ligging wys wat met 'n Wi-Fi-netwerk bespeur is, solank jy aan die internet gekoppel is.
-
-* Liggingopsporing met GPS-satelliete (wanneer WiFi en mobiele netwerke gedeaktiveer is) kan 'n rukkie neem. Hoe langer die GPS nie gebruik is nie, hoe meer tyd neem dit. Die spoed van liggingopsporing hang af van die toestel, nie die toepassing nie. Die GPS-werking word ook deur die weer beïnvloed – dit werk die beste buite wanneer die lug helder is. Probleme kan ontstaan ​​wanneer jy probeer om jouself binnenshuis, in 'n nou straat te vind, of wanneer jy 'n motor bestuur, met baie metaal om of met 'n metaal/magneet op die toestel se tas.
+As jou posisie reg is maar die pyltjie verkeerd wys, lees [hoe om kompasprobleme op te los](@/faq/location/compass-and-orientation/index.af.md).

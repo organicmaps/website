@@ -1,26 +1,20 @@
 ---
-title: Alcuni luoghi mancano sulla mappa o hanno nomi errati
-slug: alcuni-luoghi-mancano-sulla-mappa-o-hanno-nomi-errati
-description: Suggerimenti per correggere errori nelle mappe, apportare modifiche e
-  aggiornamenti agli oggetti direttamente in Organic Maps o tramite OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Come faccio a segnalare un luogo mancante o un errore sulla mappa?"
+description: "Segnala i luoghi mancanti o i dettagli errati della mappa con una nota OpenStreetMap, oppure scegli un editor per apportare tu stesso la correzione."
+updated: "2026-12-31"
+slug: "alcuni-luoghi-mancano-sulla-mappa-o-hanno-nomi-errati"
 aliases:
-  - /it/faq/editing/map-errors/
+  - "/it/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-La nostra fonte dei dati della mappa è [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Questo è un progetto di mappatura simile a Wikipedia, ma per mappe, in cui chiunque può creare e modificare la mappa del mondo.
+Aggiungi una nota OpenStreetMap nella posizione esatta. Descrivi cosa c'è che non va e come lo sai. Utilizza [OpenStreetMap.org](https://www.openstreetmap.org/) o seleziona il luogo in Organic Maps e utilizza l'opzione di segnalazione se disponibile. Includi i dettagli che un altro mappatore può verificare, come il nome corretto dell'attività o il punto in cui dovrebbero incontrarsi due sentieri. Scopri [come aggiungere una nota](@/faq/editing/advanced-map-editing/index.it.md#osm-note).
 
-Se vedi informazioni errate o se scopri che alcuni oggetti mancano sulla mappa, puoi [lasciare una nota](https://www.openstreetmap.org/note/new) per i volontari OSM o [registrarti](https://www.openstreetmap.org/user/new) e modificare la mappa.
+Le note sono pubbliche e la risoluzione da parte di un volontario potrebbe richiedere del tempo. Per caricare una nota da Organic Maps, accedi a OpenStreetMap e connettiti a Internet. Sul sito web OpenStreetMap puoi lasciare una nota senza un account. Accedi se vuoi seguire le risposte. Ometti i recapiti privati. Per salvare un luogo per te, utilizza un segnalibro.
 
-Più persone contribuiscono, più mappe dettagliate riceveranno tutti. Crediamo che la mappa più dettagliata del mondo intero, creata dalla comunità aperta, sia solo questione di tempo.
+Se sai cosa deve cambiare, puoi [modificare o aggiungere un luogo in Organic Maps](@/faq/editing/organic-maps-map-editing/index.it.md). Per modificare una strada, un sentiero o il contorno di un edificio o per spostare un luogo esistente, utilizza un [editor di OpenStreetMap](@/faq/editing/advanced-map-editing/index.it.md).
 
-**Note:**
-
-* Puoi anche aggiungere nuovi luoghi, modificare PDI esistenti e informazioni sugli edifici (indirizzi, orari di apertura, nomi) direttamente in Organic Maps. Una volta effettuato l'accesso con l'account OSM, le tue modifiche verranno automaticamente caricate su OSM. Fai attenzione durante la modifica, poiché le tue modifiche saranno visibili a tutti gli altri utenti.
-
-* Il database OpenStreetMap viene aggiornato ogni minuto. Il nostro obiettivo è aggiornare le mappe nell'app 1-4 volte al mese. Se hai modificato qualcosa in OSM, le tue modifiche appariranno nei futuri aggiornamenti delle mappe.
+Aggiorna la mappa scaricata prima di segnalare un errore. Organic Maps utilizza un'istantanea di OpenStreetMap. Qualcuno potrebbe aver già corretto l'errore online e potresti aver bisogno di una [mappa più recente](@/faq/map/update-offline-maps/index.it.md#map-data-date) per vedere la modifica.

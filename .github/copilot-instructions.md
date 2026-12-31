@@ -16,8 +16,8 @@ This is a multilingual static website built with [Zola](https://www.getzola.org/
 
 Zola uses taxonomies to auto-generate category pages:
 
-1. **FAQ taxonomy**: Each FAQ question has `taxonomies: faq: ["App"]` in frontmatter
-   - Zola collects all unique values: "App", "Map", "Bookmarks and Tracks", etc.
+1. **FAQ taxonomy**: Each FAQ question has `taxonomies: faq: ["app"]` in frontmatter
+   - English categories are lowercase slugs such as `app`, `map` and `bookmarks-and-tracks`. They also identify shared topic links across languages.
    - Auto-generates: `/faq/` (list of categories) and `/faq/app/` (questions in category)
    - Templates: `templates/faq/list.html` (all categories), `templates/faq/single.html` (category questions)
    - Questions sorted by `extra.order: 40` in frontmatter
@@ -120,7 +120,7 @@ hook, the test suite — adds `tools/` to `sys.path` explicitly.
    title: Full question text
    description: SEO description
    taxonomies:
-     faq: ["App"] # or "Map", "Bookmarks and Tracks", etc.
+     faq: ["app"] # or "map", "bookmarks-and-tracks", etc.
    extra:
      order: 40 # Controls sort order within category
    ```

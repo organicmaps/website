@@ -1,37 +1,38 @@
 ---
-title: Sut alla i olygu'r map yn Organic Maps?
-slug: sut-alla-i-olygur-map-mewn-mapiau-organig
-description: Tiwtorial ar gyfer golygu OpenStreetMap o fewn yr ap Organic Maps yn
-  fwy
-updated: '2025-01-05'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 35
+title: "Beth yw OpenStreetMap? Sut mae ychwanegu neu gywiro lle?"
+description: "Ychwanega neu gywira lefydd yn Organic Maps, uwchlwytha olygiadau all-lein i OpenStreetMap a datrysa broblemau golygu ac uwchlwytho."
+updated: "2026-12-31"
+slug: "sut-alla-i-olygur-map-mewn-mapiau-organig"
 aliases:
-  - /cy/faq/editing/organic-maps-map-editing/
+  - "/cy/faq/editing/organic-maps-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 20
 ---
 
-Gyda Organic Maps, gelli yn hawdd ychwanegu lleoedd coll at y map, ychwanegu manylion ychwanegol fel oriau agor, neu drwsio cofnodion anghywir. Trwy wneud hyn, rwyt ti'n gwella'r data map ar gyfer pob defnyddiwr.
+Cronfa ddata fapiau fyd-eang sy’n cael ei chynnal gan gyfranwyr yw [OpenStreetMap](https://www.openstreetmap.org/). Mae Organic Maps yn defnyddio ei data i ddangos llefydd, ffyrdd a llwybrau troed ac i gynllunio llwybrau. Mae dy gyfraniadau at OpenStreetMap yn helpu i wella Organic Maps ac apiau eraill sy’n defnyddio’r un data.
 
-Gan mai [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) yw prif ffynhonnell data mapio yn Organic Maps, anfonir y golygiadau a wnei at OSM. Mae OSM yn brosiect cymunedol i adeiladu map agored ac am ddim. Mae'n gweithio'n debyg i Wikipedia, felly mae popeth rwyt ti'n ei olygu ar gael i filiynau o ddefnyddwyr ledled y byd. Ymuna â'r gymuned a helpa i wneud map gwell i bawb!
+Dilyna’r camau hyn i ychwanegu lle neu gywiro ei fanylion.
 
-**I olygu OpenStreetMap o dy ap Organic Maps:**
-1. Creu cyfrif yn [OpenStreetMap.org]( https://www.openstreetmap.org/user/new )
-2. Mewngofnoda i dy gyfrif yn Organic Maps (eicon byrgyr -> *gosodiadau* -> *OpenStreetMap-Profile*)
-3. Nawr gelli olygu lleoedd presennol neu ychwanegu rhai newydd
-	- Golygu lle presennol
-		- dewisa'r lle trwy dapio ar eicon y map
-		- tap * golygu man*
-		- Ychwanegu gwybodaeth ychwanegol
-		- Arbeda dy newidiadau ac ymadael gan ddefnyddio'r saeth wirio
-	- Ychwanegu lle i'r map
-		- eicon byrgyr -> *Ychwanegu lle i'r OpenStreetMap*
-		- Dewisa'r lleoliad mor gywir ag y gelli a gwasga'r saeth wirio
-		- Dewisa gategori
-			> Methu dod o hyd i gategori sy'n cyd-fynd? Yna creu [Nodyn OSM](@/faq/editing/advanced-map-editing/index.cy.md#osm-note).
-		- Ychwanegu gwybodaeth ychwanegol fel yr enw, oriau agor, a gwefan
-		- Arbeda dy newidiadau ac ymadael gan ddefnyddio'r saeth wirio
+1. Diweddara’r map rwyt ti wedi’i lawrlwytho ar gyfer y rhanbarth.
+2. Crëa [gyfrif OpenStreetMap](https://www.openstreetmap.org/user/new) os nad oes gen ti un eisoes. Yna mewngofnoda drwy osodiadau OpenStreetMap yn Organic Maps.
+3. Dewisa le sy’n bodoli eisoes a thapia **Golygu lle**, neu dewisa **Ychwanegu lle at OpenStreetMap** yn y brif ddewislen a gosoda’r lle newydd yn fanwl gywir.
+4. Ar gyfer lle newydd, dewisa gategori. Rho’r enw, yr oriau agor, y wefan ac unrhyw fanylion eraill sydd ar gael, neu cywira nhw. Yn y maes **Llawr**, defnyddia 0 ar gyfer y llawr gwaelod a −1 ar gyfer lefel gyntaf yr islawr.
+5. Cadw dy newidiadau. Cysyllta â’r rhyngrwyd er mwyn i’r ap allu eu huwchlwytho.
 
-Sylwa fod y golygydd wedi'i gynllunio fel golygydd POI syml ac, felly, wedi'i gyfyngu i POIs. Gelli, e.e., beidio ag ychwanegu ffyrdd, llynnoedd, amlinelliadau adeiladau, ac ati. Hefyd, nid yw symud lleoedd i leoliad newydd yn bosibl. Os na elli olygu rhywbeth gyda Organic Maps, edrycha ar y dudalen [Golygu mapiau mwy datblygedig](@/faq/editing/advanced-map-editing/index.cy.md).
+Nid yw cadw nod tudalen preifat yn ychwanegu lle cyhoeddus at OpenStreetMap. Mae golygydd yr ap yn gadael i ti olygu pwyntiau o ddiddordeb sy’n cael eu cefnogi. Defnyddia [olygydd OpenStreetMap](@/faq/editing/advanced-map-editing/index.cy.md) i symud lle neu ychwanegu ffyrdd, llynnoedd neu amlinellau adeiladau. Os yw’r categori neu’r maes sydd ei angen arnat ar goll, [gad nodyn yn disgrifio’r cywiriad](@/faq/editing/advanced-map-editing/index.cy.md#osm-note).
+
+## Pam nad yw **Golygu lle** ar gael? {#editing-disabled}
+
+Diweddara’r ap, yna lawrlwytha neu ddiweddara fap y rhanbarth. Gall hen fap dy atal rhag golygu. Hyd yn oed gyda’r map diweddaraf, does dim modd golygu rhai nodweddion a meysydd yn Organic Maps.
+
+Os yw’r botwm **Golygu lle** ar goll, gall dy gyfrif OpenStreetMap barhau i weithio fel arfer. Ar gyfer newidiadau nad yw’r ap yn eu cefnogi, defnyddia [olygydd OpenStreetMap](@/faq/editing/advanced-map-editing/index.cy.md) neu [ychwanega nodyn](@/faq/editing/advanced-map-editing/index.cy.md#osm-note).
+
+## Pryd mae golygiadau map all-lein yn cael eu huwchlwytho? Beth os bydd yr uwchlwytho’n methu? {#upload-edits}
+
+Pan fyddi di all-lein, mae Organic Maps yn cadw’r golygiadau a gefnogir ar dy ddyfais. I’w huwchlwytho, cysyllta â’r rhyngrwyd, mewngofnoda i OpenStreetMap a gad yr ap ar agor nes bod yr uwchlwytho wedi gorffen. Daw dy newidiadau’n gyhoeddus pan fydd yr uwchlwytho’n llwyddo.
+
+I wirio golygiadau sy’n aros a gwallau, teipia `?edits` yn y maes chwilio. Os bydd yr uwchlwytho’n methu, gwiria dy gysylltiad â’r rhyngrwyd a dy fod wedi mewngofnodi i OpenStreetMap, yna [rho wybod am y neges wall](@/faq/app/report-a-bug/index.cy.md). Paid â dadosod yr ap na chlirio ei ddata tra bo gen ti olygiadau heb eu hanfon.
+
+Bydd defnyddwyr eraill yn gweld dy newidiadau yn Organic Maps pan fyddan nhw’n lawrlwytho [diweddariad map sy’n cynnwys dy olygiadau](@/faq/map/update-offline-maps/index.cy.md#map-data-date).

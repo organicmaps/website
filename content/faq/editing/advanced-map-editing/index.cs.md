@@ -1,69 +1,43 @@
 ---
-title: Jak mohu provádět pokročilejší úpravy map?
-slug: jak-mohu-provádět-pokročilejší-úpravy-map
-description: Výukový program pro úpravu OpenStreetMap pomocí pokročilejších nástrojů,
-  jako je iD, Go Map a Vespucci
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 40
+title: "Jak přidám silnice, budovy nebo cesty? Mohu přesunout místo?"
+description: "Upravujte silnice, cesty a budovy v OpenStreetMap. Zjistěte, jak ostatní přispěvatelé kontrolují úpravy a co dělat, pokud se změny rozcházejí."
+updated: "2026-12-31"
+slug: "jak-mohu-provádět-pokročilejší-úpravy-map"
 aliases:
-  - /cs/faq/editing/advanced-map-editing/
+  - "/cs/faq/editing/advanced-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 30
 ---
 
-Organic Maps obsahuje jednoduchý a snadno použitelný editor, který můžete použít k úpravě mapy. Editor je však omezený a umožňuje přidávat pouze jednoduché bodové prvky, to znamená žádné obrysy budov, silnice, jezera, města atd. Pokud chcete změnit něco, co nelze upravit pomocí zabudovaného editoru, toto je ta správná stránka s často kladenými dotazy.
+<span id="openstreetmap-editors"></span><span id="editory-openstreetmap"></span><span id="id-editor"></span>K přesunutí stávajícího místa nebo k přidání či změně silnic, cest a obrysů budov použijte editor OpenStreetMap. Organic Maps tyto úpravy nepodporuje. Na počítači otevřete [iD Editor](https://www.openstreetmap.org/edit) ve svém prohlížeči.
 
-Protože všechna mapová data použitá v Organic Maps pocházejí z [OpenStreetMap.org (OSM)](https://www.openstreetmap.org), můžete zde mapu přímo aktualizovat. Vaše úpravy pak budou zahrnuty do Organic Maps s příští aktualizací map.
+1. Vytvořte si účet nebo se přihlaste na [OpenStreetMap.org](https://www.openstreetmap.org/).
+2. Přejděte na místo, které chcete změnit, a klikněte na **Upravit**.
+3. Pokud mapu upravujete poprvé, projděte si úvodní návod v iD Editor.
+4. Proveďte své změny a uložte je s jasným popisem.
 
-## Editory OpenStreetMap
+Na telefonu můžete použít [Go Map!!](https://apps.apple.com/us/app/go-map/id592990211) na iOS nebo [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) v systému Android. LearnOSM nabízí tutoriály pro [Go Map!!](https://learnosm.org/en/mobile-mapping/gomap/) a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/). Pro jednodušší úpravy vyzkoušejte [Every Door](https://every-door.app/) nebo [StreetComplete](https://streetcomplete.app/).
 
-Pro úpravy OSM existuje několik možností. Pokud máte po ruce notebook nebo stolní počítač, je lepší použít [iD Editor](https://www.openstreetmap.org/edit), který běží ve vašem prohlížeči. iD Editor je snadný pro začátečníky a větší obrazovka, myš a klávesnice usnadňují úpravy map.
+## Jak fungují štítky v OpenStreetMap? {#tags-how-the-osm-data-model-works}
 
-Pro pokročilé úpravy map z mobilního zařízení použijte [Go Map](https://apps.apple.com/us/app/go-map/id592990211) pro iOS nebo [Vespucci](https://play.google.com/store/apps/details?id=de.blau.android) pro Android. Go Map je snadné pro začátečníky, zatímco Vespucci cílí na pokročilejší uživatele. LearnOSM poskytuje výukové programy pro [Go Map](https://learnosm.org/en/mobile-mapping/gomap/) a [Vespucci](https://learnosm.org/en/mobile-mapping/vespucci/).
+<span id="tagy-jak-funguje-datovy-model-osm"></span>OpenStreetMap používá štítky k popisu typu prvku, pravidel přístupu, povrchu, otevíracích hodin a dalších podrobností. Každý štítek tvoří dvojice klíče a hodnoty. Například restaurace může mít štítek `amenity=restaurant`, přičemž `cuisine=*` a `opening_hours=*` poskytují více podrobností. Editor nabízí formuláře pro běžné štítky. V nástroji iD Editor je zobrazíte rozbalením části **Štítky** v postranním panelu prvku.
 
-Pro jednodušší úpravy a více zábavy můžete také vyzkoušet [aplikaci Every Door](https://every-door.app/) pro iOS a Android a [aplikaci StreetComplete](https://streetcomplete.app/) pro Android.
+<span id="community-and-wiki"></span><span id="komunita-a-wiki"></span>Pokud si nejste jisti, jak něco mapovat, zkontrolujte [OpenStreetMap Wiki](https://wiki.openstreetmap.org/) nebo se zeptejte na [komunitním fóru OpenStreetMap](https://community.openstreetmap.org/c/help-and-support).
 
-#### iD Editor
+## Kdo kontroluje mé úpravy? Co když někdo jiný změní stejné místo? {#osm-review}
 
-Chcete-li upravit OpenStreetMap s iD, postupujte takto:
+<span id="what-happens-with-my-edits"></span><span id="co-se-stane-s-mymi-upravami"></span>Příspěvky do OpenStreetMap jsou veřejné. Ostatní přispěvatelé je mohou kontrolovat a opravovat, ale ne každá úprava projde před zveřejněním kontrolou. Při nahrání změn se Organic Maps snaží sloučit podporované úpravy s aktuální verzí objektu v OpenStreetMap. Pokud objekt změnil nebo smazal někdo jiný, nahrání může selhat. Pokud se vaše úprava nezobrazila, zkontrolujte její stav.
 
-1. Vytvořte si nový účet nebo se přihlaste na [OpenStreetMap.org](https://www.openstreetmap.org)
-2. Přejděte do umístění, které chcete upravit, na OpenStreetMap.org a klikněte na *Upravit* nahoře
-3. *Spusťte průvodce* a postupujte podle krátkého návodu, který vysvětluje iD Editor
-4. Upravte mapu
-5. Nahrajte změny
+Podívejte se do zpráv v OpenStreetMap, zda vám ostatní přispěvatelé neposlali nějaké dotazy. Vaše uživatelské jméno a příspěvky jsou veřejné. Po úspěšném nahrání uvidí ostatní uživatelé vaše změny v Organic Maps až po stažení aktualizace mapy, která je obsahuje. Zjistěte, [jak fungují aktualizace map a kde najít datum vašich mapových dat](@/faq/map/update-offline-maps/index.cs.md#map-data-date).
 
-To je vše, nyní jste součástí komunity OSM.
+## Jak přidám poznámku do OpenStreetMap? {#osm-note}
 
-## Co se stane s mými úpravami?
+Pokud nemůžete mapu upravit sami, můžete zanechat poznámku, aby se na problém podíval jiný přispěvatel.
 
-Jakmile stisknete tlačítko *Nahrát*, vaše změny se okamžitě přidají do veřejné databáze OSM. Buďte tedy při úpravách ohleduplní. V Organic Maps budou vaše změny viditelné po příští měsíční aktualizaci map.
+1. Otevřete [OpenStreetMap.org](https://www.openstreetmap.org/) a přibližte mapu na přesné místo. Pokud chcete sledovat odpovědi, přihlaste se.
+2. Vyberte **Přidat poznámku na mapu** a přesně umístěte značku.
+3. Popište, co je špatně, co by tam mělo být a jak to víte. U podniků uvěďte jejich název a nabízené služby. Vyberte **Přidat poznámku**.
 
-Váš e-mail není zveřejněn, ale ostatní lidé uvidí vaše uživatelské jméno OSM. Protože OSM nabízí možnost diskutovat o změnách, můžete dostávat otázky týkající se vašich úprav od ostatních přispěvatelů OSM. Budete o tom informováni prostřednictvím e-mailové adresy, kterou jste použili pro registraci svého účtu OSM. Protože OSM je komunitní projekt, který staví na spolupráci, měli byste na takové otázky vždy odpovídat.
-
-## Komunita a Wiki
-
-OpenStreetMap je komunita. Pokud potřebujete pomoc nebo máte nějaké dotazy, můžete se zeptat na [OSM fóru](https://community.openstreetmap.org/c/help-and-support) nebo se podívat na dokumentaci [OSM Wiki](https://wiki.openstreetmap.org/).
-
-## Tagy – Jak funguje datový model OSM
-
-Databáze OpenStreetMap obsahuje objekty jako Nodes, Ways, Areas a Relations, které abstrahují od funkcí reálného světa. Tyto objekty mají atributy, takzvané značky, které je dále popisují. Značka je kombinace klíče a hodnoty.
-
-Protože to zní složitější, než to je, uvedeme příklad:
-Restaurace je např. mapováno jako poznámka nebo oblast se značkou `amenity=restaurant`. Další značky jako `cuisine=*` nebo `opening_hours=*` pak lze použít pro další podrobnosti.
-
-> Všimněte si, že editor iD skryje před uživateli vnitřní datovou strukturu, aby byl pro začátečníky přívětivější. Ale pro čtení dokumentace Wiki je užitečný stručný přehled datové struktury.
-V iD Editoru můžete zobrazit značky, které před vámi iD skrývá, rozbalením sekce *Tagy* na bočním panelu *Funkce úprav*.
-
-## Poznámky OSM {#osm-note}
-
-Pokud nemáte čas nebo je problém příliš komplikovaný na to, abyste si data OSM upravovali sami, OSM poznámky ([Wiki](https://wiki.openstreetmap.org/wiki/Notes)) jsou správnou cestou. Takovou poznámku můžete umístit do místa chyby mapy a podrobně popsat problém. Ostatní dobrovolníci OSM pak mohou pomoci a problém vyřešit. Budete dostávat e-mailová upozornění prostřednictvím vašeho účtu OSM v případě, že budou mít další otázky nebo bude vyřešena poznámka OSM.
-
-1. Vytvořte si nový účet nebo se přihlaste na [OpenStreetMap.org](https://www.openstreetmap.org)
-   > Můžete také otevřít anonymní poznámky, ale to se nedoporučuje, protože nebudete informováni, když je problém vyřešen nebo existují další otázky.
-2. Přibližte umístění mapy na [OpenStreetMap.org](https://www.openstreetmap.org) a stiskněte *Přidat poznámku do mapy* (druhá ikona zespodu v pravé nabídce). Poté přetáhněte modrou značku na mapě na přesné místo.
-   > Snažte se být co nejpřesnější.
-3. Uveďte podrobný popis problému s mapou a stiskněte *Přidat poznámku*
-   > Pro obchody např. uveďte název a uveďte, co se tam prodává nebo jaké služby jsou nabízeny.
+Poznámky jsou veřejné, proto vynechte soukromé kontaktní údaje. Může chvíli trvat, než dobrovolník podnět prověří. Přidání poznámky mapu okamžitě nezmění ani neuloží soukromou záložku. Můžete také [nahlásit chybu mapy v Organic Maps](@/faq/editing/map-errors/index.cs.md).

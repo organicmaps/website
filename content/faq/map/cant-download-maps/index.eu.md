@@ -1,18 +1,23 @@
 ---
-title: Ezin ditut mapak deskargatu (eguneratu).
-slug: ezin-ditut-mapak-deskargatu-eguneratu
-description: Zer egin Organic Maps-ek mapak Internetetik deskargatu edo eguneratzen
-  ez baditu?
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 30
+title: "Zer egin mapa bat deskargatu edo eguneratu ezin badut?"
+description: "Konpondu Organic Maps aplikazioan mapak deskargatzeko eta eguneratzeko arazoak. Egiaztatu konexioa, leku librea, sareko iragazkiak eta Android-en biltegiratze-ezarpenak."
+updated: "2026-12-31"
+slug: "ezin-ditut-mapak-deskargatu-eguneratu"
 aliases:
-  - /eu/faq/map/cant-download-maps/
+  - "/eu/faq/map/cant-download-maps/"
+taxonomies:
+  faq: ["map"]
+extra:
+  order: 20
 ---
 
-Zure deskargak huts egin dezake sareko aldi baterako akats baten ondorioz edo sare-hornitzaile/bideratzaileen ezarpen zehatz baten ondorioz (suebaki-blokeatzea). Saiatu berriro geroago edo erabili beste Wi-Fi sarbide-puntu bat. Horrez gain, ziurtatu mapak deskargatzeko leku libre nahikoa duzula.
+1. Eguneratu Organic Maps. Azken bertsioek leku librea egiaztatzeko eta huts egindako deskargak berriro saiatzeko arazoak zuzendu dituzte.
+2. Egiaztatu konexioa eta biltegiko leku librea, eta gero saiatu eskualdeak banan-banan deskargatzen.
+3. Aldatu beste Wi-Fi sare batera edo probatu datu mugikorrekin, arazoa sareak sortzen duen jakiteko.
+4. Egiaztatu VPN batek, suebaki batek, DNS zerbitzu pribatu batek edo sareko iragazki batek deskarga blokeatzen duen.
+5. Android-en, utzi aplikazioa irekita probak egin bitartean. Mapak SD txartelean gordetzen badituzu, probatu barne-biltegiratzea.
+6. iOS-en, sakatu **Saiatu berriro** mapen zerrendan. Eskatuz gero, baimendu datu mugikorren erabilera edo konektatu berriro Wi-Fi sarera.
 
-Gainera, oso mapa zaharkituak badituzu eta aplikazioak ezin baditu eguneratu, zaharkitutako mapak ezabatzeak eta berriro deskargatzeak lagun dezake.
+Arazoak jarraitzen badu, [jarri harremanetan laguntza-taldearekin](@/faq/app/report-a-bug/index.eu.md). Adierazi eskualdearen izena, errore-mezu zehatza, aplikazioaren bertsioa, gailuaren modeloa eta konexio mota. [Esportatu laster-markak eta arrastoak](@/faq/bookmarks/how-to-export/index.eu.md) aplikazioa desinstalatu edo haren datuak garbitu aurretik.
+
+Ikasi [aplikazioa eta lineaz kanpoko mapak nola eguneratu](@/faq/map/update-offline-maps/index.eu.md) edo [Android-en mapak non gorde nola aukeratu](@/faq/map/map-storage/index.eu.md).

@@ -1,21 +1,16 @@
 ---
-title: Quinas versions d'iOS e d'Android son suportadas?
-slug: quinas-versions-dios-e-dandroid-son-suportadas
-description: Requisits minimals per executar Organic Maps sus aparelhs Android e iOS
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 10
+title: "Quinas versions d’iOS, d’iPadOS e d’Android son compatiblas ?"
+description: "Verifica los requisits d’Organic Maps pel sistèma operatiu e l’afichatge grafic e descobrís se te calen los servicis Google Play."
+updated: "2026-12-31"
+slug: "quinas-versions-dios-e-dandroid-son-suportadas"
 aliases:
-  - /oc/faq/app/which-ios-and-android-versions-are-supported/
+  - "/oc/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-Te cal almens iOS 15 o Android 5 per far foncionar l'aplicacion. Los aparelhs amb de versions ulterioras pòdon far foncionar Organic Maps.
+Las versions minimalas son iOS 15, iPadOS 15 e Android 5.0. Per installar Organic Maps dempuèi Google Play, ton aparelh deu èsser compatible amb OpenGL ES 3.0 o una version ulteriora. L’aplicacion pòt tanben utilizar Vulkan suls aparelhs compatibles. Consulta la ficha de l’aplicacion dins la botiga per ton aparelh.
 
-Suls aparelhs Android, Organic Maps pòt foncionar amb los Servicis Google installats e sens supòrt de Google.
-
-Los aparelhs Android devon suportar OpenGL ES 3.0 o una version mai recenta, o l'API Vulkan, per foncionar.
-
-Per utilizar OM amb Android Auto, consulta las exigéncias [aicí](@/faq/app/how-to-use-android-auto/index.oc.md).
+Organic Maps pòt foncionar sus Android sens los servicis Google Play. Per utilizar Organic Maps amb Android Auto, verifica [las condicions suplementàrias per ton telefòn e ta veitura](@/faq/app/how-to-use-android-auto/index.oc.md).

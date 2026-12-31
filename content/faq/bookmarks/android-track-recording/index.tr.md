@@ -1,26 +1,20 @@
 ---
-title: Android'de parçalar neden arka planda güvenilir bir şekilde kaydedilmiyor?
-slug: androidde-parçalar-neden-arka-planda-güvenilir-bir-şekilde-kaydedilmiyor
-description: Samsung, Huawei, Google, Xiaomi, OnePlus, Meizu, Asus, Wiko, Lenovo, Oppo, Vivo, Realme, Sony, Motorola, HTC ve diğer cihazlardaki varsayılan pil optimizasyon ayarları arka planda Organic Maps uygulamasını durdurabilir veya öldürebilir.
-updated: "2024-10-05"
-
+title: "Ekran kapalıyken kayıt neden duruyor veya izde boşluklar oluşuyor?"
+description: "Ekran kapalıyken izde boşluklar oluşuyorsa Organic Maps’in konum iznini, Android pil kısıtlamalarını ve GPS sinyalini kontrol et."
+updated: "2026-12-31"
+slug: "androidde-parçalar-neden-arka-planda-güvenilir-bir-şekilde-kaydedilmiyor"
+aliases:
+  - "/tr/faq/bookmarks/android-track-recording/"
 taxonomies:
   faq: ["yer-imleri-ve-kayıtlar"]
-
 extra:
-  order: 30
-aliases:
-  - /tr/faq/bookmarks/android-track-recording/
+  order: 70
 ---
 
-Samsung, Huawei, Google, Xiaomi, OnePlus, Meizu, Asus, Wiko, Lenovo, Oppo, Vivo, Realme, Sony, Motorola, HTC ve diğer cihazlardaki varsayılan pil optimizasyon ayarları arka planda Organic Maps uygulamasını durdurabilir veya öldürebilir.
+Android’de Organic Maps’in tam konumunu kullanmasına izin ver. Kayıt bildiriminde konumunun kullanılamadığı belirtiliyorsa **Yeniden Dene** düğmesine dokun.
 
-Bu durum özellikle modern Android sürümleri için geçerlidir:
-- Android 16
-- Android 15
-- Android 14
-- Android 13
-- Android 12
-- Android 11
+Pil veya arka plan kısıtlamaları ekran kapalıyken kaydı durdurabilir. Organic Maps için bu kısıtlamaları kaldırmak üzere “İz kaydı durabilir” uyarısından ayarları aç veya cihazının uygulama ayarlarına git. Menü adları üreticiye göre değişir. [Don’t kill my app](https://dontkillmyapp.com/) sitesinde Samsung, Huawei, Xiaomi ve diğer Android cihazlar için talimatlar bulabilirsin.
 
-Organic Maps'in (ve diğer uygulamaların) arka planda nasıl çalışacağına ilişkin tam adımlar burada listelenmiştir: [dontkillmyapp.com](https://dontkillmyapp.com)
+Hem Android hem de iOS’ta konum hizmetlerini açık tut ve kayıt sırasında uygulamayı zorla kapatma. Zayıf uydu sinyali eksik veya hatalı noktalara neden olabilir. Uzun bir yolculuğu kaydetmeden önce telefonun kilitliyken kısa bir kayıt yapmayı dene. Kayıt hâlâ başarısız oluyorsa [sorunu bize bildir](@/faq/app/report-a-bug/index.tr.md). Cihaz modelini, işletim sistemi sürümünü, verdiğin izinleri ve sorunun yalnızca arka planda oluşup oluşmadığını belirt.
+
+Android veya iPhone’da [iz kaydını nasıl başlatıp saklayacağını](@/faq/bookmarks/record-a-track/index.tr.md) öğren. Uygulama açıkken de konumun hatalıysa [konum ayarlarını kontrol et](@/faq/map/can-not-find-position/index.tr.md).

@@ -1,34 +1,34 @@
 ---
-title: Com puc utilitzar la versió flatpak de l'aplicació?
-slug: com-puc-utilitzar-la-versió-flatpak-de-laplicació
-description: Preguntes més freqüents per a l'aplicació Organic Maps
+title: "Com instal·lo i utilitzo Organic Maps a Linux amb Flatpak?"
+description: "Instal·la Organic Maps amb Flatpak a Linux, baixa mapes sense connexió, planifica rutes i gestiona els marcadors mitjançant els controls de l'escriptori."
+updated: "2026-12-31"
+slug: "com-puc-utilitzar-la-versió-flatpak-de-laplicació"
+aliases:
+  - "/ca/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /ca/faq/linux/how-to-use-flatpak/
 ---
 
-Per instal·lar OM a Linux amb flatpak, obre el terminal i introdueix `flatpak install flathub app.organicmaps.desktop`
+Amb Flatpak i Flathub configurats, executa `flatpak install flathub app.organicmaps.desktop`. Inicia Organic Maps des del menú d'aplicacions.
 
-Un cop instal·lada l'aplicació, pots utilitzar la roda de desplaçament del ratolí o els controls de la barra de menú dreta per ampliar l'àrea per la qual vols navegar per descarregar mapes d'aquesta àrea. També pots fer clic a la icona «descarrega» a la part inferior dreta. Un cop hagis baixat els mapes de les regions que t'importen, l'aplicació hauria de funcionar fins i tot sense connexió a Internet.
+Amplia el mapa amb la roda de desplaçament o la barra d'eines i descarrega el mapa de cada regió que necessites. També pots fer clic a **Baixa mapes** a la barra d'eines. Un cop descarregats, els mapes funcionen sense connexió.
 
-Pots passar el ratolí per sobre de les diferents icones per veure un text d'ajuda.
+Passa el cursor per sobre d'un botó per veure què fa. Les versions recents per a Linux utilitzen GeoClue per trobar la teva posició. Si el teu escriptori admet aquesta funció i vols veure la teva posició al mapa, permet l'accés a la ubicació quan se’t demani.
 
-Per dur a terme l'itinerari i la navegació torn a torn, tens un parell d'opcions. si coneixes les coordenades GPS dels teus punts d'inici i d'arribada, pots fer clic a la icona de configuració (a sobre de la marca de verificació verda) i introduir les coordenades del teu punt d'inici i destinació. Per establir el punt de partida al mapa, fes clic a la icona de navegació i selecciona «punt d'inici», després mantén premuda la tecla majúscules i fes clic amb el botó esquerre al mapa. Per definir la destinació, canvia a «punt final» i fes clic a una ubicació al mapa.
+Per previsualitzar una ruta, tria **Sortida** al menú de punt de ruta, després mantén premuda la tecla Maj i fes clic amb el botó esquerre al teu punt de partida al mapa. Tria **Destinació** (que es mostra com a «Finish point» a la captura de pantalla) i fes clic al punt final amb la tecla Maj. Per navegar des de la teva posició actual, comença amb una ruta buida i defineix només la destinació. Quan l'aplicació conegui la teva posició i la ruta estigui preparada, fes clic a **Seguir la ruta**.
 
-![Defineix el punt inicial i el punt final](nav_points.png)
+![Menú de punt de ruta que mostra el punt d'inici, el punt intermedi i el punt d'arribada](nav_points.png)
 
-Pots fer clic a la icona blava directament a sobre de la icona de configuració per esborrar la navegació.
+Fes clic a **Esborra la ruta** per eliminar la ruta i els seus punts.
 
-![netejar la navegació](clear_route.png)
+![Botó Esborra la ruta a la barra d'eines](clear_route.png)
 
-Per cercar adreces i destinacions, fes clic a la lupa i introdueix l'adreça o el terme de cerca.
+Per cercar un lloc, fes clic a la lupa i introdueix un nom o una adreça.
 
-Per marcar una ubicació a les adreces d'interès, mantén premuda la tecla Alt i fes clic amb el botó dret al lloc que vols marcar. És possible que l'adreça d'interès no sigui visible immediatament; per visualitzar i gestionar les adreces d'interès cal que facis clic a la icona d'estrella vermella.
+Per desar un marcador, mantén premuda la tecla Alt i fes clic amb el botó dret a un lloc. Fes clic a l'estrella de la barra d'eines per veure els teus marcadors i traces.
 
-![visualitzant les adreces d'interès](view_bookmarks.png)
+![Botó estrella per mostrar marcadors i traces](view_bookmarks.png)
 
-L'aplicació d'escriptori Linux s'utilitza principalment amb finalitats de desenvolupament (proves automatitzades i verificació de la lògica sense haver de compilar per a mòbils). Tots els voluntaris per millorar la usabilitat de la versió de Linux són benvinguts!
+L'aplicació d'escriptori està en versió beta. Els seus controls i funcions difereixen dels de les aplicacions mòbils. Agraïm la teva ajuda per millorar la interfície de Linux.

@@ -1,66 +1,62 @@
 ---
-title: Zamiana tekstu na mowę na Androidzie
-slug: zamiana-tekstu-na-mowę-na-androidzie
-description: Poradnik, jak sprawić, by TTS działał na Androidzie
+title: "Jak skonfigurować syntezę mowy offline w systemie Android?"
+description: "Wybierz silnik syntezy mowy w systemie Android, pobierz głos i przetestuj go offline w Organic Maps."
+updated: "2026-12-31"
+slug: "zamiana-tekstu-na-mowę-na-androidzie"
+aliases:
+  - "/pl/faq/voice/text-to-speech-android-tts/"
 taxonomies:
   faq: ["komunikaty-głosowe"]
 extra:
-  order: 10
-aliases:
-  - /pl/faq/voice/text-to-speech-android-tts/
+  order: 20
 ---
 
-## Podsumowanie
+<span id="summary"></span><span id="podsumowanie"></span><span id="instructions"></span><span id="instrukcje"></span>W ustawieniach systemu Android wyszukaj hasło **Synteza mowy**. Wybierz jeden z zainstalowanych silników syntezy mowy, pobierz głos dla swojego języka i odtwórz próbkę. W Organic Maps wybierz ten sam język wskazówek głosowych i przetestuj głos. Jeśli nowy głos nie działa po zmianie systemowego silnika syntezy mowy, uruchom ponownie Organic Maps.
 
-Organic Maps korzysta z systemowego mechanizmu zamiany tekstu na mowę (TTS) do obsługi instrukcji głosowych. Domyślne silniki różnią się w zależności od urządzenia. Dostępne opcje obejmują funkcję zamiany tekstu na mowę Google, silnik producenta urządzenia lub silnik innej firmy.
+<details id="screenshots">
+<summary><span id="zrzuty-ekranu"></span>Przykładowe ekrany ustawień systemu Android</summary>
 
-Oficjalna rekomendacja Organic Maps to [RHVoice](https://rhvoice.org/), czyli darmowy silnik mowy o otwartym kodzie źródłowym, który można pobrać z [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) i [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Zrzuty ekranu pokazują ustawienie **Dostępność → Wyjście syntezy mowy** na jednym z urządzeń z Androidem. Nazwy i położenie opcji w menu zależą od wersji systemu Android i producenta urządzenia. Zwykle najłatwiej znaleźć tę opcję, wyszukując ustawienia **Syntezy mowy**.
 
-## Instrukcje
+| Ustawienia systemu Android | Ustawienia dostępności |
+| --- | --- |
+| ![Ustawienia systemu Android z wyróżnioną opcją Dostępność](tts_config_1.png) | ![Ustawienia dostępności z wyróżnioną opcją wyjścia syntezy mowy](tts_config_2.png) |
 
-- Otwórz aplikację Ustawienia na urządzeniu z Androidem
-- Wybierz opcję Ustawienia dodatkowe, a następnie opcję Dostępność
-- Wybierz preferowany silnik, tempo mowy i ton
-- **Uruchom ponownie aplikację Organic Maps**
-- Otwórz Ustawienia => Instrukcje głosowe w Organic Maps i skonfiguruj
-- Uruchom ponownie aplikację Organic Maps ponownie (lub zrestartuj urządzenie), jeśli głos nie działa
+</details>
 
-Jeśli nie możesz znaleźć odpowiedniego ustawienia, otwórz aplikację ustawień i wyszukaj opcję zamiany tekstu na mowę.
+## Jakie silniki syntezy mowy obsługują mój język? {#engines}
 
-PS: Pamiętaj, że te kroki będą się różnić w zależności od marki telefonu, z którego korzystasz.
+Dostępność silników syntezy mowy i pakietów językowych do pracy offline zależy od urządzenia. Możesz wypróbować Google Speech Services, silnik producenta urządzenia lub silnik z otwartym kodem źródłowym, taki jak [RHVoice](https://rhvoice.org/). Aplikację RHVoice znajdziesz w [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) i [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). Najpierw [otwórz RHVoice i pobierz głos](https://rhvoice.org/installation/), a następnie wybierz RHVoice jako systemowy silnik syntezy mowy.
 
-Wspomniane opcje mogą się nie pojawić, jeśli nie masz jeszcze zainstalowanego TTS na swoim urządzeniu. Aby zainstalować dowolny z nich, który obsługuje Twój język ojczysty, zapoznaj się z poniższą tabelą.
+W tabeli poniżej znajdziesz silniki syntezy mowy obsługujące Twój język. Przed instalacją sprawdź, jakie głosy są obecnie dostępne i czy działają offline. Obsługa zależy od urządzenia i wersji. Niektóre pozycje opisują funkcje planowane na przyszłe wydania.
 
-## Zrzuty ekranu
-
-|             |             |
-| ----------- | ----------- |
-![Ustawienia](tts_config_1.png "Ustawienia") | ![Dostępność](tts_config_2.png "Dostępność")
-
-## Silniki {#engines}
-
-Poniżej znajduje się obszerna lista pokazująca kilka silników i obsługiwane przez nie języki (linki do pobrania znajdują się pod tabelą):
+<details>
+<summary>Porównaj silniki syntezy mowy według języka</summary>
 
 {{ <tts_table lang /> }}
 
-## Obejścia
+</details>
 
-Jeśli masz problemy z inicjalizacją silnika RHVoice TTS w systemie LineageOS lub innych niestandardowych pamięciach ROM, wypróbuj to obejście. RHVoice może nie zostać poprawnie zainicjowany, a aplikacja może ulec awarii, szczególnie jeśli nie korzystałeś wcześniej z żadnego silnika TTS w telefonie (np. nowa instalacja, reset do ustawień fabrycznych itp.). Jeśli używasz niestandardowej pamięci ROM, takiej jak LineageOS <ins>bez usług Google Play i usług mowy Google</ins>, i chcesz używać RHVoice jako preferowanego silnika TTS, wykonaj poniższe instrukcje jako obejście:
+## Jak przetestować głos offline? {#testing}
 
-1. Zainstaluj [silnik eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak) dostępny na F-Droid
-2. Ustaw go jako preferowany silnik systemowy
-    - Przejdź do głównych **Ustawień** LineageOS.
-    - Przewiń w dół do **Dostępność**.
-    - Wybierz **przetwarzanie tekstu na mowę** i **Preferowany silnik** (lewa strona) i upewnij się, że wybrano **eSpeak**.
-3. Wróć i naciśnij **odtwórz**, aby sprawdzić, czy działa
-4. Zainstaluj [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) dostępny na F-droid.
-    - Otwórz, wybierz język, którego chcesz używać, dotknij ikony chmury (po lewej stronie), aby pobrać głosy.
-    - Naciśnij przycisk odtwarzania, aby sprawdzić, czy działa
-5. Ustaw **RHVoice** jako preferowany silnik (patrz krok 2)
-6. Teraz powinieneś móc korzystać z RHVoice bez żadnych problemów
+<span id="testowanie"></span>Przed podróżą odłącz się od internetu. W Organic Maps otwórz **Ustawienia → Komunikaty głosowe** i włącz wskazówki głosowe. Wybierz pobrany język, sprawdź suwak głośności i wybierz **Testuj wskazówki głosowe (TTS, Text-To-Speech)**. Jeśli nie widzisz opcji testu lub nic nie słyszysz, spróbuj odtworzyć próbkę w ustawieniach systemu Android. Sprawdź pobrany głos, głośność multimediów i połączenie Bluetooth. Jeśli nadal nie słyszysz wskazówek lub milkną one po wyłączeniu ekranu, [sprawdź, jak rozwiązać problemy ze wskazówkami głosowymi](@/faq/voice/cant-hear-instructions/index.pl.md).
 
-## Testowanie
+<details>
+<summary>Przykładowy ekran testu głosu w Organic Maps</summary>
 
-Aby przetestować instrukcje głosowe, możesz dotknąć „Testuj wskazówki głosowe (TTS, zamiana tekstu na mowę)” w menu OM „Ustawienia → Instrukcje głosowe” lub możesz rozpocząć nawigację, aby otrzymać dowolny sygnał głosowy. Organic Maps nie będzie podawać żadnych instrukcji głosowych, gdy stoisz w miejscu.
+Zrzut ekranu pokazuje przycisk testowania wskazówek głosowych. W Twojej wersji aplikacji może wyglądać inaczej.
 
-![Test TTS](tts_test.png "Test TTS")
+![Ustawienia Organic Maps z wyróżnioną opcją testowania wskazówek głosowych](tts_test.png)
+
+</details>
+
+## Co zrobić, jeśli aplikacja Ustawienia zamyka się po otwarciu syntezy mowy w LineageOS? {#workarounds}
+
+<span id="obejscia"></span>Użytkownik LineageOS 18.1, który miał zainstalowany tylko jeden silnik syntezy mowy, [zgłosił, że aplikacja Ustawienia zamykała się przy otwieraniu opcji wyjścia syntezy mowy](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Jeśli ten problem występuje z RHVoice, wypróbuj poniższe rozwiązanie.
+
+1. Obok RHVoice zainstaluj drugi silnik, np. [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/).
+2. Ponownie otwórz **Wyjście syntezy mowy**, wybierz eSpeak jako preferowany silnik i odtwórz próbkę.
+3. Otwórz RHVoice, pobierz i przetestuj głos dla swojego języka, a następnie wybierz RHVoice jako preferowany silnik systemowy.
+4. Ponownie przetestuj mowę w ustawieniach systemu Android i w Organic Maps.
+
+To rozwiązanie pomogło niektórym użytkownikom, ale nie rozwiąże każdego problemu z syntezą mowy. Jeśli aplikacja Ustawienia nadal się zamyka, zgłoś problem twórcom LineageOS, podając model urządzenia i wersję systemu. Jeśli w ustawieniach systemu Android słychać próbkę, ale Organic Maps milczy, [sprawdź ustawienia wskazówek głosowych](@/faq/voice/cant-hear-instructions/index.pl.md).

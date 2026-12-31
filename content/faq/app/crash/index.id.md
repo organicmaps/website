@@ -1,31 +1,16 @@
 ---
-title: Apa yang dapat saya lakukan jika aplikasi berhenti/rusak?
-slug: apa-yang-dapat-saya-lakukan-jika-aplikasi-berhentirusak
-description: Tindakan apa yang harus dilakukan jika aplikasi mogok. Cara melaporkan bug kritis kepada pengembang
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Apa yang harus saya lakukan jika Organic Maps tiba-tiba tertutup atau berjalan lambat?"
+description: "Atasi masalah Organic Maps yang tiba-tiba tertutup atau lambat, periksa ruang penyimpanan, dan lindungi penandamu sebelum memasang ulang aplikasi."
+updated: "2026-12-31"
+slug: "apa-yang-dapat-saya-lakukan-jika-aplikasi-berhentirusak"
 aliases:
-  - /id/faq/app/crash/
+  - "/id/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Di Android, jika kamu menyimpan peta di kartu SD, kemungkinan besar penyebabnya adalah kartu SD yang rusak. Kamu dapat:
-1. Hapus semua peta yang diunduh dan unduh ulang lagi ke kartu SD (mungkin tidak berfungsi lagi).
-2. Hapus semua peta yang diunduh, pilih Penyimpanan perangkat internal, dan unduh ulang peta.
-3. Format kartu SD dan unduh ulang peta.
-4. Beli kartu SD baru (disarankan)
+Perbarui aplikasi, mulai ulang, lalu periksa sisa ruang penyimpanan. Apakah masalah muncul setelah tindakan tertentu, di wilayah tertentu, atau saat membuka berkas yang diimpor? Di Android, periksa apakah masalahnya bergantung pada lokasi penyimpanan peta. Jika peta ada di kartu SD, coba pindahkan ke penyimpanan internal dan lihat apakah masalah masih terjadi.
 
-Jika aplikasi masih mogok, silakan periksa [Github kami](https://github.com/organicmaps/organicmaps/issues/) untuk masalah serupa, dan [hubungi kami](mailto:support@organicmaps.app) dan berikan yang berikut:
-
-* Penjelasan rinci tentang masalah dan langkah-langkah untuk mereproduksinya
-* Versi Organic Maps
-* Model perangkat dan versi OS (Android atau iOS)
-
-Atau sebagai alternatif:
-1. Aktifkan perekaman log di pengaturan aplikasi.
-2. Paksa mulai ulang aplikasi.
-3. Reproduksi kerusakan.
-4. Kirimkan file log kepada kami melalui “Laporkan bug” di layar Tentang dan tambahkan deskripsi singkat tentang kerusakan tersebut.
+Di Android, jika masalah terjadi pada layar yang menampilkan konten web, periksa apakah Android System WebView aktif dan sudah diperbarui. WebView dan kartu SD hanyalah dua kemungkinan penyebabnya. [Ekspor penanda dan trek](@/faq/bookmarks/how-to-export/index.id.md) sebelum memasang ulang aplikasi atau menghapus datanya. Jika masalah berlanjut, [kirim laporan](@/faq/app/report-a-bug/index.id.md) beserta langkah untuk memunculkannya kembali.

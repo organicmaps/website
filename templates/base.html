@@ -5,16 +5,18 @@
   ...[t for t in faq_root.items if t.name not in config.extra.faq_last_categories],
   ...[t for t in faq_root.items if t.name in config.extra.faq_last_categories]
 ] -%}
+{%- set faq_section = get_section(path="faq/_index.md", lang=lang) -%}
+{%- set topic_titles = {...config.extra.faq_category_titles, ...faq_section.extra.topic_titles | default(value={})} -%}
 {%- set faq_topics = [
   {
     "term": t,
     "articles": t.pages | sort(attribute="extra.order"),
-    "id": "faq-" ~ (config.extra.faq_topic_ids | get(key=t.slug, default=t.slug)),
-    "title": config.extra.faq_category_titles | get(key=t.name, default=(t.name | replace(from="-", to=" ") | capitalize))
+    "title": topic_titles | get(key=t.name, default=(t.name | replace(from="-", to=" ") | capitalize))
   }
   for t in terms
 ] -%}
-{%- set faq_section = get_section(path="faq/_index.md", lang=lang) -%}
+{#- All current FAQs are complete. A new language can omit start_here until
+    its answers are ready and use the full topic trail and fallback labels. -#}
 {%- set faq_label = faq_section.title -%}
 {%- if faq_section.extra.start_here -%}
   {%- set faq_label = faq_section.extra.menu_title | default(value=faq_section.title, boolean=true) -%}
@@ -58,9 +60,8 @@
     Taxonomy term pages (e.g. /faq/app/, /news/releases/) get
     "{Term} – {Section label} – {Brand}" to identify the topic and its section.
     English FAQ answers include the brand when absent.
-    On non-default-language pages, an ASCII-only term is usually an
-    untranslated English label, so omit it rather than mix languages.
-    Language-neutral names such as Linux are explicitly allowed in config. -#}
+    Complete FAQ indexes supply localized labels even for English URLs.
+    Elsewhere omit untranslated ASCII terms unless language-neutral. -#}
 {%- set page_title = resource_title -%}
 {%- set brand = config.title | default(value="Organic Maps", boolean=true) -%}
 {%- if lang == config.default_language and page and is_faq -%}
@@ -73,7 +74,7 @@
 {%- set term_description = "" -%}
 {%- if term -%}
   {%- set term_name = resource_title -%}
-  {%- set use_term_name = lang == config.default_language -%}
+  {%- set use_term_name = lang == config.default_language or (is_faq and faq_section.extra.start_here) -%}
   {%- if not use_term_name -%}
     {%- if term.name in config.extra.language_neutral_taxonomy_terms or term.name | regex_replace(pattern="[a-zA-Z0-9-]", rep="") | length > 0 -%}
       {%- set use_term_name = true -%}

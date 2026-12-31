@@ -1,34 +1,34 @@
 ---
-title: Jak mohu používat verzi aplikace flatpak?
-slug: jak-mohu-používat-verzi-aplikace-flatpak
-description: Často kladené otázky pro aplikaci Organic Maps
+title: "Jak nainstalovat a používat Organic Maps na Linuxu pomocí Flatpaku?"
+description: "Nainstalujte Organic Maps pomocí Flatpaku na Linuxu, stáhněte offline mapy, plánujte trasy a spravujte záložky pomocí ovládacích prvků na počítači."
+updated: "2026-12-31"
+slug: "jak-mohu-používat-verzi-aplikace-flatpak"
+aliases:
+  - "/cs/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /cs/faq/linux/how-to-use-flatpak/
 ---
 
-Chcete-li nainstalovat OM na Linux pomocí flatpak, otevřete terminál a zadejte `flatpak install flathub app.organicmaps.desktop`
+Po nastavení Flatpaku a Flathubu spusťte `flatpak install flathub app.organicmaps.desktop`. Spusťte Organic Maps z nabídky aplikací.
 
-Jakmile je aplikace nainstalována, můžete pomocí rolovacího kolečka myši nebo ovládacích prvků na pravé liště nabídky přiblížit oblast, kterou chcete procházet, abyste si mohli stáhnout mapy pro tuto oblast. Můžete také kliknout na ikonu „stáhnout“ vpravo dole. Jakmile si stáhnete mapy regionů, na kterých vám záleží, měla by aplikace fungovat i bez připojení k internetu.
+Přibližte mapu pomocí kolečka myši nebo lišty nástrojů a stáhněte mapu pro každou oblast, kterou potřebujete. Můžete také kliknout na **Stáhnout mapy** na liště nástrojů. Po stažení mapy fungují offline.
 
-Můžete najet myší na různé ikony a zobrazit text nápovědy.
+Najeďte kurzorem na tlačítko, abyste zjistili, co dělá. Nedávné verze pro Linux používají GeoClue k určení vaší polohy. Pokud vaše pracovní prostředí tuto funkci podporuje a chcete vidět svou polohu na mapě, povolte přístup k poloze, když se vás aplikace zeptá.
 
-Chcete-li provést směrování a navigaci krok za krokem, máte několik možností. pokud znáte GPS souřadnice svých počátečních a koncových bodů, můžete kliknout na ikonu nastavení (nad zeleným zaškrtnutím) a zadat souřadnice výchozího bodu a cíle. Chcete-li nastavit výchozí bod na mapě, klikněte na ikonu navigace a vyberte „počáteční bod“, poté podržte klávesu Shift a klikněte levým tlačítkem myši na mapu. Chcete-li nastavit cíl, změňte na „koncový bod“ a klikněte na místo na mapě.
+Pro náhled trasy vyberte **Začátek** z nabídky bodů trasy, poté podržte Shift a klikněte levým tlačítkem myši na svůj výchozí bod na mapě. Vyberte **Destinace** (na snímku obrazovky „Finish point“) a se stisknutou klávesou Shift klikněte na cílový bod. Pro navigaci z vaší aktuální polohy začněte s prázdnou trasou a nastavte pouze cílový bod. Jakmile aplikace zná vaši polohu a trasa je připravena, klikněte na **Sledovat trasu**.
 
-![Nastavení počátečního a koncového bodu](nav_points.png)
+![Nabídka bodů trasy zobrazující Výchozí bod, Průjezdní bod a Konečný bod](nav_points.png)
 
-Pro vymazání navigace můžete kliknout na modrou ikonu přímo nad ikonou nastavení.
+Klikněte na **Vymazat trasu** pro odstranění trasy a jejích bodů.
 
-![vymazat navigaci](clear_route.png)
+![Tlačítko Vymazat trasu na liště nástrojů](clear_route.png)
 
-Chcete-li vyhledat adresy a cíle, klepněte na lupu a zadejte adresu nebo hledaný výraz.
+Pro vyhledání místa klikněte na lupu a zadejte název nebo adresu.
 
-Chcete-li přidat místo do záložek, podržte klávesu Alt a klikněte pravým tlačítkem na místo, které chcete přidat do záložek. Záložka nemusí být okamžitě viditelná, pro zobrazení a správu záložek musíte kliknout na ikonu červené hvězdy.
+Pro uložení záložky podržte Alt a klikněte pravým tlačítkem myši na místo. Klikněte na hvězdu na liště nástrojů pro zobrazení vašich záložek a stop.
 
-![zobrazení záložek](view_bookmarks.png)
+![Tlačítko hvězdy pro zobrazení záložek a stop](view_bookmarks.png)
 
-Desktopová aplikace Linux se většinou používá pro účely vývoje (automatické testování a kontrolní logika bez nutnosti kompilace pro mobily). Vítáni jsou všichni dobrovolníci pro zlepšení použitelnosti linuxové verze!
+Verze pro počítač je ve fázi beta. Její ovládací prvky a funkce se liší od těch v mobilních aplikacích. Rádi uvítáme vaši pomoc při zlepšování rozhraní pro Linux.

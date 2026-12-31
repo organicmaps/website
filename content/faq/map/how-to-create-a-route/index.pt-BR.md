@@ -1,28 +1,38 @@
 ---
-title: Como criar uma rota e iniciar a navegação
-slug: como-criar-uma-rota-e-iniciar-a-navegação
-description: "Guia para criar uma rota e navegar usando o mapa"
-
-updated: "2026-11-27"
-taxonomies:
-  faq: ["mapa"]
-
-extra:
-  order: 40
+title: "Como planejo uma rota e inicio a navegação?"
+description: "Planeje uma rota no Organic Maps, inicie a navegação, adicione ou reorganize paradas e evite pedágios, rodovias expressas, balsas ou estradas sem pavimentação."
+updated: "2026-12-31"
+slug: "como-criar-uma-rota-e-iniciar-a-navegação"
 aliases:
-  - /pt-BR/faq/map/how-to-create-a-route/
+  - "/pt-BR/faq/map/how-to-create-a-route/"
+taxonomies:
+  faq: ["rotas-e-navegação"]
+extra:
+  order: 10
 ---
 
-Depois que sua localização for determinada no mapa, escolha seu destino. Você pode usar uma das seguintes maneiras:
+Pesquise o destino, selecione um favorito ou toque em um lugar no mapa. Toque em **Para** para ver a distância e o tempo estimado de viagem. No modo carro, a pé ou de bicicleta, toque em **Início** para navegar a partir da posição atual. O modo de transporte público mostra uma prévia do itinerário. Para encerrar a navegação, abra o menu da rota e toque em **Pare**.
 
-* toque no botão de pesquisa
-* toque no botão de favoritos
-* toque (toque e segure para áreas vazias) em qualquer lugar no mapa
+Para visualizar uma rota a partir de outro lugar, selecione um ponto de partida e toque em **Rota de**. Você pode planejar a viagem antes de chegar lá. A navegação começa na sua posição atual, então o celular precisa [determinar sua localização](@/faq/map/can-not-find-position/index.pt-BR.md). Antes de sair, [baixe os mapas de todas as regiões ao longo da rota](@/faq/app/offline-maps/index.pt-BR.md#download-maps).
 
-Depois de escolher o ponto de destino, pressione o botão “Itinerário para” na parte inferior da tela. A rota será criada e você verá a distância e o tempo estimado de viagem. Você pode alterar o tipo de rota pressionando o ícone Carro, Pedestre, Metrô, Bicicleta ou Régua na parte superior da tela. O modo de transporte público mostra uma prévia do itinerário. Para iniciar a navegação de carro, a pé ou de bicicleta, toque no botão “Início”. Pressione o sinal de seta no canto inferior direito da tela e toque em “Parar” para finalizar a rota.
+Saiba [como adicionar ou reorganizar paradas](@/faq/map/how-to-create-a-route/index.pt-BR.md#route-stops) e [como evitar certos tipos de vias](@/faq/map/how-to-create-a-route/index.pt-BR.md#avoid-roads).
 
-Você pode escolher um ponto de partida diferente (botão “De”) para visualizar uma rota, mas a navegação só está disponível na sua localização atual.
+## Como adiciono paradas, altero ou otimizo a ordem delas ou inverto uma rota? {#route-stops}
 
-Você pode adicionar até 100 pontos intermediários a uma rota. Para adicionar um ponto intermediário: crie uma rota entre um ponto de partida e um destino → depois toque em um ponto no mapa e toque em “Adicionar parada”.
+Depois de planejar a rota, selecione outro lugar e toque em **Adicionar parada**. Você pode adicionar até 100 paradas intermediárias usando pontos no mapa, resultados da pesquisa ou favoritos.
 
-Você pode alterar as configurações da rota do carro e selecionar os tipos de estrada que gostaria de evitar (estradas com portagem, estradas rurais, ferryboat, rodovias). Abra as configurações do aplicativo → Opções de direção → Ative as opções que deseja.
+No Android e no iOS, você pode reorganizar os pontos da rota ou remover qualquer um deles, incluindo a origem ou o destino. Toque em **Inverter rota** para inverter o trajeto inteiro, incluindo todas as paradas.
+
+Com a **Otimização da rota** ativada, o Organic Maps escolhe onde inserir cada nova parada e pode mudar a ordem das paradas intermediárias. Se você precisa passar pelas paradas em uma ordem específica, desative a otimização antes de adicioná-las. A otimização não leva em conta o trânsito em tempo real.
+
+## Como evito certas vias, escadas ou trilhas difíceis? {#avoid-roads}
+
+Abra **Configurações → Opções de rota** e selecione um meio de transporte. No Android, cada modo tem uma aba própria. É possível evitar balsas nos três modos.
+
+- **De carro** — evite pedágios, rodovias expressas e estradas sem pavimentação.
+- **De bicicleta** — evite escadas e estradas sem pavimentação.
+- **A pé** — evite escadas, trilhas difíceis e estradas sem pavimentação.
+
+Confira a rota antes de sair. Essas configurações dependem das tags do OpenStreetMap, e o piso real da via pode ser diferente do indicado no mapa. Não é possível demarcar uma área personalizada a evitar. Para fazer um desvio específico, adicione paradas nas vias pelas quais quer passar.
+
+Veja também [problemas de cálculo de rotas e rotas alternativas](@/faq/navigation/routing-problems/index.pt-BR.md), [cobertura do transporte público](@/faq/navigation/public-transport/index.pt-BR.md) e [como salvar uma rota para depois](@/faq/navigation/navigate-gpx-track/index.pt-BR.md#save-route).

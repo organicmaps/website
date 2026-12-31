@@ -1,21 +1,16 @@
 ---
-title: Milliseid iOS-i ja Androidi versioone toetatakse?
-slug: milliseid-ios-i-ja-androidi-versioone-toetatakse
-description: Miinimumnõuded Organic Mapsi käitamiseks Android- ja iOS-seadmetes
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 10
+title: "Milliseid iOSi, iPadOSi ja Androidi versioone toetatakse?"
+description: "Kontrolli Organic Mapsi nõudeid operatsioonisüsteemile ja graafikale ning uuri, kas vajad Google Play teenuseid."
+updated: "2026-12-31"
+slug: "milliseid-ios-i-ja-androidi-versioone-toetatakse"
 aliases:
-  - /et/faq/app/which-ios-and-android-versions-are-supported/
+  - "/et/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-Rakenduse käitamiseks peab sul olema vähemalt iOS 15 või Android 5. Uuemate versioonidega seadmed saavad käitada Organic Mapsi.
+Minimaalsed versioonid on iOS 15, iPadOS 15 ja Android 5.0. Et installida Organic Maps Google Play poest, peab sinu seade toetama OpenGL ES 3.0 või uuemat versiooni. Rakendus saab Vulkanit kasutada ka ühilduvates seadmetes. Kontrolli oma seadme poe kirjet.
 
-Androidis saab Organic Maps töötada seadmetes, kuhu on installitud Google'i teenused ja ilma Google'i toeta.
-
-Android-seadmed peavad töötamiseks toetama OpenGL ES 3.0 või uuemat versiooni või Vulkan API-d.
-
-OM-i kasutamiseks koos Android Autoga vaata nõudeid [siin](@/faq/app/how-to-use-android-auto/index.et.md).
+Organic Maps töötab Androidis ka ilma Google Play teenusteta. Kui soovid kasutada rakendust Organic Maps koos Android Autoga, vaata [telefonile ja autole esitatavaid lisanõudeid](@/faq/app/how-to-use-android-auto/index.et.md).

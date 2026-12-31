@@ -1,40 +1,36 @@
 ---
-title: "Aplikacja nie może znaleźć mojej pozycji na mapie lub pokazuje nieprawidłową lokalizację"
-slug: aplikacja-nie-może-określić-mojej-lokalizacji
-description: "Przewodnik rozwiązywania problemów z lokalizacją i aktualną pozycją GPS na mapie dla urządzeń iOS i Android"
-updated: "2026-01-04"
+title: "Dlaczego Organic Maps nie pokazuje mojej pozycji lub wskazuje ją niedokładnie?"
+description: "Dowiedz się, co sprawdzić, gdy Organic Maps nie może ustalić Twojej pozycji na podstawie sygnału GPS lub pokazuje ją niedokładnie, oraz co oznaczają kółko i strzałka na mapie."
+updated: "2026-12-31"
+slug: "aplikacja-nie-może-określić-mojej-lokalizacji"
+aliases:
+  - "/pl/faq/map/can-not-find-position/"
 taxonomies:
-  faq: ["mapa"]
+  faq: ["lokalizacja-i-kompas"]
 extra:
   order: 10
-aliases:
-  - /pl/faq/map/can-not-find-position/
 ---
 
-Upewnij się, że Twoje urządzenie ma GPS, że usługi lokalizacyjne są włączone, a aplikacja Organic Maps ma uprawnienia do lokalizacji.
+Włącz usługi lokalizacyjne na urządzeniu i zezwól aplikacji Organic Maps na dostęp do dokładnej lokalizacji. Wyjdź na otwartą przestrzeń z nieprzesłoniętym widokiem nieba i poczekaj, aż urządzenie odbierze sygnał satelitarny. Budynki i ukształtowanie terenu mogą blokować sygnał. Połączenie z internetem może przyspieszyć ustalanie pozycji, ale GPS działa także bez transmisji danych komórkowych.
 
-**Android**
+Sprawdź, czy problem występuje również w innej aplikacji z mapami na tym samym urządzeniu. Niektóre tablety nie mają odbiornika satelitarnego, więc sprawdź specyfikację swojego modelu. Dowiedz się, [co oznaczają kółko i strzałka wokół Twojej pozycji](@/faq/map/can-not-find-position/index.pl.md#accuracy-circle).
 
-Na twoim urządzeniu otwórz Ustawienia → Lokalizacja. Lepiej jest włączyć tryb wysokiej dokładności.
+## Ustawienia lokalizacji w systemie Android {#android-location-settings}
 
-Jeśli masz trudności z określeniem swojej lokalizacji za pomocą GPS, włącz (wyłącz, jeśli włączone) „Usługi Google Play“ w ustawieniach aplikacji.
+W ustawieniach uprawnień aplikacji na urządzeniu zezwól Organic Maps na dostęp do lokalizacji i włącz **Dokładną lokalizację**, jeśli jest dostępna. W systemie Android 12 lub nowszym ustawienia dokładności zwykle znajdziesz w sekcji **Ustawienia → Lokalizacja → Usługi lokalizacji → Dokładność lokalizacji**. W systemie Android 9–11 poszukaj ich w sekcji **Lokalizacja → Zaawansowane → Dokładność lokalizacji**. W starszych wersjach poszukaj opcji **Wysoka dokładność** w sekcji **Tryb lokalizacji**. Nazwy menu zależą od producenta.
 
-Uwaga: możesz je zobaczyć tylko wtedy, gdy masz zainstalowane (i włączone) usługi Google Play na twoim urządzeniu z Androidem. Usługi Google Play są używane do dokładniejszego określenia lokalizacji, jeśli masz problemy z dokładnością lokalizacji po wyłączeniu opcji, włącz ją.
+Jeśli Twoja pozycja przestała się aktualizować, najpierw zaktualizuj Organic Maps. W wersji z grudnia 2026 roku usprawniliśmy przywracanie działania GPS, gdy usługa lokalizacji Google przestaje odpowiadać. Jeśli problem nie ustępuje, otwórz w aplikacji **Ustawienia → Prywatność**. Jeśli opcja **Usługi lokalizacyjne Google Play** jest włączona, spróbuj ją wyłączyć. Włącz ją ponownie, jeśli dokładność się pogorszy. W wersji z F-Droid ta opcja jest domyślnie wyłączona i może się pojawiać nawet na urządzeniu bez zgodnej usługi.
 
-**iOS**
+Jeśli problem występuje tylko przy wyłączonym ekranie, sprawdź [nagrywanie w tle i ograniczenia dostępu do lokalizacji](@/faq/bookmarks/android-track-recording/index.pl.md). Jeśli występuje też przy otwartej aplikacji, [zgłoś problem](@/faq/app/report-a-bug/index.pl.md), podaj model urządzenia i ustawienia oraz opisz objawy.
 
-Jeśli jesteś użytkownikiem iPhone'a lub iPada, sprawdź ustawienia iOS → Prywatność → Usługi lokalizacji. Udostępnianie danych geolokalizacyjnych powinno być włączone dla Organic Maps.
+## Ustawienia lokalizacji na iPhonie i iPadzie {#iphone-and-ipad-location-settings}
 
-**Na mapie pokazana jest nieprawidłowa lokalizacja**
+Otwórz **Ustawienia → Prywatność i bezpieczeństwo → Usługi lokalizacji → Organic Maps**. Włącz dostęp do lokalizacji i **Dokładną lokalizację**. Tylko modele iPada w wersji Wi-Fi + Cellular mają wbudowany odbiornik GPS.
 
-1. Jeśli wokół strzałki lokalizacji na mapie znajduje się duży półprzezroczysty okrąg, oznacza to, że Twoja pozycja jest określana z niską dokładnością, przy użyciu połączenia WiFi lub komórkowego. Upewnij się, że w ustawieniach systemowych włączyłeś „Dokładną“ lokalizację dla Organic Maps i spróbuj wyjść na zewnątrz, z dala od wysokich budynków i drzew, aby poprawić odbiór sygnału satelitarnego GPS.
+## Co oznacza kółko wokół mojej pozycji? Dlaczego widzę kropkę zamiast strzałki? {#accuracy-circle}
 
-2. Jeśli Twoja pozycja jest określana nieprawidłowo (na przykład jesteś w jednym mieście, ale aplikacja pokazuje inne miasto), najprawdopodobniej znajdujesz się w obszarze dotkniętym fałszywym sygnałem GPS (GPS spoofing) z powodu środków walki elektronicznej (EW). W takich przypadkach jedynym rozwiązaniem jest przeniesienie się w inne miejsce.
+Kółko pokazuje, z jaką dokładnością urządzenie może oszacować Twoją pozycję. Im większe kółko, tym mniejsza dokładność. Twoja rzeczywista pozycja może się znaleźć nawet poza kółkiem.
 
-**Uwagi:**
+Kropka bez strzałki może oznaczać, że urządzenie zna swoją pozycję, ale nie potrafi określić, w którą stronę jest skierowane. Sama kropka nie oznacza, że pozycja jest niedokładna. Niektóre urządzenia, w tym część tabletów, nie mają kompasu.
 
-* Aby uniknąć niechcianych opłat podczas roamingu, możesz wyłączyć wszystkie dane mobilne, aktywować tryb samolotowy lub wyłączyć dane mobilne dla Organic Maps w ustawieniach urządzenia. Urządzenia z Androidem i iOS mogą korzystać z GPS w trybie lotu.
-
-* Niektóre urządzenia mobilne nie mają wbudowanych odbiorników GPS, takich jak iPod Touch, iPad tylko z Wi-Fi, Amazon Kindle Fire / Kindle Fire HD 7 i niektóre tablety z Androidem. Na tych urządzeniach nasza aplikacja będzie pokazywać przybliżoną lokalizację, o ile jesteś podłączony do Internetu.
-
-* Na koniec pamiętaj, że określanie lokalizacji z GPS (z WiFi i danymi mobilnymi wyłączonymi) może zająć trochę czasu. Im dłużej GPS nie jest używany, tym więcej czasu zajmuje. Szybkość określania lokalizacji zależy od urządzenia, a nie od aplikacji. Pogoda wpływa na funkcjonowanie GPS - najlepiej działa na zewnątrz, gdy niebo jest czyste. Mogą pojawić się problemy podczas próby zlokalizowania się w domu, na wąskiej ulicy lub podczas prowadzenia samochodu.
+Jeśli Twoja pozycja jest prawidłowa, ale strzałka wskazuje niewłaściwy kierunek, sprawdź, [jak rozwiązać problemy z kompasem](@/faq/location/compass-and-orientation/index.pl.md).

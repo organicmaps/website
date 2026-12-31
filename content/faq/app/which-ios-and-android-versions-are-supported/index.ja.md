@@ -1,20 +1,16 @@
 ---
-title: 対応している iOS と Android のバージョンは？
-description: Android および iOS 端末で Organic Maps を利用するための最小要件
-slug: 対応するiosとandroidのバージョン
-updated: "2026-11-27"
+title: "対応する iOS、iPadOS、Android のバージョンは何ですか？"
+description: "Organic Maps に必要な OS とグラフィックスの要件、Google Play 開発者サービスが必要かどうかを確認できます。"
+updated: "2026-12-31"
+slug: "対応するiosとandroidのバージョン"
+aliases:
+  - "/ja/faq/app/which-ios-and-android-versions-are-supported/"
 taxonomies:
   faq: ["アプリ"]
 extra:
-  order: 10
-aliases:
-  - /ja/faq/app/which-ios-and-android-versions-are-supported/
+  order: 40
 ---
 
-アプリの利用には、少なくとも iOS 15 または Android 5 が必要です。これ以降のバージョンを搭載した端末であれば Organic Maps を実行できます。
+必要な最低バージョンは iOS 15、iPadOS 15、Android 5.0 です。Google Play から Organic Maps をインストールするには、端末が OpenGL ES 3.0 以降に対応している必要があります。対応端末では Vulkan も使えます。お使いの端末でストアのアプリ情報を確認してください。
 
-Android では、Organic Maps は Google サービス搭載端末でも、Google サービス非搭載端末でも動作します。
-
-Android 端末では、動作させるために OpenGL ES 3.0 以降または Vulkan API への対応が必要です。
-
-Android Auto で Organic Maps を利用する場合の要件は[こちら](@/faq/app/how-to-use-android-auto/index.ja.md)をご確認ください。
+Organic Maps は Google Play 開発者サービスがない Android 端末でも動作します。Android Auto で Organic Maps を使うには、[スマートフォンと車の追加要件](@/faq/app/how-to-use-android-auto/index.ja.md)を確認してください。

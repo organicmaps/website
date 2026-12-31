@@ -1,18 +1,23 @@
 ---
-title: Non riesco a scaricare (aggiornare) le mappe
-slug: non-riesco-a-scaricare-aggiornare-le-mappe
-description: Cosa fare se Organic Maps non riesce a scaricare o aggiornare le mappe
-  da Internet?
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 30
+title: "Cosa devo fare se una mappa non viene scaricata o aggiornata?"
+description: "Risolvi i problemi relativi ai download e agli aggiornamenti delle mappe non riusciti in Organic Maps. Controlla la connessione, lo spazio disponibile, i filtri di rete e le impostazioni di archiviazione Android."
+updated: "2026-12-31"
+slug: "non-riesco-a-scaricare-aggiornare-le-mappe"
 aliases:
-  - /it/faq/map/cant-download-maps/
+  - "/it/faq/map/cant-download-maps/"
+taxonomies:
+  faq: ["map"]
+extra:
+  order: 20
 ---
 
-Il download potrebbe non riuscire a causa di un errore di rete temporaneo o di impostazioni specifiche del provider di rete/router (blocco del firewall). Riprova più tardi o utilizza un punto di accesso Wi-Fi diverso. Inoltre, assicurati di avere abbastanza spazio libero per scaricare le mappe.
+1. Aggiorna Organic Maps. Le versioni recenti risolvono i problemi relativi al controllo dello spazio libero e alla ripresa dei download non riusciti.
+2. Controlla la connessione e lo spazio di archiviazione disponibile, quindi prova a scaricare una regione alla volta.
+3. Passa a un'altra rete Wi-Fi o prova i dati mobili per vedere se è la rete a causare il problema.
+4. Controlla se una VPN, un firewall, un servizio DNS privato o un filtro di rete stanno bloccando il download.
+5. Su Android, mantieni l'app aperta durante il test. Se memorizzi le mappe su una scheda SD, prova la memoria interna.
+6. Su iOS, tocca **Riprova** nell'elenco delle mappe. Se richiesto, consenti la connessione dati cellulare o riconnettiti a Wi-Fi.
 
-Inoltre, se disponi di mappe molto obsolete e l'app non riesce ad aggiornarle, potrebbe essere utile eliminarle e scaricarle nuovamente.
+Se il problema persiste, [contatta l'assistenza](@/faq/app/report-a-bug/index.it.md). Includi il nome della regione, il messaggio di errore esatto, la versione dell'app, il modello del dispositivo e il tipo di connessione. [Esporta i tuoi segnalibri e le tue tracce](@/faq/bookmarks/how-to-export/index.it.md) prima di disinstallare l'app o cancellarne i dati.
+
+Scopri come [aggiornare l'app e le mappe offline](@/faq/map/update-offline-maps/index.it.md) o [scegliere dove archiviare le mappe su Android](@/faq/map/map-storage/index.it.md).

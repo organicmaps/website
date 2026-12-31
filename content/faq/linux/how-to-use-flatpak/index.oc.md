@@ -1,34 +1,34 @@
 ---
-title: Cossí utilizi la version flatpak de l'aplicacion?
-slug: cossí-utilizi-la-version-flatpak-de-laplicacion
-description: Questions frequentas per l'aplicacion Organic Maps
+title: "Cossí installar e utilizar Organic Maps sus Linux amb Flatpak ?"
+description: "Installa Organic Maps amb Flatpak sus Linux, telecarga de mapas fòra linha, prepara d’itineraris e gerís tos marcapaginas amb las comandas de la version per ordenador."
+updated: "2026-12-31"
+slug: "cossí-utilizi-la-version-flatpak-de-laplicacion"
+aliases:
+  - "/oc/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /oc/faq/linux/how-to-use-flatpak/
 ---
 
-Per installar OM sus Linux amb flatpak, dobrís lo terminal e pica `flatpak install flathub app.organicmaps.desktop`
+Un còp Flatpak e Flathub configurats, executa `flatpak install flathub app.organicmaps.desktop`. Avia Organic Maps dempuèi lo menú de las aplicacions.
 
-Un còp l'aplicacion installada, pòdes utilizar la ròda de desfilament de ta mirga o las comandas de la barra de menú de drecha per far un zoom sus la zòna que vòles navegar per telecargar las cartas d'aquela zòna. Pòdes tanben clicar sus l'icòna «telecargar» en bas a drecha. Un còp qu'as telecargat de mapas per las regions que t'interèssan, l'aplicacion deuriá foncionar quitament sens connexion a Internet.
+Agrandís la mapa amb la rodeta de la mirga o la barra d’aisinas e telecarga la mapa de cada region que te fa mestièr. Pòdes tanben clicar sus **Telecargar de mapas** dins la barra d’aisinas. Un còp telecargadas, las mapas foncionan fòra linha.
 
-Pòdes pausar lo curseur de ton mirga sus las divèrsas icònas per veire de tèxtes d'ajuda.
+Passa lo puntador sus un boton per descobrir de qué servís. Las versions recentas per Linux utilizan GeoClue per determinar ta posicion. Se ton environament de burèu es compatible amb aquela foncionalitat e que vòls veire ta posicion sus la mapa, autoriza l’accès a ta posicion quand l’aplicacion t’o demanda.
 
-Per far un itinerari e una navigacion pas a pas, as un parelh d'opcions. Se coneisses las coordenadas GPS de tos punts de partença e d'arribada, pòdes clicar sus l'icòna dels paramètres (en dessús de la marca de validacion verda) e sasir las coordenadas de ton punt de partença e de ta destinacion. Per definir lo punt de partença sus la mapa, clica sus l'icòna de navigacion e selecciona «punt de partença», puèi manten la tòca Maj e clica amb lo boton esquèrre de la mirga sus la mapa. Per definir la destinacion, cambia per «punt d'arribada» e clica sus un luòc sus la mapa.
+Per previsualizar un itinerari, causís **Despart** dins lo menú dels punts de l’itinerari, puèi ten la tòca Maj quichada e clica amb lo boton esquèrre sus ton punt de partença sus la mapa. Causís **Destinacion** (« Finish point » sus la captura d’ecran) e, amb la tòca Maj quichada, clica sul punt d’arribada. Per navegar dempuèi ta posicion actuala, comença amb un itinerari void e definís sonque la destinacion. Quand l’aplicacion coneis ta posicion e que l’itinerari es prèst, clica sus **Seguir l’itinerari**.
 
-![Definir lo punt de partença e lo punt d'arribada](nav_points.png)
+![Menú dels punts de l’itinerari amb lo punt de partença, lo punt intermediari e lo punt d’arribada](nav_points.png)
 
-Pòdes clicar sus l'icòna blava just en dessús de l'icòna de las paramètres per escafar la navigacion.
+Clica sus **Escafar l’itinerari** per levar l’itinerari e sos punts.
 
-![escafar la navigacion](clear_route.png)
+![Boton per escafar l’itinerari dins la barra d’aisinas](clear_route.png)
 
-Per cercar d'adreças e de destinacions, clica sul lupa e pica l'adreça o lo tèrme de recèrca.
+Per cercar un luòc, clica sus la lupa e pica un nom o una adreça.
 
-Per apondre un punt de passatge a una localizacion, manten la tòca Alt quichada e clica amb lo boton drech de la mirga sul luòc que vòles apondre. Lo marcador pòt èsser pas immediatament visible, per veire e gerir los marcaires cal clicar sus l'icòna de l'estela roja.
+Per enregistrar un marcapagina, ten la tòca Alt quichada e clica amb lo boton drech sus un luòc. Clica sus l’estela de la barra d’aisinas per veire tos marcapaginas e tas traças.
 
-![veire los marcaires](view_bookmarks.png)
+![Boton en forma d’estela per afichar los marcapaginas e las traças](view_bookmarks.png)
 
-L'aplicacion de burèu Linux es principalament utilizada per de fins de desvolopament (tèst automatizat e verificacion de la logica sens aver de compilar per mobil). Totes los benevòls que vòlon melhorar l'usabilitat de la version Linux son los benvenguts!
+L’aplicacion per ordenador es en version bèta. Sas comandas e sas foncionalitats son diferentas de las de las aplicacions mobilas. Ton ajuda per melhorar l’interfàcia de Linux serà la benvenguda.

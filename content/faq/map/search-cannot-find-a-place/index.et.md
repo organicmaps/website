@@ -1,20 +1,20 @@
 ---
-title: Otsing ei leia kaardilt kohta
-slug: otsing-ei-leia-kaardilt-kohta
-description: Juhend otsingutulemuste parandamiseks ja kaardil objektide leidmisega
-  seotud probleemide lahendamiseks
-updated: '2024-06-20'
+title: "Miks ma ei leia otsingus kohta või aadressi?"
+description: "Leia Organic Mapsis puuduvad kohad ja aadressid, kontrollides allalaaditud kaarte, otsingu asukohta, õigekirja ja OpenStreetMapi andmeid."
+updated: "2026-12-31"
+slug: "otsing-ei-leia-kaardilt-kohta"
+aliases:
+  - "/et/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["otsing"]
 extra:
   order: 20
-aliases:
-  - /et/faq/map/search-cannot-find-a-place/
 ---
 
-Pea meeles, et kindlas piirkonnas koha otsimiseks pead alla laadima asjakohase kaardi ja suumima kaarti sellesse piirkonda või peaks sinu asukoht olema selle piirkonna lähedal enne otsingu alustamist. Näiteks kui soovid leida kohta Vietnamis ja sinu asukoht on kusagil mujal, peaksid esmalt alla laadima ja avama Vietnami kaardi või mainima otse otsinguväljal riigi (Vietnam) või soovitud linna/küla nime.
+Laadi alla või värskenda piirkonna kaart, seejärel liiguta kaart sellesse piirkonda ja sisesta koha nimi koos linna või riigiga. Proovi lühemat otsingut, teist õigekirja või kategooriat. Aadress või ettevõte võib OpenStreetMapist puududa või olla lisatud pärast sinu kaardi koostamist.
 
-Lisaks ei pruugi see koht olla veel saidil [OpenStreetMap.org](https://www.openstreetmap.org/) kaardile lisatud. Kui soovid kaarti aidata ja täiustada, vaata [seda juhendit](https://wiki.openstreetmap.org/wiki/Contribute_map_data) ja lisa ise puuduv kaarditeave.
+Kui koht kuvatakse kaardil, kuid seda ei kuvata otsingus, teata selle koordinaadid ja täpselt, mida sisestasid. Kui see lähteandmetest puudub, vaata, [kuidas kaarti parandada](@/faq/editing/organic-maps-map-editing/index.et.md).
 
-Kui koht kuvatakse Organic Mapsis kaardil, kuid meie otsing seda ei leia, [teavita meid](mailto:support@organicmaps.app) koha koordinaadid ja otsingupäringu näide.
+2026. aasta detsembri värskendus muutis otsingu kogu maailmas kiiremaks. USA ja Kanada kaardid sisaldavad ka rohkem aadresse projektist OpenAddresses. Värskenda rakendust ja nende piirkondade kaarte, kus soovid otsida.
+
+Vaata [otsingunõuandeid ja -näiteid](@/faq/search/places-and-coordinates/index.et.md) kategooriate, koordinaatide ja sihtnumbrite kohta või [teata otsinguprobleemist](@/faq/app/report-a-bug/index.et.md).

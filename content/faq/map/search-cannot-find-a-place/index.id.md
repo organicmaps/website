@@ -1,20 +1,20 @@
 ---
-title: Pencarian tidak dapat menemukan tempat di peta
-slug: pencarian-tidak-dapat-menemukan-tempat-di-peta
-description: Panduan untuk meningkatkan hasil pencarian dan memecahkan masalah dalam
-  menemukan objek di peta
-updated: '2024-06-20'
+title: "Mengapa saya tidak bisa menemukan tempat atau alamat dalam pencarian?"
+description: "Temukan tempat dan alamat yang tidak muncul di Organic Maps dengan memeriksa peta yang diunduh, lokasi pencarian, ejaan, dan data OpenStreetMap."
+updated: "2026-12-31"
+slug: "pencarian-tidak-dapat-menemukan-tempat-di-peta"
+aliases:
+  - "/id/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["pencarian"]
 extra:
   order: 20
-aliases:
-  - /id/faq/map/search-cannot-find-a-place/
 ---
 
-Ingatlah bahwa untuk mencari suatu tempat di area tertentu, kamu perlu mengunduh peta yang relevan dan memperbesar peta ke area tersebut, atau lokasi kamu harus berada di dekat area tersebut sebelum kamu memulai pencarian. Misalnya, jika kamu ingin mencari suatu tempat di Vietnam dan lokasi kamu berada di tempat lain, kamu harus mengunduh dan membuka peta Vietnam terlebih dahulu, atau secara eksplisit menyebutkan negara (Vietnam) atau nama kota/kota/desa yang diinginkan di kolom pencarian.
+Unduh atau perbarui peta wilayah tersebut, lalu geser peta ke sana dan masukkan nama tempat beserta kota atau negara. Coba pencarian yang lebih singkat, ejaan lain, atau kategori. Alamat atau tempat usaha mungkin belum ada di OpenStreetMap atau baru ditambahkan setelah petamu dibuat.
 
-Selain itu, tempat tersebut mungkin belum ditambahkan ke peta di [OpenStreetMap.org](https://www.openstreetmap.org/). Jika kamu ingin membantu dan menyempurnakan peta, periksa [panduan ini](https://wiki.openstreetmap.org/wiki/Contribute_map_data) dan tambahkan sendiri informasi peta yang hilang.
+Jika tempat muncul di peta tetapi tidak ditemukan dalam pencarian, laporkan koordinatnya dan teks persis yang kamu ketik. Jika tempat tidak ada dalam data sumber, pelajari [cara memperbaiki peta](@/faq/editing/organic-maps-map-editing/index.id.md).
 
-Jika tempat tersebut ditampilkan pada peta di Organic Maps, tetapi pencarian kami tidak dapat menemukannya, [laporkan kepada kami](mailto:support@organicmaps.app) koordinat tempat tersebut dan contoh permintaan pencarian kamu.
+Pembaruan Desember 2026 mempercepat pencarian di seluruh dunia. Peta AS dan Kanada juga memuat lebih banyak alamat dari OpenAddresses. Perbarui aplikasi dan peta untuk wilayah tempatmu melakukan pencarian.
+
+Lihat [kiat dan contoh pencarian](@/faq/search/places-and-coordinates/index.id.md) kategori, koordinat, dan kode pos atau [laporkan masalah pencarian](@/faq/app/report-a-bug/index.id.md).

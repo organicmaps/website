@@ -1,66 +1,62 @@
 ---
-title: Android'de Metinden Konuşmaya
-slug: androidde-metinden-konuşmaya
-description: TTS'nin Android'de nasıl çalışacağına ilişkin kılavuz
+title: "Android’de çevrimdışı metin okuma özelliğini nasıl ayarlarım?"
+description: "Android’de bir metin okuma motoru seç, bir ses indir ve Organic Maps’te çevrimdışı olarak test et."
+updated: "2026-12-31"
+slug: "androidde-metinden-konuşmaya"
+aliases:
+  - "/tr/faq/voice/text-to-speech-android-tts/"
 taxonomies:
   faq: ["sesli-yönlendirme"]
 extra:
-  order: 10
-aliases:
-  - /tr/faq/voice/text-to-speech-android-tts/
+  order: 20
 ---
 
-## Özet
+<span id="summary"></span><span id="ozet"></span><span id="instructions"></span><span id="talimatlar"></span>Android ayarlarını aç ve **Metin okuma** seçeneğini ara. Yüklü bir metin okuma motoru seç, kendi dilinde bir ses indir ve bir örnek dinle. Organic Maps’te sesli yönlendirme için aynı dili seç ve sesi test et. Sistem motorunu değiştirdikten sonra yeni ses çalışmazsa Organic Maps’i yeniden başlat.
 
-Organic Maps, sesli talimatlar için sistemin metinden konuşmaya (TTS) motorunu kullanır. Varsayılan motorlar cihaza göre değişir. Seçenekler Google Metin-Konuşma, cihaz üreticisinin motoru veya üçüncü taraf motorunu içerebilir.
+<details id="screenshots">
+<summary><span id="ekran-goruntuleri"></span>Örnek Android ayar ekranları</summary>
 
-Organic Maps'in resmi önerisi, [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) adresinden indirilebilen ücretsiz ve açık kaynaklı bir konuşma motoru olan [RHVoice](https://rhvoice.org/)'dur ve [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Bu ekran görüntüleri bir Android cihazda **Erişilebilirlik → Metin okuma çıkışı** bölümünü gösteriyor. Menü adları ve konumları Android sürümüne ve üreticiye göre değişir. Ayarı bulmanın en kolay yolu genellikle **Metin okuma** araması yapmaktır.
 
-## Talimatlar
+| Android ayarları | Erişilebilirlik ayarları |
+| --- | --- |
+| ![Erişilebilirlik seçeneğinin vurgulandığı Android ayarları](tts_config_1.png) | ![Metin okuma çıkışının vurgulandığı erişilebilirlik ayarları](tts_config_2.png) |
 
-- Android cihazında Ayarlar uygulamasını aç
-- Ek Ayarlar'ı ve ardından Erişilebilirlik'i seç
-- Tercih ettiğin motoru, konuşma hızını ve perdesini seç
-- **Organic Maps uygulamasını yeniden başlat**
-- Organic Maps'te Ayarlar => Sesli Talimatlar'ı aç ve kur
-- Ses çalışmıyorsa Organic Maps uygulamasını yeniden başlat (veya cihazı yeniden başlat)
+</details>
 
-İlgili ayarı bulamıyorsan ayarlar uygulamasını aç ve Metinden konuşmaya arama yap.
+## Hangi metin okuma motorları dilimi destekliyor? {#engines}
 
-Not: Bu adımların kullandığın telefon markasına göre değişeceğini unutma.
+Kullanılabilir metin okuma motorları ve çevrimdışı dil paketleri cihaza göre değişir. Google Speech Services’ı, cihazının üreticisinin sunduğu motoru veya [RHVoice](https://rhvoice.org/) gibi açık kaynaklı bir motoru deneyebilirsin. RHVoice’a [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) ve [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) üzerinden ulaşabilirsin. Sistem motoru olarak seçmeden önce [RHVoice’u aç ve bir ses indir](https://rhvoice.org/installation/).
 
-Cihazında önceden bir TTS kurulu değilse söz konusu seçenekler görünmeyebilir. Ana dilini destekleyen herhangi birini yüklemek için lütfen aşağıdaki tabloya bak.
+Dilin için uygun motorları bulmak üzere aşağıdaki tabloyu kullan. Motoru yüklemeden önce güncel ses listesine ve seslerin çevrimdışı çalışıp çalışmadığına bak. Destek cihaza ve sürüme göre değişir. Bazı satırlarda gelecek bir sürüm için planlanan özellikler açıklanır.
 
-## Ekran görüntüleri
-
-|             |             |
-| ----------- | ----------- |
-![Ayarlar](tts_config_1.png "Ayarlar") | ![Erişilebilirlik](tts_config_2.png "Erişilebilirlik")
-
-## Motorlar {#engines}
-
-Aşağıda çeşitli motorları ve destekledikleri dilleri gösteren kapsamlı bir liste bulunmaktadır (indirme bağlantıları tablodan sonra bulunabilir):
+<details>
+<summary>Metin okuma motorlarını dile göre karşılaştır</summary>
 
 {{ <tts_table lang /> }}
 
-## Geçici Çözümler
+</details>
 
-RHVoice TTS motorunu LineageOS veya diğer özel ROM'larda başlatma konusunda sorun yaşıyorsan bu geçici çözümü dene. Özellikle telefonunda daha önce herhangi bir TTS motoru kullanmadıysan (ör. yeni kurulum, fabrika ayarlarına sıfırlama vb.) RHVoice düzgün şekilde başlatılamayabilir ve uygulama çökebilir. <ins>Google Play hizmetleri ve Google Konuşma Hizmetleri olmadan</ins> LineageOS gibi özel bir ROM kullanıyorsan ve tercih ettiğin TTS motoru olarak RHVoice'u kullanmak istiyorsan, geçici çözüm olarak aşağıdaki talimatları izle:
+## Sesi çevrimdışı nasıl test ederim? {#testing}
 
-1. F-Droid'de bulunan [eSpeak TTS motorunu](https://f-droid.org/en/packages/com.reecedunn.espeak) yükle
-2. Tercih edilen sistem motoru olarak ayarla
-    - LineageOS ana **Ayarlar**'a git.
-    - **Erişilebilirlik** seçeneğine ilerle.
-    - **metinden konuşmaya çıkışı** ve **Tercih edilen motor**'u (sol taraf) seç ve **eSpeak**'in seçildiğinden emin ol.
-3. Geri dön ve çalışıp çalışmadığını görmek için **oynat**'a bas
-4. F-droid'de bulunan [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) uygulamasını yükle.
-    - Aç, kullanmak istediğin dili seç, sesleri indirmek için bulut simgesine (en soldaki) dokun.
-    - Çalışıp çalışmadığını doğrulamak için oynat düğmesine bas
-5. **RHVoice**'u tercih edilen motor olarak ayarla (bkz. adım 2)
-6. Artık RHVoice'u sorunsuz bir şekilde kullanabilmelisin
+<span id="test-etme"></span>Yolculuktan önce internet bağlantını kes. Organic Maps’te **Ayarlar → Sesli Yönlendirme** bölümünü aç ve sesli yönlendirmeyi etkinleştir. İndirdiğin bir dili seç, ses düzeyi kaydırıcısını kontrol et ve **Sesli Yönlendirmeleri Sına (TTS, Text-To-Speech)** düğmesine dokun. Test seçeneği yoksa veya hiçbir şey duymuyorsan Android ayarlarında bir örnek dinlemeyi dene. İndirdiğin sesi, medya ses düzeyini ve Bluetooth bağlantısını kontrol et. Yol tariflerini hâlâ duyamıyorsan veya ekran kapandığında ses kesiliyorsa [sesli yönlendirme sorunlarını giderme adımlarını izle](@/faq/voice/cant-hear-instructions/index.tr.md).
 
-## Test etme
+<details>
+<summary>Örnek Organic Maps ses testi ekranı</summary>
 
-Sesli talimatları test etmek için OM "Ayarlar → Sesli Talimatlar" menüsünde "Sesli Yönleri Test Et (TTS, Metinden Konuşmaya)" seçeneğine dokunabilir veya herhangi bir ses çıkışı almak için gerçekten bir navigasyon başlatabilirsin. Organic Maps sen hareketsiz dururken sana herhangi bir sesli talimat vermez.
+Ekran görüntüsünde sesli yönlendirmeyi test etme düğmesi gösteriliyor. Kullandığın uygulama sürümünde farklı görünebilir.
 
-![TTS Testi](tts_test.png "TTS Testi")
+![Sesli yönlendirme testinin vurgulandığı Organic Maps ayarları](tts_test.png)
+
+</details>
+
+## LineageOS’ta Metin okuma özelliğini açtığımda Ayarlar çökerse ne yapmalıyım? {#workarounds}
+
+<span id="gecici-cozumler"></span>Yalnızca bir metin okuma motoru yüklü olan bir LineageOS 18.1 kullanıcısı [Metin okuma çıkışını açtığında Ayarlar’ın çöktüğünü bildirdi](https://gitlab.com/LineageOS/issues/android/-/issues/3678). RHVoice ile bu sorun yaşanıyorsa aşağıdaki adımları dene.
+
+1. RHVoice’un yanına [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/) gibi ikinci bir motor yükle.
+2. **Metin okuma çıkışı** bölümünü yeniden aç, tercih edilen motor olarak eSpeak’i seç ve bir örnek dinle.
+3. RHVoice’u aç, diline uygun bir ses indirip test et, ardından tercih edilen sistem motoru olarak RHVoice’u seç.
+4. Android ayarlarında ve Organic Maps’te metin okumayı yeniden test et.
+
+Bu geçici çözüm bazı kullanıcılara yardımcı oldu ancak her metin okuma sorununu çözmez. Ayarlar hâlâ çöküyorsa sorunu LineageOS’a bildirirken cihaz modelini ve sistem sürümünü belirt. Android ayarlarında örnek ses çalıyor ama Organic Maps sessiz kalıyorsa [sesli yönlendirme ayarlarını kontrol et](@/faq/voice/cant-hear-instructions/index.tr.md).

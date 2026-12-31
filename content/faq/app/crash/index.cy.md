@@ -1,31 +1,16 @@
 ---
-title: Beth alla i ei wneud os yw'r ap wedi stopio / chwalu?
-slug: beth-alla-i-ei-wneud-os-ywr-ap-wedi-stopio-chwalu
-description: Pa gamau i'w cymryd os bydd y rhaglen yn chwalu. Sut i riportio bygiau critigol i ddatblygwyr
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Beth ddylwn i ei wneud os yw Organic Maps yn chwalu neu’n rhedeg yn araf?"
+description: "Datrysa broblemau gydag Organic Maps yn chwalu neu’n arafu, gwiria faint o le storio sydd ar gael a diogela dy nodau tudalen cyn ailosod yr ap."
+updated: "2026-12-31"
+slug: "beth-alla-i-ei-wneud-os-ywr-ap-wedi-stopio-chwalu"
 aliases:
-  - /cy/faq/app/crash/
+  - "/cy/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Ar Android, os wyt ti'n storio dy fapiau ar gerdyn SD, yr achos mwyaf tebygol yw cerdyn SD diffygiol. Gelli di:
-1. Dileu'r holl fapiau sydd wedi'u llwytho i lawr a'u hail-lawrlwytho eto i'r cerdyn SD (efallai na fydd yn gweithio eto).
-2. Dileu'r holl fapiau sydd wedi'u llwytho i lawr, dewisa Storio dyfais fewnol, ac ail-lawrlwytho mapiau.
-3. Fformat cerdyn SD ac ail-lawrlwytho mapiau.
-4. Prynu cerdyn SD newydd (argymhellir)
+Diweddara’r ap, ailgychwynna ef a gwiria faint o le storio sydd ar gael. Ydy’r broblem yn codi ar ôl gweithred benodol, mewn rhanbarth penodol neu pan fyddi di’n agor ffeil wedi’i mewnforio? Ar Android, gwiria a yw’n dibynnu ar ble rwyt ti’n storio dy fapiau. Os ydyn nhw ar gerdyn SD, rho gynnig ar eu symud i’r storfa fewnol a gweld a yw’r broblem yn parhau.
 
-Os yw'r ap yn dal i ddamwain, gwiria [ein GitHub](https://github.com/organicmaps/organicmaps/issues/) am faterion tebyg, a [cysyllta â ni](mailto:support@organicmaps.app) a rho'r canlynol:
-
-* Disgrifiad manwl o'r mater a'r camau i'w hatgynhyrchu
-* Fersiwn Organic Maps
-* Model dyfais a fersiwn OS (Android neu iOS)
-
-Neu fel arall:
-1. Galluogi recordio log yn gosodiadau'r ap.
-2. Gorfodi ailgychwyn yr ap.
-3. Atgynhyrchu'r chwalfa.
-4. Anfona'r ffeil log atom trwy ‘Adrodd nam’ yn y sgrin About ac ychwanegu disgrifiad byr o'r chwalfa.
+Ar Android, os yw’r broblem yn codi ar sgrin sy’n dangos cynnwys gwe, gwiria fod Android System WebView wedi’i alluogi a’i fod yn gyfredol. Dim ond dau achos posibl yw WebView a chardiau SD. [Allforia dy nodau tudalen a dy draciau](@/faq/bookmarks/how-to-export/index.cy.md) cyn ailosod yr ap neu glirio ei ddata. Os yw’r broblem yn parhau, [anfona adroddiad](@/faq/app/report-a-bug/index.cy.md) gyda’r camau i’w hail-greu.

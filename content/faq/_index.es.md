@@ -1,9 +1,12 @@
 ---
 render: false
-title: Preguntas frecuentes de la aplicación Organic Maps
-description: Estas FAQ responden a muchas preguntas sobre la aplicación Organic Maps, nuestros colaboradores y nuestro proyecto
+title: "Preguntas frecuentes sobre Organic Maps"
+description: "Obtén ayuda con los mapas sin conexión, la navegación, el GPS, los marcadores y los tracks de Organic Maps. Consulta las instrucciones de configuración, los pasos para solucionar problemas y las respuestas a tus preguntas sobre la aplicación."
 extra:
-  menu_title: Preguntas Frecuentes
+  menu_title: "Ayuda"
+  start_here: true
+  topic_titles:
+    "marcadores-y-rutas": "Marcadores y tracks"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

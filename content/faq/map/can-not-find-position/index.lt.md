@@ -1,41 +1,36 @@
 ---
-title: "Programėlė negali rasti mano padėties žemėlapyje arba rodo neteisingą vietą"
-slug: programa-negali-rasti-mano-padėties-žemėlapyje
-description: "Trikčių šalinimo vadovas, skirtas spręsti problemas, susijusias su vieta ir dabartine GPS padėtimi žemėlapyje iOS ir Android įrenginiuose"
-updated: "2026-01-04"
+title: "Kodėl Organic Maps nerodo mano vietos arba rodo ją netiksliai?"
+description: "Sužinokite, ką patikrinti, jei Organic Maps neranda jūsų GPS padėties arba rodo ją netiksliai, ir ką reiškia apskritimas ir rodyklė žemėlapyje."
+updated: "2026-12-31"
+slug: "programa-negali-rasti-mano-padėties-žemėlapyje"
+aliases:
+  - "/lt/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["vieta-ir-kompasas"]
 extra:
   order: 10
-aliases:
-  - /lt/faq/map/can-not-find-position/
 ---
 
-Įsitikinkite, kad jūsų įrenginyje yra GPS, vietos nustatymo paslaugos įjungtos ir Organic Maps programėlei suteikti vietos leidimai.
+Įjunkite vietos nustatymo paslaugas savo įrenginyje ir leiskite Organic Maps naudoti tikslią jūsų buvimo vietą. Išeikite į lauką, kur aiškiai matote dangų, ir palaukite, kol įrenginys priims palydovo signalą. Pastatai ir reljefas gali blokuoti signalą. Interneto ryšys gali padėti įrenginiui greičiau rasti vietą, bet GPS veikia be mobiliųjų duomenų.
 
-**Android**
+Patikrinkite, ar kita žemėlapio programa jūsų įrenginyje turi tą pačią problemą. Kai kuriuose planšetiniuose kompiuteriuose nėra palydovinio imtuvo, todėl patikrinkite savo modelio specifikacijas. Sužinokite, [ką reiškia apskritimas ir rodyklė aplink jūsų padėtį](@/faq/map/can-not-find-position/index.lt.md#accuracy-circle).
 
-Įrenginyje atidarykite Nustatymai → Vieta. Geriau įjungti didelio tikslumo režimą, nes jis leidžia tiksliai nustatyti GPS vietą.
+## Android vietos nustatymai {#android-location-settings}
 
-Jei jūsų „Android“ įrenginys negali nustatyti jūsų vietos, programos nustatymuose įgalinkite (arba išjunkite, jei įjungta) parinktį „Google Play Services“.
+Įrenginio programos leidimuose leiskite Organic Maps naudoti jūsų vietą ir įjunkite **Tikslią vietą**, jei įmanoma. Android 12 ar naujesnėje versijoje įrenginio tikslumo nustatymus paprastai rasite skiltyje **Nustatymai → Vieta → Vietos paslaugos → Vietos tikslumas**. Android 9–11 ieškokite **Vieta → Išplėstinė → Vietos tikslumas**. Senesnėse versijose skiltyje **Vietos režimas** ieškokite **Didelis tikslumas**. Meniu pavadinimai skiriasi priklausomai nuo gamintojo.
 
-Pastaba: jį galite matyti tik tada, jei „Android“ įrenginyje įdiegėte (įjungėte) Google Play paslaugas. Google Play paslaugos naudojamos norint tiksliau nustatyti vietą. Jei išjungus parinktį kyla problemų dėl vietovės tikslumo, įjunkite ją.
+Jei jūsų buvimo vieta nebeatnaujinama, pirmiausia atnaujinkite Organic Maps. 2026 m. gruodžio mėn. leidimas pagerino GPS atkūrimą, kai Google vietos nustatymo paslauga nustoja reaguoti. Jei problema išlieka, programoje atidarykite **Nustatymai → Privatumas**. Jei įjungtos **Google Play vietos nustatymo paslaugos**, pabandykite jas išjungti. Vėl jas įjunkite, jei tikslumas pablogės. F-Droid versijoje ši parinktis išjungta pagal numatytuosius nustatymus ir gali būti rodoma, net jei jūsų įrenginyje nėra suderinamos paslaugos.
 
-**iOS**
+Jei problema kyla tik tada, kai ekranas išjungtas, patikrinkite [įrašymo fone ir vietos nustatymo apribojimus](@/faq/bookmarks/android-track-recording/index.lt.md). Jei taip nutinka ir atidarius programą, [praneškite apie problemą](@/faq/app/report-a-bug/index.lt.md) ir įtraukite įrenginio modelį, nustatymus ir tai, ką pastebėjote.
 
-Jei esate iPhone arba iPad naudotojas, patikrinkite iOS nustatymus → Privatumas → Vietos paslaugos. Geografinės vietos duomenų bendrinimas turėtų būti įgalintas Organic Maps programėlei.
+## iPhone ir iPad vietos nustatymai {#iphone-and-ipad-location-settings}
 
-**Žemėlapyje rodoma neteisinga vieta**
+Atidarykite **Nustatymai → Privatumas ir sauga → Vietos paslaugos → Organic Maps**. Įgalinkite prieigą prie vietos ir **Tikslią vietą**. Tik iPad modeliuose su Wi-Fi + Cellular yra įmontuotas GPS imtuvas.
 
-1. Jei aplink jūsų vietos rodyklę žemėlapyje yra didelis pusiau permatomas apskritimas, tai reiškia, kad jūsų padėtis nustatoma mažai tiksliai, naudojant WiFi arba korinį ryšį. Įsitikinkite, kad sistemos nustatymuose įjungėte „Tikslų“ vietos tikslumą Organic Maps, ir pabandykite išeiti į lauką, toliau nuo aukštų pastatų ir medžių, kad pagerintumėte palydovinio GPS signalo priėmimą.
+## Ką reiškia apskritimas aplink mano padėtį? Kodėl vietoj rodyklės matau tašką? {#accuracy-circle}
 
-2. Jei jūsų padėtis nustatoma neteisingai (pavyzdžiui, esate viename mieste, bet programėlė rodo kitą miestą), greičiausiai esate zonoje, kurią veikia klaidingas GPS signalas (GPS klastojimas) dėl elektroninės kovos (EW) priemonių. Tokiais atvejais vienintelis sprendimas yra persikelti į kitą vietą.
+Apskritimas rodo, kaip tiksliai jūsų įrenginys gali įvertinti jūsų padėtį. Didesnis apskritimas reiškia mažesnį tikslumą. Jūsų faktinė padėtis vis tiek gali būti už apskritimo ribų.
 
-**Pastabos:**
+Taškas be rodyklės gali reikšti, kad įrenginys žino savo padėtį, bet negali pasakyti, į kurią pusę jis nukreiptas. Vien taškas nereiškia, kad padėtis yra netiksli. Kai kuriuose įrenginiuose, įskaitant kai kuriuos planšetinius kompiuterius, nėra kompaso.
 
-* Kad išvengtumėte nepageidaujamų duomenų tarptinklinio ryšio metu, įrenginio nustatymuose galite išjungti visus mobiliuosius duomenis, suaktyvinti skrydžio režimą arba išjungti mobiliuosius duomenis Organic Maps programėlei. Android ir iOS įrenginiai gali naudoti GPS skrydžio režimu.
-
-* Kai kuriuose mobiliuosiuose įrenginiuose nėra įmontuotų GPS imtuvų, tokių kaip „iPod Touch“, „iPad“, kuriame veikia tik WiFi, „Amazon Kindle Fire“ / „Kindle Fire HD 7“ ir kai kurie „Android“ planšetiniai kompiuteriai. Šiuose įrenginiuose visos programos rodys jūsų apytikslę vietą, aptiktą naudojant „Wi-Fi“ tinklą, jei būsite prisijungę prie interneto.
-
-* Vietos aptikimas naudojant GPS palydovus (kai Wi-Fi ir mobilieji tinklai išjungti) gali šiek tiek užtrukti. Kuo ilgiau GPS nenaudojamas, tuo daugiau laiko užtrunka. Vietos aptikimo greitis priklauso nuo įrenginio, o ne nuo programos. GPS veikimui įtakos turi ir oras – geriausiai veikia lauke, kai giedras dangus. Problemų gali kilti bandant įsikurti patalpoje, siauroje gatvėje arba važiuojant automobiliu, kai aplink yra daug metalo arba ant prietaiso korpuso yra metalinis/magnetas.
+Jei jūsų padėtis teisinga, bet rodyklė rodo neteisingą pusę, žr. [kompaso trikčių šalinimą](@/faq/location/compass-and-orientation/index.lt.md).

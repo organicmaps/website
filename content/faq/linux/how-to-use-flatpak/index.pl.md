@@ -1,34 +1,34 @@
 ---
-title: Jak korzystać z wersji flatpak aplikacji?
-slug: jak-korzystać-z-wersji-flatpak-aplikacji
-description: Często zadawane pytania dotyczące aplikacji Organic Maps
+title: "Jak zainstalować Organic Maps w systemie Linux za pomocą narzędzia Flatpak i korzystać z aplikacji?"
+description: "Zainstaluj Organic Maps w systemie Linux za pomocą narzędzia Flatpak. Dowiedz się, jak pobierać mapy offline, planować trasy i zarządzać zakładkami na komputerze."
+updated: "2026-12-31"
+slug: "jak-korzystać-z-wersji-flatpak-aplikacji"
+aliases:
+  - "/pl/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /pl/faq/linux/how-to-use-flatpak/
 ---
 
-Aby zainstalować OM na Linuksie za pomocą flatpak, otwórz terminal i wpisz `flatpak install flathub app.organicmaps.desktop`
+Po skonfigurowaniu narzędzia Flatpak i repozytorium Flathub wykonaj polecenie `flatpak install flathub app.organicmaps.desktop`. Uruchom Organic Maps z menu aplikacji.
 
-Po zainstalowaniu aplikacji możesz użyć kółka myszy lub elementów sterujących na prawym pasku menu, aby powiększyć obszar, po którym chcesz się poruszać, i pobrać mapy dla tego obszaru. Możesz także kliknąć ikonę „pobierz” w prawym dolnym rogu. Po pobraniu map interesujących Cię regionów aplikacja powinna działać nawet bez połączenia z Internetem.
+Powiększ mapę za pomocą kółka myszy lub paska narzędzi i pobierz mapy potrzebnych regionów. Możesz też kliknąć **Pobierz mapy** na pasku narzędzi. Po pobraniu mapy działają offline.
 
-Możesz najechać myszką na różne ikony, aby zobaczyć tekst pomocy.
+Najedź kursorem na przycisk, aby sprawdzić, do czego służy. Najnowsze wersje dla systemu Linux korzystają z GeoClue do ustalania pozycji. Jeśli Twoje środowisko graficzne obsługuje tę funkcję i chcesz widzieć swoją pozycję na mapie, zezwól na dostęp do lokalizacji, gdy pojawi się prośba o zgodę.
 
-Aby wyznaczyć trasę i nawigację zakręt po zakręcie, masz kilka możliwości. jeśli znasz współrzędne GPS punktu początkowego i końcowego, możesz kliknąć ikonę ustawień (nad zielonym znacznikiem wyboru) i wprowadzić współrzędne punktu początkowego i docelowego. Aby ustawić punkt początkowy na mapie, kliknij ikonę nawigacji i wybierz „punkt początkowy”, następnie przytrzymaj klawisz Shift i kliknij lewym przyciskiem myszy na mapie. Aby ustawić miejsce docelowe, zmień na „punkt końcowy” i kliknij lokalizację na mapie.
+Aby zobaczyć podgląd trasy, w menu punktów trasy wybierz opcję **Początek**, przytrzymaj Shift i kliknij lewym przyciskiem myszy punkt startowy na mapie. Wybierz opcję **Meta** (na zrzucie ekranu „Finish point”) i kliknij punkt końcowy, przytrzymując Shift. Aby rozpocząć nawigację z bieżącej pozycji, zacznij od pustej trasy i ustaw tylko cel. Gdy aplikacja ustali Twoją pozycję i wyznaczy trasę, kliknij **Podążaj za trasą**.
 
-![Ustawianie punktu początkowego i końcowego](nav_points.png)
+![Menu punktów trasy z punktem początkowym, pośrednim i końcowym](nav_points.png)
 
-Możesz kliknąć niebieską ikonę bezpośrednio nad ikoną ustawień, aby wyczyścić nawigację.
+Kliknij **Wyczyść trasę**, aby usunąć trasę i jej punkty.
 
-![wyczyść nawigację](clear_route.png)
+![Przycisk Wyczyść trasę na pasku narzędzi](clear_route.png)
 
-Aby wyszukać adresy i miejsca docelowe, kliknij lupę i wprowadź adres lub wyszukiwane hasło.
+Aby wyszukać miejsce, kliknij lupę i wpisz nazwę lub adres.
 
-Aby dodać lokalizację do zakładek, przytrzymaj klawisz Alt i kliknij prawym przyciskiem myszy miejsce, które chcesz dodać do zakładek. Zakładka może nie być od razu widoczna. Aby przeglądać i zarządzać zakładkami należy kliknąć ikonę czerwonej gwiazdki.
+Aby zapisać zakładkę, przytrzymaj Alt i kliknij wybrane miejsce prawym przyciskiem myszy. Kliknij gwiazdkę na pasku narzędzi, aby wyświetlić zakładki i ślady.
 
-![przeglądanie zakładek](view_bookmarks.png)
+![Przycisk z gwiazdką do wyświetlania zakładek i śladów](view_bookmarks.png)
 
-Aplikacja komputerowa dla systemu Linux jest używana głównie do celów programistycznych (automatyczne testowanie i sprawdzanie logiki bez konieczności kompilacji na urządzenia mobilne). Zapraszamy wszystkich chętnych do poprawy użyteczności wersji Linux!
+Aplikacja na komputer jest w wersji beta. Sterowanie i dostępne funkcje różnią się od tych w aplikacjach mobilnych. Chętnie przyjmiemy pomoc w ulepszaniu interfejsu dla systemu Linux.

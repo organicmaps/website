@@ -1,34 +1,34 @@
 ---
-title: Como faço para usar a versão flatpak do aplicativo?
-slug: como-faço-para-usar-a-versão-flatpak-do-aplicativo
-description: Perguntas frequentes sobre o aplicativo Organic Maps
+title: "Como instalo e uso o Organic Maps no Linux com o Flatpak?"
+description: "Instale o Organic Maps com o Flatpak no Linux, baixe mapas offline, planeje rotas e gerencie favoritos usando os controles da versão para computador."
+updated: "2026-12-31"
+slug: "como-faço-para-usar-a-versão-flatpak-do-aplicativo"
+aliases:
+  - "/pt-BR/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /pt-BR/faq/linux/how-to-use-flatpak/
 ---
 
-Para instalar o OM no Linux com flatpak, abra o terminal e insira `flatpak install flathub app.organicmaps.desktop`
+Com o Flatpak e o Flathub configurados, execute `flatpak install flathub app.organicmaps.desktop`. Abra o Organic Maps pelo menu de aplicativos.
 
-Depois que o aplicativo estiver instalado, você pode usar a roda de rolagem do mouse ou os controles na barra de menu direita para ampliar a área que deseja navegar e baixar mapas para essa área. Você também pode clicar no ícone “download” no canto inferior direito. Depois de baixar os mapas das regiões de seu interesse, o aplicativo deverá funcionar mesmo sem conexão com a Internet.
+Aproxime o mapa com a roda do mouse ou a barra de ferramentas e baixe o mapa de cada região necessária. Você também pode clicar em **Baixar mapas** na barra de ferramentas. Depois de baixados, os mapas funcionam offline.
 
-Você pode passar o mouse sobre os vários ícones para ver algum texto de ajuda.
+Passe o ponteiro do mouse sobre um botão para ver o que ele faz. As versões recentes para Linux usam o GeoClue para determinar sua posição. Se o computador for compatível com esse recurso e você quiser ver sua posição no mapa, permita o acesso à localização quando solicitado.
 
-Para realizar roteamento e navegação passo a passo, você tem algumas opções. se você conhece as coordenadas GPS dos seus pontos inicial e final, pode clicar no ícone de configurações (acima da marca de seleção verde) e inserir as coordenadas do seu ponto inicial e destino. Para definir o ponto inicial no mapa, clique no ícone de navegação e selecione “ponto inicial”, mantenha pressionada a tecla Shift e clique com o botão esquerdo no mapa. Para definir o destino, mude para “ponto final” e clique em um local no mapa.
+Para visualizar uma rota, escolha **Ponto de partida** no menu de pontos da rota, segure Shift e clique com o botão esquerdo no ponto de partida no mapa. Escolha **Destino** (exibido como “Finish point” na captura de tela) e clique no ponto final segurando Shift. Para navegar a partir da posição atual, comece com uma rota vazia e defina apenas o destino. Quando o app identificar sua posição e a rota estiver pronta, clique em **Seguir rota**.
 
-![Definindo ponto inicial e ponto final](nav_points.png)
+![Menu de pontos da rota com ponto de partida, ponto intermediário e ponto de chegada](nav_points.png)
 
-Você pode clicar no ícone azul diretamente acima do ícone de configurações para limpar a navegação.
+Clique em **Limpar rota** para remover a rota e seus pontos.
 
-![limpar navegação](clear_route.png)
+![Botão Limpar rota na barra de ferramentas](clear_route.png)
 
-Para pesquisar endereços e destinos, clique na lupa e digite o endereço ou termo de pesquisa.
+Para pesquisar um lugar, clique na lupa e digite um nome ou endereço.
 
-Para marcar um local, mantenha pressionada a tecla Alt e clique com o botão direito no local que deseja marcar. O marcador pode não estar imediatamente visível. Para visualizar e gerenciar os marcadores, você precisa clicar no ícone de estrela vermelha.
+Para salvar um favorito, segure Alt e clique com o botão direito em um lugar. Clique na estrela da barra de ferramentas para ver seus favoritos e trilhas.
 
-![visualizando favoritos](view_bookmarks.png)
+![Botão de estrela para mostrar favoritos e trilhas](view_bookmarks.png)
 
-O aplicativo de desktop Linux é usado principalmente para fins de desenvolvimento (teste automatizado e verificação de lógica sem a necessidade de compilar para dispositivos móveis). Quaisquer voluntários para melhorar a usabilidade da versão Linux são bem-vindos!
+O app para computador está em fase beta. Os controles e recursos são diferentes dos encontrados nos apps para celular. Sua ajuda para melhorar a interface do app para Linux é bem-vinda.

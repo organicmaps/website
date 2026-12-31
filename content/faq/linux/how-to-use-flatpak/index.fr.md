@@ -1,34 +1,34 @@
 ---
-title: Comment utiliser la version flatpak de l'application ?
-slug: comment-utiliser-la-version-flatpak-de-lapplication
-description: Questions fréquemment posées pour l'application Organic Maps
+title: "Comment installer et utiliser Organic Maps sous Linux avec Flatpak ?"
+description: "Installe Organic Maps avec Flatpak sous Linux, télécharge des cartes hors ligne, planifie des itinéraires et gère tes signets grâce aux commandes du bureau."
+updated: "2026-12-31"
+slug: "comment-utiliser-la-version-flatpak-de-lapplication"
+aliases:
+  - "/fr/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /fr/faq/linux/how-to-use-flatpak/
 ---
 
-Pour installer OM sur Linux avec flatpak, ouvre le terminal et saisis `flatpak install flathub app.organicmaps.desktop`
+Une fois Flatpak et Flathub installés, passe à l'étape `flatpak install flathub app.organicmaps.desktop`. Lance Organic Maps depuis le menu des applications.
 
-Une fois l'application installée, tu peux utiliser la molette de défilement de ta souris ou les commandes de la barre de menu de droite pour zoomer sur la zone dans laquelle tu souhaites naviguer afin de télécharger des cartes pour cette zone. Tu peux également cliquer sur l'icône « télécharger » en bas à droite. Une fois que tu as téléchargé les cartes des régions qui t'intéressent, l'application devrait fonctionner même sans connexion Internet.
+Zoome à l'aide de la molette de défilement ou de la barre d'outils, puis télécharge la carte de chaque région qui t'intéresse. Tu peux aussi cliquer sur **Télécharger des cartes** dans la barre d'outils. Une fois téléchargées, les cartes fonctionnent hors ligne.
 
-Tu peux passer ta souris sur les différentes icônes pour voir du texte d'aide.
+Passe la souris sur un bouton pour voir à quoi il sert. Les versions récentes de Linux utilisent GeoClue pour déterminer ta position. Si ton bureau prend en charge cette fonctionnalité et que tu veux voir ta position sur la carte, autorise l'accès à ta localisation quand on te le demande.
 
-Pour effectuer un itinéraire et une navigation étape par étape, tu disposes de plusieurs options. si tu connais les coordonnées GPS de tes points de départ et d'arrivée, tu peux cliquer sur l'icône des paramètres (au-dessus de la coche verte) et saisir les coordonnées de ton point de départ et de ta destination. Pour définir le point de départ sur la carte, clique sur l'icône de navigation et sélectionne « point de départ », puis maintiens la touche Maj enfoncée et fais un clic gauche sur la carte. Pour définir la destination, passe à « point final » et clique sur un emplacement sur la carte.
+Pour prévisualiser un itinéraire, choisis **Départ** dans le menu des points d'itinéraire, puis maintiens la touche Maj enfoncée et clique avec le bouton gauche sur ton point de départ sur la carte. Choisis **Point d'arrivée** (indiquée comme « Finish point » sur la capture d'écran) et clique sur le point d'arrivée tout en maintenant la touche Maj enfoncée. Pour te guider depuis ta position actuelle, commence par un itinéraire vide et définis uniquement la destination. Une fois que l'appli connaît ta position et que l'itinéraire est prêt, clique sur **Suivre l'itinéraire**.
 
-![Définition du point de départ et du point final](nav_points.png)
+![Menu des points d'itinéraire affichant le point de départ, le point intermédiaire et le point d'arrivée](nav_points.png)
 
-Tu peux cliquer sur l'icône bleue directement au-dessus de l'icône des paramètres pour effacer la navigation.
+Clique sur **Effacer l'itinéraire** pour supprimer l'itinéraire et ses étapes.
 
-![effacer la navigation](clear_route.png)
+![Bouton « Effacer l'itinéraire » dans la barre d'outils](clear_route.png)
 
-Pour rechercher des adresses et des destinations, clique sur la loupe et saisis l'adresse ou le terme de recherche.
+Pour rechercher un lieu, clique sur la loupe et saisis un nom ou une adresse.
 
-Pour ajouter un emplacement à tes favoris, maintiens la touche Alt enfoncée et clique avec le bouton droit sur l'endroit que tu souhaites ajouter à tes favoris. Le favori peut ne pas être immédiatement visible. Pour afficher et gérer les favoris, tu dois cliquer sur l'icône en forme d'étoile rouge.
+Pour enregistrer un signet, maintiens la touche Alt enfoncée et clique avec le bouton droit de la souris à l'endroit souhaité. Clique sur l'étoile dans la barre d'outils pour afficher tes signets et tes traces.
 
-![affichage des favoris](view_bookmarks.png)
+![Bouton en forme d'étoile pour afficher les signets et les traces](view_bookmarks.png)
 
-L'application de bureau Linux est principalement utilisée à des fins de développement (tests automatisés et vérification de la logique sans avoir à compiler pour mobile). Tous les volontaires pour améliorer la convivialité de la version Linux sont les bienvenus !
+L'application de bureau est en version bêta. Ses commandes et ses fonctionnalités diffèrent de celles des applications mobiles. On compte sur toi pour nous aider à améliorer l'interface Linux.

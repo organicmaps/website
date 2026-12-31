@@ -1,34 +1,34 @@
 ---
-title: Kuidas kasutada rakenduse flatpaki versiooni?
-slug: kuidas-kasutada-rakenduse-flatpaki-versiooni
-description: Korduma kippuvad küsimused Organic Mapsi rakenduse kohta
+title: "Kuidas Flatpaki abil Linuxis Organic Mapsi installida ja kasutada?"
+description: "Installi Organic Maps Flatpaki abil Linuxisse, laadi alla võrguühenduseta kaarte, planeeri marsruute ja halda järjehoidjaid, kasutades töölaua juhtnuppe."
+updated: "2026-12-31"
+slug: "kuidas-kasutada-rakenduse-flatpaki-versiooni"
+aliases:
+  - "/et/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /et/faq/linux/how-to-use-flatpak/
 ---
 
-OM-i installimiseks Linuxile koos flatpakiga ava terminal ja sisesta käsk `flatpak install flathub app.organicmaps.desktop`.
+Kui Flatpak ja Flathub on seadistatud, käivita `flatpak install flathub app.organicmaps.desktop`. Käivita rakenduste menüüst Organic Maps.
 
-Kui rakendus on installitud, saad selle piirkonna kaartide allalaadimiseks kasutada hiire kerimisratast või parempoolsel menüüribal olevaid juhtnuppe, et suumida piirkonda, kus soovid navigeerida. Samuti võid klõpsata paremas alanurgas ikooni „allalaadimine“. Kui oled sulle oluliste piirkondade kaardid alla laadinud, peaks rakendus töötama ka ilma Interneti-ühenduseta.
+Suurenda kaarti kerimisratta või tööriistariba abil ja laadi alla iga vajaliku piirkonna kaart. Samuti võid tööriistaribal klõpsata käsul **Laadi kaarte**. Pärast allalaadimist töötavad kaardid võrguühenduseta.
 
-Abiteksti nägemiseks hõljuta kursorit erinevate ikoonide kohal.
+Hõljuta kursorit nupu kohal, et näha, mida see teeb. Viimased Linuxi versioonid kasutavad sinu asukoha leidmiseks GeoClue'i. Kui sinu töölaud toetab seda funktsiooni ja soovid oma asukohta kaardil näha, luba küsimisel asukohale juurdepääs.
 
-Marsruudi määramiseks ja pöörde kaupa navigeerimiseks on sul paar võimalust. kui tead oma algus- ja lõpp-punkti GPS-koordinaate, võid klõpsata sätete ikoonil (rohelise linnukese kohal) ja sisestada oma alguspunkti ja sihtkoha koordinaadid. Kaardil alguspunkti määramiseks klõpsa navigeerimisikooni ja vali „Start point“, seejärel hoia all tõstuklahvi ja tee kaardil vasakklõps. Sihtkoha määramiseks vali „lõpp-punkt“ ja klõpsa kaardil asukohta.
+Marsruudi eelvaate kuvamiseks vali marsruudipunkti menüüst **Alguskoht**, seejärel hoia all tõstuklahvi ja tee vasakklõps kaardil oma alguspunktil. Vali **Sihtkoht** (kuvatakse ekraanipildil kui „Finish point“) ja klõpsa lõpp-punktil, hoides tõstuklahvi all. Praegusest asukohast navigeerimiseks alusta tühja marsruudiga ja määra ainult sihtkoht. Kui rakendus teab sinu asukohta ja marsruut on valmis, klõpsa käsul **Jälgi marsruuti**.
 
-![Algus- ja lõpp-punkti määramine](nav_points.png)
+![Marsruudipunkti menüü, mis näitab alguspunkti, vahepunkti ja lõpp-punkti](nav_points.png)
 
-Navigeerimise tühjendamiseks võid klõpsata sinisel ikoonil otse seadete ikooni kohal.
+Marsruudi ja selle punktide eemaldamiseks klõpsa käsul **Tühjenda marsruut**.
 
-![tühjenda navigeerimine](clear_route.png)
+![Nupp Kustuta marsruut tööriistaribal](clear_route.png)
 
-Aadresside ja sihtkohtade otsimiseks klõpsa suurendusklaasil ja sisesta aadress või otsingutermin.
+Koha otsimiseks klõpsa suurendusklaasil ja sisesta nimi või aadress.
 
-Asukoha järjehoidjatesse lisamiseks hoia all klahvi Alt ja paremklõpsa kohta, mille soovid järjehoidjatesse lisada. Järjehoidja ei pruugi olla kohe nähtav. Järjehoidjate vaatamiseks ja haldamiseks pead klõpsama punase tärni ikoonil.
+Järjehoidja salvestamiseks hoia all Alt ja paremklõpsa kohta. Järjehoidjate ja radade vaatamiseks klõpsa tööriistaribal tärni.
 
-![järjehoidjate vaatamine](view_bookmarks.png)
+![Tärni nupp järjehoidjate ja radade kuvamiseks](view_bookmarks.png)
 
-Linuxi töölauarakendust kasutatakse enamasti arenduse eesmärgil (automaatne testimine ja loogika kontrollimine, ilma et peaks mobiili jaoks kompileerima). Kõik vabatahtlikud Linuxi versiooni kasutatavuse parandamiseks on teretulnud!
+Töölauarakendus on beetaversioonis. Selle juhtnupud ja funktsioonid erinevad mobiilirakenduste omadest. Ootame sinu abi Linuxi liidese täiustamisel.

@@ -1,24 +1,20 @@
 ---
-title: 地図に載っていない場所があったり、名称が間違っていたりする
-description: Organic Maps から直接、または OpenStreetMap.org を通じて地図の誤りを直し、オブジェクトの変更や更新を行うためのヒント
-slug: 地図の誤りを直す
-updated: "2026-08-23"
+title: "地図にない場所や誤りを報告するにはどうすればいいですか？"
+description: "OpenStreetMap のメモで場所の抜けや誤った情報を報告するか、エディターを選んで自分で修正できます。"
+updated: "2026-12-31"
+slug: "地図の誤りを直す"
+aliases:
+  - "/ja/faq/editing/map-errors/"
 taxonomies:
   faq: ["地図編集"]
 extra:
-  order: 30
-aliases:
-  - /ja/faq/editing/map-errors/
+  order: 10
 ---
 
-私たちの地図データの出典は [OpenStreetMap](https://www.openstreetmap.org/)（OSM）です。OSM は Wikipedia に似た地図版のプロジェクトで、誰でも世界中の地図を作成・編集できます。
+OpenStreetMap の該当する位置にメモを追加します。何が間違っていて、なぜそうわかるのかを書いてください。[OpenStreetMap.org](https://www.openstreetmap.org/) を使うか、Organic Maps で場所を選び、報告する項目があれば使ってください。正しい店舗名や 2 本の道がつながる位置など、他の人が確認できる詳細を含めてください。[メモの追加方法](@/faq/editing/advanced-map-editing/index.ja.md#osm-note)をご覧ください。
 
-誤った情報を見つけたときや、地図に載っていないものがあるときは、OSM のボランティアに向けて[メモを残す](https://www.openstreetmap.org/note/new)か、[登録](https://www.openstreetmap.org/user/new)して自分で地図を編集できます。
+メモは公開され、ボランティアが対応するまでに時間がかかることがあります。Organic Maps からメモをアップロードするには、OpenStreetMap にログインし、インターネットに接続します。OpenStreetMap のウェブサイトではアカウントがなくてもメモを残せます。返信を追いたい場合はログインしてください。個人の連絡先は記載しないでください。自分用に場所を保存するにはブックマークを使います。
 
-参加する人が増えるほど、みんなが手にする地図は詳しくなります。オープンなコミュニティが作る世界で最も詳しい地図が実現するのは時間の問題だと、私たちは考えています。
+変更内容がわかっている場合は、[Organic Maps で場所を編集、追加](@/faq/editing/organic-maps-map-editing/index.ja.md)できます。道路や小道、建物の輪郭の編集や、既存の場所の移動には [OpenStreetMap のエディター](@/faq/editing/advanced-map-editing/index.ja.md)を使ってください。
 
-**補足：**
-
-* Organic Maps 上で直接、新しい場所を追加したり、既存の POI や建物の情報（住所、営業時間、名称）を編集したりすることもできます。OSM アカウントでログインすると、編集内容は自動的に OSM にアップロードされます。編集内容はほかのすべてのユーザーに見えるため、慎重に編集してください。
-
-* OpenStreetMap のデータベースは 1 分ごとに更新されています。アプリ内の地図は月に 1〜4 回更新することを目指しています。OSM で何かを変更した場合、その内容は今後の地図更新に反映されます。
+誤りを報告する前に、ダウンロード済みの地図を更新してください。Organic Maps は特定の時点の OpenStreetMap データを使っています。すでにオンラインで修正されていて、変更を確認するには[新しい地図](@/faq/map/update-offline-maps/index.ja.md#map-data-date)が必要な場合があります。

@@ -1,34 +1,34 @@
 ---
-title: Nola erabiltzen dut aplikazioaren flatpak bertsioa?
-slug: nola-erabiltzen-dut-aplikazioaren-flatpak-bertsioa
-description: Organic Maps aplikaziorako ohiko galderak
+title: "Nola instalatu eta erabili Organic Maps Linuxen Flatpak bidez?"
+description: "Instalatu Organic Maps Linuxen Flatpak bidez, deskargatu lineaz kanpoko mapak, planifikatu ibilbideak eta kudeatu laster-markak mahaigaineko kontrolekin."
+updated: "2026-12-31"
+slug: "nola-erabiltzen-dut-aplikazioaren-flatpak-bertsioa"
+aliases:
+  - "/eu/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /eu/faq/linux/how-to-use-flatpak/
 ---
 
-OM Linux-en flatpak-ekin instalatzeko, ireki terminala eta idatzi `flatpak install flathub app.organicmaps.desktop`
+Flatpak eta Flathub konfiguratu ondoren, exekutatu `flatpak install flathub app.organicmaps.desktop`. Abiarazi Organic Maps aplikazioen menutik.
 
-Aplikazioa instalatuta dagoenean, saguaren korritze-gurpila edo eskuineko menu-barrako kontrolak erabil ditzakezu nabigatu nahi duzun eremua handitzeko, eremu horretako mapak deskargatzeko. Beheko eskuineko «deskargatu» ikonoan ere klik egin dezakezu. Axola zaizkizun eskualdeetako mapak deskargatu ondoren, aplikazioak Internetera konexiorik gabe ere funtzionatu beharko luke.
+Handitu mapa saguaren gurpilarekin edo tresna-barrarekin eta deskargatu behar duzun eskualde bakoitzeko mapa. Tresna-barrako **Deskargatu mapak** botoian ere egin dezakezu klik. Deskargatutako mapek lineaz kanpo funtzionatzen dute.
 
-Sagua pasa dezakezu ikono ezberdinen gainean laguntza-testu batzuk ikusteko.
+Jarri erakuslea botoi baten gainean zertarako den ikusteko. Linuxerako azken bertsioek GeoClue erabiltzen dute zure kokapena zehazteko. Mahaigainak eginbide hori onartzen badu eta zure kokapena mapan ikusi nahi baduzu, baimendu kokapenerako sarbidea eskatzen zaizunean.
 
-Ibilbidea egiteko eta txandaka nabigatzeko, aukera pare bat dituzu. zure hasierako eta amaierako puntuen GPS koordenatuak ezagutzen badituzu, ezarpenen ikonoan klik egin dezakezu (marka berdearen gainean) eta zure abiapuntuaren eta helmugako koordenatuak sar ditzakezu. Mapan abiapuntua ezartzeko, egin klik nabigazio-ikonoan eta hautatu «hasiera-puntua», gero eduki sakatuta maius tekla eta egin klik ezkerreko botoiarekin mapan. Helmuga ezartzeko, aldatu «amaiera puntura» eta egin klik mapako kokapen batean.
+Ibilbide bat aurreikusteko, aukeratu **Abiapuntua** ibilbideko puntuen menuan. Ondoren, sakatu Shift tekla eta, askatu gabe, egin klik saguaren ezkerreko botoiarekin mapako abiapuntuan. Hautatu **Helmuga** (pantaila-argazkian «Finish point») eta egin klik amaierako puntuan Shift sakatuta. Zure uneko kokapenetik nabigatzeko, hasi ibilbide huts batekin eta ezarri helmuga bakarrik. Aplikazioak zure kokapena zehaztu duenean eta ibilbidea prest dagoenean, egin klik **Jarraitu ibilbideari** botoian.
 
-![Hasiera-puntua eta amaiera-puntua ezartzea](nav_points.png)
+![Ibilbideko puntuen menua, abiapuntua, tarteko puntua eta helmuga erakusten dituena](nav_points.png)
 
-Nabigazioa garbitzeko ikono urdinean klik egin dezakezu ezarpenen ikonoaren gainean.
+Egin klik **Garbitu ibilbidea** botoian ibilbidea eta bere puntuak kentzeko.
 
-![garbitu nabigazioa](clear_route.png)
+![Ibilbidea garbitzeko botoia tresna-barran](clear_route.png)
 
-Helbideak eta helmugak bilatzeko, egin klik lupan eta idatzi helbidea edo bilaketa-terminoa.
+Leku bat bilatzeko, egin klik lupan eta idatzi izen edo helbide bat.
 
-Kokapen bat laster-markak jartzeko, eduki Alt tekla sakatuta eta egin klik eskuineko botoiarekin laster-marka jarri nahi duzun tokia. Baliteke laster-marka ez izatea berehala ikusgai, laster-markak ikusteko eta kudeatzeko izar gorriaren ikonoa sakatu behar duzu.
+Laster-marka bat gordetzeko, sakatu Alt eta, askatu gabe, egin klik saguaren eskuineko botoiarekin leku batean. Egin klik tresna-barrako izarrean laster-markak eta arrastoak ikusteko.
 
-![laster-markak ikusten](view_bookmarks.png)
+![Laster-markak eta arrastoak erakusteko izar-itxurako botoia](view_bookmarks.png)
 
-Linux mahaigaineko aplikazioa garapenerako erabiltzen da gehienbat (proba automatizatuak eta logika egiaztatzea mugikorrerako konpilatu beharrik gabe). Linux bertsioaren erabilgarritasuna hobetzeko boluntario guztiak ongi etorriak dira!
+Mahaigaineko aplikazioa beta fasean dago. Kontrolak eta eginbideak mugikorretako aplikazioenak ez bezalakoak dira. Eskertuko dizugu Linuxeko interfazea hobetzen laguntzea.

@@ -1,20 +1,20 @@
 ---
-title: La recherche ne trouve pas le lieu sur la carte
-slug: la-recherche-ne-trouve-pas-le-lieu-sur-la-carte
-description: "Guide pour améliorer les résultats de recherche et résoudre les problèmes liés à la localisation d'objets sur la carte"
-updated: "2024-06-12"
-
+title: "Pourquoi je ne trouve pas un lieu ou une adresse dans la recherche ?"
+description: "Trouve les lieux et adresses manquants dans Organic Maps en vérifiant les cartes téléchargées, l'emplacement recherché, l'orthographe et les données d'OpenStreetMap."
+updated: "2026-12-31"
+slug: "la-recherche-ne-trouve-pas-le-lieu-sur-la-carte"
+aliases:
+  - "/fr/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq: ["carte"]
-
+  faq: ["recherche"]
 extra:
   order: 20
-aliases:
-  - /fr/faq/map/search-cannot-find-a-place/
 ---
 
-N'oublie pas que pour rechercher un lieu dans une zone spécifique, tu devras télécharger une carte pertinente et zoomer sur la carte vers cette zone, ou ton emplacement doit être proche de cette zone avant de commencer la recherche. Par exemple, si tu veux trouver un endroit au Vietnam et que ton emplacement est ailleurs, tu dois d'abord télécharger et ouvrir la carte du Vietnam.
+Télécharge ou mets à jour la carte de la région, puis déplace la carte sur cette zone et saisis le nom du lieu ainsi que la ville ou le pays. Essaie une recherche plus concise, une orthographe différente ou une autre catégorie. L'adresse ou l'établissement n'apparaît peut-être pas encore sur OpenStreetMap ou a peut-être été ajouté depuis la création de ta carte.
 
-De plus, le lieu n'a peut-être pas encore été ajouté à la carte sur [OpenStreetMap.org](https://www.openstreetmap.org/), notre source de données cartographiques. Si tu souhaites aider et améliorer la carte, consulte [ce guide](https://wiki.openstreetmap.org/wiki/FR:Contribuer_aux_donn%C3%A9es_cartographiques).
+Si un lieu apparaît sur la carte mais ne s'affiche pas dans les résultats de recherche, signale ses coordonnées et ce que tu as saisi exactement. S'il manque dans les données sources, découvre [comment corriger la carte](@/faq/editing/organic-maps-map-editing/index.fr.md).
 
-Si le lieu est affiché sur la carte dans Organic Maps, mais que notre recherche ne le trouve pas, [indique-nous](mailto:support@organicmaps.app) les coordonnées du lieu et un exemple de ta demande de recherche.
+La mise à jour de décembre 2026 a accéléré les recherches partout dans le monde. Les cartes des États-Unis et du Canada incluent désormais davantage d'adresses issues d'OpenAddresses. Mets à jour l'appli et les cartes des régions que tu souhaites explorer.
+
+Consulte [les conseils et exemples de recherche](@/faq/search/places-and-coordinates/index.fr.md) pour les catégories, les coordonnées et les codes postaux, ou [signale un problème de recherche](@/faq/app/report-a-bug/index.fr.md).

@@ -1,31 +1,16 @@
 ---
-title: Què puc fer si l'aplicació s'ha aturat/ha fallat?
-slug: què-puc-fer-si-laplicació-sha-aturatha-fallat
-description: Quines accions cal dur a terme si l'aplicació falla. Com informar d'errors crítics als desenvolupadors
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Què he de fer si Organic Maps falla o s'executa lentament?"
+description: "Resol els problemes de bloqueig o lentitud a Organic Maps, comprova l'emmagatzematge disponible i protegeix els teus marcadors abans de tornar a instal·lar l’aplicació."
+updated: "2026-12-31"
+slug: "què-puc-fer-si-laplicació-sha-aturatha-fallat"
 aliases:
-  - /ca/faq/app/crash/
+  - "/ca/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-A Android, si emmagatzemes els teus mapes en una targeta SD, la causa més probable és una targeta SD defectuosa. Pots:
-1. Suprimeix tots els mapes baixats i torna a baixar-los a la targeta SD (pot ser que no torni a funcionar).
-2. Suprimeix tots els mapes baixats, selecciona Emmagatzematge intern del dispositiu i torna a baixar els mapes.
-3. Formata la targeta SD i torna a baixar els mapes.
-4. Compra una targeta SD nova (recomanat)
+Actualitza l'aplicació, reinicia-la i comprova la quantitat d'espai d'emmagatzematge disponible. El problema passa després d'una acció concreta, en una regió específica o quan obres un fitxer importat? A Android, comprova si depèn d’on deses els mapes. Si es troben en una targeta SD, prova de moure'ls a l'emmagatzematge intern i comprova si el problema continua.
 
-Si l'aplicació encara es bloqueja, consulta [el nostre GitHub](https://github.com/organicmaps/organicmaps/issues/) per problemes similars i [contacta amb nosaltres](mailto:support@organicmaps.app) i proporciona el següent:
-
-* Una descripció detallada del problema i els passos per reproduir-lo
-* Versió d'Organic Maps
-* Model de dispositiu i versió del sistema operatiu (Android o iOS)
-
-O alternativament:
-1. Activa l'enregistrament de registres a la configuració de l'aplicació.
-2. Força el reinici de l'aplicació.
-3. Reprodueix el bloqueig.
-4. Envia'ns el fitxer de registre mitjançant «Informa d'un error» a la pantalla Quant a i afegeix una breu descripció del bloqueig.
+A Android, si el problema es produeix en una pantalla que mostra contingut web, comprova que Android System WebView estigui habilitat i actualitzat. WebView i les targetes SD són només dues possibles causes. [Exporta els teus marcadors i les teves traces](@/faq/bookmarks/how-to-export/index.ca.md) abans de tornar a instal·lar l'aplicació o d'esborrar-ne les dades. Si el problema continua, [envia un informe](@/faq/app/report-a-bug/index.ca.md) amb els passos per reproduir-lo.

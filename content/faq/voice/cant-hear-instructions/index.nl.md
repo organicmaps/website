@@ -1,25 +1,22 @@
 ---
-title: Ik kan geen gesproken instructies horen
-slug: ik-kan-geen-gesproken-instructies-horen
-description: Gids voor probleemoplossing voor gesproken instructies in de navigatie
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 20
+title: "Waarom kan ik geen navigatie-instructies horen?"
+description: "Controleer het volume, de Bluetooth-verbinding, offline stemmen en achtergrondrechten als je geen gesproken aanwijzingen kunt horen in Organic Maps."
+updated: "2026-12-31"
+slug: "ik-kan-geen-gesproken-instructies-horen"
 aliases:
-  - /nl/faq/voice/cant-hear-instructions/
+  - "/nl/faq/voice/cant-hear-instructions/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 10
 ---
 
-Gesproken aanwijzingen zijn beschikbaar voor autoritten, wandelingen en fietstochten. Je kunt ze ook met het scherm uit blijven horen als je telefoon op de achtergrond toegang tot je locatie en het afspelen van geluid toestaat.
+Gesproken aanwijzingen zijn beschikbaar wanneer je autorijdt, fietst of loopt. Ze kunnen doorgaan met het scherm uitgeschakeld als je apparaat toestaat dat de app je locatie gebruikt en audio op de achtergrond afspeelt. In de modus voor openbaar vervoer krijg je geen gesproken aanwijzingen per afslag.
 
-Als je geen gesproken instructies kunt horen:
+Start de navigatie en schakel gesproken instructies in Organic Maps in. Controleer het media- of navigatievolume en waar het geluid wordt afgespeeld. Mogelijk gaat het naar een Bluetooth-headset of de luidsprekers van je auto. Om de stem te controleren zonder te rijden, gebruik je de test- of preview-optie in de instellingen van de app.
 
-* Zorg ervoor dat het volume van je apparaat niet gedempt is. Je kunt het volumeniveau wijzigen met de volumeknoppen van je apparaat. Om dat te doen, moet je mogelijk de optie “Wijzigen met knoppen” (indien ingeschakeld) uitschakelen in de apparaatinstellingen → Geluiden.
+Installeer en selecteer op Android een tekst-naar-spraak-engine en download vervolgens een stem voor je taal. Test de stem in de Android-instellingen. Als je een andere spraakengine hebt gekozen, start je Organic Maps opnieuw op. Op iOS kun je een geïnstalleerde navigatiestem kiezen en beluisteren.
 
-* Rapporteer eventuele Bluetooth-problemen met de nodige details op onze [GitHub](https://github.com/organicmaps/organicmaps/issues)
+Als de routebeschrijving stopt wanneer je het scherm vergrendelt, controleer dan de locatierechten op de achtergrond en de batterijbeperkingen. De Android-toegankelijkheidsinstelling **Selecteer om uitgesproken te worden → Lezen op de achtergrond** bestuurt een afzonderlijke functie. Er worden geen gesproken aanwijzingen ingeschakeld in Organic Maps.
 
-* Als je een Android-gebruiker bent en de optie is uitgeschakeld (of sommige van de ondersteunde talen zijn niet beschikbaar), controleer dan [TTS-instellingen](@/faq/voice/text-to-speech-android-tts/index.nl.md).
-
-Bekijk de beschikbare stemmen in de instellingen voor gesproken aanwijzingen in de app. Ontbreekt je taal, installeer dan een stem voor die taal via de spraakinstellingen van je telefoon.
+Op Android lees je hoe je [tekst-naar-spraak instelt en een offline stem downloadt](@/faq/voice/text-to-speech-android-tts/index.nl.md). Voor hulp bij je autodisplay ga je naar [Android Auto](@/faq/app/how-to-use-android-auto/index.nl.md) of [Apple CarPlay](@/faq/app/carplay/index.nl.md).

@@ -1,20 +1,20 @@
 ---
-title: La cerca no pot trobar cap lloc al mapa
-slug: la-cerca-no-pot-trobar-cap-lloc-al-mapa
-description: Guia per millorar els resultats de la cerca i resoldre problemes per
-  trobar objectes al mapa
-updated: '2024-06-20'
+title: "Per què no puc trobar un lloc o una adreça a la cerca?"
+description: "Troba llocs i adreces que falten a Organic Maps comprovant els mapes baixats, la ubicació de la cerca, l'ortografia i les dades d’OpenStreetMap."
+updated: "2026-12-31"
+slug: "la-cerca-no-pot-trobar-cap-lloc-al-mapa"
+aliases:
+  - "/ca/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["cerca"]
 extra:
   order: 20
-aliases:
-  - /ca/faq/map/search-cannot-find-a-place/
 ---
 
-Recorda que per cercar un lloc en una àrea específica, hauràs de descarregar un mapa rellevant i ampliar el mapa a aquesta àrea, o la teva ubicació hauria d'estar a prop d'aquesta àrea abans de començar la cerca. Per exemple, si vols trobar un lloc a Vietnam i la teva ubicació és en un altre lloc, primer hauries de descarregar i obrir el mapa de Vietnam, o esmentar explícitament el país (Vietnam) o el nom de la ciutat/poble/poble desitjat al camp de cerca.
+Baixa o actualitza el mapa de la regió, després mou-lo a aquesta zona i introdueix el nom del lloc juntament amb la ciutat o el país. Prova una cerca més curta, una ortografia diferent o una categoria. És possible que l'adreça o l'empresa falti a OpenStreetMap o s'hagi afegit des que es va crear el mapa.
 
-A més, és possible que el lloc encara no s'hagi afegit al mapa a [OpenStreetMap.org](https://www.openstreetmap.org/). Si vols ajudar i millorar el mapa, consulta [aquesta guia](https://wiki.openstreetmap.org/wiki/Contribute_map_data) i afegeix tu mateix la informació del mapa que falti.
+Si un lloc apareix al mapa però no apareix a la cerca, indica’n les coordenades i el text exacte de la cerca. Si no apareix a les dades d'origen, obtén informació sobre [com corregir el mapa](@/faq/editing/organic-maps-map-editing/index.ca.md).
 
-Si el lloc es mostra al mapa a Organic Maps, però la nostra cerca no el troba, [denuncia'ns](mailto:support@organicmaps.app) coordenades del lloc i un exemple de la teva sol·licitud de cerca.
+L'actualització de desembre de 2026 va fer la cerca més ràpida a tot el món. Els mapes dels EUA i del Canadà també inclouen més adreces d'OpenAddresses. Actualitza l'aplicació i els mapes de les regions on vols fer la cerca.
+
+Consulta [consells i exemples de cerca](@/faq/search/places-and-coordinates/index.ca.md) per a categories, coordenades i codis postals, o bé [informa d'un problema de cerca](@/faq/app/report-a-bug/index.ca.md).

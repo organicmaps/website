@@ -1,31 +1,16 @@
 ---
-title: Co mohu dělat, pokud se aplikace zastavila/selhala?
-slug: co-mohu-dělat-pokud-se-aplikace-zastavilaselhala
-description: Jaké kroky podniknout, pokud aplikace spadne. Jak nahlásit kritické chyby vývojářům
-updated: "2026-01-04"
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 30
+title: "Co mám dělat, pokud Organic Maps spadne nebo běží pomalu?"
+description: "Zjistěte, jak řešit pády a pomalý chod Organic Maps, zkontrolujte volné místo a ochraňte své záložky před přeinstalací."
+updated: "2026-12-31"
+slug: "co-mohu-dělat-pokud-se-aplikace-zastavilaselhala"
 aliases:
-  - /cs/faq/app/crash/
+  - "/cs/faq/app/crash/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 70
 ---
 
-Pokud v systému Android ukládáte mapy na kartu SD, nejpravděpodobnější příčinou je vadná karta SD. Můžete:
-1. Smažte všechny stažené mapy a znovu je stáhněte na SD kartu (nemusí znovu fungovat).
-2. Odstraňte všechny stažené mapy, vyberte Interní úložiště zařízení a znovu stáhněte mapy.
-3. Naformátujte kartu SD a znovu stáhněte mapy.
-4. Kupte si novou SD kartu (doporučeno)
+Aktualizujte aplikaci, restartujte ji a zkontrolujte, kolik místa zbývá v úložišti. Vyskytuje se problém po určité akci, v konkrétní oblasti nebo při otevření importovaného souboru? V systému Android zkontrolujte, zda to závisí na místě, kde máte mapy uložené. Pokud jsou na SD kartě, zkuste je přesunout do vnitřního úložiště a zjistěte, zda problém přetrvává.
 
-Pokud aplikace stále selhává, vyhledejte podobné problémy na [našem GitHubu](https://github.com/organicmaps/organicmaps/issues/) a [kontaktujte nás](mailto:support@organicmaps.app) a uveďte následující:
-
-* Podrobný popis problému a kroky k jeho reprodukci
-* Verze Organic Maps
-* Model zařízení a verze operačního systému (Android nebo iOS)
-
-Nebo alternativně:
-1. Povolte záznam logů v nastavení aplikace.
-2. Vynutit restart aplikace.
-3. Reprodukujte pád.
-4. Pošlete nám soubor logu přes „Nahlásit chybu“ na obrazovce O aplikaci a přidejte krátký popis pádu.
+Pokud se v systému Android problém objeví na obrazovce s webovým obsahem, zkontrolujte, zda je Android System WebView povolený a aktuální. WebView a SD karty jsou pouze dvě možné příčiny. Před přeinstalací aplikace nebo vymazáním jejích dat [exportujte své záložky a stopy](@/faq/bookmarks/how-to-export/index.cs.md). Pokud problém přetrvává, [odešlete hlášení](@/faq/app/report-a-bug/index.cs.md) s návodem, jak problém zopakovat.

@@ -1,21 +1,16 @@
 ---
-title: Versi iOS dan Android mana yang didukung?
-slug: versi-ios-dan-android-mana-yang-didukung
-description: Persyaratan minimum untuk menjalankan Organic Maps di perangkat Android dan iOS
-updated: '2026-11-27'
-taxonomies:
-  faq:
-  - app
-extra:
-  order: 10
+title: "Versi iOS, iPadOS, dan Android apa yang didukung?"
+description: "Periksa persyaratan sistem operasi dan grafis Organic Maps serta cari tahu apakah kamu memerlukan layanan Google Play."
+updated: "2026-12-31"
+slug: "versi-ios-dan-android-mana-yang-didukung"
 aliases:
-  - /id/faq/app/which-ios-and-android-versions-are-supported/
+  - "/id/faq/app/which-ios-and-android-versions-are-supported/"
+taxonomies:
+  faq: ["app"]
+extra:
+  order: 40
 ---
 
-Kamu memerlukan setidaknya iOS 15 atau Android 5 untuk menjalankan aplikasi. Perangkat dengan versi yang lebih baru dapat menjalankan Organic Maps.
+Versi minimum yang dibutuhkan adalah iOS 15, iPadOS 15, dan Android 5.0. Untuk memasang Organic Maps dari Google Play, perangkatmu harus mendukung OpenGL ES 3.0 atau lebih baru. Aplikasi juga bisa menggunakan Vulkan pada perangkat yang kompatibel. Periksa halaman aplikasi di toko aplikasi perangkatmu.
 
-Di Android, Organic Maps dapat berfungsi pada perangkat yang menginstal Layanan Google dan tanpa dukungan Google.
-
-Perangkat Android harus mendukung OpenGL ES 3.0 atau versi yang lebih baru, atau API Vulkan agar dapat berfungsi.
-
-Untuk menggunakan OM dengan Android Auto, silakan periksa persyaratannya [di sini](@/faq/app/how-to-use-android-auto/index.id.md).
+Organic Maps dapat berjalan di Android tanpa layanan Google Play. Untuk menggunakan Organic Maps dengan Android Auto, periksa [persyaratan tambahan untuk ponsel dan mobil](@/faq/app/how-to-use-android-auto/index.id.md).

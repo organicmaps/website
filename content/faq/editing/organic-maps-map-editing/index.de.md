@@ -1,36 +1,38 @@
 ---
-title: Wie kann ich die Karte in Organic Maps bearbeiten?
-slug: wie-kann-ich-die-karte-in-organic-maps-bearbeiten
-description: Tutorial zum Bearbeiten von OpenStreetMap aus der Organic Maps-App heraus
-  mehr
-updated: '2025-01-05'
+title: "Was ist OpenStreetMap? Wie kann ich einen Ort hinzufügen oder korrigieren?"
+description: "Füge Orte in Organic Maps hinzu oder korrigiere sie, lade Offline-Bearbeitungen auf OpenStreetMap hoch und behebe Probleme beim Bearbeiten und Hochladen."
+updated: "2026-12-31"
+slug: "wie-kann-ich-die-karte-in-organic-maps-bearbeiten"
+aliases:
+  - "/de/faq/editing/organic-maps-map-editing/"
 taxonomies:
   faq: ["kartenbearbeitung"]
 extra:
-  order: 35
-aliases:
-  - /de/faq/editing/organic-maps-map-editing/
+  order: 20
 ---
 
-Mit Organic Maps kannst du ganz einfach fehlende Orte zur Karte hinzufügen, zusätzliche Details wie Öffnungszeiten hinzufügen oder falsche Einträge korrigieren. Dadurch verbesserst du die Kartendaten für alle Benutzer.
+[OpenStreetMap](https://www.openstreetmap.org/) ist eine weltweite Kartendatenbank, die von Mitwirkenden gepflegt wird. Organic Maps nutzt diese Daten, um Orte, Straßen und Wege anzuzeigen und Routen zu planen. Deine Beiträge zu OpenStreetMap helfen dabei, Organic Maps und andere Apps, die dieselben Daten nutzen, zu verbessern.
 
-Da [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) die primäre Quelle für Kartendaten in Organic Maps ist, werden deine vorgenommenen Änderungen an OSM gesendet. OSM ist ein Community-Projekt zur Erstellung einer kostenlosen und offenen Karte. Es funktioniert ähnlich wie Wikipedia, wodruch deine Bearbeitungen für Millionen von Benutzern auf der ganzen Welt zur Verfügung stehen. Trete der Community bei und hilf dabei, eine bessere Karte für alle zu erstellen!
+Befolge diese Schritte, um einen Ort hinzuzufügen oder dessen Angaben zu korrigieren.
 
-**So bearbeitest du OpenStreetMap über deine Organic Maps-App:**
-1. Erstelle ein Konto bei [OpenStreetMap.org](https://www.openstreetmap.org/user/new)
-2. Melde dich mit deinem Konto in Organic Maps an (Burger-Menü -> *Einstellungen* -> *OpenStreetMap-Profil*)
-3. Nun kannst du bestehende Orte bearbeiten oder neue hinzufügen
-	- Vorhandenen Ort bearbeiten
-		- Wähle einen Ort aus, indem du auf die Karte tippst
-		- Erweitere die Ansicht (und scrolle nach unten) und tippe auf *Eintrag bearbeiten*
-		- Füge zusätzliche Informationen hinzu (oder hinterlasse einen Hinweis)
-		- Tippe auf *Speichern* um deine Änderungen hochzuladen
-	- Neuen Ort hinzufügen
-		- Burger-Menü -> *Ort zu OpenStreetMap hinzufügen*
-		- Wähle den Standort so genau wie möglich aus und tippe auf *Fertig*
-		- Wähle eine Kategorie aus
-			> Du kannst keine passende Kategorie finden? Erstelle eine [OSM-Notiz](@/faq/editing/advanced-map-editing/index.de.md#osm-note).
-		- Füge zusätzliche Informationen wie den Namen, die Öffnungszeiten und die Website hinzu
-		- Tippe auf *Speichern* um deine Änderungen hochzuladen
+1. Aktualisiere die heruntergeladene Karte für die Region.
+2. Erstelle ein [OpenStreetMap-Konto](https://www.openstreetmap.org/user/new), falls du noch keines hast. Melde dich dann über die OpenStreetMap-Einstellungen in Organic Maps an.
+3. Wähle einen vorhandenen Ort aus und tippe auf **Eintrag bearbeiten** oder wähle im Hauptmenü **Ort zu OpenStreetMap hinzufügen** und positioniere den neuen Ort genau.
+4. Wähle für einen neuen Ort eine Kategorie aus. Gib den Namen, die Öffnungszeiten, die Website und weitere verfügbare Angaben ein oder korrigiere sie. Gib im Feld **Etage** 0 für das Erdgeschoss und −1 für das erste Untergeschoss ein.
+5. Speichere deine Änderungen. Stelle eine Verbindung zum Internet her, damit die App sie hochladen kann.
 
-Beachte, dass der Editor als einfacher POI-Editor konzipiert und daher auf POIs (Punkte von Interesse) beschränkt ist. Es lassen sich beispielsweise keine Straßen, Seen, Gebäudeumrisse usw. hinzufügen. Außerdem ist das Verschieben von Orten an einen neuen Ort nicht möglich. Falls sich etwas nicht mit Organic Maps bearbeiten lässt, wirf einen Blick auf die Seite [Erweiterte Kartenbearbeitung](@/faq/editing/advanced-map-editing/index.de.md).
+Das Speichern eines privaten Lesezeichens fügt keinen öffentlichen Ort zu OpenStreetMap hinzu. Mit dem integrierten Editor kannst du unterstützte Sehenswürdigkeiten bearbeiten. Nutze einen [OpenStreetMap-Editor](@/faq/editing/advanced-map-editing/index.de.md), um einen Ort zu verschieben oder Straßen, Seen oder Gebäudekonturen hinzuzufügen. Falls die gewünschte Kategorie oder das gewünschte Feld fehlt, [hinterlasse eine Notiz , in der du die Korrektur beschreibst](@/faq/editing/advanced-map-editing/index.de.md#osm-note).
+
+## Warum ist **Eintrag bearbeiten** nicht verfügbar? {#editing-disabled}
+
+Aktualisiere die App und lade dann die Karte für die Region herunter oder aktualisiere sie. Eine veraltete Karte kann dazu führen, dass du keine Änderungen vornehmen kannst. Selbst mit der aktuellsten Karte lassen sich einige Funktionen und Felder in Organic Maps nicht bearbeiten.
+
+Falls die Schaltfläche **Eintrag bearbeiten** fehlt, funktioniert dein OpenStreetMap-Konto möglicherweise trotzdem einwandfrei. Für Änderungen, die die App nicht unterstützt, nutze einen [OpenStreetMap-Editor](@/faq/editing/advanced-map-editing/index.de.md) oder [füge eine Notiz hinzu](@/faq/editing/advanced-map-editing/index.de.md#osm-note).
+
+## Wann werden Offline-Kartenbearbeitungen hochgeladen? Was passiert, wenn der Upload fehlschlägt? {#upload-edits}
+
+Wenn du offline bist, speichert Organic Maps die unterstützten Bearbeitungen auf deinem Gerät. Um sie hochzuladen, verbinde dich mit dem Internet, melde dich bei OpenStreetMap an und lass die App so lange geöffnet, bis der Upload abgeschlossen ist. Deine Änderungen werden öffentlich, sobald der Upload erfolgreich war.
+
+Um ausstehende Bearbeitungen und Fehler zu überprüfen, gib `?edits` in das Suchfeld ein. Wenn ein Upload fehlschlägt, überprüfe deine Internetverbindung und deine OpenStreetMap-Anmeldung und [melde anschließend die Fehlermeldung](@/faq/app/report-a-bug/index.de.md). Deinstalliere die App nicht und lösche ihre Daten nicht, solange du noch nicht gesendete Bearbeitungen hast.
+
+Andere Nutzer sehen deine Änderungen in Organic Maps, sobald sie ein [Karten-Update herunterladen, das deine Bearbeitungen enthält](@/faq/map/update-offline-maps/index.de.md#map-data-date).

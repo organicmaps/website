@@ -1,27 +1,20 @@
 ---
-title: Pam nad yw traciau'n cael eu cofnodi'n ddibynadwy yn y cefndir ar Android?
-slug: pam-nad-yw-traciaun-cael-eu-cofnodin-ddibynadwy-yn-y-cefndir-ar-android
-description: Gall gosodiadau optimeiddio batri rhagosodedig ar Samsung, Huawei, Google,
-  Xiaomi, OnePlus, Meizu, Asus, Wiko, Lenovo, Oppo, Vivo, Realme, Sony, Motorola,
-  HTC a dyfeisiau eraill atal neu ladd app Organic Maps yn y cefndir.
-updated: '2024-10-05'
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 30
+title: "Pam mae’r recordiad yn dod i ben neu’n gadael bylchau yn fy nhrac pan fydd y sgrin i ffwrdd?"
+description: "Os oes bylchau yn dy drac pan fydd y sgrin i ffwrdd, gwiria ganiatâd Organic Maps i ddefnyddio dy leoliad, cyfyngiadau batri Android a derbyniad y signal GPS."
+updated: "2026-12-31"
+slug: "pam-nad-yw-traciaun-cael-eu-cofnodin-ddibynadwy-yn-y-cefndir-ar-android"
 aliases:
-  - /cy/faq/bookmarks/android-track-recording/
+  - "/cy/faq/bookmarks/android-track-recording/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 70
 ---
 
-Gall gosodiadau optimeiddio batri rhagosodedig ar Samsung, Huawei, Google, Xiaomi, OnePlus, Meizu, Asus, Wiko, Lenovo, Oppo, Vivo, Realme, Sony, Motorola, HTC a dyfeisiau eraill atal neu ladd app Organic Maps yn y cefndir.
+Ar Android, rho ganiatâd i Organic Maps ddefnyddio dy union leoliad. Os yw’r hysbysiad recordio’n dweud nad yw dy leoliad ar gael, tapia **Ceisio eto**.
 
-Mae hyn yn arbennig o wir ar gyfer fersiynau modern Android:
-- Android 16
-- Android 15
-- Android 14
-- Android 13
-- Android 12
-- Android 11
+Gall cyfyngiadau ar y batri neu ar weithgarwch yn y cefndir atal recordio pan fydd y sgrin i ffwrdd. I godi’r cyfyngiadau hyn ar Organic Maps, agora’r gosodiadau o’r rhybudd “Gall recordio’r trac ddod i ben” neu dos i osodiadau apiau dy ddyfais. Mae enwau’r dewislenni’n amrywio yn ôl y gwneuthurwr. Mae gan [Don’t kill my app](https://dontkillmyapp.com/) gyfarwyddiadau ar gyfer Samsung, Huawei, Xiaomi a dyfeisiau Android eraill.
 
-Mae'r union gamau ar sut i wneud i Organic Maps (ac apiau eraill) weithio yn y cefndir wedi'u rhestru yma: [dontkillmyapp.com]( https://dontkillmyapp.com)
+Ar Android ac iOS, cadw’r gwasanaethau lleoliad ymlaen a phaid â gorfodi’r ap i gau wrth recordio. Gall signal lloeren gwan achosi pwyntiau coll neu anghywir. Cyn recordio taith hir, rho gynnig ar recordiad byr gyda dy ffôn wedi’i gloi. Os yw’r recordio’n dal i fethu, [rho wybod i ni am y broblem](@/faq/app/report-a-bug/index.cy.md). Noda fodel dy ddyfais, fersiwn y system weithredu, y caniatâd rwyt ti wedi’i roi ac a yw’r broblem yn codi yn y cefndir yn unig.
+
+Dysga [sut i recordio a chadw trac](@/faq/bookmarks/record-a-track/index.cy.md) ar Android neu iPhone. Os yw dy leoliad hefyd yn anghywir pan fydd yr ap ar agor, [gwiria dy osodiadau lleoliad](@/faq/map/can-not-find-position/index.cy.md).

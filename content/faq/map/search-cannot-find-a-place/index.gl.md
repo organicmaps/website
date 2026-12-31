@@ -1,20 +1,20 @@
 ---
-title: A busca non pode atopar un lugar no mapa
-slug: a-busca-non-pode-atopar-un-lugar-no-mapa
-description: Guía para mellorar os resultados da busca e resolver problemas para atopar
-  obxectos no mapa
-updated: '2024-06-20'
+title: "Por que non atopo un lugar ou enderezo na busca?"
+description: "Atopa lugares e enderezos que non aparecen en Organic Maps comprobando os mapas descargados, a zona de busca, a ortografía e os datos de OpenStreetMap."
+updated: "2026-12-31"
+slug: "a-busca-non-pode-atopar-un-lugar-no-mapa"
+aliases:
+  - "/gl/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["busca"]
 extra:
   order: 20
-aliases:
-  - /gl/faq/map/search-cannot-find-a-place/
 ---
 
-Lembra que para buscar un lugar nunha área específica, terás que descargar un mapa relevante e ampliar o mapa a esa área, ou a túa localización debería estar preto desa área antes de comezar a busca. Por exemplo, se queres atopar un lugar en Vietnam e a túa localización está noutro lugar, primeiro debes descargar e abrir o mapa de Vietnam, ou mencionar explícitamente o país (Vietnam) ou o nome da cidade/pobo/aldea desexado no campo de busca.
+Descarga ou actualiza o mapa da rexión, move o mapa ata esa zona e escribe o nome do lugar xunto coa vila ou o país. Proba unha busca máis curta, outra grafía ou unha categoría distinta. Pode que o enderezo ou o establecemento non figure en OpenStreetMap ou que se engadise despois de crear o teu mapa.
 
-Ademais, é posible que o lugar aínda non se engadira ao mapa en [OpenStreetMap.org](https://www.openstreetmap.org/). Se queres axudar e mellorar o mapa, consulta [esta guía](https://wiki.openstreetmap.org/wiki/Contribute_map_data) e engade ti mesmo a información do mapa que falta.
+Se un lugar aparece no mapa pero non na busca, indica as coordenadas e o texto exacto que escribiches. Se falta nos datos de orixe, consulta [como corrixir o mapa](@/faq/editing/organic-maps-map-editing/index.gl.md).
 
-Se o lugar aparece no mapa en Organic Maps, pero a nosa busca non o atopa, [infórmanos](mailto:support@organicmaps.app) as coordenadas do lugar e un exemplo da túa solicitude de busca.
+A actualización de decembro de 2026 acelerou a busca en todo o mundo. Os mapas dos EUA e do Canadá tamén inclúen máis enderezos de OpenAddresses. Actualiza a aplicación e os mapas das rexións onde queres buscar.
+
+Consulta [os consellos e exemplos de busca](@/faq/search/places-and-coordinates/index.gl.md) por categorías, coordenadas e códigos postais ou [informa dun problema coa busca](@/faq/app/report-a-bug/index.gl.md).

@@ -1,20 +1,20 @@
 ---
-title: Soek kan nie 'n plek op die kaart vind nie
-slug: soek-kan-nie-n-plek-op-die-kaart-vind-nie
-description: Gids vir die verbetering van soekresultate en die oplossing van probleme
-  met die vind van voorwerpe op die kaart
-updated: '2024-06-20'
+title: "Hoekom kry ek nie ’n plek of adres wanneer ek soek nie?"
+description: "Vind ontbrekende plekke en adresse in Organic Maps deur jou afgelaaide kaarte, die soekgebied, spelling en OpenStreetMap-data na te gaan."
+updated: "2026-12-31"
+slug: "soek-kan-nie-n-plek-op-die-kaart-vind-nie"
+aliases:
+  - "/af/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["soek"]
 extra:
   order: 20
-aliases:
-  - /af/faq/map/search-cannot-find-a-place/
 ---
 
-Onthou dat om na 'n plek in 'n spesifieke area te soek, jy 'n relevante kaart sal moet aflaai en die kaart na daardie area moet inzoem, of jou ligging moet naby daardie area wees voordat jy die soektog begin. Byvoorbeeld, as jy 'n plek in Viëtnam wil vind en jou ligging is iewers anders, moet jy eers die kaart van Viëtnam aflaai en oopmaak, of die land (Viëtnam) of gewenste stad/dorp/dorp se naam in die soekveld uitdruklik noem.
+Laai die kaart van die streek af of werk dit by. Skuif dan die kaart na dié gebied en voer die pleknaam saam met die dorp of land in. Probeer ’n korter soekterm, ’n ander spelling of ’n kategorie. Die adres of onderneming ontbreek dalk op OpenStreetMap of is ná die opstel van jou kaart bygevoeg.
 
-Daarbenewens is die plek dalk nog nie by die kaart gevoeg by [OpenStreetMap.org](https://www.openstreetmap.org/). As jy wil help en die kaart wil verbeter, kyk na [hierdie gids](https://wiki.openstreetmap.org/wiki/Contribute_map_data) en voeg self ontbrekende kaartinligting by.
+As ’n plek op die kaart verskyn maar nie in soekresultate nie, meld die koördinate aan en sê presies wat jy ingetik het. As dit in die brondata ontbreek, lees [hoe om die kaart reg te stel](@/faq/editing/organic-maps-map-editing/index.af.md).
 
-As die plek op die kaart in Organic Maps vertoon word, maar ons soektog kan dit nie vind nie, [rapporteer ons](mailto:support@organicmaps.app) koördinate van die plek en 'n voorbeeld van jou soekversoek.
+Die bywerking van Desember 2026 het soektogte wêreldwyd bespoedig. Kaarte van die VSA en Kanada bevat ook meer adresse van OpenAddresses. Werk die toepassing en die kaarte van die streke waarin jy wil soek, by.
+
+Lees die [soekwenke en voorbeelde](@/faq/search/places-and-coordinates/index.af.md) vir kategorieë, koördinate en poskodes of [meld ’n soekprobleem aan](@/faq/app/report-a-bug/index.af.md).

@@ -1,41 +1,36 @@
 ---
-title: "Rakendus ei leia minu asukohta kaardil või näitab valet asukohta"
-slug: rakendus-ei-leia-minu-asukohta-kaardil
-description: "Veaotsingu juhend asukoha ja praeguse GPS-positsiooni probleemide lahendamiseks kaardil iOS-i ja Androidi seadmetele"
-updated: "2026-01-04"
+title: "Miks minu asukoht Organic Mapsis puudub või on ebatäpne?"
+description: "Siit saad teada, mida kontrollida, kui Organic Maps ei leia sinu GPS-asukohta või kuvab seda ebatäpselt ning mida tähendavad ring ja nool kaardil."
+updated: "2026-12-31"
+slug: "rakendus-ei-leia-minu-asukohta-kaardil"
+aliases:
+  - "/et/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["asukoht-ja-kompass"]
 extra:
   order: 10
-aliases:
-  - /et/faq/map/can-not-find-position/
 ---
 
-Veendu, et sinu seadmel on GPS, asukohateenused on lubatud ja Organic Mapsile on antud asukohaload.
+Lülita oma seadmes sisse asukohateenused ja luba rakendusel Organic Maps kasutada sinu täpset asukohta. Mine õue, kus sul on selge vaade taevale, ja oota, kuni seade satelliidisignaali vastu võtab. Hooned ja maastik võivad signaali blokeerida. Interneti-ühendus võib aidata sinu seadmel oma asukohta kiiremini leida, kuid GPS töötab ilma mobiilse andmesideta.
 
-**Android**
+Kontrolli, kas mõnel muul sinu seadme kaardirakendusel on sama probleem. Mõnel tahvelarvutil puudub satelliitvastuvõtja, seega kontrolli oma mudeli tehnilisi andmeid. Vaata, [mida sinu asukohta ümbritsev ring ja nool tähendavad](@/faq/map/can-not-find-position/index.et.md#accuracy-circle).
 
-Ava oma seadmes Seaded → Asukoht. Parem on sisse lülitada suure täpsusega režiim, kuna see võimaldab täpset GPS-asukohta.
+## Androidi asukohaseaded {#android-location-settings}
 
-Kui sinu Android-seade ei suuda sinu asukohta määrata, luba (või keela, kui see on lubatud) rakenduse seadetes Google Play teenused.
+Anna seadme rakenduste lubade jaotises rakendusele Organic Maps õigus kasutada sinu asukohta ja lülita sisse funktsioon **Täpne asukoht**, kui see on saadaval. Android 12 või uuemates versioonides leiad seadme täpsuse seaded tavaliselt jaotisest **Seaded → Asukoht → Asukohateenused → Asukoha täpsus**. Android 9–11 vaata jaotist **Asukoht → Täpsemad → Asukoha täpsus**. Vanemate versioonide puhul otsi jaotisest **Asukoharežiim** valikut **Suur täpsus**. Menüüde nimetused erinevad olenevalt tootjast.
 
-Märkus: näed seda ainult siis, kui sinu Android-seadmesse on installitud (lubatud) Google Play teenused. Google Play teenuseid kasutatakse asukoha täpsemaks määramiseks. Kui pärast valiku keelamist tekib asukoha täpsusega probleeme, lülita see sisse.
+Kui sinu asukoha värskendamine peatub, värskenda esmalt Organic Mapsi. 2026. aasta detsembri väljalase parandas GPS-asukoha taastamist, kui Google’i asukohateenus ei reageeri. Kui probleem püsib, ava rakenduses **Seadistused → Privaatsus**. Kui **Google Play asukohateenused** on sisse lülitatud, proovi need välja lülitada. Kui täpsus halveneb, lülita need uuesti sisse. F-Droidi versioonis on see valik vaikimisi välja lülitatud ja võib ilmuda isegi siis, kui sinu seadmel pole ühilduvat teenust.
 
-**iOS**
+Kui probleem ilmneb ainult siis, kui ekraan on välja lülitatud, kontrolli [taustal salvestamise ja asukohapiiranguid](@/faq/bookmarks/android-track-recording/index.et.md). Kui see juhtub ka avatud rakendusega, [teata probleemist](@/faq/app/report-a-bug/index.et.md) ja lisa oma seadme mudel, seaded ja tähelepanekud.
 
-Kui oled iPhone'i või iPadi kasutaja, kontrolli iOS-i seadeid → Privaatsus → Asukohateenused. Organic Mapsi jaoks peaks olema lubatud geograafilise asukoha andmete jagamine.
+## iPhone’i ja iPadi asukohaseaded {#iphone-and-ipad-location-settings}
 
-**Kaardil kuvatakse vale asukoht**
+Ava **Seaded → Privaatsus ja turvalisus → Asukohateenused → Organic Maps**. Luba juurdepääs asukohale ja **täpne asukoht**. Sisseehitatud GPS on ainult Wi-Fi + Cellular ühendusega iPadi mudelitel.
 
-1. Kui sinu asukohanoole ümber kaardil on suur poolläbipaistev ring, tähendab see, et sinu asukoht on määratud madala täpsusega, kasutades WiFi- või mobiilsideühendust. Veendu, et oled süsteemisätetes lubanud Organic Mapsi jaoks „Täpse“ asukoha täpsuse, ja proovi minna õue, eemale kõrgetest hoonetest ja puudest, et parandada satelliit-GPS-signaali vastuvõttu.
+## Mida tähendab minu positsiooni ümbritsev ring? Miks ma näen noole asemel punkti? {#accuracy-circle}
 
-2. Kui sinu asukoht on määratud valesti (näiteks oled ühes linnas, kuid rakendus näitab teist linna), siis oled tõenäoliselt piirkonnas, mida mõjutab vale GPS-signaal (GPS-i võltsimine) elektroonilise sõjapidamise (EW) meetmete tõttu. Sellistel juhtudel on ainus lahendus liikuda teise asukohta.
+Ring näitab, kui täpselt suudab seade sinu asukohta hinnata. Suurem ring tähendab väiksemat täpsust. Sinu tegelik asukoht võib siiski jääda ringist välja.
 
-**Märkused:**
+Punkt ilma nooleta võib tähendada, et sinu seade teab oma asukohta, kuid ei saa aru, mis suunas see on suunatud. Punkt üksi ei tähenda, et asukoht on ebatäpne. Mõnel seadmel, sealhulgas mõnel tahvelarvutil, puudub kompass.
 
-* Rändluse ajal soovimatute andmete vältimiseks saad oma seadme seadetes välja lülitada kogu mobiilse andmeside, aktiveerida lennurežiimi või keelata mobiilse andmeside Organic Mapsi jaoks. Android- ja iOS-seadmed saavad GPS-i kasutada lennurežiimis.
-
-* Mõnel mobiilseadmel pole sisseehitatud GPS-vastuvõtjaid, nagu iPod Touch, ainult WiFi-ühendusega iPad, Amazon Kindle Fire/Kindle Fire HD 7 ja mõned Android-tahvelarvutid. Nendes seadmetes näitavad kõik rakendused sinu ligikaudset asukohta, mis on tuvastatud Wi-Fi-võrgu kaudu, kuni oled Internetiga ühendatud.
-
-* Asukoha tuvastamine GPS-satelliitidega (kui WiFi ja mobiilsidevõrgud on keelatud) võib veidi aega võtta. Mida kauem pole GPS-i kasutatud, seda rohkem aega kulub. Asukoha tuvastamise kiirus sõltub seadmest, mitte rakendusest. GPS-i toimimist mõjutab ka ilm – see töötab kõige paremini õues, kui taevas on selge. Probleemid võivad tekkida siis, kui proovid leida asukohta siseruumides, kitsal tänaval või autoga sõites, kui ümber on palju metalli või kui seadme korpusel on metall/magnet.
+Kui sinu asukoht on õige, kuid nool näitab valet suunda, vaata [kompassi veaotsingut](@/faq/location/compass-and-orientation/index.et.md).

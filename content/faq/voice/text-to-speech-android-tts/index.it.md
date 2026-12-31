@@ -1,67 +1,63 @@
 ---
-title: Sintesi vocale (Text-to-speech, TTS) su Android
-description: Guida su come far funzionare la sintesi vocale su Android
-slug: sintesi-vocale-tts-su-android
+title: "Come posso impostare la sintesi vocale offline su Android?"
+description: "Scegli un motore di sintesi vocale su Android, scarica una voce e testala offline su Organic Maps."
+updated: "2026-12-31"
+slug: "sintesi-vocale-tts-su-android"
 aliases:
-  - /it/faq/voice/text-to-speech-android-tts/
-  - /it/faq/sintesi-vocale-tts-su-android/
+  - "/it/faq/voice/text-to-speech-android-tts/"
+  - "/it/faq/sintesi-vocale-tts-su-android/"
 taxonomies:
   faq: ["indicazioni-vocali"]
 extra:
-  order: 10
+  order: 20
 ---
 
-## Sommario
+<span id="summary"></span><span id="sommario"></span><span id="instructions"></span><span id="istruzioni"></span>Apri le impostazioni Android e cerca **Sintesi vocale**. Scegli un motore vocale installato, scarica una voce per la tua lingua e riproduci un campione. In Organic Maps, seleziona la stessa lingua per le indicazioni vocali e prova la voce. Se la nuova voce non funziona dopo aver cambiato il motore di sistema, riavvia Organic Maps.
 
-Organic Maps utilizza il motore di sintesi vocale (Text-to-speech o semplicemente TTS) del sistema per le indicazioni vocali. I motori di sintesi vocale predefiniti variano a seconda del dispositivo. La scelta può includere Sintesi vocali di Google, il motore del produttore del dispositivo o un motore di terze parti.
+<details id="screenshots">
+<summary><span id="schermate"></span>Esempi di schermate delle impostazioni di Android</summary>
 
-La raccomandazione ufficiale di Organic Maps è [RHVoice](https://rhvoice.org/), un motore vocale gratuito ed open source che può essere scaricato da [Google Play Store](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) e [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Questi screenshot mostrano **Accessibilità → Output di sintesi vocale** su un dispositivo Android. I nomi e le posizioni dei menu variano in base alla versione Android e al produttore. Il modo più semplice per trovare l'impostazione è in genere cercare **Sintesi vocale**.
 
-## Istruzioni
+| Impostazioni di Android | Impostazioni di accessibilità |
+| --- | --- |
+| ![Impostazioni di Android con Accessibilità evidenziata](tts_config_1.png) | ![Impostazioni di accessibilità con output di sintesi vocale evidenziato](tts_config_2.png) |
 
-- Aprire l'applicazione Impostazioni sul dispositivo Android
-- Selezionare Impostazioni aggiuntive, quindi selezionare Accessibilità
-- Scegliere il motore di sintesi vocale, la velocità ed il tono di voce preferiti
-- **Riavviare l'applicazione Organic Maps**
-- Aprire Impostazioni => Istruzioni vocali in Organic Maps e impostarle
-- Riavviare di nuovo l'app Organic Maps (o riavviare il dispositivo) se la voce non funziona
+</details>
 
-Se non si riesce a trovare l'impostazione pertinente, aprire l'app Impostazioni e cercare Assistenza vocale.
+## Quali motori vocali supportano la mia lingua? {#engines}
 
-N.B.: Tenete presente che questi passaggi variano a seconda della marca del telefono che state utilizzando.
+I motori vocali disponibili e i pacchetti lingua offline variano in base al dispositivo. Puoi provare i servizi vocali di Google, il motore del produttore del dispositivo o un motore open source come [RHVoice](https://rhvoice.org/). RHVoice è disponibile da [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) e [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Apri RHVoice e scarica una voce](https://rhvoice.org/installation/) prima di selezionare RHVoice come motore di sistema.
 
-Le suddette opzioni potrebbero non essere presenti se sul dispositivo non è già installato un software di sintesi vocale. Fare riferimento alla tabella seguente per installare uno dei motori TTS che supporta la propria lingua madre.
+Utilizza la tabella seguente per trovare i motori per la tua lingua. Prima di installarne uno, controlla l'elenco attuale delle voci e se funzionano offline. Il supporto varia in base al dispositivo e alla versione. Alcune voci descrivono funzionalità previste per una versione futura.
 
-## Schermate
-
-|             |             |
-| ----------- | ----------- |
-![Impostazioni](tts_config_1.png "Impostazioni") | ![Accessibilità](tts_config_2.png "Accessibilità")
-
-## Motori di sintesi vocale TTS {#engines}
-
-Di seguito è riportato un elenco completo di diversi motori di sintesi vocale e delle lingue supportate (i link per il download si trovano dopo la tabella):
+<details>
+<summary>Confronta i motori vocali per lingua</summary>
 
 {{ <tts_table lang /> }}
 
-## Risoluzione dei problemi
+</details>
 
-Se hai problemi ad inizializzare il motore TTS di RHVoice su LineageOS o altre ROM personalizzate, prova questa soluzione. RHVoice potrebbe non inizializzarsi correttamente e l'applicazione potrebbe bloccarsi, soprattutto se non è mai stato usato un motore TTS sul telefono (ad esempio, in caso di nuova installazione, reset di fabbrica, ecc.). Se si utilizza una ROM personalizzata come ad es. LineageOS <ins>senza i servizi Google Play e Speech Services by Google</ins>, e si desidera utilizzare RHVoice come motore TTS preferito, seguire le istruzioni riportate di seguito come soluzione alternativa:
+## Come posso testare la voce offline? {#testing}
 
-1. Installare il motore [eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak) disponibile su F-Droid.
-2. Impostarlo come motore TTS di sistema preferito
-    - Aprire le **Impostazioni** principali di LineageOS.
-    - Scorrere fino a **Accessibilità**.
-    - Selezionare **Output sintesi vocale** e **Motore preferito** (lato sinistro) e assicurarsi che sia selezionato **eSpeak**.
-3. Tornare indietro e premere **lay** per verificarne il funzionamento.
-4. Installare [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) disponibile su F-droid.
-    - Aprirlo, selezionare la lingua che si desidera utilizzare e toccare l'icona della nuvola (all'estrema sinistra) per scaricare le voci desiderate.
-    - Premere il pulsante play per verificarne il funzionamento.
-5. Impostare **RHVoice** come motore di sintesi vocale preferito (vedi punto 2).
-6. A questo punto si dovrebbe essere in grado di utilizzare RHVoice senza problemi.
+<span id="test-delle-indicazioni-vocali"></span>Prima del viaggio disconnettiti da Internet. In Organic Maps, apri **Impostazioni → Istruzioni vocali** e attiva le istruzioni vocali. Scegli una lingua che hai scaricato, controlla il cursore del volume e tocca **Prova le indicazioni vocali (TTS, Text-To-Speech)**. Se manca il test o non senti nulla, prova a riprodurre un campione nelle impostazioni Android. Controlla la voce scaricata, il volume dei contenuti multimediali e la connessione Bluetooth. Se ancora non riesci a sentire le indicazioni stradali o queste si interrompono quando lo schermo è spento, [risolvi il problema delle indicazioni vocali](@/faq/voice/cant-hear-instructions/index.it.md).
 
-## Test delle indicazioni vocali
+<details>
+<summary>Esempio di schermata di prova della voce in Organic Maps</summary>
 
-Per testare le indicazioni vocali, è possibile toccare in Organic Maps su "Prova indicazioni vocali (TTS, Text-to-speech)" nel menu "Impostazioni" → sotto "Navigazione" → "Istruzioni vocali" oppure semplicemente avviare una navigazione per ricevere le indicazioni vocali. Organic Maps non fornisce indicazioni vocali quando si è in sosta.
+Lo screenshot mostra il pulsante per testare le indicazioni vocali. Potrebbe apparire diverso nella tua versione dell'app.
 
-![TTS Test](tts_test.png "TTS Test")
+![Impostazioni di Organic Maps con il pulsante Prova indicazioni vocali evidenziato](tts_test.png)
+
+</details>
+
+## Cosa succede se le Impostazioni si bloccano quando apro la sintesi vocale su LineageOS? {#workarounds}
+
+<span id="risoluzione-dei-problemi"></span>Un utente LineageOS 18.1 con un solo motore di sintesi vocale installato [ha segnalato che le Impostazioni si sono bloccate all’apertura di Output di sintesi vocale](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Se ciò accade con RHVoice, prova i seguenti passaggi.
+
+1. Installa un secondo motore, come [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), insieme a RHVoice.
+2. Riapri **Output di sintesi vocale**, scegli eSpeak come motore preferito e riproduci un campione.
+3. Apri RHVoice, scarica e prova una voce per la tua lingua, quindi scegli RHVoice come motore di sistema preferito.
+4. Prova di nuovo la voce nelle impostazioni di Android e in Organic Maps.
+
+Questa soluzione alternativa ha aiutato alcuni utenti, ma non risolverà tutti i problemi di sintesi vocale. Se le Impostazioni continuano a bloccarsi, includi il modello del tuo dispositivo e la versione del sistema quando segnali il problema a LineageOS. Se il campione viene riprodotto con le impostazioni Android ma non senti la voce in Organic Maps, [controlla le impostazioni della guida vocale](@/faq/voice/cant-hear-instructions/index.it.md).

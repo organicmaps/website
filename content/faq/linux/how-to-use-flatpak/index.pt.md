@@ -1,34 +1,34 @@
 ---
-title: Como faço para usar a versão flatpak do aplicativo?
-slug: como-faço-para-usar-a-versão-flatpak-do-aplicativo
-description: Perguntas frequentes sobre o aplicativo Organic Maps
+title: "Como se instala e usa o Organic Maps no Linux com o Flatpak?"
+description: "Instala Organic Maps com o Flatpak no Linux, descarrega mapas offline, planeia rotas e gere os teus favoritos usando os controlos do ambiente de trabalho."
+updated: "2026-12-31"
+slug: "como-faço-para-usar-a-versão-flatpak-do-aplicativo"
+aliases:
+  - "/pt/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /pt/faq/linux/how-to-use-flatpak/
 ---
 
-Para instalar o OM no Linux com flatpak, abre o terminal e insere `flatpak install flathub app.organicmaps.desktop`
+Depois de teres o Flatpak e o Flathub configurados, passa ao `flatpak install flathub app.organicmaps.desktop`. Abre o Organic Maps a partir do menu de aplicações.
 
-Depois que o aplicativo estiver instalado, podes usar a roda de rolagem do mouse ou os controles na barra de menu direita para ampliar a área que desejas navegar e baixar mapas para essa área. Também podes clicar no ícone “download” no canto inferior direito. Depois de baixar os mapas das regiões do teu interesse, o aplicativo deverá funcionar mesmo sem conexão com a Internet.
+Amplia a imagem com a roda de deslocamento ou a barra de ferramentas e descarrega o mapa de cada região de que precisares. Também podes clicar em **Descarregar mapas** na barra de ferramentas. Depois de descarregados, os mapas funcionam sem ligação à Internet.
 
-Podes passar o mouse sobre os vários ícones para ver algum texto de ajuda.
+Passa o cursor por cima de um botão para veres o que ele faz. As versões mais recentes do Linux usam o GeoClue para determinar a tua localização. Se o teu computador suportar esta funcionalidade e quiseres ver a tua localização no mapa, autoriza o acesso à localização quando te for pedido.
 
-Para realizar roteamento e navegação passo a passo, tens algumas opções. se conheces as coordenadas GPS dos teus pontos inicial e final, podes clicar no ícone de configurações (acima da marca de seleção verde) e inserir as coordenadas do teu ponto inicial e destino. Para definir o ponto inicial no mapa, clica no ícone de navegação e seleciona «ponto inicial», mantém pressionada a tecla Shift e clica com o botão esquerdo no mapa. Para definir o destino, muda para “ponto final” e clica em um local no mapa.
+Para pré-visualizares uma rota, escolhe **Partida** no menu de pontos da rota e, em seguida, mantém a tecla Shift premida e clica com o botão esquerdo do rato no teu ponto de partida no mapa. Escolhe **Destino** (indicado como «Finish point» na captura de ecrã) e clica com a tecla Shift pressionada no ponto final. Para navegar a partir da tua posição atual, começa com uma rota vazia e define apenas o destino. Assim que a aplicação souber a tua posição e a rota estiver pronta, clica em **Seguir rota**.
 
-![Definindo ponto inicial e ponto final](nav_points.png)
+![Menu de pontos de rota que mostra o ponto de partida, o ponto intermédio e o ponto de chegada](nav_points.png)
 
-Podes clicar no ícone azul diretamente acima do ícone de configurações para limpar a navegação.
+Clica em **Limpar rota** para remover a rota e os seus pontos.
 
-![limpar navegação](clear_route.png)
+![Botão «Limpar rota» na barra de ferramentas](clear_route.png)
 
-Para pesquisar endereços e destinos, clica na lupa e digita o endereço ou termo de pesquisa.
+Para procurares um local, clica na lupa e introduz um nome ou uma morada.
 
-Para marcar um local, mantém pressionada a tecla Alt e clica com o botão direito no local que desejas marcar. O marcador pode não estar imediatamente visível. Para visualizar e gerenciar os marcadores, precisas clicar no ícone de estrela vermelha.
+Para guardar um favorito, mantém a tecla Alt premida e clica com o botão direito do rato num local. Clica na estrela na barra de ferramentas para veres os teus favoritos e os teus trilhos.
 
-![visualizando favoritos](view_bookmarks.png)
+![Botão com a estrela para mostrar os favoritos e os trilhos](view_bookmarks.png)
 
-O aplicativo de desktop Linux é usado principalmente para fins de desenvolvimento (teste automatizado e verificação de lógica sem a necessidade de compilar para dispositivos móveis). Quaisquer voluntários para melhorar a usabilidade da versão Linux são bem-vindos!
+A aplicação para computador está em fase beta. Os seus controlos e funcionalidades diferem dos das aplicações móveis. Agradecemos a tua ajuda para melhorar a interface do Linux.

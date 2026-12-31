@@ -1,26 +1,20 @@
 ---
-title: Mae rhai lleoedd ar goll ar y map neu mae ganddyn nhw enwau anghywir
-slug: mae-rhai-lleoedd-ar-goll-ar-y-map-neu-mae-ganddyn-nhw-enwau-anghywir
-description: Awgrymiadau ar gyfer cywiro gwallau mewn mapiau, gwneud newidiadau a
-  diweddariadau i wrthrychau yn uniongyrchol yn Organic Maps neu drwy OpenStreetMap.org
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 30
+title: "Sut mae adrodd am le coll neu wall ar y map?"
+description: "Rho wybod am lefydd coll neu fanylion anghywir ar y map gyda nodyn OpenStreetMap, neu dewisa olygydd i gywiro’r map dy hun."
+updated: "2026-12-31"
+slug: "mae-rhai-lleoedd-ar-goll-ar-y-map-neu-mae-ganddyn-nhw-enwau-anghywir"
 aliases:
-  - /cy/faq/editing/map-errors/
+  - "/cy/faq/editing/map-errors/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 10
 ---
 
-Ffynhonnell data ein map yw [OpenStreetMap](https://www.openstreetmap.org/) (OSM). Mae hwn yn brosiect mapio tebyg i Wikipedia, ond ar gyfer mapiau, lle gall unrhyw un greu a golygu map o'r Byd.
+Ychwanega nodyn OpenStreetMap yn yr union leoliad. Disgrifia beth sy’n anghywir a sut rwyt ti’n gwybod. Defnyddia [OpenStreetMap.org](https://www.openstreetmap.org/) neu dewisa’r lle yn Organic Maps a defnyddia’r opsiwn adrodd os yw ar gael. Cynhwysa fanylion y gall mapiwr arall eu gwirio, fel enw cywir busnes neu ble dylai dau lwybr troed gwrdd. Darllena [sut i ychwanegu nodyn](@/faq/editing/advanced-map-editing/index.cy.md#osm-note).
 
-Os gweli wybodaeth anghywir, neu os gweli fod rhai gwrthrychau ar goll ar y map, gelli [gadael nodyn]( https://www.openstreetmap.org/note/new ) ar gyfer gwirfoddolwyr OSM neu [register](https://www.openstreetmap.org/user/new) a golygu'r map.
+Mae nodiadau’n gyhoeddus a gall gymryd amser i wirfoddolwr ddatrys y broblem. I uwchlwytho nodyn o Organic Maps, mewngofnoda i OpenStreetMap a chysyllta â’r rhyngrwyd. Ar wefan OpenStreetMap, gelli di adael nodyn heb gyfrif. Mewngofnoda os wyt ti am ddilyn yr ymatebion. Paid â chynnwys manylion cyswllt preifat. I gadw lle i ti dy hun, defnyddia nod tudalen.
 
-Po fwyaf o bobl sy'n cyfrannu, y mapiau manylach y bydd pawb yn eu cael. Credwn mai mater o amser yn unig yw’r map mwyaf manwl o’r byd i gyd, a grëwyd gan y gymuned agored.
+Os wyt ti’n gwybod beth sydd angen ei newid, gelli di [olygu neu ychwanegu lle yn Organic Maps](@/faq/editing/organic-maps-map-editing/index.cy.md). I olygu ffordd, llwybr troed neu amlinell adeilad neu i symud lle sydd eisoes ar y map, defnyddia [olygydd OpenStreetMap](@/faq/editing/advanced-map-editing/index.cy.md).
 
-**Nodiadau:**
-
-* Gelli hefyd ychwanegu lleoedd newydd, golygu POI presennol a gwybodaeth adeiladu (cyfeiriadau, oriau agor, enwau) yn uniongyrchol yn Organic Maps. Once you log in with OSM account, your edits will be automatically uploaded to OSM. Bydd yn ofalus wrth olygu, gan y bydd dy olygiadau yn weladwy i bob defnyddiwr arall.
-
-* Mae cronfa ddata OpenStreetMap yn cael ei diweddaru bob munud. Ein nod yw diweddaru mapiau yn yr ap 1-4 gwaith y mis. Os gwnest ti addasu rhywbeth yn OSM, bydd dy olygiadau yn ymddangos mewn diweddariadau mapiau yn y dyfodol.
+Diweddara’r map rwyt ti wedi’i lawrlwytho cyn adrodd am wall. Mae Organic Maps yn defnyddio ciplun o OpenStreetMap. Efallai fod rhywun eisoes wedi cywiro’r gwall ar-lein ac y bydd angen [map mwy diweddar](@/faq/map/update-offline-maps/index.cy.md#map-data-date) arnat i weld y newid.

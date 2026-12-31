@@ -1,25 +1,28 @@
 ---
-title: KML、KMZ、KMB、GPX、GeoJSON（JSON）形式のブックマークやトラックをインポートするには？
-description: KML、KMZ、KMB、GPX、GeoJSON（JSON）ファイルとして共有されたブックマークやトラックを Organic Maps にインポートする手順
-slug: ブックマークとトラックのインポート
-updated: "2026-08-23"
+title: "ブックマークや GPX トラックを Organic Maps にインポートするにはどうすればいいですか？"
+description: "Android と iOS に KML、KMZ、GPX、GeoJSON、対応する Google Takeout ファイルをインポートする方法と、Android で KMB ファイルに保存したリストを iPhone に移す方法を紹介します。"
+updated: "2026-12-31"
+slug: "ブックマークとトラックのインポート"
+aliases:
+  - "/ja/faq/bookmarks/how-to-import/"
 taxonomies:
   faq: ["ブックマークとトラック"]
 extra:
-  order: 20
-aliases:
-  - /ja/faq/bookmarks/how-to-import/
+  order: 30
 ---
 
-Organic Maps や他社のアプリから送られたブックマークやトラックは、KML、KMZ、KMB、GPX、GeoJSON（JSON）形式でエクスポートされていればインポートできます。
+Organic Maps は KML、KMZ、GPX、GeoJSON ファイルをインポートできます。Google Takeout の GeoJSON 形式の **Saved Places.json** にも対応します。他の JSON ファイルは変換が必要な場合があります。下の[ポリゴン領域をインポートする方法](@/faq/bookmarks/how-to-import/index.ja.md#kml-polygons)もご覧ください。
 
-1 つのファイルをインポートする手順は次のとおりです。
+ファイルを端末にダウンロードし、**アプリで開く**または**共有**から Organic Maps を選びます。**ブックマークとトラック**を開いて**ブックマークとトラックをインポートする**をタップすることもできます。Android ではフォルダを選ぶと、その中とサブフォルダの対応ファイルをインポートできます。一部のフォルダは Android によってアクセスが制限されます。iOS ではファイルを 1 つずつ選びます。1 つの KMZ バックアップに複数のリストが含まれることもあります。
 
-1. メール、メッセンジャーアプリ、または iCloud や Google Drive などのクラウドストレージで送られてきた、ダウンロード済みまたは共有された KML、KMZ、KMB、GPX、GeoJSON（JSON）ファイルを探します。
-2. その KML、KMZ、KMB、GPX、GeoJSON（JSON）ファイルをタップするか長押しし、表示されたウィンドウで「Organic Maps で開く」（Android）または「Organic Maps にインポート」（iOS では四角と矢印のアイコン）を選びます。
-3. Organic Maps が起動し、読み込みが完了したことを知らせるメッセージが表示されます。インポートされたブックマークやトラックは、地図上と「ブックマークとトラック」画面で確認できます。
+Android は KMB ファイルにも対応しています。iOS のファイル選択画面には表示されません。リストを iPhone に移すには、Android で KMB ファイルをインポートしてリストを KMZ ファイルとしてエクスポートし、iPhone でその KMZ ファイルを開きます。
 
-ブックマークやトラックをまとめてインポートすることもできます。
+インポートしたリストを**ブックマークとトラック**で確認してください。ファイルが開かない場合は、端末内に保存されていることを確認し、アプリを更新してアプリ内からインポートしてみてください。失敗した場合は、[問題を報告](@/faq/app/report-a-bug/index.ja.md)してください。ファイル形式、エラーメッセージ、個人情報を含まないサンプルファイルを添えてください。重複を防ぐため、もう一度インポートする前にリストを確認してください。
 
-1. Organic Maps を開き、「点のついた星」ボタンをタップしてブックマークとトラックを表示します。「ブックマークとトラックをインポートする」ボタンを押します。
-2. KML、KMZ、KMB、GPX、GeoJSON（JSON）ファイルが入ったフォルダを選びます。Android では、Organic Maps がサブフォルダも含めてスキャンし、ブックマークやトラックを含む対応形式のファイルをすべてインポートします。ルートフォルダを選べば、ストレージ全体を検索できます。
+[Google Maps や MAPS.ME から保存した場所を移す方法](@/faq/bookmarks/import-from-google-maps-and-mapsme/index.ja.md)や[インポートした GPX トラックに沿って進む方法](@/faq/navigation/navigate-gpx-track/index.ja.md)をご覧ください。
+
+## ポリゴン領域のインポート、表示、エクスポートはできますか？ {#kml-polygons}
+
+はい。公園の境界や調査範囲などのポリゴンを KML、KMZ、GeoJSON ファイルからインポートできます。保存した場所やトラックと一緒に表示され、色付きの輪郭線や塗りつぶし、内部の穴にも対応しています。
+
+領域を残すにはリストを KMZ または GeoJSON としてエクスポートします。GPX はポリゴンを保存できないため、領域が 1 つでもあるリストでは**GPXをエクスポートする**は使えません。

@@ -1,19 +1,20 @@
 ---
-title: La recèrca pòt pas trobar un endrech sus la mapa.
-slug: la-recèrca-pòt-pas-trobar-un-endrech-sus-la-mapa
-description: Guia per melhorar los resultats de recèrca e resòlvre los problèmas amb la recèrca d'objèctes sus la mapa
-updated: '2024-06-20'
+title: "Perqué tròbi pas un luòc o una adreça dins la recèrca ?"
+description: "Tròba los luòcs e las adreças que mancan dins Organic Maps en verificant las mapas telecargadas, la zòna de recèrca, l’ortografia e las donadas d’OpenStreetMap."
+updated: "2026-12-31"
+slug: "la-recèrca-pòt-pas-trobar-un-endrech-sus-la-mapa"
+aliases:
+  - "/oc/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - mapa
+  faq: ["recèrca"]
 extra:
   order: 20
-aliases:
-  - /oc/faq/map/search-cannot-find-a-place/
 ---
 
-Remembra-te que per cercar un endrech dins una zòna especifica, caldrà telecargar una carta pertinenta e far un zoom sus aquela zòna, o ta posicion deu èsser prèp d'aquela zòna abans de començar la recèrca. Per exemple, se vòles trobar un endrech en Vietnam e que ta posicion es endacòm mai, cal telecargar e dobrir d'en primièr la carta del Vietnam, o mencionar explicitament lo país (Vietnam) o lo nom de la vila, de la comuna o del vilatge desirat dins lo camp de recèrca.
+Telecarga o met a jorn la mapa de la region, puèi desplaça la mapa cap a aquela zòna e pica lo nom del luòc amb la vila o lo país. Ensaja una recèrca mai corta, una autra ortografia o una categoria. Benlèu que l’adreça o lo comèrci figura pas dins OpenStreetMap o que qualqu’un l’i a apondut après la creacion de ta mapa.
 
-De mai, es possible que lo luòc siá pas encara estat apondut a la mapa sus [OpenStreetMap.org](https://www.openstreetmap.org/). Se vòles ajudar e melhorar la mapa, consulta [aquesta guida](https://wiki.openstreetmap.org/wiki/Contribute_map_data) e apond tu-meteis las informacions mancantas.
+S’un luòc s’aficha sus la mapa mas apareis pas dins la recèrca, senhala sas coordenadas e lo tèxte exacte qu’as picat. Se manca dins las donadas d’origina, apren [cossí corregir la mapa](@/faq/editing/organic-maps-map-editing/index.oc.md).
 
-Se lo luòc es afichat sus la mapa dins Organic Maps, mas nòstra recèrca lo pòt pas trobar, [sinhala-nos](mailto:support@organicmaps.app) las coordenadas del luòc e un exemple de ta requèsta de recèrca.
+La mesa a jorn de decembre de 2026 accelerèt la recèrca dins lo mond entièr. Las mapas dels Estats Units e del Canadà comprenon tanben mai d’adreças que provenon d’OpenAddresses. Met a jorn l’aplicacion e las mapas de las regions ont vòls far de recèrcas.
+
+Consulta [los conselhs e los exemples de recèrca](@/faq/search/places-and-coordinates/index.oc.md) per las categorias, las coordenadas e los còdis postals, o [senhala un problèma de recèrca](@/faq/app/report-a-bug/index.oc.md).

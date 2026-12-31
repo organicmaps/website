@@ -1,67 +1,62 @@
 ---
-title: Text a veu a Android
-slug: text-a-veu-a-android
-description: Guia sobre com fer que TTS funcioni a Android
-taxonomies:
-  faq:
-  - voice-directions
-extra:
-  order: 10
+title: "Com puc configurar la síntesi de veu sense connexió a Android?"
+description: "Tria un motor de síntesi de veu a Android, baixa una veu i prova-la sense connexió a Organic Maps."
+updated: "2026-12-31"
+slug: "text-a-veu-a-android"
 aliases:
-  - /ca/faq/voice/text-to-speech-android-tts/
+  - "/ca/faq/voice/text-to-speech-android-tts/"
+taxonomies:
+  faq: ["voice-directions"]
+extra:
+  order: 20
 ---
 
-## Resum
+<span id="summary"></span><span id="resum"></span><span id="instructions"></span><span id="instruccions"></span>Obre la configuració d’Android i busca **Síntesi de veu**. Tria un motor de veu instal·lat, descarrega una veu per a la teva llengua i reprodueix una mostra. A Organic Maps, selecciona la mateixa llengua per a les indicacions de veu i prova la veu. Si la nova veu no funciona després de canviar el motor del sistema, reinicia Organic Maps.
 
-Organic Maps utilitza el motor de text a veu (TTS) del sistema per a instruccions de veu. Els motors predeterminats varien segons el dispositiu. Les opcions poden incloure Google Text-to-Speech, el motor del fabricant del dispositiu o un de tercers.
+<details id="screenshots">
+<summary><span id="captures-de-pantalla"></span>Pantalles d'exemple de la configuració d’Android</summary>
 
-La recomanació oficial d'Organic Maps és [RHVoice](https://rhvoice.org/), que és un motor de veu gratuït i de codi obert que es pot descarregar de [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) i [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/).
+Aquestes captures de pantalla mostren **Accessibilitat → Sortida de síntesi de veu** en un dispositiu Android. Els noms i les ubicacions dels menús varien segons la versió d’Android i el fabricant. La manera més fàcil de trobar la configuració sol ser buscar **Síntesi de veu**.
 
-## Instruccions
+| Configuració d’Android | Configuració d'accessibilitat |
+| --- | --- |
+| ![Configuració d’Android amb Accessibilitat ressaltada](tts_config_1.png) | ![Configuració d'accessibilitat amb Sortida de síntesi de veu ressaltada](tts_config_2.png) |
 
-- Obre l'aplicació Configuració al teu dispositiu Android
-- Selecciona Configuració addicional i després selecciona Accessibilitat
-- Tria el teu motor preferit, velocitat de parla i to
-- **Reinicia l'aplicació Organic Maps**
-- Obre Configuració => Instruccions de veu a Organic Maps i configura'l
-- Reinicia l'aplicació Organic Maps de nou (o reinicia el dispositiu) si la veu no funciona
+</details>
 
-Si no trobes la configuració rellevant, obre l'aplicació de configuració i cerca Text a veu.
+## Quins motors de veu admeten la meva llengua? {#engines}
 
-PD: Tingues en compte que aquests passos variaran en funció de la marca de telèfon que utilitzis.
+Els motors de veu disponibles i els paquets de llengua sense connexió varien segons el dispositiu. Pots provar els Serveis de veu de Google, el motor del fabricant del teu dispositiu o un motor de codi obert com [RHVoice](https://rhvoice.org/). RHVoice està disponible a [Google Play](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android) i [F-Droid](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/). [Obre RHVoice i descarrega una veu](https://rhvoice.org/installation/) abans de seleccionar RHVoice com a motor del sistema.
 
-És possible que aquestes opcions no apareguin si no tens un TTS ja instal·lat al teu dispositiu. Consulta la taula següent per instal·lar-ne qualsevol que admeti el teu idioma nadiu.
+Utilitza la taula de més avall per trobar motors per a la teva llengua. Abans d'instal·lar-ne un, comprova la seva llista actual de veus i si funcionen sense connexió. La compatibilitat varia segons el dispositiu i la versió. Algunes entrades descriuen funcions previstes per a una futura versió.
 
-## Captures de pantalla
-
-|             |             |
-| ----------- | ----------- |
-![Configuració](tts_config_1.png "Configuració") | ![Accessibilitat](tts_config_2.png "Accessibilitat")
-
-## Motors {#engines}
-
-A continuació es mostra una llista completa que mostra diversos motors i els idiomes que admeten (els enllaços de descàrrega es poden trobar després de la taula):
+<details>
+<summary>Compara motors de veu per llengua</summary>
 
 {{ <tts_table lang /> }}
 
-## Solucions alternatives
+</details>
 
-Si tens problemes per inicialitzar el motor RHVoice TTS a LineageOS o altres ROM personalitzades, prova aquesta solució. És possible que RHVoice no s'inicialitzi correctament i que l'aplicació es bloquegi, sobretot si no has utilitzat cap motor TTS al teu telèfon abans (p. ex., una nova instal·lació, restabliment de fàbrica, etc.). Si utilitzes una ROM personalitzada com LineageOS <ins>sense els serveis de Google Play i els serveis de veu de Google</ins> i vols utilitzar RHVoice com a motor TTS preferit, segueix les instruccions següents com a solució alternativa:
+## Com puc provar la veu sense connexió? {#testing}
 
-1. Instal·la el [motor eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak) disponible a F-Droid
-2. Configura'l com a motor del sistema preferit
-    - Vés a la **Configuració** principal de LineageOS.
-    - Desplaça't cap avall fins a **Accessibilitat**.
-    - Selecciona **sortida de text a veu** i **motor preferit** (costat esquerre) i assegura't que **eSpeak** estigui seleccionat.
-3. Torna enrere i prem **reproduir** per veure si funciona
-4. Instal·la [RHVoice](https://f-droid.org/en/packages/com.github.olga_yakovleva.rhvoice.android/) disponible a F-droid.
-    - Obre'l, selecciona l'idioma que vols utilitzar, toca la icona del núvol (extrem esquerre) per descarregar veus.
-    - Prem el botó de reproducció per verificar si funciona
-5. Estableix **RHVoice** com a motor preferit (mira el pas 2)
-6. Ara, hauries de poder utilitzar RHVoice sense cap problema
+<span id="prova"></span>Abans del teu viatge, desconnecta't d'Internet. A Organic Maps, obre **Paràmetres → Instruccions de veu** i activa les instruccions de veu. Tria una llengua que hagis descarregat, comprova el control de volum i toca **Prova les indicacions de veu (TTS, Text-To-Speech)**. Si la prova no apareix o no sents res, intenta reproduir una mostra a la configuració d’Android. Comprova la veu descarregada, el volum multimèdia i la connexió Bluetooth. Si encara no sents les indicacions o s'aturen quan la pantalla s'apaga, [resol els problemes de les indicacions de veu](@/faq/voice/cant-hear-instructions/index.ca.md).
 
-## Prova
+<details>
+<summary>Pantalla d'exemple de la prova de veu d’Organic Maps</summary>
 
-Per provar les instruccions de veu, pots tocar «Prova les indicacions de veu (TTS, text a veu)» al menú OM «Configuració → Instruccions de veu» o bé pots iniciar una navegació per rebre qualsevol sortida de veu. Organic Maps no et donarà instruccions de veu mentre estiguis parat.
+La captura de pantalla mostra el botó per provar les indicacions de veu. Pot tenir un aspecte diferent a la teva versió de l'aplicació.
 
-![Prova TTS](tts_test.png "Prova TTS")
+![Configuració d’Organic Maps amb les Instruccions de veu de prova ressaltades](tts_test.png)
+
+</details>
+
+## Què passa si la Configuració es bloqueja quan obro Síntesi de veu a LineageOS? {#workarounds}
+
+<span id="solucions-alternatives"></span>Un usuari de LineageOS 18.1 amb només un motor de síntesi de veu instal·lat [va informar que la Configuració es bloquejava quan obria la Sortida de síntesi de veu](https://gitlab.com/LineageOS/issues/android/-/issues/3678). Si això passa amb RHVoice, prova els passos següents.
+
+1. Instal·la un segon motor, com [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/), al costat de RHVoice.
+2. Torna a obrir **Sortida de síntesi de veu**, tria eSpeak com a motor preferit i reprodueix una mostra.
+3. Obre RHVoice, descarrega i prova una veu per a la teva llengua i, a continuació, tria RHVoice com a motor del sistema preferit.
+4. Prova la veu a la configuració d’Android i a Organic Maps de nou.
+
+Aquesta solució temporal ha ajudat alguns usuaris, però no resoldrà tots els problemes de síntesi de veu. Si la Configuració encara es bloqueja, inclou el model del teu dispositiu i la versió del sistema quan informis del problema a LineageOS. Si la mostra es reprodueix a la configuració d’Android però Organic Maps es queda en silenci, [comprova la configuració de les indicacions de veu](@/faq/voice/cant-hear-instructions/index.ca.md).

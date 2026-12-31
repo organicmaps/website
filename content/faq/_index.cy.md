@@ -1,9 +1,15 @@
 ---
 render: false
-title: Cwestiynau Cyffredin
-description: Mae'r CC hwn yn cynnwys atebion i lawer o gwestiynau am ap Organic Maps, ein cyfranwyr, a'n prosiect
+title: "Cwestiynau cyffredin am Organic Maps"
+description: "Cei gymorth gyda mapiau all-lein, llywio, GPS, nodau tudalen a thraciau yn Organic Maps. Cei gyfarwyddiadau ar gyfer gosod yr ap, camau i ddatrys problemau ac atebion i dy gwestiynau am yr ap."
 extra:
-  menu_title: Cwestiynau Cyffredin
+  menu_title: "Cymorth"
+  start_here: true
+  topic_titles:
+    "app": "Ap"
+    "bookmarks-and-tracks": "Nodau tudalen a thraciau"
+    "map-editing": "Golygu’r map"
+    "voice-directions": "Cyfarwyddiadau llais"
 ---
 
 ### This page is replaced with taxonomy "faq" from templates/faq/list.html template

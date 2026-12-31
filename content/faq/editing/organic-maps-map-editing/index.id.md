@@ -1,36 +1,38 @@
 ---
-title: Bagaimana cara mengedit peta di Organic Maps?
-slug: bagaimana-cara-mengedit-peta-di-peta-organik
-description: Tutorial mengedit OpenStreetMap dari dalam aplikasi Organic Maps selengkapnya
-updated: '2025-01-05'
-taxonomies:
-  faq:
-  - map-editing
-extra:
-  order: 35
+title: "Apa itu OpenStreetMap? Bagaimana cara menambahkan atau memperbaiki tempat?"
+description: "Tambahkan atau perbaiki tempat di Organic Maps, unggah suntingan luring ke OpenStreetMap, serta atasi masalah penyuntingan dan pengunggahan."
+updated: "2026-12-31"
+slug: "bagaimana-cara-mengedit-peta-di-peta-organik"
 aliases:
-  - /id/faq/editing/organic-maps-map-editing/
+  - "/id/faq/editing/organic-maps-map-editing/"
+taxonomies:
+  faq: ["map-editing"]
+extra:
+  order: 20
 ---
 
-Dengan Organic Maps, kamu dapat dengan mudah menambahkan tempat yang hilang ke peta, menambahkan detail tambahan seperti jam buka, atau memperbaiki entri yang salah. Dengan melakukan ini, kamu meningkatkan data peta untuk semua pengguna.
+[OpenStreetMap](https://www.openstreetmap.org/) adalah basis data peta dunia yang dikelola oleh para kontributor. Organic Maps menggunakan datanya untuk menampilkan tempat, jalan, dan jalur setapak serta merencanakan rute. Kontribusimu di OpenStreetMap membantu meningkatkan Organic Maps dan aplikasi lain yang menggunakan data yang sama.
 
-Karena [OpenStreetMap(OSM)](https://wiki.openstreetmap.org/wiki/About_OpenStreetMap) adalah sumber utama data peta di Organic Maps, hasil edit yang kamu lakukan akan dikirim ke OSM. OSM adalah proyek komunitas untuk membangun peta yang bebas dan terbuka. Cara kerjanya mirip dengan Wikipedia, sehingga semua yang kamu edit tersedia untuk jutaan pengguna di seluruh dunia. Bergabunglah dengan komunitas dan bantu membuat peta yang lebih baik untuk semua orang!
+Ikuti langkah berikut untuk menambahkan tempat atau memperbaiki detailnya.
 
-**Untuk mengedit OpenStreetMap dari aplikasi Organic Maps kamu:**
-1. Buat akun di [OpenStreetMap.org](https://www.openstreetmap.org/user/new)
-2. Masuk ke akun kamu di Organic Maps (ikon burger -> *pengaturan* -> *Profil-OpenStreetMap*)
-3. Sekarang kamu dapat mengedit tempat yang sudah ada atau menambahkan tempat baru
-	- Edit tempat yang ada
-		- pilih tempat dengan mengetuk ikon peta
-		- ketuk *edit tempat*
-		- Tambahkan informasi tambahan
-		- Simpan perubahan kamu dan keluar menggunakan panah centang
-	- Tambahkan tempat ke peta
-		- ikon burger -> *Tambahkan tempat ke OpenStreetMap*
-		- Pilih lokasi seakurat mungkin dan tekan panah centang
-		- Pilih kategori
-			> Tidak dapat menemukan kategori yang sesuai? Kemudian buat [Catatan OSM](@/faq/editing/advanced-map-editing/index.id.md#osm-note).
-		- Tambahkan informasi tambahan seperti nama, jam buka, dan situs web
-		- Simpan perubahan kamu dan keluar menggunakan panah centang
+1. Perbarui peta yang telah diunduh untuk wilayah tersebut.
+2. Buat [akun OpenStreetMap](https://www.openstreetmap.org/user/new) jika belum punya. Lalu masuk melalui pengaturan OpenStreetMap di Organic Maps.
+3. Pilih tempat yang ada dan ketuk **Sunting tempat**, atau pilih **Menambahkan tempat ke OpenStreetMap** di menu utama dan tentukan posisi tempat baru dengan tepat.
+4. Untuk tempat baru, pilih kategori. Masukkan atau perbaiki nama, jam buka, situs web, dan detail lain yang tersedia. Di kolom **Lantai**, gunakan 0 untuk lantai dasar dan −1 untuk lantai pertama di bawah tanah.
+5. Simpan perubahan. Hubungkan perangkat ke internet agar aplikasi bisa mengunggahnya.
 
-Perhatikan bahwa editor dirancang sebagai editor POI sederhana dan oleh karena itu terbatas pada POI. Kamu dapat, misalnya, tidak menambahkan jalan, danau, garis besar bangunan, dll. Terlebih lagi, memindahkan tempat ke lokasi baru tidak dapat dilakukan. Jika kamu tidak dapat mengedit sesuatu dengan Organic Maps, lihat halaman [Pengeditan peta lebih lanjut](@/faq/editing/advanced-map-editing/index.id.md).
+Menyimpan penanda pribadi tidak menambahkan tempat publik ke OpenStreetMap. Dengan penyunting bawaan kamu bisa menyunting tempat menarik yang didukung. Gunakan [penyunting OpenStreetMap](@/faq/editing/advanced-map-editing/index.id.md) untuk memindahkan tempat atau menambahkan jalan, danau, atau garis luar bangunan. Jika kategori atau kolom yang diperlukan tidak ada, [tinggalkan catatan yang menjelaskan koreksi tersebut](@/faq/editing/advanced-map-editing/index.id.md#osm-note).
+
+## Mengapa **Sunting tempat** tidak tersedia? {#editing-disabled}
+
+Perbarui aplikasi, lalu unduh atau perbarui peta wilayah tersebut. Peta yang kedaluwarsa bisa menghalangi penyuntingan. Meski peta sudah terbaru, beberapa objek dan kolom tidak bisa disunting di Organic Maps.
+
+Jika tombol **Sunting tempat** tidak ada, akun OpenStreetMap mungkin tetap berfungsi normal. Untuk perubahan yang tidak didukung aplikasi, gunakan [penyunting OpenStreetMap](@/faq/editing/advanced-map-editing/index.id.md) atau [tambahkan catatan](@/faq/editing/advanced-map-editing/index.id.md#osm-note).
+
+## Kapan suntingan peta yang dibuat saat luring diunggah? Bagaimana jika unggahan gagal? {#upload-edits}
+
+Saat kamu luring, Organic Maps menyimpan suntingan yang didukung di perangkat. Untuk mengunggahnya, hubungkan perangkat ke internet, masuk ke OpenStreetMap, dan biarkan aplikasi terbuka hingga unggahan selesai. Perubahanmu menjadi publik setelah unggahan berhasil.
+
+Untuk memeriksa suntingan tertunda dan kesalahan, masukkan `?edits` di kolom pencarian. Jika unggahan gagal, periksa koneksi internet dan status masuk ke OpenStreetMap, lalu [laporkan pesan kesalahannya](@/faq/app/report-a-bug/index.id.md). Jangan hapus aplikasi maupun datanya selama masih ada suntingan yang belum dikirim.
+
+Pengguna lain akan melihat perubahanmu di Organic Maps setelah mengunduh [pembaruan peta yang memuat suntinganmu](@/faq/map/update-offline-maps/index.id.md#map-data-date).

@@ -1,18 +1,23 @@
 ---
-title: Ek kan nie kaarte aflaai (bywerk) nie
-slug: ek-kan-nie-kaarte-aflaai-bywerk-nie
-description: Wat om te doen as Organic Maps versuim om kaarte van die internet af
-  te laai of op te dateer?
-updated: '2024-06-20'
-taxonomies:
-  faq:
-  - map
-extra:
-  order: 30
+title: "Wat doen ek as ’n kaart nie wil aflaai of bywerk nie?"
+description: "Los probleme met mislukte kaartaflaaie en -bywerkings in Organic Maps op. Gaan jou verbinding, beskikbare spasie, netwerkfilters en Android se berginginstellings na."
+updated: "2026-12-31"
+slug: "ek-kan-nie-kaarte-aflaai-bywerk-nie"
 aliases:
-  - /af/faq/map/cant-download-maps/
+  - "/af/faq/map/cant-download-maps/"
+taxonomies:
+  faq: ["map"]
+extra:
+  order: 20
 ---
 
-Jou aflaai kan misluk as gevolg van 'n tydelike netwerkfout of spesifieke netwerkverskaffer/roeteerderinstellings (brandmuurblokkering). Probeer asseblief later weer of gebruik 'n ander Wi-Fi-toegangspunt. Maak ook seker dat jy genoeg vrye spasie het om kaarte af te laai.
+1. Werk Organic Maps by. In onlangse weergawes is probleme opgelos met die nagaan van vrye spasie en die herbegin van mislukte aflaaie.
+2. Gaan jou verbinding en beskikbare bergingspasie na en probeer dan een streek op ’n slag aflaai.
+3. Skakel oor na ’n ander Wi-Fi-netwerk of probeer mobiele data om te sien of die netwerk die probleem veroorsaak.
+4. Kyk of ’n VPN, brandmuur, private DNS-diens of netwerkfilter die aflaai blokkeer.
+5. Hou die toepassing op Android oop terwyl jy toets. As jy kaarte op ’n SD-kaart stoor, probeer die interne berging.
+6. Tik op iOS op **Probeer weer** in die kaartlys. Laat mobiele data toe of koppel weer aan Wi-Fi as jy daarvoor gevra word.
 
-Ook, as jy baie verouderde kaarte het en die toepassing kan dit nie opdateer nie, kan dit help om verouderde kaarte uit te vee en dit weer af te laai.
+As die probleem voortduur, [kontak die ondersteuningspan](@/faq/app/report-a-bug/index.af.md). Gee die streeknaam, die presiese foutboodskap, die weergawe van die toepassing, die toestelmodel en die soort verbinding. [Voer jou boekmerke en spore uit](@/faq/bookmarks/how-to-export/index.af.md) voordat jy die toepassing deïnstalleer of die data daarvan uitvee.
+
+Lees hoe om [die toepassing en vanlyn kaarte by te werk](@/faq/map/update-offline-maps/index.af.md) of [te kies waar om kaarte op Android te stoor](@/faq/map/map-storage/index.af.md).

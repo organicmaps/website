@@ -1,34 +1,34 @@
 ---
-title: 如何使用应用程序的 flatpak 版本？
-slug: 如何使用应用程序的-flatpak-版本
-description: Organic Maps 应用程序的常见问题
+title: "如何在 Linux 上用 Flatpak 安装和使用 Organic Maps？"
+description: "在 Linux 上用 Flatpak 安装 Organic Maps，下载离线地图，并使用桌面版控件规划路线和管理书签。"
+updated: "2026-12-31"
+slug: "如何使用应用程序的-flatpak-版本"
+aliases:
+  - "/zh-Hans/faq/linux/how-to-use-flatpak/"
 taxonomies:
-  faq:
-  - linux
+  faq: ["linux"]
 extra:
   order: 10
-aliases:
-  - /zh-Hans/faq/linux/how-to-use-flatpak/
 ---
 
-要使用 flatpak 在 Linux 上安装 OM，请打开终端并输入`flatpak install flathub app.organicmaps.desktop`
+配置好 Flatpak 和 Flathub 后，运行 `flatpak install flathub app.organicmaps.desktop`。然后从应用程序菜单中启动 Organic Maps。
 
-安装应用程序后，你可以使用鼠标滚轮或右侧菜单栏上的控件放大你想要导航的区域，以便下载该区域的地图。你也可以点击右下角的“下载”图标。下载你关心的地区的地图后，即使没有互联网连接，该应用程序也应该可以运行。
+使用鼠标滚轮或工具栏放大地图，逐个下载所需地区的地图。你也可以点击工具栏上的**下载地图**。下载完成后，地图即可离线使用。
 
-你可以将鼠标悬停在各个图标上以查看一些帮助文本。
+将鼠标指针悬停在按钮上，即可查看其功能。较新的 Linux 版使用 GeoClue 定位。如果你的桌面环境支持这项功能，且你想在地图上查看自己的位置，请在出现提示时允许访问位置信息。
 
-要执行路线选择和路线导航，你有多种选择。如果你知道起点和终点的 GPS 坐标，可以单击设置图标（绿色对勾上方）并输入起点和终点的坐标。要在地图上设置起点，请单击导航图标并选择“起点”，然后按住 Shift 键并在地图上单击鼠标左键。要设置目的地，请更改为“终点”并单击地图上的位置。
+如要预览路线，请在路线点菜单中选择**起点**，然后按住 Shift 键，用鼠标左键点击地图上的出发位置。选择**目的地**（截图中显示为“Finish point”），再按住 Shift 键点击终点。如要从当前位置开始导航，请先清空路线，只设置目的地。应用确定你的位置并规划好路线后，点击**沿路线导航**。
 
-![设置起点和终点](nav_points.png)
+![路线点菜单，显示起点、途经点和终点](nav_points.png)
 
-你可以单击设置图标正上方的蓝色图标来清除导航。
+点击**清除路线**，移除路线及其所有路线点。
 
-![清晰导航](clear_route.png)
+![工具栏上的清除路线按钮](clear_route.png)
 
-要搜索地址和目的地，请单击放大镜并输入地址或搜索词。
+如要搜索地点，请点击放大镜图标，输入名称或地址。
 
-要为某个位置添加书签，请按住 Alt 键并右键单击要添加书签的位置。书签可能不会立即可见，要查看和管理书签，你需要单击红星图标。
+如要保存书签，请按住 Alt 键并右键点击地点。点击工具栏上的星形图标，可以查看书签和轨迹。
 
-![查看书签](view_bookmarks.png)
+![用于显示书签和轨迹的星形按钮](view_bookmarks.png)
 
-Linux 桌面应用程序主要用于开发目的（自动测试和检查逻辑，无需为移动设备进行编译）。欢迎任何致力于提高 Linux 版本可用性的志愿者！
+桌面应用目前处于测试阶段，控件和功能与移动应用有所不同。欢迎你帮助改进 Linux 版界面。

@@ -1,41 +1,36 @@
 ---
-title: "Ni all yr ap ddod o hyd i fy lleoliad ar y map neu mae'n dangos lleoliad anghywir"
-slug: ni-all-yr-ap-ddod-o-hyd-i-fy-safle-ar-y-map
-description: "Canllaw datrys problemau ar gyfer datrys problemau gyda lleoliad a safle GPS cyfredol ar y map ar gyfer dyfeisiau iOS ac Android"
-updated: "2026-01-04"
+title: "Pam mae fy lleoliad ar goll neu’n anghywir yn Organic Maps?"
+description: "Dysga beth i’w wirio os yw Organic Maps yn methu dod o hyd i dy leoliad GPS neu’n ei ddangos yn anghywir, a beth mae’r cylch a’r saeth ar y map yn ei olygu."
+updated: "2026-12-31"
+slug: "ni-all-yr-ap-ddod-o-hyd-i-fy-safle-ar-y-map"
+aliases:
+  - "/cy/faq/map/can-not-find-position/"
 taxonomies:
-  faq:
-  - map
+  faq: ["lleoliad-a-chwmpawd"]
 extra:
   order: 10
-aliases:
-  - /cy/faq/map/can-not-find-position/
 ---
 
-Sicrha fod gan dy ddyfais GPS, bod gwasanaethau lleoliad wedi'u galluogi, a bod caniatâd lleoliad yn cael ei roi i Organic Maps.
+Galluoga wasanaethau lleoliad ar dy ddyfais a chaniatâ i Organic Maps ddefnyddio dy union leoliad. Dos allan i fan lle gelli di weld yr awyr yn glir ac arhosa i dy ddyfais dderbyn signal lloeren. Gall adeiladau a’r tir rwystro’r signal. Gall cysylltiad â’r rhyngrwyd helpu dy ddyfais i bennu ei lleoliad yn gyflymach, ond mae GPS yn gweithio heb ddata symudol.
 
-**Android**
+Gwiria a yw ap mapiau arall ar dy ddyfais yn cael yr un broblem. Does gan rai tabledi ddim derbynnydd lloeren, felly gwiria fanyleb dy fodel. Dysga [beth mae’r cylch a’r saeth o gwmpas dy leoliad yn ei olygu](@/faq/map/can-not-find-position/index.cy.md#accuracy-circle).
 
-Ar dy ddyfais agora Gosodiadau → Lleoliad. Mae'n well troi modd cywirdeb uchel ymlaen, gan ei fod yn galluogi lleoliad GPS manwl gywir.
+## Gosodiadau lleoliad Android {#android-location-settings}
 
-Os na all dy ddyfais Android benderfynu ar dy leoliad, galluogi (neu analluogi, os yw wedi'i alluogi) opsiwn ‘Google Play Services’ yng ngosodiadau'r app.
+Yn rhestr caniatadau apiau dy ddyfais, caniatâ i Organic Maps ddefnyddio dy leoliad a galluoga **Union leoliad** os yw ar gael. Ar Android 12 neu ddiweddarach, mae gosodiadau cywirdeb y ddyfais fel arfer yn **Gosodiadau → Lleoliad → Gwasanaethau lleoliad → Cywirdeb lleoliad**. Ar Android 9–11, edrycha yn **Lleoliad → Uwch → Cywirdeb lleoliad**. Ar fersiynau hŷn, chwilia am **Cywirdeb uchel** o dan **Modd lleoliad**. Mae enwau’r dewislenni’n amrywio yn ôl y gwneuthurwr.
 
-Nodyn: dim ond os oes gennyt ti wasanaethau Google Play wedi'u gosod (wedi'u galluogi) ar dy ddyfais Android y gelli di ei weld. Defnyddir gwasanaethau chwarae Google i bennu lleoliad yn fwy manwl gywir, os cei broblemau gyda chywirdeb lleoliad ar ôl i ti analluogi'r opsiwn, tro ef ymlaen.
+Os nad yw dy leoliad yn cael ei ddiweddaru mwyach, diweddara Organic Maps yn gyntaf. Gwellodd fersiwn Rhagfyr 2026 y ffordd mae GPS yn ailddechrau gweithio pan fydd gwasanaeth lleoliad Google yn peidio ag ymateb. Os yw’r broblem yn parhau, agora **Gosodiadau → Preifatrwydd** yn yr ap. Os yw **Gwasanaethau lleoliad Google Play** ymlaen, rho gynnig ar eu diffodd. Rho nhw yn ôl ymlaen os bydd y lleoliad yn llai cywir. Yn fersiwn F-Droid, mae’r opsiwn hwn wedi’i ddiffodd yn ddiofyn a gall ymddangos hyd yn oed os nad oes gwasanaeth cydnaws ar dy ddyfais.
 
-**iOS**
+Os mai dim ond pan fydd y sgrin i ffwrdd mae’r broblem yn codi, gwiria’r [cyfyngiadau ar recordio yn y cefndir a defnyddio dy leoliad](@/faq/bookmarks/android-track-recording/index.cy.md). Os yw’n digwydd hefyd gyda’r ap ar agor, [rho wybod am y broblem](@/faq/app/report-a-bug/index.cy.md) a chynhwysa fodel dy ddyfais, dy osodiadau a beth sylwaist ti arno.
 
-Os wyt ti'n ddefnyddiwr iPhone neu iPad, gwiria osodiadau iOS → Preifatrwydd → Gwasanaethau lleoliad. Dylid galluogi rhannu data geolocation ar gyfer Organic Maps.
+## Gosodiadau lleoliad iPhone ac iPad {#iphone-and-ipad-location-settings}
 
-**Dangosir lleoliad anghywir ar y map**
+Agora **Gosodiadau → Preifatrwydd a diogelwch → Gwasanaethau lleoliad → Organic Maps**. Galluoga fynediad i dy leoliad ac **Union leoliad**. Dim ond modelau iPad Wi-Fi + Cellular sydd â GPS wedi’i ymgorffori.
 
-1. Os oes cylch lled-dryloyw mawr o amgylch dy saeth lleoliad ar y map, mae'n golygu bod dy safle yn cael ei bennu gyda chywirdeb isel, gan ddefnyddio cysylltiad WiFi neu gellog. Gwna'n siŵr dy fod wedi galluogi cywirdeb lleoliad ‘Manwl’ ar gyfer Organic Maps yn gosodiadau'r system, a cheisia fynd allan, i ffwrdd o adeiladau uchel a choed, i wella derbyniad signal GPS lloeren.
+## Beth yw ystyr y cylch o gwmpas fy lleoliad? Pam rwy’n gweld dot yn lle saeth? {#accuracy-circle}
 
-2. Os yw dy safle yn cael ei bennu'n anghywir (er enghraifft, rwyt ti mewn un ddinas, ond mae'r ap yn dangos dinas arall), yna rwyt ti'n fwyaf tebygol mewn ardal sy'n cael ei heffeithio gan signal GPS ffug (GPS spoofing) oherwydd mesurau rhyfela electronig (EW). Mewn achosion o'r fath, yr unig ateb yw symud i leoliad arall.
+Mae’r cylch yn dangos pa mor gywir y gall dy ddyfais amcangyfrif dy leoliad. Mae cylch mwy yn golygu llai o gywirdeb. Gall dy leoliad go iawn fod y tu allan i’r cylch o hyd.
 
-**Nodiadau:**
+Gall dot heb saeth olygu bod dy ddyfais yn gwybod ei lleoliad ond yn methu dweud i ba gyfeiriad mae’n wynebu. Nid yw’r dot ar ei ben ei hun yn golygu bod y lleoliad yn anghywir. Does gan rai dyfeisiau, gan gynnwys rhai tabledi, ddim cwmpawd.
 
-* Er mwyn osgoi data diangen wrth grwydro, gelli ddiffodd yr holl ddata symudol, actifadu modd hedfan neu analluogi data symudol ar gyfer Organic Maps yng ngosodiadau dy ddyfais. Gall dyfeisiau Android ac iOS ddefnyddio GPS yn y modd hedfan.
-
-* Nid oes gan rai dyfeisiau symudol dderbynyddion GPS adeiledig, fel yr iPod Touch, iPad WiFi yn unig, Amazon Kindle Fire / Kindle Fire HD 7, a rhai tabledi Android. Ar y dyfeisiau hyn, bydd pob ap yn dangos dy leoliad bras a ganfuwyd gan ddefnyddio rhwydwaith Wi-Fi, cyn belled â dy fod wedi dy gysylltu â'r rhyngrwyd.
-
-* Gall gymryd peth amser i ganfod lleoliad gyda lloerennau GPS (pan fydd WiFi a Rhwydweithiau Symudol yn anabl). Po hiraf nad yw'r GPS wedi'i ddefnyddio, y mwyaf o amser y mae'n ei gymryd. Mae cyflymder canfod lleoliad yn dibynnu ar y ddyfais, nid yr app. Mae'r tywydd hefyd yn dylanwadu ar weithrediad GPS - mae'n gweithio orau yn yr awyr agored pan fydd yr awyr yn glir. Gall problemau godi wrth geisio lleoli dy hun dan do, ar stryd gul, neu wrth yrru car, gyda llawer o fetel o gwmpas neu gyda metel/magnet ar gas y ddyfais.
+Os yw dy leoliad yn gywir ond bod y saeth yn pwyntio’r ffordd anghywir, gweler [sut i ddatrys problemau’r cwmpawd](@/faq/location/compass-and-orientation/index.cy.md).

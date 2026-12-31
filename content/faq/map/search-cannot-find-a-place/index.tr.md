@@ -1,20 +1,20 @@
 ---
-title: Arama, haritada bir yer bulamıyor
-slug: arama-haritada-bir-yer-bulamıyor
-description: "Arama sonuçlarını iyileştirme ve haritada nesneleri bulma sorunlarını çözme kılavuzu"
-updated: "2024-06-12"
-
+title: "Aramada bir yeri veya adresi neden bulamıyorum?"
+description: "İndirdiğin haritaları, arama konumunu, yazımı ve OpenStreetMap verilerini kontrol ederek Organic Maps’te aradığın yerleri ve adresleri bul."
+updated: "2026-12-31"
+slug: "arama-haritada-bir-yer-bulamıyor"
+aliases:
+  - "/tr/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq: ["harita"]
-
+  faq: ["arama"]
 extra:
   order: 20
-aliases:
-  - /tr/faq/map/search-cannot-find-a-place/
 ---
 
-Belirli bir bölgedeki bir yeri aramak için, ilgili yerin haritasını indirmen ve o bölgeye haritayı yakınlaştırman veya aramaya başlamadan önce bulunduğun yerin o bölgeye yakın olması gerektiğini unutma. Örneğin, Vietnam'da bir yer bulmak istiyorsan ve konumun başka bir yerdeyse, önce Vietnam haritasını indirip açmalısın.
+Bölgenin haritasını indir veya güncelle, ardından haritayı o bölgeye kaydır ve yer adını şehir veya ülke adıyla birlikte gir. Daha kısa bir arama, farklı bir yazım veya kategori dene. Adres ya da işletme OpenStreetMap’te bulunmuyor veya haritan oluşturulduktan sonra eklenmiş olabilir.
 
-Ayrıca, aradığın yer henüz bizim harita veri kaynağımız olan [OpenStreetMap.org](https://www.openstreetmap.org/)'da haritaya eklenmemiş olabilir. Yardım etmek ve haritayı geliştirmek istiyorsan, [bu kılavuza](https://wiki.openstreetmap.org/wiki/Contribute_map_data) göz at.
+Bir yer haritada görünüyor ancak aramada çıkmıyorsa koordinatlarını ve tam olarak ne yazdığını bildir. Kaynak verilerde eksikse [haritayı nasıl düzelteceğini](@/faq/editing/organic-maps-map-editing/index.tr.md) öğren.
 
-Yer, Organic Maps'te haritada görüntüleniyorsa ama arama sistemimiz onu bulamıyorsa, yerin koordinatlarını ve aramanın bir örneğini [bize bildir](mailto:support@organicmaps.app).
+Aralık 2026 güncellemesi dünya genelinde aramayı hızlandırdı. ABD ve Kanada haritalarında ayrıca OpenAddresses’ten daha fazla adres var. Uygulamayı ve arama yapmak istediğin bölgelerin haritalarını güncelle.
+
+Kategoriler, koordinatlar ve posta kodları için [arama ipuçlarına ve örneklere](@/faq/search/places-and-coordinates/index.tr.md) bak veya [bir arama sorunu bildir](@/faq/app/report-a-bug/index.tr.md).

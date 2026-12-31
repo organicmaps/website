@@ -1,20 +1,20 @@
 ---
-title: Bilaketak ezin du tokirik aurkitu mapan
-slug: bilaketak-ezin-du-tokirik-aurkitu-mapan
-description: Bilaketa-emaitzak hobetzeko eta mapan objektuak aurkitzeko arazoak konpontzeko
-  gida
-updated: '2024-06-20'
+title: "Zergatik ezin dut leku edo helbide bat bilaketan aurkitu?"
+description: "Aurkitu falta diren lekuak eta helbideak Organic Maps aplikazioan, deskargatutako mapak, bilaketa-eremua, ortografia eta OpenStreetMap-eko datuak egiaztatuta."
+updated: "2026-12-31"
+slug: "bilaketak-ezin-du-tokirik-aurkitu-mapan"
+aliases:
+  - "/eu/faq/map/search-cannot-find-a-place/"
 taxonomies:
-  faq:
-  - map
+  faq: ["bilaketa"]
 extra:
   order: 20
-aliases:
-  - /eu/faq/map/search-cannot-find-a-place/
 ---
 
-Gogoratu eremu zehatz batean leku bat bilatzeko, dagokion mapa deskargatu eta eremu horretako mapa handitu beharko duzula, edo zure kokapena eremu horretatik gertu egon behar duzula bilaketa hasi aurretik. Adibidez, Vietnamen toki bat aurkitu nahi baduzu eta zure kokapena beste nonbait badago, Vietnameko mapa deskargatu eta ireki beharko zenuke lehenik, edo espresuki aipatu bilaketa-eremuan herrialdea (Vietnam) edo nahi duzun hiria/herria/herria izena.
+Deskargatu edo eguneratu eskualdeko mapa, mugitu mapa eremu horretara eta idatzi lekuaren izena herriaren edo herrialdearen izenarekin batera. Saiatu bilaketa laburragoa, beste idazkera bat edo kategoria bat erabiltzen. Baliteke helbidea edo negozioa OpenStreetMap-en falta izatea edo mapa sortu ondoren gehitu izana.
 
-Gainera, baliteke lekua oraindik ez izatea mapara gehitu [OpenStreetMap.org](https://www.openstreetmap.org/). Mapa lagundu eta hobetu nahi baduzu, begiratu [gida hau](https://wiki.openstreetmap.org/wiki/Contribute_map_data) eta gehitu zeure burua falta den maparen informazioa.
+Leku bat mapan ikusten baduzu baina bilaketan agertzen ez bada, eman haren koordenatuak eta idatzi duzun testu zehatza. Jatorrizko datuetan falta bada, ikasi [mapa nola zuzendu](@/faq/editing/organic-maps-map-editing/index.eu.md).
 
-Tokia mapan bistaratzen bada Organic Maps-en, baina gure bilaketak ezin du aurkitu, [eman iezaguzu](mailto:support@organicmaps.app) lekuaren koordenatuak eta zure bilaketa-eskaeraren adibide bat.
+2026ko abenduko eguneratzeak bilaketa bizkortu zuen mundu osoan. AEBko eta Kanadako mapetan OpenAddresses datu-baseko helbide gehiago ere badaude. Eguneratu aplikazioa eta bilaketa egin nahi duzun eskualdeetako mapak.
+
+Ikusi kategorietarako, koordenatuetarako eta posta-kodeetarako [bilaketa-aholkuak eta adibideak](@/faq/search/places-and-coordinates/index.eu.md) edo [eman bilaketa-arazo baten berri](@/faq/app/report-a-bug/index.eu.md).

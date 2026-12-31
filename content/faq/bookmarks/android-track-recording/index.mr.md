@@ -1,27 +1,20 @@
 ---
-title: Android वर पार्श्वभूमीत ट्रॅक विश्वसनीयरित्या का रेकॉर्ड केले जात नाहीत?
-slug: android-वर-परशवभमत-टरक-वशवसनयरतय-क-रकरड-कल-जत-नहत
-description: Samsung, Huawei, Google, Xiaomi, OnePlus, Meizu, Asus, Wiko, Lenovo,
-  Oppo, Vivo, Realme, Sony, Motorola, HTC आणि इतर डिव्हाइसेसवरील डीफॉल्ट बॅटरी ऑप्टिमायझेशन
-  सेटिंग्ज पार्श्वभूमीत Organic Maps ॲप थांबवू किंवा नष्ट करू शकतात.
-updated: '2024-10-05'
-taxonomies:
-  faq:
-  - bookmarks-and-tracks
-extra:
-  order: 30
+title: "स्क्रीन बंद असताना रेकॉर्डिंग का थांबते किंवा ट्रॅकमध्ये खंड का पडतो?"
+description: "स्क्रीन बंद असताना ट्रॅकमध्ये खंड पडत असल्यास Organic Maps ला स्थानाची माहिती वापरण्याची परवानगी आहे का, Android वर बॅटरी वापरण्याचे निर्बंध आहेत का आणि GPS सिग्नल मिळतो का ते तपासा."
+updated: "2026-12-31"
+slug: "android-वर-परशवभमत-टरक-वशवसनयरतय-क-रकरड-कल-जत-नहत"
 aliases:
-  - /mr/faq/bookmarks/android-track-recording/
+  - "/mr/faq/bookmarks/android-track-recording/"
+taxonomies:
+  faq: ["bookmarks-and-tracks"]
+extra:
+  order: 70
 ---
 
-Samsung, Huawei, Google, Xiaomi, OnePlus, Meizu, Asus, Wiko, Lenovo, Oppo, Vivo, Realme, Sony, Motorola, HTC आणि इतर डिव्हाइसेसवरील डीफॉल्ट बॅटरी ऑप्टिमायझेशन सेटिंग्ज पार्श्वभूमीत Organic Maps ॲप थांबवू किंवा नष्ट करू शकतात.
+Android वर Organic Maps ला तुमचे अचूक स्थान वापरण्याची परवानगी द्या. रेकॉर्डिंगच्या सूचनेत स्थान उपलब्ध नसल्याचे दिसल्यास **पुन्हा प्रयत्न करा** वर टॅप करा.
 
-हे विशेषतः आधुनिक Android आवृत्त्यांसाठी सत्य आहे:
-- Android 16
-- Android 15
-- Android 14
-- Android 13
-- Android 12
-- Android 11
+बॅटरीचा वापर किंवा पार्श्वभूमीतील कामांवरील निर्बंधांमुळे स्क्रीन बंद असताना रेकॉर्डिंग थांबू शकते. Organic Maps वरील हे निर्बंध काढण्यासाठी “ट्रॅक रेकॉर्डिंग थांबू शकते” या इशाऱ्यातून सेटिंग्ज उघडा किंवा डिव्हाइसच्या ॲप सेटिंग्जमध्ये जा. मेनूची नावे उत्पादकानुसार बदलतात. Samsung, Huawei, Xiaomi आणि इतर Android डिव्हाइससाठी [Don’t kill my app](https://dontkillmyapp.com/) या वेबसाइटवर सूचना दिल्या आहेत.
 
-Organic Maps (आणि इतर ॲप्स) पार्श्वभूमीत कसे कार्य करावे यावरील अचूक पायऱ्या येथे सूचीबद्ध आहेत: [dontkillmyapp.com](https://dontkillmyapp.com)
+Android आणि iOS दोन्हीवर रेकॉर्डिंग करताना स्थान सेवा सुरू ठेवा आणि ॲप सक्तीने बंद करू नका. उपग्रहांचा सिग्नल कमकुवत असल्यास काही बिंदूंची नोंद होणार नाही किंवा ते चुकीच्या ठिकाणी दिसतील. लांबचा प्रवास रेकॉर्ड करण्याआधी फोन लॉक करून थोडा वेळ रेकॉर्डिंग करून पाहा. तरीही रेकॉर्डिंग होत नसल्यास [आम्हाला समस्या कळवा](@/faq/app/report-a-bug/index.mr.md). डिव्हाइसचे मॉडेल, ऑपरेटिंग सिस्टमची आवृत्ती, दिलेल्या परवानग्या आणि समस्या फक्त ॲप पार्श्वभूमीत असतानाच येते का हे नमूद करा.
+
+Android किंवा iPhone वर [ट्रॅक कसा रेकॉर्ड आणि सेव्ह करायचा](@/faq/bookmarks/record-a-track/index.mr.md) ते जाणून घ्या. ॲप उघडे असतानाही स्थान चुकीचे दिसत असल्यास [स्थानाची सेटिंग्ज तपासा](@/faq/map/can-not-find-position/index.mr.md).

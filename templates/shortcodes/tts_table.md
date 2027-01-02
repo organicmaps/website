@@ -18,6 +18,7 @@
 - [eSpeak TTS](https://f-droid.org/en/packages/com.reecedunn.espeak/)
 - [Google Speech Services](https://play.google.com/store/apps/details?id=com.google.android.tts)
 - [Hebrew TTS](https://play.google.com/store/apps/details?id=com.intu.hebrewtts)
+- [Kanti Voice](https://play.google.com/store/apps/details?id=com.kantiai.voice)
 - [neurokone_app TTS](https://github.com/TartuNLP/neurokone_app)
 - [Offline Translator](https://f-droid.org/en/packages/dev.davidv.translator/)
 - [RHVoice TTS](https://play.google.com/store/apps/details?id=com.github.olga_yakovleva.rhvoice.android)

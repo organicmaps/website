@@ -42,7 +42,7 @@ rows = [
   { en = "English (IN)", ko = "영어(인도)", engines = "Vocalizer, Google, Acapela, Nuance" },
   { en = "English (SCT)", ko = "영어(스코틀랜드)", engines = "Vocalizer, Nuance, RHVoice, eSpeak" },
   { en = "English (UK)", ko = "영어(영국)", engines = "Vocalizer, Google, Acapela, Yandex, RHVoice, eSpeak, SherpaTTS, Offline Translator" },
-  { en = "English (US)", ko = "영어(미국)", engines = "Vocalizer, Google, Acapela, Ivona, Yandex, Nuance, RHVoice, eSpeak, SherpaTTS, TTSLexx, Supertonic, Offline Translator" },
+  { en = "English (US)", ko = "영어(미국)", engines = "Vocalizer, Google, Acapela, Ivona, Yandex, Nuance, RHVoice, eSpeak, SherpaTTS, TTSLexx, Kanti Voice, Supertonic, Offline Translator" },
   { en = "English (ZA)", ko = "영어(남아프리카 공화국)", engines = "Vocalizer, Nuance" },
   { en = "Esperanto", ko = "에스페란토어", engines = "RHVoice, eSpeak" },
   { en = "Estonian", ko = "에스토니아어", engines = "eSpeak, SherpaTTS, neurokone_app, Supertonic, Offline Translator" },
